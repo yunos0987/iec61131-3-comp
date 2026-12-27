@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "items.schema.json",
+  "title": "Items of one area (items/<area>.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["area", "title", "title_en", "items"],
+  "properties": {
+    "area": {"$ref": "common.schema.json#/$defs/area_id"},
+    "title": {"type": "string", "display": "title"},
+    "title_en": {"type": "string", "display": "title"},
+    "items": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "basis", "title", "title_en", "page", "section", "rows"],
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/item_id"},
+          "kind": {"type": "string", "enum": ["feature", "behavior"]},
+          "basis": {"type": "string", "enum": ["standard", "implementer_specific", "page_interpretation", "extension"]},
+          "asks": {"type": "string", "enum": ["function", "syntax"],
+                   "$comment": "optional, on the two items of a pair: function asks what a program can express, in any syntax or on a screen; syntax asks for the text form named in the item"},
+          "title": {"type": "string", "display": "title"},
+          "title_en": {"type": "string", "display": "title"},
+          "criterion": {"type": "string", "display": "text", "maxLength": 200},
+          "criterion_en": {"type": "string", "display": "text", "maxLength": 200},
+          "choices": {"type": "array", "minItems": 2, "maxItems": 16, "uniqueItems": true,
+                      "items": {"$ref": "common.schema.json#/$defs/token_id"}},
+          "choice_labels": {"type": "object", "maxProperties": 16,
+                            "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"},
+                            "additionalProperties": {"type": "string", "display": "title", "maxLength": 60},
+                            "$comment": "optional: a short Japanese label for each choice other than other (the build gives other its fixed label); a choice without a label is a note of validate, not an error"},
+          "choice_labels_en": {"type": "object", "maxProperties": 16,
+                               "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"},
+                               "additionalProperties": {"type": "string", "display": "title", "maxLength": 60},
+                               "$comment": "optional: the English labels, as choice_labels"},
+          "conforming": {"type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true,
+                         "items": {"$ref": "common.schema.json#/$defs/token_id"},
+                         "$comment": "behavior items with choices and basis standard only: the choices that conform to the standard"},
+          "restriction": {"type": "boolean", "const": true,
+                          "$comment": "feature items only: the criterion is that something the standard forbids is rejected; a no statement needs notes"},
+          "limit_range": {"type": "boolean", "const": true,
+                          "$comment": "behavior items with the choice fixed_limit only: the limit is a range of two numbers, written in notes; a statement with limit is refused (limit-on-range-item)"},
+          "page": {"$ref": "common.schema.json#/$defs/page_id"},
+          "section": {"$ref": "common.schema.json#/$defs/section_key"},
+          "group": {
+            "oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/token_id"}]
+          },
+          "rows": {
+            "type": "array",
+            "maxItems": 16,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["row"],
+              "properties": {
+                "row": {"$ref": "common.schema.json#/$defs/row_id"},
+                "aspect": {"$ref": "common.schema.json#/$defs/aspect"}
+              }
+            }
+          },
+          "renamed_from": {"type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true,
+                           "items": {"$ref": "common.schema.json#/$defs/item_id"}}
+        }
+      }
+    }
+  }
+}

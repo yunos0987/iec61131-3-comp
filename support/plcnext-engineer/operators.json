@@ -1,0 +1,1371 @@
+{
+  "product": "plcnext-engineer",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ST_LanguageElements.htm",
+      "title": "ST Code Objects - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/POU_FunctionBlock.htm",
+      "title": "Function Block POUs in PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/POU_Method.htm",
+      "title": "Methods of FBs in PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemWarn_2010.htm",
+      "title": "Semantic Warning (SEM2010) - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1197.htm",
+      "title": "Semantic Error (SEM1197) - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Variables_AnyBit_Access.htm",
+      "title": "Partial Access to ANY_BIT Variables - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1065.htm",
+      "title": "Semantic Error (SEM1065) - PLCnext Engineer online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SEM1251InvalidPartialAccess.htm",
+      "title": "Semantic Error (SEM1251) - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1196.htm",
+      "title": "Semantic Error (SEM1196) - PLCnext Engineer online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1101to1113.htm",
+      "title": "Semantic Error (various between SEM1101 and SEM1113) - PLCnext Engineer online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/UserDefinedTypes_Combis.htm",
+      "title": "Combinations of user-defined Data Types - PLCnext Engineer online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/arraydatatype.htm",
+      "title": "Arrays - PLCnext Engineer online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1089.htm",
+      "title": "Semantic Error (SEM1089) - PLCnext Engineer online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1195.htm",
+      "title": "Semantic Error (SEM1195) - PLCnext Engineer online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/DIV.htm",
+      "title": "DIV / DIV_S - PLCnext Engineer online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1189.htm",
+      "title": "Semantic Error (SEM1189) - PLCnext Engineer online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LT.htm",
+      "title": "LT / LT_S - PLCnext Engineer online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/elementarydatatypes.htm",
+      "title": "Elementary Data Types according to IEC 61131-3 - PLCnext Engineer online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/userdefineddatatypes.htm",
+      "title": "User-defined Data Types - PLCnext Engineer online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LEX0002InvalidDirectVariable.htm",
+      "title": "Lexical Error (LEX0002) - PLCnext Engineer online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SIZEOF.htm",
+      "title": "SIZEOF - PLCnext Engineer online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/AND.htm",
+      "title": "AND / AND_S - PLCnext Engineer online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/OR.htm",
+      "title": "OR / OR_S - PLCnext Engineer online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/XOR.htm",
+      "title": "XOR / XOR_S - PLCnext Engineer online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/NOT.htm",
+      "title": "NOT / NOT_S - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "operators.precedence.parentheses": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Expressions"
+        },
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "operators.call.method_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "operators.member_access.fb_in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Only a warning; no code is generated for the statement.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Semantic Warning (SEM2010)"
+        }
+      ]
+    },
+    "operators.array_access.constant_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Semantic Error (SEM1197)"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Example: t#26h = t#1d2h is true.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.word_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.dword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.dword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.dword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.lword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.lword_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.partial_access.position_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Semantic Error (SEM1065)"
+        },
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1251)"
+        }
+      ]
+    },
+    "operators.partial_access.byte_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An invalid partial access is this error; the range table allows only %B0..%B1 on a word.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1251)"
+        },
+        {
+          "ref": "s6",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.array_access.max_index_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "-2147483648..2147483647 (the dint range).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Semantic Error (SEM1196)"
+        }
+      ]
+    },
+    "operators.precedence.levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Arrays of structures"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Arrays of structures"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Examples for the declaration and accessing"
+        }
+      ]
+    },
+    "operators.array_access.array_of_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Examples for the declaration and accessing"
+        }
+      ]
+    },
+    "operators.array_access.expression_subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Semantic Error (SEM1089)"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Each index has brackets of its own: m[1][2].",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Semantic Error (SEM1195)"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The operand must be a number.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s15",
+          "loc": "DIV / DIV_S"
+        }
+      ]
+    },
+    "operators.add_sub.mixed_int_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Operands and operators"
+        },
+        {
+          "ref": "s15",
+          "loc": "DIV / DIV_S"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        }
+      ]
+    },
+    "operators.comparison.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s17",
+          "loc": "LT / LT_S"
+        }
+      ]
+    },
+    "operators.comparison.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s17",
+          "loc": "LT / LT_S"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.comparison.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.equality.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.ref.assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.ref.targets": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.ref.target_struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.ref.target_fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.ref.null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.ref.distinct_from_assignment": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.dereference.read_write": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.dereference.isvalidref": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.dereference.multiple": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.member_access.via_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "operators.partial_access.bit_shorthand": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The size prefix must be written: `v.%X6` or `v.X6`.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Partial Access to ANY_BIT Variables"
+        }
+      ]
+    },
+    "operators.partial_access.same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The part must be smaller than the variable.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Background: Implicit Addressing of ANY_BIT"
+        }
+      ]
+    },
+    "operators.partial_access.same_width_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The part must be smaller than the variable.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Background: Implicit Addressing of ANY_BIT"
+        }
+      ]
+    },
+    "operators.partial_access.word_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Background: Implicit Addressing of ANY_BIT"
+        }
+      ]
+    },
+    "operators.partial_access.write_target": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Background: Implicit Addressing of ANY_BIT"
+        }
+      ]
+    },
+    "operators.partial_access.direct_variable_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Direct addresses are not supported at all.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "operators.sizeof.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "SIZEOF"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s22",
+          "loc": "AND / AND_S"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s23",
+          "loc": "OR / OR_S"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s24",
+          "loc": "XOR / XOR_S"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (various between SEM1101 and SEM1113)"
+        },
+        {
+          "ref": "s25",
+          "loc": "NOT / NOT_S"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "product": "plcnext-engineer",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1134.htm",
+      "title": "Semantic Error (SEM1134) - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1133.htm",
+      "title": "Semantic Error (SEM1133) - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1189.htm",
+      "title": "Semantic Error (SEM1189) - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ST_LanguageElements.htm",
+      "title": "ST Code Objects - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1085.htm",
+      "title": "Semantic Error (SEM1085) - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SEM1233CaseValueAlreadyCovered.htm",
+      "title": "Semantic Error (SEM1233) - PLCnext Engineer online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1079.htm",
+      "title": "Semantic Error (SEM1079) - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1080.htm",
+      "title": "Semantic Error (SEM1080) - PLCnext Engineer online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1086.htm",
+      "title": "Semantic Error (SEM1086) - PLCnext Engineer online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/enumDataTypes.htm",
+      "title": "Enumerations (enums) - PLCnext Engineer online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/DataTypes_ImpliciteTypeConversion.htm",
+      "title": "Implicit Data Type Conversion - PLCnext Engineer online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/elementarydatatypes.htm",
+      "title": "Elementary Data Types according to IEC 61131-3 - PLCnext Engineer online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ST0027ConstantOrSubrangeExpected.htm",
+      "title": "ST Parser Error (STP0027) - PLCnext Engineer online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/eCLR_Config_TaskWatchdog.htm",
+      "title": "Tasks and Watchdogs - PLCnext Engineer online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/eCLR_Config_TaskProperties.htm",
+      "title": "Task/Event Properties and Types (non-safety-related Controllers only) - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "statements.assignment.fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Assigning a function block instance is a compile error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1134)"
+        }
+      ]
+    },
+    "statements.assignment.function_input_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A compiler option (Allow write on variables with usage input) turns the error off.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Semantic Error (SEM1133)"
+        }
+      ]
+    },
+    "statements.assignment.int_bit_same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.if.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Semantic Error (SEM1085)"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.case.duplicate_labels_first_clause": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A value covered by two labels is a compile error.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Semantic Error (SEM1233)"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The `case` selector must be of an `any_int` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The `case` selector must be of an `any_int` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The `case` selector must be of an `any_int` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.case.bool_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The `case` selector must be of an `any_int` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The `case` selector must be of an `any_int` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The `case` selector must be of an `any_int` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Semantic Error (SEM1079)"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.for.non_integer_control_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Semantic Error (SEM1080)"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (SEM1086)"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (SEM1086)"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (SEM1086)"
+        }
+      ]
+    },
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Type definition"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "statements.assignment.int_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Use `to_ltime`.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Implicit Data Type Conversion"
+        }
+      ]
+    },
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.for.mixed_integer_types_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "statements.case.non_constant_label_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "ST Parser Error (STP0027)"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The watchdog stops the controller; its time must not be set to 0.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Tasks and Watchdogs"
+        },
+        {
+          "ref": "s16",
+          "loc": "Task properties"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.return.in_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Statements"
+        }
+      ]
+    }
+  }
+}

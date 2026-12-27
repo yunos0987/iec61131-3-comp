@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "headings-without-items.schema.json",
+  "title": "Keyed headings of the pages that have no data section on purpose (spec/headings-without-items.json, optional; read by site-keys --strict)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["headings"],
+  "properties": {
+    "headings": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page", "key", "reason"],
+        "properties": {
+          "page": {"$ref": "common.schema.json#/$defs/page_id"},
+          "key": {"$ref": "common.schema.json#/$defs/section_key"},
+          "reason": {"type": "string", "display": "text", "maxLength": 300}
+        }
+      }
+    }
+  }
+}

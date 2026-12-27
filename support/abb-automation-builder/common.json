@@ -1,0 +1,285 @@
+{
+  "product": "abb-automation-builder",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_comments.html",
+      "title": "ST Comments - Automation Builder 2.9 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_pragma_attribute_defined_id.html",
+      "title": "defined (<identifier>) - Automation Builder 2.9 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_pragma_attribute_hasvalue_define.html",
+      "title": "hasvalue (<define-ident>, '<character string>') - Automation Builder 2.9 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/4f018a3f73c0403a97005ba80d71d228_6_en_us.html",
+      "title": "Conditional Pragmas - Automation Builder 2.9 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_keywords_2.html",
+      "title": "Keywords - Automation Builder 2.9 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_rules.html",
+      "title": "Rules for variables - Automation Builder 2.9 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_datatype_multidimensional.html",
+      "title": "Multi-dimensional array of fixed length - Automation Builder 2.9 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_using_pragmas.html",
+      "title": "Pragma in CODESYS - Automation Builder 2.9 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_pragma_attribute_estimated.html",
+      "title": "Attribute: estimated-stack-usage - Automation Builder 2.9 online help"
+    }
+  },
+  "statements": {
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.conditional_compilation.defined_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "defined (<identifier>)"
+        }
+      ]
+    },
+    "common.conditional_compilation.value_condition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "hasvalue (<define-ident>, '<character string>')"
+        }
+      ]
+    },
+    "common.conditional_compilation.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "pragma_if",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Conditional Pragmas"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Keywords"
+        }
+      ]
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example names a variable `_nId`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_fixed_limit",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.pragma.braces": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Pragma in CODESYS"
+        }
+      ]
+    },
+    "common.pragma.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "attribute",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Attribute: estimated-stack-usage"
+        }
+      ]
+    },
+    "common.pragma.unknown": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A pragma the compiler does not know is treated as a comment.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Pragma in CODESYS"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Comments are written as `(* *)`, `//` or `///`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comment"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Comments are written as `(* *)`, `//` or `///`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comment"
+        }
+      ]
+    }
+  }
+}

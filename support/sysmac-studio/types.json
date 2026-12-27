@@ -1,0 +1,2589 @@
+{
+  "product": "sysmac-studio",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "Sysmac Studio Version 1 オペレーションマニュアル (SBCA-470, AF)"
+    }
+  },
+  "statements": {
+    "types.integer.sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.lint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.ulint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.integer.literal_decimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.real.lreal_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.real.literal_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.lword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bit_string.unsigned_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.bool.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.03 or later.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.duration.time_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.duration.ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists. The time type itself counts nanoseconds in 64 bits.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.ltime_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists. The time type itself counts nanoseconds in 64 bits.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.duration.prefix_short_lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.underscore_short_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with t#; there is no ltime type, so no lt#.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.underscore_long_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ltime",
+      "notes": "time is a signed 64-bit count of nanoseconds.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ltime",
+      "notes": "1 ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.date_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "smaller_than_ldate",
+      "notes": "Up to d#2106-02-06.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.dt_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "smaller_than_ldt",
+      "notes": "Up to dt#2106-02-06-23:59:59.999999999.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.tod_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ltod",
+      "notes": "1 ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.dt_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldt",
+      "notes": "1 ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.date_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldate",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.date_and_time.dt_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldt",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.date_and_time.calendar_leap_second": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A field out of its range is a build error; the manual names d#2010-01-35 and tod#24:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.string.string_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.wstring_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "As string[n] in the variable table, n counting the terminating null.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-1-9 変数の属性項目の入力方法"
+        }
+      ]
+    },
+    "types.string.wstring_length_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.literal_double_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_empty_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.literal_empty_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.literal_pairs_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.literal_hex4": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_typed_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.08 or later.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.escape_double_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type; $\" gives \" inside a '' literal.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.wchar_access": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no wstring and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.literal_quote_in_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "variants": [
+        "default"
+      ],
+      "value": "lf",
+      "notes": "$N is 16#0A.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "variants": [
+        "default"
+      ],
+      "value": "utf8",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.default_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_capacity",
+      "notes": "256 bytes by default, the terminating null included.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.string_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 1986,
+      "notes": "n counts bytes with the terminating null: up to 1985 one-byte characters.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.string.storage_size": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "string[n] takes n bytes, and n includes the terminating null, so it holds n - 1 one-byte characters.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-1-9 変数の属性項目の入力方法"
+        }
+      ]
+    },
+    "types.string.assign_too_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The receiving string must be larger than the string assigned.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Initial values are given to each variable, not to a data type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-4-2 各データ型の記述形式"
+        }
+      ]
+    },
+    "types.enum.same_name_in_two_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "An enumerator used by another enumerated type is a build error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.enum.max_values": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 2048,
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "An enumerated type gives each enumerator a value in the dint range; no base type can be chosen.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Initial values are given to each variable, not to a data type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.struct.fb_member_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function block instances cannot be structure members.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.fb_member_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function block instances cannot be structure members.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.max_members": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 2048,
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.max_size": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "Depends on the CPU: from 1 MB (NX1P2) to 8 MB (NX701, NX502).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct.max_nesting": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 8,
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct_relative_location.at_offset_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Offset type 任意 in the structure editor, with a byte offset and a bit offset per member.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct_relative_location.overlap_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Members placed over each other are a build error; the union type is separate.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.struct_relative_location.byte_order": {
+      "variants": [
+        "default"
+      ],
+      "value": "little_endian",
+      "notes": "Seen through the members of a union: the low byte of a word is element 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The range is written on each variable's type, as int(0..100) in the variable table; no named subrange type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-1-9 変数の属性項目の入力方法"
+        }
+      ]
+    },
+    "types.subrange.default_lower_limit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Without an initial value the variable starts at 0, also when 0 is outside the range.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Initial values are given to each variable, and subrange types cannot be named.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        }
+      ]
+    },
+    "types.subrange.runtime_value_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error. The user program writes the value without an error; the range is checked for initial values and some communication only.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-1-9 変数の属性項目の入力方法"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Up to three dimensions.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Element numbers are 0 to 65535.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Only structure, union and enumerated types can be defined as data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.array.element_struct_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語"
+        }
+      ]
+    },
+    "types.array.element_enum_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語"
+        }
+      ]
+    },
+    "types.array.type_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Array types cannot be named, and initial values are given to each variable.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later with Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "All dimensions must be variable, up to three.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Variable-length arrays are allowed only for in-out variables of functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-7 データ型の配列／範囲指定"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Only structure, union and enumerated types can be defined as data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Only structure, union and enumerated types can be defined as data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Only structure, union and enumerated types can be defined as data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 データ型の登録"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "types.date_and_time.representation": {
+      "variants": [
+        "default"
+      ],
+      "value": "from_1970",
+      "notes": "date and dt range from 1970-01-01 to 2106-02-06.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    }
+  }
+}

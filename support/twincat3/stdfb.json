@@ -1,0 +1,871 @@
+{
+  "product": "twincat3",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74396043.html",
+      "title": "SR - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74394507.html",
+      "title": "RS - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74391563.html",
+      "title": "R_TRIG - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74390027.html",
+      "title": "F_TRIG - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74400523.html",
+      "title": "CTU - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74398987.html",
+      "title": "CTD - Beckhoff Information System"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74402059.html",
+      "title": "CTUD - Beckhoff Information System"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/2261457803.html",
+      "title": "LTP - Beckhoff Information System"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/2261455883.html",
+      "title": "LTON - Beckhoff Information System"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/2260730123.html",
+      "title": "LTOF - Beckhoff Information System"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74408075.html",
+      "title": "TP - Beckhoff Information System"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74406539.html",
+      "title": "TON - Beckhoff Information System"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74405003.html",
+      "title": "TOF - Beckhoff Information System"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74397579.html",
+      "title": "Counter - Beckhoff Information System"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tcplclib_tc2_standard/74403595.html",
+      "title": "Timer - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The help names the inputs set1 and reset; s1 and r are not given.",
+      "alt_name": "set1, reset",
+      "interface": "sr(set1: bool, reset: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The help names the inputs set and reset1; s and r1 are not given.",
+      "alt_name": "set, reset1",
+      "interface": "rs(set: bool, reset1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "R_TRIG"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "F_TRIG"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "pv and cv of ctu are of type `word`, not int.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "pv and cv of ctd are of type `word`, not int.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "pv and cv of ctud are of type `word`, not int.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctu(cu: bool, reset: bool, pv: word; q: bool, cv: word)",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The reset input is called reset; cu, pv, q and cv match.",
+      "alt_name": "reset",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "q is described as true when cv is 0; with the `word` type of cv this is the same as cv <= 0.",
+      "interface": "ctd(cd: bool, load: bool, pv: word; q: bool, cv: word)",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The load input is called load; cd, pv, q and cv match.",
+      "alt_name": "load",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "qd is described as true when cv is 0; with the `word` type of cv this is the same as cv <= 0.",
+      "interface": "ctud(cu: bool, cd: bool, reset: bool, load: bool, pv: word; qu: bool, qd: bool, cv: word)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The reset and load inputs are called reset and load; cu, cd, pv, qu, qd and cv match.",
+      "alt_name": "reset, load",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Inputs"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Function block ltp of the Tc2_Standard library.",
+      "alt_name": "ltp",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "LTP"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Function block lton of the Tc2_Standard library.",
+      "alt_name": "lton",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "LTON"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Function block ltof of the Tc2_Standard library.",
+      "alt_name": "ltof",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "LTOF"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Inputs"
+        },
+        {
+          "ref": "s11",
+          "loc": "Outputs"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Inputs"
+        },
+        {
+          "ref": "s12",
+          "loc": "Outputs"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Inputs"
+        },
+        {
+          "ref": "s13",
+          "loc": "Outputs"
+        }
+      ]
+    },
+    "stdfb.timer.variants.time_source_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "one_ms",
+      "notes": "The help says ton counts the elapsed time in milliseconds; lton counts in nanoseconds.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "TON"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "TON"
+        }
+      ]
+    },
+    "stdfb.ton.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "TON"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "TOF"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "TOF"
+        }
+      ]
+    },
+    "stdfb.tof.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "TOF"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "TP"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The library has only `ctu`, `ctd` and `ctud`, which count in `word`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s5",
+          "loc": "CTU"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Timer"
+        },
+        {
+          "ref": "s12",
+          "loc": "TON"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Timer"
+        },
+        {
+          "ref": "s13",
+          "loc": "TOF"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Timer"
+        },
+        {
+          "ref": "s11",
+          "loc": "TP"
+        }
+      ]
+    }
+  }
+}

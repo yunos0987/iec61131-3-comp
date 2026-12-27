@@ -1,0 +1,954 @@
+{
+  "product": "jiecc",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item or group, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. Timers ran with --cycle-time (a clock that advances by a fixed step per scan) and once in real time. Judged from the printed values."
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sr(s1: bool, r: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "sr.st"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "sr.st"
+        }
+      ]
+    },
+    "stdfb.sr.initial_q1": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "sr.st"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "sr takes s1 and r only: --run stops with UNDEFINED_SYMBOL at set1.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "sr_long_input_names.st"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "rs(s: bool, r1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "rs.st"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "rs.st"
+        }
+      ]
+    },
+    "stdfb.rs.initial_q1": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "rs.st"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "rs takes s and r1 only: --run stops with UNDEFINED_SYMBOL at set.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "rs_long_input_names.st"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "r_trig.st"
+        }
+      ]
+    },
+    "stdfb.r_trig.cold_restart": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "r_trig_cold_restart.st"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "f_trig.st"
+        }
+      ]
+    },
+    "stdfb.f_trig.cold_restart": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "f_trig_cold_restart.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ctu_int is not defined: --run stops with UNDEFINED_SYMBOL (`jiecc -c` converts any function block name).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctu_int.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctu_dint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctu_lint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctu_udint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctu_ulint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ctu_uint is not defined: --run stops with UNDEFINED_SYMBOL (`jiecc -c` converts any function block name).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctu_uint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ctd_int is not defined: --run stops with UNDEFINED_SYMBOL (`jiecc -c` converts any function block name).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctd_int.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctd_dint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctd_lint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctd_udint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctd_ulint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ctd_uint is not defined: --run stops with UNDEFINED_SYMBOL (`jiecc -c` converts any function block name).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctd_uint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ctud_int is not defined: --run stops with UNDEFINED_SYMBOL (`jiecc -c` converts any function block name).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctud_int.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctud_dint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctud_lint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctud_udint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctud_ulint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ctud_uint is not defined: --run stops with UNDEFINED_SYMBOL (`jiecc -c` converts any function block name).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "counter_ctud_uint.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Plain ctu is the dint counter: an int pv is accepted, but cv is dint (assigning it to an int stops --run with a type mismatch).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "plain_ctu_int.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Plain ctd is the dint counter: an int pv is accepted, but cv is dint (assigning it to an int stops --run with a type mismatch).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "plain_ctd_int.st"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Plain ctud is the dint counter: an int pv is accepted, but cv is dint (assigning it to an int stops --run with a type mismatch).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "plain_ctud_int.st"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctu(cu: bool, r: bool, pv: dint; q: bool, cv: dint)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctu.st"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctu_input_names.st"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctu_edge_triggered_cu.st"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctu_reset_over_count.st"
+        }
+      ]
+    },
+    "stdfb.ctu.pv_change": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctu_pv_change.st"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctd(cd: bool, ld: bool, pv: dint; q: bool, cv: dint)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctd.st"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctd_input_names.st"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctd_edge_triggered_cd.st"
+        }
+      ]
+    },
+    "stdfb.ctd.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctd_saturation.st"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctd_load_over_count.st"
+        }
+      ]
+    },
+    "stdfb.ctd.pv_change": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctd_pv_change.st"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctud(cu: bool, cd: bool, r: bool, ld: bool, pv: dint; qu: bool, qd: bool, cv: dint)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud.st"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud_input_names.st"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud_reset_over_load.st"
+        }
+      ]
+    },
+    "stdfb.ctud.simultaneous_edges": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud_simultaneous_edges.st"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud_saturation.st"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation_min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud_saturation.st"
+        }
+      ]
+    },
+    "stdfb.ctud.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ctud_load_over_count.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_tp_ltime.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_ton_ltime.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_tof_ltime.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_plain_tp_time.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_plain_ton_time.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_plain_tof_time.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.time_source_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "finer_than_1ms",
+      "notes": "In real time et changed by less than 1 ms between scans (t#0.4412ms, t#1.8053ms, ...). With the option --cycle-time the clock advances by the given step per scan instead.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_time_source_resolution.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_call",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_pt_zero.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "q true and et = t#0s in that call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_pt_negative.st"
+        }
+      ]
+    },
+    "stdfb.timer.variants.scan_longer_than_pt": {
+      "variants": [
+        "default"
+      ],
+      "value": "et_equals_pt",
+      "notes": "Same in real time and with --cycle-time 50ms.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "timer_scan_longer_than_pt.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "timer_scan_longer_than_pt_virtual.st"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ton.st"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ton_time.st"
+        }
+      ]
+    },
+    "stdfb.ton.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ton_et_saturation.st"
+        }
+      ]
+    },
+    "stdfb.ton.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ton_pt_change_while_timing.st"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tof.st"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tof_time.st"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tof_restart_on_true.st"
+        }
+      ]
+    },
+    "stdfb.tof.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tof_et_saturation.st"
+        }
+      ]
+    },
+    "stdfb.tof.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tof_pt_change_while_timing.st"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tp.st"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tp_time.st"
+        }
+      ]
+    },
+    "stdfb.tp.no_retrigger": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tp_no_retrigger.st"
+        }
+      ]
+    },
+    "stdfb.tp.et_after_pulse": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tp_et_after_pulse.st"
+        }
+      ]
+    },
+    "stdfb.tp.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tp_pt_change_while_timing.st"
+        }
+      ]
+    },
+    "stdfb.tp.pt_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_pulse",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "tp_pt_zero.st"
+        }
+      ]
+    }
+  }
+}

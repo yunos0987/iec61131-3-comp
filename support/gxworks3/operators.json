@@ -1,0 +1,1517 @@
+{
+  "product": "gxworks3",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（プログラム設計編） (SH-081225, S)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（CPUユニット用命令/汎用FUN/汎用FB編） (SH-081226, AE)"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    }
+  },
+  "statements": {
+    "operators.precedence.parentheses": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.precedence.levels": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "`and` and `&` share one row of the operator table; operand and result type `any_bit`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.precedence.max_expression_length": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "fixed_limit",
+      "limit": 1024,
+      "notes": "1024 operators in one expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（戻り値）"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.6 構造体"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.5 配列"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.5 配列"
+        }
+      ]
+    },
+    "operators.array_access.expression_subscript": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.5 配列"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.6 構造体"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_truncation": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4.2 整数と実数"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_sign": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4.2 整数と実数"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.expt.left_associative": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.comparison.string": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4.3 文字列"
+        }
+      ]
+    },
+    "operators.comparison.wstring": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "wstring values cannot be operands of the comparison operators.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        }
+      ]
+    },
+    "operators.array_access.max_dimensions": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "fixed_limit",
+      "limit": 3,
+      "notes": "3 dimensions.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.5 配列"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_real": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.equality.eq_unsigned": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.equality.ne_unsigned": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.equality.bit_string": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.equality.real": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.duration_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.comparison.dt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.dt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.ldt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.ltod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "For `word` and `dword`; there is no `byte` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 演算子"
+        },
+        {
+          "ref": "s4",
+          "loc": "総称データ型"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 演算子"
+        }
+      ]
+    },
+    "operators.array_access.constant_out_of_range_rejected": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "A subscript that is not a constant is not checked: it reaches the memory of other labels.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.5 配列 配列の要素について"
+        }
+      ]
+    },
+    "operators.partial_access.bit_shorthand": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 ラベル"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.partial_access.lword_word": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.partial_access.lword_dword": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "operators.add_sub.mixed_int_real": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4.2 整数と実数 算術式の演算結果のデータ型"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s5",
+          "loc": "4.3 データ型"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "product": "gxworks3",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "There are no tasks: each program gets the execution type for a fixed period and its own period (0.5 ms to 60 s).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定周期実行タイププログラム"
+        },
+        {
+          "ref": "s1",
+          "loc": "定周期間隔の設定"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "There are no tasks: a program gets the execution type for events and its own trigger, such as an interrupt or a bit that is on.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "イベント実行タイププログラム"
+        },
+        {
+          "ref": "s1",
+          "loc": "トリガ種別"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    }
+  }
+}

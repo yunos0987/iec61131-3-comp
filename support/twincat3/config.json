@@ -1,0 +1,201 @@
+{
+  "product": "twincat3",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_system/5210416139.html",
+      "title": "Task tab - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2947362827.html",
+      "title": "Object Referenced Task - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_grundlagen/6828869003.html",
+      "title": "Real-Time - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_system/5206503819.html",
+      "title": "Priorities tab - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_system/5206499979.html",
+      "title": "Settings tab - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/54043200203958795.html",
+      "title": "Mutex procedure (TestAndSet, FB_IecCriticalSection) for securing critical sections - Beckhoff Information System"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529388939.html",
+      "title": "Data types - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A task in the SYSTEM section with a priority and a cycle time (cycle ticks times the base time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Task tab"
+        },
+        {
+          "ref": "s2",
+          "loc": "Specifying program blocks in the task"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A program is added under the referenced task, which then calls it.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Specifying program blocks in the task"
+        }
+      ]
+    },
+    "config.task.preemptive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Within one core; tasks on different cores run in parallel.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Preemptive multitasking"
+        },
+        {
+          "ref": "s2",
+          "loc": "Important notes for multitasking systems"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority_scheduled",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Real-time capable scheduling"
+        }
+      ]
+    },
+    "config.task.first_program": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority",
+      "notes": "A smaller number is a higher priority.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Real-time capable scheduling"
+        },
+        {
+          "ref": "s4",
+          "loc": "Priorities tab"
+        }
+      ]
+    },
+    "config.task.interval_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "finer_than_1ms",
+      "notes": "The cycle time is a multiple of the core's base time, which can be set down to 50 microseconds.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Settings tab"
+        },
+        {
+          "ref": "s1",
+          "loc": "Task tab"
+        }
+      ]
+    },
+    "config.synchronization.mutex_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With `TestAndSet` or `FB_IecCriticalSection` of the library Tc2_System.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Mutex procedure"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `mutex`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `mutex`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `sema`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `sema`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data types"
+        }
+      ]
+    }
+  }
+}

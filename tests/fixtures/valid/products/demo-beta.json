@@ -1,0 +1,11 @@
+{
+  "id": "demo-beta",
+  "vendor": "Demo Vendor B",
+  "name": "Demo Logic B",
+  "short_name": "Demo B",
+  "based_on": "demo-alpha",
+  "url": null,
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": [{"id": "1.0", "date": "2019-05"}, {"id": "2.0", "date": "2022-11"}]
+}

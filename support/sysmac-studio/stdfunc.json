@@ -1,0 +1,6838 @@
+{
+  "product": "sysmac-studio",
+  "area": "stdfunc",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ コマンドリファレンスマニュアル 基本編 (SBCA-468, X)"
+    }
+  },
+  "statements": {
+    "stdfunc.conversion.naming.typed_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.overloaded_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`to_` names exist for integer, bit string and real targets (from integers, bit strings, reals and strings); the manual lists no `to_` name for string, duration or date targets.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TO_**（整数変換グループ） (P.2-309)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TO_**（ビット列変換グループ） (P.2-311)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TO_**（実数変換グループ） (P.2-313)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 **_BCD_TO_*** (P.2-242)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 BCD_TO_** (P.2-248)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 BCD_TO_** (P.2-248)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 BCD_TO_** (P.2-248)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 BCD_TO_** (P.2-248)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 **_TO_BCD_*** (P.2-245)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_invalid_digit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A nibble A to F is an instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 **_BCD_TO_*** (P.2-242)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_too_many_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A value outside the range of the bcd result (0 to 9999 for a word) is an instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 **_TO_BCD_*** (P.2-245)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The input range starts at 0; a negative value is an instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "BCD 変換命令 **_TO_BCD_*** (P.2-245)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.round_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TO_**（整数変換グループ） (P.2-309)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.round_half_even_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TO_**（整数変換グループ） (P.2-309)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_real_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives an infinity of the sign of the input without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→実数変換グループ (P.2-282)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→実数変換グループ (P.2-282)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_lint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_ulint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→実数変換グループ (P.2-282)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_ulint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→実数変換グループ (P.2-268)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "One trunc without a target type: real gives dint, cut toward zero.",
+      "alt_name": "trunc",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TRUNC / Round / RoundUp (P.2-320)"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "One trunc without a target type: lreal gives lint, cut toward zero.",
+      "alt_name": "trunc",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TRUNC / Round / RoundUp (P.2-320)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→ビット列変換グループ (P.2-273)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Reads the bit string as an unsigned integer and converts that number (16#8000 gives 32768.0); CopyDwordToReal and CopyLwordToLreal copy the bit pattern.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→実数変換グループ (P.2-275)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ転送命令 Copy**To***（ビット列→実数） (P.2-379)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Reads the bit string as an unsigned integer and converts that number (16#8000 gives 32768.0); CopyDwordToReal and CopyLwordToLreal copy the bit pattern.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→実数変換グループ (P.2-275)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ転送命令 Copy**To***（ビット列→実数） (P.2-379)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→整数変換グループ (P.2-270)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lreal_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Rounds the real to an integer (halves to even) and stores that number; CopyRealToDword and CopyLrealToLword copy the bit pattern.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→ビット列変換グループ (P.2-280)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ転送命令 Copy**To***（実数→ビット列） (P.2-385)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.real_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Rounds the real to an integer (halves to even) and stores that number; CopyRealToDword and CopyLrealToLword copy the bit pattern.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→ビット列変換グループ (P.2-280)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ転送命令 Copy**To***（実数→ビット列） (P.2-385)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0. Unsigned and non-negative values are filled with zeros.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0. Unsigned and non-negative values are filled with zeros.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0. Unsigned and non-negative values are filled with zeros.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0. Unsigned and non-negative values are filled with zeros.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0. Unsigned and non-negative values are filled with zeros.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0. Unsigned and non-negative values are filled with zeros.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→ビット列変換グループ (P.2-265)"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltime_to_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DT_TO_DATE (P.2-625)"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DT_TO_TOD (P.2-623)"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltod_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldate_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no wstring and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no wstring and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.usint_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uint_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error. Between integers the upper bits are cut off; from a real to an integer the result is undefined.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→整数変換グループ (P.2-262)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 実数→整数変換グループ (P.2-277)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 TO_**（整数変換グループ） (P.2-309)"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.string_representation": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Integers give plain decimal digits; bit strings give hex digits without 16#, padded with zeros (word_to_string(16#1F) gives '001F').",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 整数→文字列変換グループ (P.2-284)"
+        },
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 ビット列→文字列変換グループ (P.2-286)"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.from_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "string_to_int takes digits, a sign and _ only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ型変換命令 文字列→整数変換グループ (P.2-302)"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.overloaded_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ABS (P.2-195)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.nan_operand_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.nan_operand_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.infinite_operand_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.infinite_operand_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.abs.abs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ABS (P.2-195)"
+        }
+      ]
+    },
+    "stdfunc.abs.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ABS (P.2-195)"
+        }
+      ]
+    },
+    "stdfunc.abs.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ABS (P.2-195)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.sqrt.negative_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SQRT (P.2-205)"
+        }
+      ]
+    },
+    "stdfunc.ln.ln": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 LN / LOG (P.2-207)"
+        }
+      ]
+    },
+    "stdfunc.ln.ln_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 LN / LOG (P.2-207)"
+        }
+      ]
+    },
+    "stdfunc.ln.non_positive_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "0 gives -infinity; a negative value gives NaN, without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 LN / LOG (P.2-207)"
+        }
+      ]
+    },
+    "stdfunc.log.log": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 LN / LOG (P.2-207)"
+        }
+      ]
+    },
+    "stdfunc.log.non_positive_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "0 gives -infinity; a negative value gives NaN, without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 LN / LOG (P.2-207)"
+        }
+      ]
+    },
+    "stdfunc.exp.exp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXP (P.2-211)"
+        }
+      ]
+    },
+    "stdfunc.sin.sin": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SIN / COS / TAN (P.2-199)"
+        }
+      ]
+    },
+    "stdfunc.cos.cos": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SIN / COS / TAN (P.2-199)"
+        }
+      ]
+    },
+    "stdfunc.tan.tan": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SIN / COS / TAN (P.2-199)"
+        }
+      ]
+    },
+    "stdfunc.asin.asin": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ASIN / ACOS / ATAN (P.2-202)"
+        }
+      ]
+    },
+    "stdfunc.asin.out_of_domain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ASIN / ACOS / ATAN (P.2-202)"
+        }
+      ]
+    },
+    "stdfunc.acos.acos": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ASIN / ACOS / ATAN (P.2-202)"
+        }
+      ]
+    },
+    "stdfunc.acos.out_of_domain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ASIN / ACOS / ATAN (P.2-202)"
+        }
+      ]
+    },
+    "stdfunc.atan.atan": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ASIN / ACOS / ATAN (P.2-202)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.unsigned_integer_mul": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.real_mul": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result keeps the low-order bits of the result type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_unsigned_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result keeps the low-order bits of the result type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result keeps the low-order bits of the result type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_unsigned_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result keeps the low-order bits of the result type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result keeps the low-order bits of the result type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_unsigned_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result keeps the low-order bits of the result type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_integer_truncation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MOD (P.2-193)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_integer_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_nonzero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_nonzero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_zero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_zero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MOD (P.2-193)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.unsigned_integer_div": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MOD (P.2-193)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.unsigned_integer_mod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        },
+        {
+          "ref": "s2",
+          "loc": "算術命令 MOD (P.2-193)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.mod_sign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MOD (P.2-193)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXPT, ** (P.2-213)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_zero_negative_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXPT, ** (P.2-213)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_zero_to_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives 1.0 without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXPT, ** (P.2-213)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_negative_base_fraction": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives NaN without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXPT, ** (P.2-213)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXPT, ** (P.2-213)"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 EXPT, ** (P.2-213)"
+        }
+      ]
+    },
+    "stdfunc.shl.shl": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "shl(in: any_bit, num: ulint): any_bit",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シフト命令 SHL / SHR (P.2-398)"
+        }
+      ]
+    },
+    "stdfunc.shl.count_exceeds_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "No error; the result is 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シフト命令 SHL / SHR (P.2-398)"
+        }
+      ]
+    },
+    "stdfunc.shr.shr": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "shr(in: any_bit, num: ulint): any_bit",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シフト命令 SHL / SHR (P.2-398)"
+        }
+      ]
+    },
+    "stdfunc.shr.count_exceeds_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "No error; the result is 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シフト命令 SHL / SHR (P.2-398)"
+        }
+      ]
+    },
+    "stdfunc.rol.rol": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "rol(in: any_bit, num: ulint): any_bit",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シフト命令 ROL / ROR (P.2-402)"
+        }
+      ]
+    },
+    "stdfunc.ror.ror": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ror(in: any_bit, num: ulint): any_bit",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シフト命令 ROL / ROR (P.2-402)"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 AND, & / OR / XOR (P.2-324)"
+        },
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 NOT (P.2-329)"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands_or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 AND, & / OR / XOR (P.2-324)"
+        },
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 NOT (P.2-329)"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands_xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 AND, & / OR / XOR (P.2-324)"
+        },
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 NOT (P.2-329)"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands_not": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 AND, & / OR / XOR (P.2-324)"
+        },
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 NOT (P.2-329)"
+        }
+      ]
+    },
+    "stdfunc.not.not": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ビット列演算命令 NOT (P.2-329)"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`move` takes whole arrays and structures.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ転送命令 MOVE (P.2-356)"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types_sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sel lists elementary and enumerated types only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 SEL (P.2-336)"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types_mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of mux lists elementary and enumerated types only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MUX (P.2-338)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.limit_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `limit` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 LIMIT (P.2-341)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.min_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `max` and `min` lists integers and reals only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.max_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.min_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.move.move": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ転送命令 MOVE (P.2-356)"
+        }
+      ]
+    },
+    "stdfunc.sel.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 SEL (P.2-336)"
+        }
+      ]
+    },
+    "stdfunc.max.max": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "2 to 5 inputs.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.min.min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "2 to 5 inputs.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MAX / MIN (P.2-347)"
+        }
+      ]
+    },
+    "stdfunc.limit.limit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 LIMIT (P.2-341)"
+        }
+      ]
+    },
+    "stdfunc.limit.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 LIMIT (P.2-341)"
+        }
+      ]
+    },
+    "stdfunc.limit.mn_greater_than_mx": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 LIMIT (P.2-341)"
+        }
+      ]
+    },
+    "stdfunc.mux.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "2 to 5 value inputs (In0 to In4).",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MUX (P.2-338)"
+        }
+      ]
+    },
+    "stdfunc.mux.k_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MUX (P.2-338)"
+        }
+      ]
+    },
+    "stdfunc.mux.k_too_large": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MUX (P.2-338)"
+        }
+      ]
+    },
+    "stdfunc.mux.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MUX (P.2-338)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `lt`, `le`, `gt` and `ge` does not list bool.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.bit_string_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        },
+        {
+          "ref": "s2",
+          "loc": "比較命令 LTascii / LEascii / GTascii / GEascii (P.2-107)"
+        }
+      ]
+    },
+    "stdfunc.comparison.string_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        },
+        {
+          "ref": "s2",
+          "loc": "比較命令 LTascii / LEascii / GTascii / GEascii (P.2-107)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.eq_on_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 EQ, = (P.2-96)"
+        }
+      ]
+    },
+    "stdfunc.comparison.lt_on_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio Ver.1.02 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.comparison.nan_operand": {
+      "variants": [
+        "default"
+      ],
+      "value": "unordered_ieee",
+      "notes": "With a NaN argument `eq` and the ordering comparisons give false, `ne` true.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "比較命令 EQ, = (P.2-96)"
+        },
+        {
+          "ref": "s2",
+          "loc": "比較命令 NE, <> (P.2-98)"
+        },
+        {
+          "ref": "s2",
+          "loc": "比較命令 LT,< / LE,<= / GT,> / GE,>= (P.2-100)"
+        }
+      ]
+    },
+    "stdfunc.string.common.one_based_position": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 MID (P.2-558)"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wstring type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.missing_position_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 MID (P.2-558)"
+        }
+      ]
+    },
+    "stdfunc.string.common.too_long_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Over 1986 bytes: an instruction error: eno becomes false and the output keeps its value.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 CONCAT (P.2-554)"
+        },
+        {
+          "ref": "s2",
+          "loc": "文字列命令 REPLACE (P.2-563)"
+        },
+        {
+          "ref": "s2",
+          "loc": "文字列命令 INSERT (P.2-567)"
+        }
+      ]
+    },
+    "stdfunc.string.common.left_zero_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 LEFT / RIGHT (P.2-556)"
+        }
+      ]
+    },
+    "stdfunc.string.common.right_zero_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 LEFT / RIGHT (P.2-556)"
+        }
+      ]
+    },
+    "stdfunc.string.common.mid_zero_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 MID (P.2-558)"
+        }
+      ]
+    },
+    "stdfunc.len.len": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "len(in: string): uint",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 LEN (P.2-562)"
+        }
+      ]
+    },
+    "stdfunc.len.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "uint",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 LEN (P.2-562)"
+        }
+      ]
+    },
+    "stdfunc.left.left": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "left(in: string, l: uint): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 LEFT / RIGHT (P.2-556)"
+        }
+      ]
+    },
+    "stdfunc.right.right": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "right(in: string, l: uint): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 LEFT / RIGHT (P.2-556)"
+        }
+      ]
+    },
+    "stdfunc.mid.mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "mid(in: string, l: uint, p: uint): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 MID (P.2-558)"
+        }
+      ]
+    },
+    "stdfunc.mid.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 MID (P.2-558)"
+        }
+      ]
+    },
+    "stdfunc.concat.concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "concat(in1: string, in2: string, ..., in5: string): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 CONCAT (P.2-554)"
+        }
+      ]
+    },
+    "stdfunc.concat.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "2 to 5 inputs.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 CONCAT (P.2-554)"
+        }
+      ]
+    },
+    "stdfunc.concat.char_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.concat.wchar_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.insert.insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "insert(in1: string, in2: string, p: uint): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 INSERT (P.2-567)"
+        }
+      ]
+    },
+    "stdfunc.insert.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.insert.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.insert.position_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 INSERT (P.2-567)"
+        }
+      ]
+    },
+    "stdfunc.delete.delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "delete(in: string, l: uint, p: uint): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 DELETE (P.2-565)"
+        }
+      ]
+    },
+    "stdfunc.delete.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 DELETE (P.2-565)"
+        }
+      ]
+    },
+    "stdfunc.replace.replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "replace(in1: string, in2: string, l: uint, p: uint): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 REPLACE (P.2-563)"
+        }
+      ]
+    },
+    "stdfunc.replace.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 REPLACE (P.2-563)"
+        }
+      ]
+    },
+    "stdfunc.replace.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.replace.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.find.find": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "find(in1: string, in2: string): uint",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 FIND (P.2-560)"
+        }
+      ]
+    },
+    "stdfunc.find.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "uint",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "文字列命令 FIND (P.2-560)"
+        }
+      ]
+    },
+    "stdfunc.find.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.find.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `add` lists integers, reals and string only; add_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 ADD_TIME (P.2-601)"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_tod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `add` lists integers, reals and string only; add_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_tod_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 ADD_TOD_TIME (P.2-603)"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_dt_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of `add` lists integers, reals and string only; add_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 ADD, + (P.2-169)"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_dt_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 ADD_DT_TIME (P.2-605)"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; past the largest time the result continues from the smallest.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 ADD_TIME (P.2-601)"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_tod_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the time of day wraps past midnight.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 ADD_TOD_TIME (P.2-603)"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_dt_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; past the largest dt the result continues from dt#1970-1-1-0:0:0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 ADD_DT_TIME (P.2-605)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sub lists integers and reals only; sub_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_TIME (P.2-607)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_date_date_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sub lists integers and reals only; sub_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_date_date_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_date_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_DATE_DATE (P.2-612)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sub lists integers and reals only; sub_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_TOD_TIME (P.2-609)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_tod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sub lists integers and reals only; sub_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_tod_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_TOD_TOD (P.2-611)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sub lists integers and reals only; sub_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_DT_TIME (P.2-615)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_dt_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of sub lists integers and reals only; sub_time and the like do this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 SUB, - (P.2-176)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_dt_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_DT_DT (P.2-613)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the time of day wraps past midnight.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_TOD_TIME (P.2-609)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; past the smallest time the result continues from the largest.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_TIME (P.2-607)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; below dt#1970-1-1-0:0:0 the result continues from the largest dt.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_DT_TIME (P.2-615)"
+        }
+      ]
+    },
+    "stdfunc.time.sub.negative_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 SUB_TIME (P.2-607)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mul_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of mul lists integers and reals only; multime does this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MUL, * (P.2-183)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mul_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named multime; the factor may be any integer or real.",
+      "alt_name": "multime",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 MULTIME (P.2-617)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_number_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of div lists integers and reals only; divtime does this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_number_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named divtime; the divisor may be any integer or real.",
+      "alt_name": "divtime",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DIVTIME (P.2-619)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_time_lint_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of div lists integers and reals only; divtime does this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 DIV, / (P.2-190)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_time_lint_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The data type table of mod lists integers only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 MOD (P.2-193)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mod_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time_real_factor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 MULTIME (P.2-617)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_real_factor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DIVTIME (P.2-619)"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_number_zero_divisor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With an integer divisor: an instruction error: eno becomes false and the output keeps its value. A real 0.0 gives a fixed time value instead, which differs by CPU model.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DIVTIME (P.2-619)"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 CONCAT_DATE_TOD (P.2-621)"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Takes one _sDT structure (year to second and nanoseconds) instead of separate inputs.",
+      "alt_name": "DateStructToDt",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DateStructToDt (P.2-660)"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.concat.extra_precision_fields": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "One nanosecond field (0 to 999999999) in place of milliseconds.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DtToDateStruct (P.2-658)"
+        },
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DateStructToDt (P.2-660)"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltod type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Gives one _sDT structure: year to second and nanoseconds, no millisecond output.",
+      "alt_name": "DtToDateStruct",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DtToDateStruct (P.2-658)"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ldt type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_dt_output_types": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_types",
+      "notes": "Members of _sDT: Year uint, Month to Sec usint, Nsec ulint.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 DtToDateStruct (P.2-658)"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.day_of_week": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Takes a date or dt and returns the enumerated type _eDAYOFWEEK (_MON to _SUN), not an integer.",
+      "alt_name": "GetDayOfWeek",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 GetDayOfWeek (P.2-654)"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.output_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "The enumerated type _eDAYOFWEEK.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "時間／時刻命令 GetDayOfWeek (P.2-654)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.lower_bound": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later and Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.upper_bound": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later and Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.dimension_argument": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later and Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.dimension_argument_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later and Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.variable_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later and Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.variable_length_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.18 or later and Sysmac Studio Ver.1.22 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.lower_bound_return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "dint",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.upper_bound_return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "dint",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.dim_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An instruction error: eno becomes false and the output keeps its value; P_PRGER becomes true.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "データ変換命令 LOWER_BOUND / UPPER_BOUND (P.2-495)"
+        }
+      ]
+    },
+    "stdfunc.enum.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.02 or later and Sysmac Studio Ver.1.03 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 SEL (P.2-336)"
+        }
+      ]
+    },
+    "stdfunc.enum.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.02 or later and Sysmac Studio Ver.1.03 or later.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "選択命令 MUX (P.2-338)"
+        }
+      ]
+    },
+    "stdfunc.is_valid.is_valid": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "CheckReal gives three outputs (NaN, +infinity, -infinity) instead of one valid flag.",
+      "alt_name": "CheckReal",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 CheckReal (P.2-237)"
+        }
+      ]
+    },
+    "stdfunc.is_valid.is_valid_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "CheckReal gives three outputs (NaN, +infinity, -infinity) instead of one valid flag.",
+      "alt_name": "CheckReal",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "算術命令 CheckReal (P.2-237)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.udint_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.len.len_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.endian.wchar_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfunc.endian.uchar_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1828 @@
+{
+  "product": "twincat3",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528237963.html",
+      "title": "ST Expressions - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529365899.html",
+      "title": "Functions - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530284939.html",
+      "title": "Object Function - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529638539.html",
+      "title": "Attribute 'estimated-stack-usage' - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528323979.html",
+      "title": "ST call function block - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2527348875.html",
+      "title": "Method call - Beckhoff Information System"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530307467.html",
+      "title": "Object Method - Beckhoff Information System"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529337995.html",
+      "title": "Access to Variables in Arrays, Structures, and Blocks - Beckhoff Information System"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21160726155.html",
+      "title": "Compiler Error C0178 - Beckhoff Information System"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528771211.html",
+      "title": "Input/Output Variables - VAR_IN_OUT, VAR_IN_OUT CONSTANT - Beckhoff Information System"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/8825253771.html",
+      "title": "Array with fixed length - Beckhoff Information System"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21146966539.html",
+      "title": "Compiler Error C0049 - Beckhoff Information System"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/8825255691.html",
+      "title": "Array of arrays - Beckhoff Information System"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529458827.html",
+      "title": "REFERENCE - Beckhoff Information System"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529165707.html",
+      "title": "__ISVALIDREF - Beckhoff Information System"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528859275.html",
+      "title": "ADD - Beckhoff Information System"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528870027.html",
+      "title": "SUB - Beckhoff Information System"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528864651.html",
+      "title": "MUL - Beckhoff Information System"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528875403.html",
+      "title": "DIV - Beckhoff Information System"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528880779.html",
+      "title": "MOD - Beckhoff Information System"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528982923.html",
+      "title": "GT - Beckhoff Information System"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528999051.html",
+      "title": "GE - Beckhoff Information System"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528993675.html",
+      "title": "LE - Beckhoff Information System"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528988299.html",
+      "title": "LT - Beckhoff Information System"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529004427.html",
+      "title": "EQ - Beckhoff Information System"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529009803.html",
+      "title": "NE - Beckhoff Information System"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529388939.html",
+      "title": "Data types - Beckhoff Information System"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528902283.html",
+      "title": "NOT - Beckhoff Information System"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528907659.html",
+      "title": "AND - Beckhoff Information System"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528913035.html",
+      "title": "OR - Beckhoff Information System"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528918411.html",
+      "title": "XOR - Beckhoff Information System"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528923787.html",
+      "title": "AND_THEN - Beckhoff Information System"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528929163.html",
+      "title": "OR_ELSE - Beckhoff Information System"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/17778979979.html",
+      "title": "Partial variable access - Beckhoff Information System"
+    },
+    "s35": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529343371.html",
+      "title": "Bit Access to Variables - Beckhoff Information System"
+    },
+    "s36": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528896907.html",
+      "title": "SIZEOF - Beckhoff Information System"
+    },
+    "s37": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528264843.html",
+      "title": "ExST assignment as expression - Beckhoff Information System"
+    },
+    "s38": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529122699.html",
+      "title": "EXPT - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "operators.precedence.parentheses": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of Expressions"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of Expressions"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of Expressions"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Functions"
+        },
+        {
+          "ref": "s3",
+          "loc": "Calling a function"
+        }
+      ]
+    },
+    "operators.call.method_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Sample: Calculation of the factorial"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "ST call function block"
+        }
+      ]
+    },
+    "operators.call.method_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Method call as virtual function call"
+        }
+      ]
+    },
+    "operators.call.method_formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Calling a method"
+        }
+      ]
+    },
+    "operators.call.method_formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026 only inputs with an explicit initial value may be left out.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Notes on methods"
+        }
+      ]
+    },
+    "operators.call.method_non_formal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Access to structure components"
+        }
+      ]
+    },
+    "operators.member_access.fb_in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Compiler Error C0178"
+        },
+        {
+          "ref": "s10",
+          "loc": "Input/Output Variables - VAR_IN_OUT, VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Access to array elements"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Access to array elements"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Sample: Three-dimensional array of a user-defined structure"
+        }
+      ]
+    },
+    "operators.array_access.constant_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Compiler Error C0049"
+        }
+      ]
+    },
+    "operators.array_access.array_of_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Array of arrays"
+        }
+      ]
+    },
+    "operators.ref.assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With a `reference to` variable, which is read and written without ^.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Assignment"
+        }
+      ]
+    },
+    "operators.ref.null": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`r ref= 0;` sets it; `__isvalidref(r)` then gives false.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Assignment"
+        },
+        {
+          "ref": "s14",
+          "loc": "Checking references for validity"
+        }
+      ]
+    },
+    "operators.ref.distinct_from_assignment": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With a `reference to` variable, which is read and written without ^.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Assignment"
+        }
+      ]
+    },
+    "operators.dereference.isvalidref": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Operator `__isvalidref`, for `reference to` variables.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "__ISVALIDREF"
+        },
+        {
+          "ref": "s14",
+          "loc": "Checking references for validity"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        },
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        },
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ADD"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "SUB"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "MUL"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "DIV"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "MOD"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "MUL"
+        },
+        {
+          "ref": "s19",
+          "loc": "DIV"
+        },
+        {
+          "ref": "s20",
+          "loc": "MOD"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "MUL"
+        },
+        {
+          "ref": "s19",
+          "loc": "DIV"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says a division by zero always raises an exception and stops the task.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "DIV"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "GT"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "GT"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "GE"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "GE"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "LE"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "LE"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        },
+        {
+          "ref": "s23",
+          "loc": "LE"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        },
+        {
+          "ref": "s23",
+          "loc": "LE"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        },
+        {
+          "ref": "s23",
+          "loc": "LE"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "LT"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        }
+      ]
+    },
+    "operators.equality.eq_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "NE"
+        }
+      ]
+    },
+    "operators.equality.ne_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "NE"
+        }
+      ]
+    },
+    "operators.equality.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "EQ"
+        },
+        {
+          "ref": "s26",
+          "loc": "NE"
+        },
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "NOT"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "AND"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "OR"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "XOR"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and_then": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "AND_THEN"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or_else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "OR_ELSE"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.evaluation": {
+      "variants": [
+        "default"
+      ],
+      "value": "full_evaluation",
+      "notes": "A plain `and` or `or` evaluates every operand; only `and_then` and `or_else` skip operands.",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "AND_THEN"
+        },
+        {
+          "ref": "s33",
+          "loc": "OR_ELSE"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "NOT"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "AND"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "OR"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "XOR"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The expression has the type `bit`. From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        },
+        {
+          "ref": "s34",
+          "loc": "Expression with partial access"
+        }
+      ]
+    },
+    "operators.partial_access.word_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The expression has the type `bit`. From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        },
+        {
+          "ref": "s34",
+          "loc": "Expression with partial access"
+        }
+      ]
+    },
+    "operators.partial_access.dword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The expression has the type `bit`. From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        },
+        {
+          "ref": "s34",
+          "loc": "Expression with partial access"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The expression has the type `bit`. From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        },
+        {
+          "ref": "s34",
+          "loc": "Expression with partial access"
+        }
+      ]
+    },
+    "operators.partial_access.word_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.dword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.dword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From TwinCAT 3.1 Build 4026.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.bit_shorthand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "Index access to bits in integer variables"
+        }
+      ]
+    },
+    "operators.partial_access.position_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.byte_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.on_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Use"
+        }
+      ]
+    },
+    "operators.partial_access.on_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Use"
+        }
+      ]
+    },
+    "operators.partial_access.same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.partial_access.same_width_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "Index maximum of the partial types"
+        }
+      ]
+    },
+    "operators.sizeof.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Operator `sizeof`; from TwinCAT 3.1 Build 4026 the help recommends `xsizeof`.",
+      "src": [
+        {
+          "ref": "s36",
+          "loc": "SIZEOF"
+        }
+      ]
+    },
+    "operators.assignment.chained": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s37",
+          "loc": "ExST assignment as expression"
+        }
+      ]
+    },
+    "operators.array_access.max_index_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "Index bounds are integers up to `dint`: -2147483648..2147483647.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "One-dimensional array with fixed length"
+        }
+      ]
+    },
+    "operators.equality.reference_null": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`__ISVALIDREF(r)` tells whether r is not 0.",
+      "alt_name": "__ISVALIDREF",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Checking references for validity"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The table of operators has no `&`; write `and`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of Expressions"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The table of operators has no `&`; write `and`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of Expressions"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The table of operators has no `**`; use the function `expt`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of Expressions"
+        },
+        {
+          "ref": "s38",
+          "loc": "EXPT"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data types"
+        }
+      ]
+    }
+  }
+}

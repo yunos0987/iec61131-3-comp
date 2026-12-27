@@ -1,0 +1,775 @@
+{
+  "product": "plcnext-engineer",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SR.htm",
+      "title": "SR / SR_S - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/RS.htm",
+      "title": "RS / RS_S - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/R_TRIG.htm",
+      "title": "R_TRIG / R_TRIG_S - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/F_TRIG.htm",
+      "title": "F_TRIG / F_TRIG_S - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/CTU.htm",
+      "title": "CTU / CTU_S - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/CTD.htm",
+      "title": "CTD / CTD_S - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/CTUD.htm",
+      "title": "CTUD / CTUD_S - PLCnext Engineer online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TP.htm",
+      "title": "TP / TP_S, TP_LTIME - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TON.htm",
+      "title": "TON / TON_S, TON_LTIME - PLCnext Engineer online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TOF.htm",
+      "title": "TOF / TOF_S, TOF_LTIME - PLCnext Engineer online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/FuFB_Counter.htm",
+      "title": "Counter - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The inputs are named `set1` and `reset`.",
+      "alt_name": "set1, reset",
+      "interface": "sr(set1: bool, reset: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR / SR_S"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR / SR_S"
+        }
+      ]
+    },
+    "stdfb.sr.initial_q1": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR / SR_S"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR / SR_S"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The inputs are named `set` and `reset1`.",
+      "alt_name": "set, reset1",
+      "interface": "rs(set: bool, reset1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS / RS_S"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS / RS_S"
+        }
+      ]
+    },
+    "stdfb.rs.initial_q1": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS / RS_S"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS / RS_S"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "R_TRIG / R_TRIG_S"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "F_TRIG / F_TRIG_S"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU / CTU_S"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD / CTD_S"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD / CTUD_S"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Counting stops when cv reaches pv, and q is described as cv = pv.",
+      "interface": "ctu(cu: bool, reset: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU / CTU_S"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The reset input is named `reset`.",
+      "alt_name": "reset",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU / CTU_S"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU / CTU_S"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A rising edge of cu is ignored while `reset` is true.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU / CTU_S"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Counting stops when cv reaches 0, and q is described as cv = 0.",
+      "interface": "ctd(cd: bool, load: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD / CTD_S"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The load input is named `load`.",
+      "alt_name": "load",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD / CTD_S"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD / CTD_S"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A rising edge of cd is ignored while `load` is true.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD / CTD_S"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The reset and load inputs are named `reset` and `load`.",
+      "alt_name": "reset, load",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD / CTUD_S"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TP / TP_S, TP_LTIME"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TON / TON_S, TON_LTIME"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "TOF / TOF_S, TOF_LTIME"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TP / TP_S, TP_LTIME"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TON / TON_S, TON_LTIME"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "TOF / TOF_S, TOF_LTIME"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TON / TON_S, TON_LTIME"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "TOF / TOF_S, TOF_LTIME"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TP / TP_S, TP_LTIME"
+        }
+      ]
+    },
+    "stdfb.tp.no_retrigger": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TP / TP_S, TP_LTIME"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the name without the type exists.",
+      "alt_name": "ctu",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU / CTU_S"
+        },
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the name without the type exists.",
+      "alt_name": "ctd",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD / CTD_S"
+        },
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the name without the type exists.",
+      "alt_name": "ctud",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD / CTUD_S"
+        },
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The counters exist for int only.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "qu is described as cv = pv and qd as cv = 0.",
+      "interface": "ctud(cu: bool, cd: bool, reset: bool, load: bool, pv: int; qu: bool, qd: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD / CTUD_S"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the name without the type exists.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TON / TON_S, TON_LTIME"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the name without the type exists.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "TOF / TOF_S, TOF_LTIME"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the name without the type exists.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TP / TP_S, TP_LTIME"
+        }
+      ]
+    }
+  }
+}

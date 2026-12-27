@@ -1,0 +1,146 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/inserting-comments",
+      "title": "Inserting comments - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-and-managing-blocks/using-external-source-files-for-stl-and-scl/rules-for-programming-external-source-files",
+      "title": "Rules for programming external source files - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-plc-tags/rules-for-plc-tags/valid-names-of-plc-tags",
+      "title": "Valid names of PLC tags - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-pragmas-s7-1200-s7-1500",
+      "title": "Insert pragmas - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Line comment"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comment section"
+        }
+      ]
+    },
+    "common.keyword.case_insensitive": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Upper or lower case"
+        }
+      ]
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Permissible characters"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Permissible characters"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Unique tag names"
+        }
+      ]
+    },
+    "common.pragma.braces": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "`{PRAGMA_BEGIN 'name'}` and `{PRAGMA_END}` around the code; only SiVArc evaluates them.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Insert pragmas"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Permissible characters"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Permissible characters"
+        }
+      ]
+    }
+  }
+}

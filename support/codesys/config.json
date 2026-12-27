@@ -1,0 +1,269 @@
+{
+  "product": "codesys",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_reference_task.html",
+      "title": "Object: Task - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_task_configuration.html",
+      "title": "Task Configuration - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_variables_configuration.html",
+      "title": "Variable Configuration – VAR_CONFIG - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_program.html",
+      "title": "Object: Program - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_test_and_set.html",
+      "title": "Operator: TEST_AND_SET - CODESYS online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_compare_and_swap.html",
+      "title": "Operator: __COMPARE_AND_SWAP - CODESYS online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_reference_datatypes.html",
+      "title": "Data Types - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Task type Cyclic with an interval and a priority (0 to 31) in the task editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Task type Event: the task starts on the rising edge of a global bool variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A program is added as a call of the task; CODESYS has no separate instances of programs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration"
+        },
+        {
+          "ref": "s4",
+          "loc": "Calling a program"
+        }
+      ]
+    },
+    "config.task.priority_zero_highest": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration"
+        },
+        {
+          "ref": "s2",
+          "loc": "Processing order"
+        }
+      ]
+    },
+    "config.task.preemptive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "On one CPU core; tasks bound to different cores run in parallel.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Programs are called in the order of the task's call list.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Program calls"
+        },
+        {
+          "ref": "s2",
+          "loc": "Processing order"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority_scheduled",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration"
+        },
+        {
+          "ref": "s2",
+          "loc": "Processing order"
+        }
+      ]
+    },
+    "config.task.first_program": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Processing order"
+        }
+      ]
+    },
+    "config.var_config.partly_specified_memory_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The syntax has no `%M*` (the help shows `%I*` and `%Q*` for variables of function blocks).",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable Configuration – VAR_CONFIG"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified_any_form"
+    },
+    "config.var_config.partly_specified_memory": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The syntax has no `%M*` (the help shows `%I*` and `%Q*` for variables of function blocks).",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable Configuration – VAR_CONFIG"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.unassigned_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable Configuration – VAR_CONFIG"
+        }
+      ]
+    },
+    "config.synchronization.mutex_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With the operator `test_and_set` or `__compare_and_swap`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Operator: TEST_AND_SET"
+        },
+        {
+          "ref": "s6",
+          "loc": "Operator: __COMPARE_AND_SWAP"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `mutex`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `mutex`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `sema`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `sema`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

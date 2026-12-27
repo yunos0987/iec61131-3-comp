@@ -1,0 +1,11 @@
+{
+  "sha": "7777777777777777777777777777777777777777",
+  "node_id": "C_synthetic",
+  "url": "https://api.github.com/repos/OWNER/REPO/git/commits/7777777777777777777777777777777777777777",
+  "author": {"name": "example", "email": "noreply@example.invalid", "date": "2026-11-10T08:00:00Z"},
+  "committer": {"name": "example", "email": "noreply@example.invalid", "date": "2026-11-10T08:00:00Z"},
+  "message": "synthetic",
+  "tree": {"sha": "8888888888888888888888888888888888888888", "url": "https://api.github.com/repos/OWNER/REPO/git/trees/8888888888888888888888888888888888888888"},
+  "parents": [],
+  "verification": {"verified": false, "reason": "unsigned", "signature": null, "payload": null}
+}

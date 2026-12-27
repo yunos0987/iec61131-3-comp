@@ -1,0 +1,242 @@
+{
+  "product": "abb-automation-builder",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_task_tab_config_type.html",
+      "title": "Tab: Configuration, Type - Automation Builder 2.9 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_task_tab_config.html",
+      "title": "Tab: Configuration - Automation Builder 2.9 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_f_task_configuration.html",
+      "title": "Task Configuration - Automation Builder 2.9 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/e538164f596b6c787de7693a143a65a7_2_en_us.html",
+      "title": "Program calls - Automation Builder 2.9 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable%20configuration.html",
+      "title": "Variable Configuration – VAR_CONFIG - Automation Builder 2.9 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_operator_test_set.html",
+      "title": "Operator: TEST_AND_SET - Automation Builder 2.9 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_ref_datatypes.html",
+      "title": "Data Types - Automation Builder 2.9 online help"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Task type Cyclic with an interval and a priority (0 to 31) in the task editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration, Type"
+        },
+        {
+          "ref": "s2",
+          "loc": "Tab: Configuration"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Task type Event: the task starts on the rising edge of a global bool variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tab: Configuration, Type"
+        }
+      ]
+    },
+    "config.task.priority_zero_highest": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Tab: Configuration"
+        },
+        {
+          "ref": "s3",
+          "loc": "Task Configuration"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority_scheduled",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Task Configuration"
+        }
+      ]
+    },
+    "config.task.first_program": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Task Configuration"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A program is added as a call of the task.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Program calls"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Programs are called in the order of the task's call list.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Program calls"
+        }
+      ]
+    },
+    "config.var_config.partly_specified_memory_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The syntax has no `%M*` (the help shows `%I*` and `%Q*` for variables of function blocks).",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable Configuration – VAR_CONFIG"
+        }
+      ]
+    },
+    "config.var_config.partly_specified_memory": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The syntax has no `%M*` (the help shows `%I*` and `%Q*` for variables of function blocks).",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable Configuration – VAR_CONFIG"
+        }
+      ]
+    },
+    "config.var_config.unassigned_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable Configuration – VAR_CONFIG"
+        }
+      ]
+    },
+    "config.synchronization.mutex_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With the operator `test_and_set`.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator: TEST_AND_SET"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `mutex`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `mutex`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `sema`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `sema`.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

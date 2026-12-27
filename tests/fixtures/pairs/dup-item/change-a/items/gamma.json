@@ -1,0 +1,11 @@
+{
+  "area": "gamma",
+  "title": "デモ領域ガンマ",
+  "title_en": "Demo area gamma",
+  "items": [
+    {"id": "extra.shared.thing", "kind": "feature", "basis": "extension",
+     "title": "追加のデモ項目", "title_en": "Extra demo item",
+     "criterion": "追加の機能を使える", "criterion_en": "The extra feature can be used",
+     "page": "index", "section": "extra.shared", "group": null, "rows": []}
+  ]
+}

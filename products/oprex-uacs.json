@@ -1,0 +1,13 @@
+{
+  "id": "oprex-uacs",
+  "vendor": "Yokogawa Electric Corporation",
+  "name": "OpreX Universal Autonomous Control System",
+  "short_name": "OpreX UACS",
+  "aliases": ["ユニバーサル自律制御システム"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://www.yokogawa.co.jp/solutions/products-and-services/control/control-and-safety-system/oprex-universal-autonomous-control-system/",
+  "variants": [{"id": "light", "name": "Control Node Light Model"}],
+  "default_variant": "light",
+  "versions": [{"id": "R1.01", "date": "2026-11-26"}]
+}

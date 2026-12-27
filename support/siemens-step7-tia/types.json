@@ -1,0 +1,4187 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/sint-8-bit-integers-s7-1200-s7-1200-g2-s7-1500",
+      "title": "SINT (8-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/usint-8-bit-integers-s7-1200-s7-1200-g2-s7-1500",
+      "title": "USINT (8-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/int-16-bit-integers",
+      "title": "INT (16-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/uint-16-bit-integers-s7-1200-s7-1200-g2-s7-1500",
+      "title": "UINT (16-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/dint-32-bit-integers",
+      "title": "DINT (32-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/udint-32-bit-integers-s7-1200-s7-1200-g2-s7-1500",
+      "title": "UDINT (32-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/lint-64-bit-integers-s7-1200-g2-s7-1500",
+      "title": "LINT (64-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/overview-of-the-valid-data-types",
+      "title": "Overview of the valid data types - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/integers/ulint-64-bit-integers-s7-1200-g2-s7-1500",
+      "title": "ULINT (64-bit integers) - STEP 7 V21.1 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/block-calls/parameter-transfer-at-block-call/parameter-assignment-to-functions",
+      "title": "Parameter assignment to functions - STEP 7 V21.1 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/floating-point-numbers/real",
+      "title": "REAL - STEP 7 V21.1 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/floating-point-numbers/lreal-s7-1200-s7-1200-g2-s7-1500",
+      "title": "LREAL - STEP 7 V21.1 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/byte",
+      "title": "BYTE - STEP 7 V21.1 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/word",
+      "title": "WORD - STEP 7 V21.1 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/dword",
+      "title": "DWORD - STEP 7 V21.1 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/lword-s7-1200-g2-s7-1500",
+      "title": "LWORD - STEP 7 V21.1 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bool-bit",
+      "title": "BOOL (bit) - STEP 7 V21.1 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/timers/time-iec-time",
+      "title": "TIME (IEC time) - STEP 7 V21.1 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/timers/ltime-iec-time-s7-1200-g2-s7-1500",
+      "title": "LTIME (IEC time) - STEP 7 V21.1 online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/date",
+      "title": "DATE - STEP 7 V21.1 online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/time_of_day-tod",
+      "title": "TIME_OF_DAY (TOD) - STEP 7 V21.1 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/ltod-ltime_of_day-s7-1200-g2-s7-1500",
+      "title": "LTOD (LTIME_OF_DAY) - STEP 7 V21.1 online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/date_and_time-date-and-time-of-day-s7-1500",
+      "title": "DATE_AND_TIME (date and time of day) - STEP 7 V21.1 online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/ldt-date_and_ltime-s7-1200-g2-s7-1500",
+      "title": "LDT (DATE_AND_LTIME) - STEP 7 V21.1 online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character/char",
+      "title": "CHAR - STEP 7 V21.1 online help"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character/wchar-s7-1200-s7-1200-g2-s7-1500",
+      "title": "WCHAR - STEP 7 V21.1 online help"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character-strings/string",
+      "title": "STRING - STEP 7 V21.1 online help"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character-strings/wstring-s7-1200-s7-1200-g2-s7-1500",
+      "title": "WSTRING - STEP 7 V21.1 online help"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-of-string-and-wstring",
+      "title": "Declaration of STRING and WSTRING - STEP 7 V21.1 online help"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character-strings/addressing-individual-characters-of-a-string-or-wstring-s7-1200-s7-1500",
+      "title": "Addressing individual characters of a STRING or WSTRING - STEP 7 V21.1 online help"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/named-value-data-types-s7-1500/basics-of-named-value-data-types-s7-1500",
+      "title": "Basics of named value data types - STEP 7 V21.1 online help"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/named-value-data-types-s7-1500/strict-type-check-for-named-value-data-types-s7-1500/basic-information-about-the-strict-type-check-s7-1500",
+      "title": "Basic information about the strict type check - STEP 7 V21.1 online help"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/pointer/references-s7-1200-g2-s7-1500/declaring-references-s7-1200-g2-s7-1500",
+      "title": "Declaring references - STEP 7 V21.1 online help"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/pointer/references-s7-1200-g2-s7-1500/basic-information-about-references-s7-1200-g2-s7-1500",
+      "title": "Basic information about references - STEP 7 V21.1 online help"
+    },
+    "s35": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/conversion-operations-s7-1200-s7-1200-g2-s7-1500/ref-create-a-reference-to-a-tag-s7-1500",
+      "title": "REF: Create a reference to a tag - STEP 7 V21.1 online help"
+    },
+    "s36": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/plc-data-types-udt/basics-of-plc-data-types-udt",
+      "title": "Basics of PLC data types (UDT) - STEP 7 V21.1 online help"
+    },
+    "s37": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-plc-data-types-udt/programming-the-structure-of-plc-data-types/declaring-tags-of-the-array-data-type",
+      "title": "Declaring tags of the ARRAY data type - STEP 7 V21.1 online help"
+    },
+    "s38": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-of-array",
+      "title": "Declaration of ARRAY - STEP 7 V21.1 online help"
+    },
+    "s39": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/array/basic-information-on-array",
+      "title": "Basic information on ARRAY - STEP 7 V21.1 online help"
+    },
+    "s40": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-of-struct",
+      "title": "Declaration of STRUCT - STEP 7 V21.1 online help"
+    },
+    "s41": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/string-s7-1200-g2-s7-1500/implicit-conversion-of-char-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of CHAR - STEP 7 V21.1 online help"
+    },
+    "s42": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/character-strings-s7-1200/implicit-conversion-of-char-s7-1200",
+      "title": "Implicit conversion of CHAR - STEP 7 V21.1 online help"
+    },
+    "s43": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/integers-s7-1200-g2-s7-1500/implicit-conversion-of-int-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s44": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/integers-s7-1200/implicit-conversion-of-int-s7-1200",
+      "title": "Implicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s45": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/explicit-conversions-s7-1200-g2-s7-1500/integers-s7-1200-g2-s7-1500/explicit-conversion-of-int-s7-1200-g2-s7-1500",
+      "title": "Explicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s46": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/explicit-conversions-s7-1200/integers-s7-1200/explicit-conversion-of-int-s7-1200",
+      "title": "Explicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s47": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/explicit-conversions-s7-1200-g2-s7-1500/string-s7-1200-g2-s7-1500/explicit-conversion-of-string-s7-1200-g2-s7-1500",
+      "title": "Explicit conversion of STRING - STEP 7 V21.1 online help"
+    },
+    "s48": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/explicit-conversions-s7-1200/character-strings-s7-1200/explicit-conversion-of-string-s7-1200",
+      "title": "Explicit conversion of STRING - STEP 7 V21.1 online help"
+    },
+    "s49": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/rules-for-scl-instructions",
+      "title": "Rules for SCL instructions - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "types.integer.sint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.literal_decimal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.lint": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s7",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lint type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.integer.ulint": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ulint type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.integer.int_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.real.literal_exponent": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Description"
+        },
+        {
+          "ref": "s12",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bit_string.unsigned_literal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Description"
+        },
+        {
+          "ref": "s15",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bit_string.lword": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s16",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lword type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.bit_string.negative_literal_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Signed integers from -2147483648 are accepted as values of a dword.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bool.literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.unit_d": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_h": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_m": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_s": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_ms": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.duration.prefix_short_lt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.duration.prefix_long_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.duration.underscore_short_prefix": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.duration.underscore_long_prefix": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_us": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type, and time is written in units down to ms.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_ns": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type, and time is written in units down to ms.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_us_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type, and time is written in units down to ms.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_ns_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type, and time is written in units down to ms.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "With more than one unit, hours go up to 23.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "With more than one unit, hours go up to 23. The S7-1200 has no ltime type.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Description"
+        },
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "smaller_than_ltime",
+      "notes": "Up to t#24d20h31m23s647ms.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "coarser_than_ltime",
+      "notes": "1 ms.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s22",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.ltime_of_day": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s22",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.literal_ltod": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s22",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.literal_ltime_of_day": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s22",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.dt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.date_and_time": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.literal_dt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.literal_date_and_time": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.ldt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s24",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.literal_ldt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s24",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.date_and_time.ldate": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.date_and_time.date_largest_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "smaller_than_ldate",
+      "notes": "d#2169-06-06.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.tod_resolution": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "coarser_than_ltod",
+      "notes": "1 ms.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.date_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "other",
+      "notes": "d#1990-01-01.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Written `wchar#'m'`; double quotes enclose the names of global tags and blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.wchar_literal_to_wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Written `wchar#'m'`; double quotes enclose the names of global tags and blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Written `wchar#'m'`; double quotes enclose the names of global tags and blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The default is a space.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The default is a space.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only $0000 to $D7FF.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_typed_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_empty_single": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring_single": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.length_declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Maximum length of a character string"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Maximum length of a character string"
+        }
+      ]
+    },
+    "types.string.wstring_length": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Maximum length of a character string"
+        }
+      ]
+    },
+    "types.string.wstring_length_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Maximum length of a character string"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "types.string.literal_double_quote": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Written `wstring#'hello'`; double quotes enclose the names of global tags and blocks.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Written `wstring#'hello'`; double quotes enclose the names of global tags and blocks.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_empty_double": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "wstring values are written in single quotes, such as `wstring#'hello'`.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_pairs_double": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "wstring values are written in single quotes, such as `wstring#'hello'`.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_quote_in_double": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "wstring values are written in single quotes, such as `wstring#'hello'`.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.string_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "crlf",
+      "notes": "The line break takes two characters.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "other",
+      "notes": "The code page set in Windows.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Different code pages"
+        }
+      ]
+    },
+    "types.string.storage_size": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "other",
+      "notes": "12: two bytes more than the declared length.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.default_max_length": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "fixed_capacity",
+      "notes": "254 characters.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Maximum length of a character string"
+        }
+      ]
+    },
+    "types.string.string_max_length": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "fixed_limit",
+      "limit": 254,
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.wstring_max_length": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "fixed_limit",
+      "limit": 16382,
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Coding"
+        }
+      ]
+    },
+    "types.string.char_access": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Addressing individual characters of a STRING or WSTRING"
+        }
+      ]
+    },
+    "types.string.char_access_out_of_range": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Reading gives $00. An instruction that has an eno output sets it to false; the CPU stays in run.",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Troubleshooting W(STRING) access"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In a text document (*.nvt) of a software unit.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.declaration": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In a text document (*.nvt) of a software unit.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.default_first_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In a text document (*.nvt) of a software unit.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.initial_value_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In a text document (*.nvt) of a software unit.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.initial_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In a text document (*.nvt) of a software unit.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.to_base_type_variable": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not permitted for a type with the strict check.",
+        "src": [
+          {
+            "ref": "s32",
+            "loc": "Rules for assignments and comparisons"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.from_base_type_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not permitted for a type with the strict check.",
+        "src": [
+          {
+            "ref": "s32",
+            "loc": "Rules for assignments and comparisons"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.named_value.without_base_type_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The base type is a required part of the declaration.",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "Declaration"
+        }
+      ]
+    },
+    "types.named_value.without_base_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The base type is a required part of the declaration.",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "Declaration"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In the temporary data, and in functions also as input, output and return value; from firmware V2.5.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.variable_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In the temporary data, and in functions also as input, output and return value; from firmware V2.5.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.ref_to": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "In the temporary data of a block, and in functions also as input, output and return value.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.variable": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "partial",
+        "notes": "In the temporary data (`var_temp`), not in the static data (`var`).",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.null_initial_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Initialization"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.ref_of_variable": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "x must lie in an optimized data block or function block.",
+        "src": [
+          {
+            "ref": "s35",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.ref_of_instance": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference can point to an iec_timer, but not to a ton.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "IEC timers"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.initial_value_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference starts as null and is set with ref() in the code.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Initialization"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.reference.initial_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference starts as null and is set with ref() in the code.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Initialization"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "types.array.element_reference_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arrays of references are not possible.",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "ARRAY"
+        }
+      ]
+    },
+    "types.array.element_reference": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arrays of references are not possible.",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "ARRAY"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "A PLC data type (UDT).",
+      "src": [
+        {
+          "ref": "s36",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "A PLC data type (UDT).",
+      "src": [
+        {
+          "ref": "s36",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s37",
+          "loc": "Procedure"
+        }
+      ]
+    },
+    "types.struct_init.initializer": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Initialization of ARRAY"
+        }
+      ]
+    },
+    "types.array_init.initializer_list": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Initialization of ARRAY"
+        }
+      ]
+    },
+    "types.array_init.multidimensional_flat": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Initialization of ARRAY"
+        }
+      ]
+    },
+    "types.array_init.repetition": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Initialization of ARRAY"
+        }
+      ]
+    },
+    "types.array_init.repetition_struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Initialization of ARRAY"
+        }
+      ]
+    },
+    "types.array.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array.multidimensional": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array.element_struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array.element_struct_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.direct_nesting": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "An array cannot be the element type of an array.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "An array cannot be the element type of an array.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.empty_range": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The low limit must not be above the high limit.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In blocks with optimized access, from firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        },
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In blocks with optimized access, from firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        },
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In blocks with optimized access, from firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        },
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In blocks with optimized access, from firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        },
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In blocks with optimized access, from firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        },
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In blocks with optimized access, from firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        },
+        {
+          "ref": "s38",
+          "loc": "Declaration of ARRAY"
+        }
+      ]
+    },
+    "types.array_variable_length.fb_input_output_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array_variable_length.fb_output_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a PLC data type (UDT).",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.struct_init.nested": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Initialization of STRUCT"
+        }
+      ]
+    },
+    "types.struct.max_nesting": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "value": "fixed_limit",
+        "limit": 26,
+        "notes": "From firmware V4.0; 8 before.",
+        "src": [
+          {
+            "ref": "s36",
+            "loc": "Nesting depth of PLC data types"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "value": "fixed_limit",
+        "limit": 8,
+        "src": [
+          {
+            "ref": "s36",
+            "loc": "Nesting depth of PLC data types"
+          }
+        ]
+      }
+    ],
+    "types.array.element_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.element_string_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.enum.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are only named value data types (S7-1500), which need a base type.",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "Declaration"
+        },
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.enum.initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are only named value data types (S7-1500), which need a base type.",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "Declaration"
+        },
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "partial",
+        "notes": "A named value data type, with an integer or bit string as the base type.",
+        "alt_name": "named value data type",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.subrange.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no union type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.date_and_time.dt_largest_value": {
+      "variants": [
+        "s7-1500"
+      ],
+      "value": "smaller_than_ldt",
+      "notes": "dt#2089-12-31-23:59:59.999.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.dt_resolution": {
+      "variants": [
+        "s7-1500"
+      ],
+      "value": "coarser_than_ldt",
+      "notes": "1 ms.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.representation": {
+      "variants": [
+        "s7-1500"
+      ],
+      "value": "other",
+      "notes": "1990-01-01 to 2089-12-31.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Format"
+        }
+      ]
+    },
+    "types.date_and_time.dt_initial_value": {
+      "variants": [
+        "s7-1500"
+      ],
+      "value": "other",
+      "notes": "dt#1990-01-01-00:00:00.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Optimized access"
+        }
+      ]
+    },
+    "types.reference.ref_of_temp_error": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "Rules"
+        }
+      ]
+    },
+    "types.character.char_literal_to_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s42",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "types.real.integer_literal_to_real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s44",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "error",
+      "notes": "eno is false for 5 and -1; the result is the lowest bit.",
+      "src": [
+        {
+          "ref": "s45",
+          "loc": "Options for explicit conversion"
+        },
+        {
+          "ref": "s46",
+          "loc": "Options for explicit conversion"
+        }
+      ]
+    },
+    "types.string.invalid_numeric_conversion": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "eno is false.",
+      "src": [
+        {
+          "ref": "s47",
+          "loc": "Options for explicit conversion"
+        },
+        {
+          "ref": "s48",
+          "loc": "Options for explicit conversion"
+        }
+      ]
+    },
+    "types.string.wstring_charset": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "ucs2",
+      "notes": "Codes from $D000 are not permitted.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Coding"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Description"
+        },
+        {
+          "ref": "s49",
+          "loc": "Rules"
+        }
+      ]
+    },
+    "types.duration.unit_d_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_h_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_m_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_s_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_ms_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "Only with t#; the S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_us_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type, and time is written in units down to ms.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_ns_upper": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Description"
+          },
+          {
+            "ref": "s49",
+            "loc": "Rules"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type, and time is written in units down to ms.",
+        "src": [
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no directly derived types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.directly_derived.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no directly derived types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no directly derived types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no directly derived types.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no named array types; a PLC data type (UDT) can have an array as a member.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        },
+        {
+          "ref": "s36",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.array.named_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There are no named array types; a PLC data type (UDT) can have an array as a member.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        },
+        {
+          "ref": "s36",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "partial",
+        "notes": "A named value data type, with an integer or bit string as the base type.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.enum.default_first_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "With a named value data type.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Declaration"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.enum.qualified_literal": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "With a named value data type.",
+        "src": [
+          {
+            "ref": "s31",
+            "loc": "Uniquely addressing named values"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no named value data types.",
+        "src": [
+          {
+            "ref": "s8",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "types.string.literal_hex2": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "ASCII; what the other codes stand for depends on the code page set in Windows.",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Description"
+        },
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "types.string.escape_double_quote": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "wstring values are written in single quotes, such as `wstring#'hello'`.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    }
+  }
+}

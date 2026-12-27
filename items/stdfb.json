@@ -1,0 +1,1442 @@
+{
+  "area": "stdfb",
+  "title": "標準ファンクションブロック",
+  "title_en": "Standard function blocks",
+  "items": [
+    {
+      "id": "stdfb.sr.sr",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "sr（入力 s1, r）",
+      "title_en": "sr with inputs s1 and r",
+      "criterion": "sr のインスタンス f を f(s1 := a, r := b); と入力名 s1 と r で呼べ、出力を f.q1 で読める（動きは別の項目）",
+      "criterion_en": "An sr instance f can be called with the input names s1 and r, as f(s1 := a, r := b);, and its output read as f.q1 (the behaviour is a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.sr",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.sr.set_dominant_latch"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.sr.set_dominant",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "sr: 両方の入力が true ならセット優先",
+      "title_en": "sr: set wins when both inputs are true",
+      "criterion": "sr のインスタンスの 2 つの入力が両方 true のとき q1 が true になる（入力の名前は問わない）",
+      "criterion_en": "When both inputs of an sr instance are true, q1 becomes true (set wins), whatever the inputs are named",
+      "page": "stdpou",
+      "section": "stdfb.sr",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.sr.set_dominant_latch"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.sr.initial_q1",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "sr: 最初の呼び出し前の q1 は false",
+      "title_en": "sr: q1 is false before the first call",
+      "criterion": "新しい sr のインスタンスの q1 を、最初の呼び出しの前に読むと false である",
+      "criterion_en": "The output q1 of a new sr instance, read before its first call, is false",
+      "page": "stdpou",
+      "section": "stdfb.sr",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.sr.set_dominant_latch"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.sr.long_input_names",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "sr（入力 set1, reset）",
+      "title_en": "sr with inputs set1 and reset",
+      "criterion": "sr のインスタンス f を f(set1 := a, reset := b); と入力名 set1 と reset で呼べ、出力を f.q1 で読める（動きは別の項目）",
+      "criterion_en": "An sr instance f can be called with the input names set1 and reset, as f(set1 := a, reset := b);, and its output read as f.q1 (the behaviour is a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.sr",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.sr.long_input_names"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.rs.rs",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "rs（入力 s, r1）",
+      "title_en": "rs with inputs s and r1",
+      "criterion": "rs のインスタンス f を f(s := a, r1 := b); と入力名 s と r1 で呼べ、出力を f.q1 で読める（動きは別の項目）",
+      "criterion_en": "An rs instance f can be called with the input names s and r1, as f(s := a, r1 := b);, and its output read as f.q1 (the behaviour is a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.rs",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.rs.reset_dominant_latch"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.rs.reset_dominant",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "rs: 両方の入力が true ならリセット優先",
+      "title_en": "rs: reset wins when both inputs are true",
+      "criterion": "rs のインスタンスの 2 つの入力が両方 true のとき q1 が false になる（入力の名前は問わない）",
+      "criterion_en": "When both inputs of an rs instance are true, q1 becomes false (reset wins), whatever the inputs are named",
+      "page": "stdpou",
+      "section": "stdfb.rs",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.rs.reset_dominant_latch"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.rs.initial_q1",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "rs: 最初の呼び出し前の q1 は false",
+      "title_en": "rs: q1 is false before the first call",
+      "criterion": "新しい rs のインスタンスの q1 を、最初の呼び出しの前に読むと false である",
+      "criterion_en": "The output q1 of a new rs instance, read before its first call, is false",
+      "page": "stdpou",
+      "section": "stdfb.rs",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.rs.reset_dominant_latch"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.rs.long_input_names",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "rs（入力 set, reset1）",
+      "title_en": "rs with inputs set and reset1",
+      "criterion": "rs のインスタンス f を f(set := a, reset1 := b); と入力名 set と reset1 で呼べ、出力を f.q1 で読める（動きは別の項目）",
+      "criterion_en": "An rs instance f can be called with the input names set and reset1, as f(set := a, reset1 := b);, and its output read as f.q1 (the behaviour is a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.rs",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.rs.long_input_names"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.r_trig.r_trig",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "r_trig",
+      "title_en": "r_trig",
+      "criterion": "r_trig のインスタンスで clk が false から true に変わった呼び出しだけ q が true になり、次の呼び出しで false に戻る",
+      "criterion_en": "An r_trig instance sets q true only in the call where clk goes from false to true, and false again in the next call",
+      "page": "stdpou",
+      "section": "stdfb.r_trig",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.r_trig.rising_edge_detector"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.r_trig.cold_restart",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "コールドリスタート直後の r_trig",
+      "title_en": "r_trig on its first call after cold restart",
+      "criterion": "コールドリスタート後の最初の呼び出しで clk が true なら、q が 1 回だけ true になる",
+      "criterion_en": "If clk is true at the first call after cold restart, q is true once",
+      "page": "stdpou",
+      "section": "stdfb.r_trig",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.r_trig.rising_edge_detector"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.f_trig.f_trig",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "f_trig",
+      "title_en": "f_trig",
+      "criterion": "f_trig のインスタンスで clk が true から false に変わった呼び出しだけ q が true になり、次の呼び出しで false に戻る",
+      "criterion_en": "An f_trig instance sets q true only in the call where clk goes from true to false, and false again in the next call",
+      "page": "stdpou",
+      "section": "stdfb.f_trig",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.f_trig.falling_edge_detector"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.f_trig.cold_restart",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "コールドリスタート直後の f_trig",
+      "title_en": "f_trig on its first call after cold restart",
+      "criterion": "コールドリスタート後の最初の呼び出しで clk が false なら、q が 1 回だけ true になる",
+      "criterion_en": "If clk is false at the first call after cold restart, q is true once",
+      "page": "stdpou",
+      "section": "stdfb.f_trig",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.f_trig.falling_edge_detector"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctu_int",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu_int",
+      "title_en": "ctu_int",
+      "criterion": "ctu_int のインスタンスを宣言して呼べ、pv と cv が int 型になる",
+      "criterion_en": "An instance of ctu_int can be declared and called, with pv and cv of type int",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctu",
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctu_dint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu_dint",
+      "title_en": "ctu_dint",
+      "criterion": "ctu_dint のインスタンスを宣言して呼べ、pv と cv が dint 型になる",
+      "criterion_en": "An instance of ctu_dint can be declared and called, with pv and cv of type dint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctu",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctu_dint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctu_lint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu_lint",
+      "title_en": "ctu_lint",
+      "criterion": "ctu_lint のインスタンスを宣言して呼べ、pv と cv が lint 型になる",
+      "criterion_en": "An instance of ctu_lint can be declared and called, with pv and cv of type lint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctu",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctu_lint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctu_udint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu_udint",
+      "title_en": "ctu_udint",
+      "criterion": "ctu_udint のインスタンスを宣言して呼べ、pv と cv が udint 型になる",
+      "criterion_en": "An instance of ctu_udint can be declared and called, with pv and cv of type udint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctu",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctu_udint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctu_ulint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu_ulint",
+      "title_en": "ctu_ulint",
+      "criterion": "ctu_ulint のインスタンスを宣言して呼べ、pv と cv が ulint 型になる",
+      "criterion_en": "An instance of ctu_ulint can be declared and called, with pv and cv of type ulint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctu",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctu_ulint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctu_uint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu_uint",
+      "title_en": "ctu_uint",
+      "criterion": "ctu_uint のインスタンスを宣言して呼べ、pv と cv が uint 型になる",
+      "criterion_en": "An instance of ctu_uint can be declared and called, with pv and cv of type uint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctu",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctu_uint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctd_int",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd_int",
+      "title_en": "ctd_int",
+      "criterion": "ctd_int のインスタンスを宣言して呼べ、pv と cv が int 型になる",
+      "criterion_en": "An instance of ctd_int can be declared and called, with pv and cv of type int",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctd",
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctd_dint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd_dint",
+      "title_en": "ctd_dint",
+      "criterion": "ctd_dint のインスタンスを宣言して呼べ、pv と cv が dint 型になる",
+      "criterion_en": "An instance of ctd_dint can be declared and called, with pv and cv of type dint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctd",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctd_dint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctd_lint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd_lint",
+      "title_en": "ctd_lint",
+      "criterion": "ctd_lint のインスタンスを宣言して呼べ、pv と cv が lint 型になる",
+      "criterion_en": "An instance of ctd_lint can be declared and called, with pv and cv of type lint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctd",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctd_lint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctd_udint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd_udint",
+      "title_en": "ctd_udint",
+      "criterion": "ctd_udint のインスタンスを宣言して呼べ、pv と cv が udint 型になる",
+      "criterion_en": "An instance of ctd_udint can be declared and called, with pv and cv of type udint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctd",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctd_udint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctd_ulint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd_ulint",
+      "title_en": "ctd_ulint",
+      "criterion": "ctd_ulint のインスタンスを宣言して呼べ、pv と cv が ulint 型になる",
+      "criterion_en": "An instance of ctd_ulint can be declared and called, with pv and cv of type ulint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctd",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctd_ulint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctd_uint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd_uint",
+      "title_en": "ctd_uint",
+      "criterion": "ctd_uint のインスタンスを宣言して呼べ、pv と cv が uint 型になる",
+      "criterion_en": "An instance of ctd_uint can be declared and called, with pv and cv of type uint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctd",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctd_uint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctud_int",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud_int",
+      "title_en": "ctud_int",
+      "criterion": "ctud_int のインスタンスを宣言して呼べ、pv と cv が int 型になる",
+      "criterion_en": "An instance of ctud_int can be declared and called, with pv and cv of type int",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctud",
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctud_dint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud_dint",
+      "title_en": "ctud_dint",
+      "criterion": "ctud_dint のインスタンスを宣言して呼べ、pv と cv が dint 型になる",
+      "criterion_en": "An instance of ctud_dint can be declared and called, with pv and cv of type dint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctud",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctud_dint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctud_lint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud_lint",
+      "title_en": "ctud_lint",
+      "criterion": "ctud_lint のインスタンスを宣言して呼べ、pv と cv が lint 型になる",
+      "criterion_en": "An instance of ctud_lint can be declared and called, with pv and cv of type lint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctud",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctud_lint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctud_udint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud_udint",
+      "title_en": "ctud_udint",
+      "criterion": "ctud_udint のインスタンスを宣言して呼べ、pv と cv が udint 型になる",
+      "criterion_en": "An instance of ctud_udint can be declared and called, with pv and cv of type udint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctud",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctud_udint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctud_ulint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud_ulint",
+      "title_en": "ctud_ulint",
+      "criterion": "ctud_ulint のインスタンスを宣言して呼べ、pv と cv が ulint 型になる",
+      "criterion_en": "An instance of ctud_ulint can be declared and called, with pv and cv of type ulint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctud",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctud_ulint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.ctud_uint",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud_uint",
+      "title_en": "ctud_uint",
+      "criterion": "ctud_uint のインスタンスを宣言して呼べ、pv と cv が uint 型になる",
+      "criterion_en": "An instance of ctud_uint can be declared and called, with pv and cv of type uint",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": "ctud",
+      "rows": [
+        {
+          "row": "stdfb.counter.variants.ctud_uint"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.plain_ctu_int",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型名の付かない ctu の pv と cv は int",
+      "title_en": "pv and cv of plain ctu are int",
+      "criterion": "型名の付かない ctu に int の pv を渡せ、cv が int になる（ctu_int と同じ。ほかの整数型も受け付けるオーバーロードでもよい）",
+      "criterion_en": "Plain ctu takes an int pv and gives an int cv, like ctu_int (an overloaded form that also takes other integer types counts)",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.plain_ctd_int",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型名の付かない ctd の pv と cv は int",
+      "title_en": "pv and cv of plain ctd are int",
+      "criterion": "型名の付かない ctd に int の pv を渡せ、cv が int になる（ctd_int と同じ。ほかの整数型も受け付けるオーバーロードでもよい）",
+      "criterion_en": "Plain ctd takes an int pv and gives an int cv, like ctd_int (an overloaded form that also takes other integer types counts)",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.variants.plain_ctud_int",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型名の付かない ctud の pv と cv は int",
+      "title_en": "pv and cv of plain ctud are int",
+      "criterion": "型名の付かない ctud に int の pv を渡せ、cv が int になる（ctud_int と同じ。ほかの整数型も受け付けるオーバーロードでもよい）",
+      "criterion_en": "Plain ctud takes an int pv and gives an int cv, like ctud_int (an overloaded form that also takes other integer types counts)",
+      "page": "stdpou",
+      "section": "stdfb.counter.variants",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.counter.pv_max_min.pv_max",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "カウンタの上限 pvmax の値",
+      "title_en": "Value of the counter limit pvmax",
+      "criterion": "pv := 32767 の ctu_int でリセットせずに cu の立ち上がりを 32768 回与えた後の cv が 32767 なら type_max、それより小さい値で止まるなら below_type_max、-32768 なら wraps、それ以外は other。メーカーの仕様を notes に書いてもよい",
+      "criterion_en": "cv of ctu_int with pv := 32767 after 32768 rising edges of cu, no reset: 32767: type_max; stops lower: below_type_max; -32768: wraps; else other. Notes may give the maker's specification",
+      "choices": [
+        "type_max",
+        "below_type_max",
+        "wraps",
+        "other"
+      ],
+      "choice_labels": {
+        "type_max": "型の最大値（32767）",
+        "below_type_max": "それより小さい値で止まる",
+        "wraps": "折り返す（-32768）"
+      },
+      "choice_labels_en": {
+        "type_max": "type maximum (32767)",
+        "below_type_max": "stops below the type maximum",
+        "wraps": "wraps around (-32768)"
+      },
+      "page": "stdpou",
+      "section": "stdfb.counter.pv_max_min",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "stdfb.counter.pv_max_min.pv_min",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "カウンタの下限 pvmin の値",
+      "title_en": "Value of the counter limit pvmin",
+      "criterion": "ld で pv := -32767 を入れた ctd_int の cd を 2 回立ち上げた後の cv が -32768 なら type_min、それより大きい値で止まるなら above_type_min、32767 なら wraps、それ以外は other。メーカーの仕様を notes に書いてもよい",
+      "criterion_en": "cv of ctd_int after ld with pv := -32767 and 2 rising edges of cd: -32768: type_min; stops higher: above_type_min; 32767: wraps; else other. Notes may give the maker's specification",
+      "choices": [
+        "type_min",
+        "above_type_min",
+        "wraps",
+        "other"
+      ],
+      "choice_labels": {
+        "type_min": "型の最小値（-32768）",
+        "above_type_min": "それより大きい値で止まる",
+        "wraps": "折り返す（32767）"
+      },
+      "choice_labels_en": {
+        "type_min": "type minimum (-32768)",
+        "above_type_min": "stops above the type minimum",
+        "wraps": "wraps around (32767)"
+      },
+      "page": "stdpou",
+      "section": "stdfb.counter.pv_max_min",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "stdfb.ctu.ctu",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu（型名なし）",
+      "title_en": "ctu (plain name)",
+      "criterion": "ctu のインスタンスで cu の立ち上がりごとに cv が 1 増え、cv >= pv で q が true、r が true で cv が 0 になる（入力の名前は問わない。名前は別の項目）",
+      "criterion_en": "With a ctu instance, each rising edge of cu adds 1 to cv, q is true when cv >= pv, and r = true sets cv to 0, whatever the inputs are named (names: a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.ctu",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctu.input_names",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu の入出力の名前（cu, r, pv, q, cv）",
+      "title_en": "ctu input and output names cu, r, pv, q and cv",
+      "criterion": "ctu のインスタンス c を c(cu := a, r := b, pv := 10); と呼べ、呼んだ後に出力 q と cv を読める",
+      "criterion_en": "A ctu instance c can be called as c(cu := a, r := b, pv := 10); and its outputs q and cv can be read after the call",
+      "page": "stdpou",
+      "section": "stdfb.ctu",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctu.edge_triggered_cu",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu の cu は立ち上がりで数える",
+      "title_en": "ctu counts on rising edges of cu",
+      "criterion": "cu を true のまま何度呼んでも cv は 1 しか増えない",
+      "criterion_en": "Keeping cu true over many calls increases cv only once",
+      "page": "stdpou",
+      "section": "stdfb.ctu",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctu.saturation",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu の cv は pvmax で止まる",
+      "title_en": "ctu stops counting at pvmax",
+      "criterion": "cv が pvmax に達した後は cu の立ち上がりで cv が変わらない（あふれない）",
+      "criterion_en": "Once cv equals pvmax, further rising edges of cu leave cv unchanged (no wrap)",
+      "page": "stdpou",
+      "section": "stdfb.ctu",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctu.reset_over_count",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu: r と cu の立ち上がりが同時のときはリセット",
+      "title_en": "ctu: r wins over a rising edge of cu",
+      "criterion": "cv = 5 の ctu を、r = true と cu の立ち上がりを同じ呼び出しで与えて呼ぶと cv が 0 になる",
+      "criterion_en": "Calling a ctu with cv = 5 with r = true and a rising edge of cu in the same call gives cv = 0",
+      "page": "stdpou",
+      "section": "stdfb.ctu",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctu.pv_change",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctu: 数えている途中で変えた pv はその呼び出しから効く",
+      "title_en": "ctu: a pv changed while counting applies from that call",
+      "criterion": "pv := 10 で cv = 5、q = false の ctu を、cu を変えずに pv := 5 で呼ぶと、その呼び出しで q が true になる",
+      "criterion_en": "A ctu with pv := 10, cv = 5 and q = false, called with pv := 5 and cu unchanged, gives q = true in that call",
+      "page": "stdpou",
+      "section": "stdfb.ctu",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctu.up_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctd.ctd",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd（型名なし）",
+      "title_en": "ctd (plain name)",
+      "criterion": "ctd のインスタンスで ld が true のとき cv に pv が入り、cd の立ち上がりごとに cv が 1 減り、cv <= 0 で q が true になる（入力の名前は問わない。名前は別の項目）",
+      "criterion_en": "With a ctd instance, ld = true loads pv into cv, each rising edge of cd subtracts 1, and q is true when cv <= 0, whatever the inputs are named (names: a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.ctd",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctd.input_names",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd の入出力の名前（cd, ld, pv, q, cv）",
+      "title_en": "ctd input and output names cd, ld, pv, q and cv",
+      "criterion": "ctd のインスタンス c を c(cd := a, ld := b, pv := 10); と呼べ、呼んだ後に出力 q と cv を読める",
+      "criterion_en": "A ctd instance c can be called as c(cd := a, ld := b, pv := 10); and its outputs q and cv can be read after the call",
+      "page": "stdpou",
+      "section": "stdfb.ctd",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctd.edge_triggered_cd",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd の cd は立ち上がりで数える",
+      "title_en": "ctd counts on rising edges of cd",
+      "criterion": "cd を true のまま何度呼んでも cv は 1 しか減らない",
+      "criterion_en": "Keeping cd true over many calls decreases cv only once",
+      "page": "stdpou",
+      "section": "stdfb.ctd",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctd.saturation",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd の cv は pvmin で止まる",
+      "title_en": "ctd stops counting at pvmin",
+      "criterion": "cv が pvmin に達した後は cd の立ち上がりで cv が変わらない（あふれない）",
+      "criterion_en": "Once cv equals pvmin, further rising edges of cd leave cv unchanged (no wrap)",
+      "page": "stdpou",
+      "section": "stdfb.ctd",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctd.load_over_count",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd: ld と cd の立ち上がりが同時のときはロード",
+      "title_en": "ctd: ld wins over a rising edge of cd",
+      "criterion": "pv = 7 の ctd を、ld = true と cd の立ち上がりを同じ呼び出しで与えて呼ぶと cv が 7 になる（6 ではない）",
+      "criterion_en": "Calling a ctd with pv = 7 with ld = true and a rising edge of cd in the same call gives cv = 7 (not 6)",
+      "page": "stdpou",
+      "section": "stdfb.ctd",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctd.pv_change",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctd: pv を変えても ld が true になるまで cv は変わらない",
+      "title_en": "ctd: a new pv does not change cv until ld is true",
+      "criterion": "ld で pv := 3 を入れて cv = 3 の ctd を、ld = false、cd を変えずに pv := 8 で呼ぶと、cv は 3、q は false のまま",
+      "criterion_en": "A ctd loaded with pv := 3 (cv = 3), called with ld = false, cd unchanged and pv := 8, keeps cv = 3 and q = false",
+      "page": "stdpou",
+      "section": "stdfb.ctd",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctd.down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.ctud",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud（型名なし）",
+      "title_en": "ctud (plain name)",
+      "criterion": "ctud のインスタンスで cu の立ち上がりで cv が増え、cd の立ち上がりで減り、qu は cv >= pv、qd は cv <= 0 で true になる（入力の名前は問わない。名前は別の項目）",
+      "criterion_en": "With a ctud instance, rising edges of cu raise cv and of cd lower it; qu is true when cv >= pv and qd when cv <= 0, whatever the inputs are named (names: a separate item)",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.input_names",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud の入出力の名前（cu, cd, r, ld, pv, qu, qd, cv）",
+      "title_en": "ctud input and output names cu, cd, r, ld, pv, qu, qd and cv",
+      "criterion": "ctud のインスタンス c を c(cu := a, cd := b, r := e, ld := f, pv := 10); と呼べ、呼んだ後に出力 qu、qd、cv を読める",
+      "criterion_en": "A ctud instance c can be called as c(cu := a, cd := b, r := e, ld := f, pv := 10); and its outputs qu, qd and cv can be read after the call",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.reset_over_load",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud の r は ld より優先",
+      "title_en": "ctud: r takes precedence over ld",
+      "criterion": "r と ld が同時に true のとき cv が 0 になる",
+      "criterion_en": "When r and ld are both true, cv becomes 0",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.simultaneous_edges",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud の cu と cd の同時立ち上がり",
+      "title_en": "ctud with simultaneous rising edges of both count inputs",
+      "criterion": "cu と cd が同じ呼び出しで立ち上がると cv が変わらない",
+      "criterion_en": "Rising edges of both count inputs cu, cd in one call leave cv unchanged",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.saturation",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud の cv は pvmax で止まる",
+      "title_en": "ctud stops at pvmax",
+      "criterion": "cv が pvmax のとき cu で増えない",
+      "criterion_en": "cv does not rise on cu at pvmax",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.saturation_min",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud の cv は pvmin で止まる",
+      "title_en": "ctud stops at pvmin",
+      "criterion": "cv が pvmin のとき cd で減らない",
+      "criterion_en": "cv does not fall on cd at pvmin",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ctud.load_over_count",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ctud: ld と cu・cd の立ち上がりが同時のときはロード",
+      "title_en": "ctud: ld wins over rising edges of cu and cd",
+      "criterion": "pv = 7 の ctud を、r = false、ld = true、cu の立ち上がりを同じ呼び出しで与えて呼ぶと cv が 7 になる（8 ではない）",
+      "criterion_en": "Calling a ctud with pv = 7 with r = false, ld = true and a rising edge of cu in the same call gives cv = 7 (not 8)",
+      "page": "stdpou",
+      "section": "stdfb.ctud",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ctud.up_down_counter"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.tp_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tp_ltime",
+      "title_en": "tp_ltime",
+      "criterion": "tp_ltime のインスタンスを宣言して呼べ、pt と et が ltime 型になる",
+      "criterion_en": "An instance of tp_ltime can be declared and called, with pt and et of type ltime",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "tp",
+      "rows": [
+        {
+          "row": "stdfb.timer.variants.tp_ltime"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.ton_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ton_ltime",
+      "title_en": "ton_ltime",
+      "criterion": "ton_ltime のインスタンスを宣言して呼べ、pt と et が ltime 型になる",
+      "criterion_en": "An instance of ton_ltime can be declared and called, with pt and et of type ltime",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "ton",
+      "rows": [
+        {
+          "row": "stdfb.timer.variants.ton_ltime"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.tof_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tof_ltime",
+      "title_en": "tof_ltime",
+      "criterion": "tof_ltime のインスタンスを宣言して呼べ、pt と et が ltime 型になる",
+      "criterion_en": "An instance of tof_ltime can be declared and called, with pt and et of type ltime",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "tof",
+      "rows": [
+        {
+          "row": "stdfb.timer.variants.tof_ltime"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.plain_tp_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型名の付かない tp の pt と et は time",
+      "title_en": "pt and et of plain tp are time",
+      "criterion": "型名の付かない tp に pt := t#5s を渡せ、et が time 型になる（time と ltime のオーバーロードでもよい）",
+      "criterion_en": "Plain tp takes pt := t#5s and gives et of type time (an overloading on time and ltime also counts)",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": [
+        {
+          "row": "stdfb.tp.pulse_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.plain_ton_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型名の付かない ton の pt と et は time",
+      "title_en": "pt and et of plain ton are time",
+      "criterion": "型名の付かない ton に pt := t#5s を渡せ、et が time 型になる（time と ltime のオーバーロードでもよい）",
+      "criterion_en": "Plain ton takes pt := t#5s and gives et of type time (an overloading on time and ltime also counts)",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": [
+        {
+          "row": "stdfb.ton.on_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.plain_tof_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型名の付かない tof の pt と et は time",
+      "title_en": "pt and et of plain tof are time",
+      "criterion": "型名の付かない tof に pt := t#5s を渡せ、et が time 型になる（time と ltime のオーバーロードでもよい）",
+      "criterion_en": "Plain tof takes pt := t#5s and gives et of type time (an overloading on time and ltime also counts)",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": [
+        {
+          "row": "stdfb.tof.off_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.timer.variants.time_source_resolution",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "タイマーが使う現在時刻の分解能",
+      "title_en": "Resolution of the current-time source used by timers",
+      "criterion": "ton が読む時計の刻み（マニュアル、または試験で見た et の最小の変化）が 1 ms より細かいなら finer_than_1ms、1 ms なら one_ms、粗いなら coarser_than_1ms、それ以外は other。メーカーの仕様を notes に書いてもよい",
+      "criterion_en": "Step of the clock ton reads (manual, or least change of et in a test): finer than 1 ms: finer_than_1ms; 1 ms: one_ms; coarser: coarser_than_1ms; else other. Notes may give the maker's specification",
+      "choices": [
+        "finer_than_1ms",
+        "one_ms",
+        "coarser_than_1ms",
+        "other"
+      ],
+      "choice_labels": {
+        "finer_than_1ms": "1 ms より細かい",
+        "one_ms": "1 ms",
+        "coarser_than_1ms": "1 ms より粗い"
+      },
+      "choice_labels_en": {
+        "finer_than_1ms": "finer than 1 ms",
+        "one_ms": "1 ms",
+        "coarser_than_1ms": "coarser than 1 ms"
+      },
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": []
+    },
+    {
+      "id": "stdfb.timer.variants.pt_zero",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "pt = t#0s のタイマーの動作",
+      "title_en": "Timer behaviour with pt = t#0s",
+      "criterion": "pt := t#0s の ton で、in が true になったその呼び出しで q が true なら same_call、次の呼び出しなら next_call、true にならないなら never、それ以外は other",
+      "criterion_en": "ton with pt := t#0s: q true in the call in which in becomes true: same_call; one call later: next_call; q stays false: never; else other",
+      "choices": [
+        "same_call",
+        "next_call",
+        "never",
+        "other"
+      ],
+      "choice_labels": {
+        "same_call": "同じ呼び出しで q が true",
+        "next_call": "次の呼び出しで q が true",
+        "never": "q が true にならない"
+      },
+      "choice_labels_en": {
+        "same_call": "q true in the same call",
+        "next_call": "q true at the next call",
+        "never": "q never true"
+      },
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": []
+    },
+    {
+      "id": "stdfb.timer.variants.pt_negative",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "負の pt を与えたタイマーが pt = t#0s と同じに動く",
+      "title_en": "A timer given a negative pt works as with pt = t#0s",
+      "criterion": "pt := t#-1s の ton で in を true にすると、エラーなしでその呼び出しで q が true、et が t#0s になる（pt = t#0s と同じ）",
+      "criterion_en": "A ton with pt := t#-1s: in the call in which in becomes true, q is true and et = t#0s, without an error (as with pt = t#0s)",
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": []
+    },
+    {
+      "id": "stdfb.timer.variants.scan_longer_than_pt",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "呼び出し周期が pt より長いときのタイマーの動作",
+      "title_en": "Timer behaviour when the call period is longer than pt",
+      "criterion": "interval := t#50ms のタスクで呼ぶ pt := t#10ms の ton で、in が true になった次の呼び出しで q が true、et が t#10ms なら et_equals_pt、et が t#10ms を超えるなら et_beyond_pt、q がまだ false なら q_later、それ以外は other",
+      "criterion_en": "ton with pt := t#10ms in a task with interval := t#50ms, the call after in became true: q true, et = t#10ms: et_equals_pt; q true, et over t#10ms: et_beyond_pt; q still false: q_later; else other",
+      "choices": [
+        "et_equals_pt",
+        "et_beyond_pt",
+        "q_later",
+        "other"
+      ],
+      "choice_labels": {
+        "et_equals_pt": "q が true、et は pt と同じ",
+        "et_beyond_pt": "q が true、et は pt を超える",
+        "q_later": "q はまだ false"
+      },
+      "choice_labels_en": {
+        "et_equals_pt": "q true, et equals pt",
+        "et_beyond_pt": "q true, et beyond pt",
+        "q_later": "q still false"
+      },
+      "page": "stdpou",
+      "section": "stdfb.timer.variants",
+      "group": "common",
+      "rows": []
+    },
+    {
+      "id": "stdfb.ton.ton",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ton（型名なし）",
+      "title_en": "ton (plain name)",
+      "criterion": "ton のインスタンスで in が true になって pt 経過後に q が true になり、in が false になると q が false、et が t#0s に戻る",
+      "criterion_en": "With a ton instance, q turns true pt after in became true; when in goes false, q is false and et returns to t#0s",
+      "page": "stdpou",
+      "section": "stdfb.ton",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ton.on_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ton.ton_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ton_time",
+      "title_en": "ton_time",
+      "criterion": "ton_time のインスタンスを宣言して呼べ、pt と et が time 型で ton と同じに動く",
+      "criterion_en": "An instance of ton_time can be declared and called, with pt and et of type time, behaving like ton",
+      "page": "stdpou",
+      "section": "stdfb.ton",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ton.ton_time"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ton.et_saturation",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ton の et は pt で止まる",
+      "title_en": "ton holds et at pt",
+      "criterion": "in が true のまま pt を過ぎても et が pt を超えない",
+      "criterion_en": "With in staying true past pt, et does not exceed pt",
+      "page": "stdpou",
+      "section": "stdfb.ton",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.ton.on_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.ton.pt_change_while_timing",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "計時中に pt を変えたときの ton の動作",
+      "title_en": "Effect on ton of changing pt while timing",
+      "criterion": "pt := t#8s で計時中の ton に、in が true になって 3 秒後に pt := t#1s を渡す。次の呼び出しで q が true なら new_pt_at_once、q が true になるのが 8 秒後なら old_pt_kept、それ以外は other",
+      "criterion_en": "ton timing with pt := t#8s; 3 s after in became true, pt := t#1s: q true at the next call: new_pt_at_once; q true only after 8 s: old_pt_kept; else other",
+      "choices": [
+        "new_pt_at_once",
+        "old_pt_kept",
+        "other"
+      ],
+      "choice_labels": {
+        "new_pt_at_once": "新しい pt がすぐ効く",
+        "old_pt_kept": "元の pt のまま計時"
+      },
+      "choice_labels_en": {
+        "new_pt_at_once": "new pt at once",
+        "old_pt_kept": "old pt kept"
+      },
+      "page": "stdpou",
+      "section": "stdfb.ton",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "stdfb.tof.tof",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tof（型名なし）",
+      "title_en": "tof (plain name)",
+      "criterion": "tof のインスタンスで in が true の間 q が true、in が false になって pt 経過後に q が false になる",
+      "criterion_en": "With a tof instance, q is true while in is true and turns false pt after in became false",
+      "page": "stdpou",
+      "section": "stdfb.tof",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tof.off_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tof.tof_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tof_time",
+      "title_en": "tof_time",
+      "criterion": "tof_time のインスタンスを宣言して呼べ、pt と et が time 型で tof と同じに動く",
+      "criterion_en": "An instance of tof_time can be declared and called, with pt and et of type time, behaving like tof",
+      "page": "stdpou",
+      "section": "stdfb.tof",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tof.tof_time"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tof.restart_on_true",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tof の計時中に in が true に戻る",
+      "title_en": "tof when in returns to true while timing",
+      "criterion": "pt 経過前に in が true に戻ると q は true のままで、et が t#0s に戻る",
+      "criterion_en": "If in returns to true before pt has passed, q stays true and et returns to t#0s",
+      "page": "stdpou",
+      "section": "stdfb.tof",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tof.off_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tof.et_saturation",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tof: pt を過ぎたあとの et",
+      "title_en": "tof: et after pt has passed",
+      "criterion": "pt = t#1s の tof で in を false にして 2 秒呼び続けると、q が false になり、et は t#1s で止まる（超えない）",
+      "criterion_en": "A tof with pt = t#1s called for 2 s after in went false has q = false and et stays at t#1s (no larger)",
+      "page": "stdpou",
+      "section": "stdfb.tof",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tof.off_delay_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tof.pt_change_while_timing",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "計時中に pt を変えたときの tof の動作",
+      "title_en": "Effect on tof of changing pt while timing",
+      "criterion": "pt := t#8s で計時中の tof に、in が false になって 3 秒後に pt := t#1s を渡す。次の呼び出しで q が false なら new_pt_at_once、q が false になるのが 8 秒後なら old_pt_kept、それ以外は other",
+      "criterion_en": "tof timing with pt := t#8s; 3 s after in became false, pt := t#1s: q false at the next call: new_pt_at_once; q false only after 8 s: old_pt_kept; else other",
+      "choices": [
+        "new_pt_at_once",
+        "old_pt_kept",
+        "other"
+      ],
+      "choice_labels": {
+        "new_pt_at_once": "新しい pt がすぐ効く",
+        "old_pt_kept": "元の pt のまま計時"
+      },
+      "choice_labels_en": {
+        "new_pt_at_once": "new pt at once",
+        "old_pt_kept": "old pt kept"
+      },
+      "page": "stdpou",
+      "section": "stdfb.tof",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "stdfb.tp.tp",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tp（型名なし）",
+      "title_en": "tp (plain name)",
+      "criterion": "tp のインスタンスで in の立ち上がりから pt の間だけ q が true になる",
+      "criterion_en": "With a tp instance, q is true for pt starting at a rising edge of in",
+      "page": "stdpou",
+      "section": "stdfb.tp",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tp.pulse_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tp.tp_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tp_time",
+      "title_en": "tp_time",
+      "criterion": "tp_time のインスタンスを宣言して呼べ、pt と et が time 型で tp と同じに動く",
+      "criterion_en": "An instance of tp_time can be declared and called, with pt and et of type time, behaving like tp",
+      "page": "stdpou",
+      "section": "stdfb.tp",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tp.tp_time"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tp.no_retrigger",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tp はパルス中の in の変化を無視",
+      "title_en": "tp ignores in while the pulse runs",
+      "criterion": "q が true の間に in が false から true に変わっても、パルスは延びず最初の立ち上がりから pt で終わる",
+      "criterion_en": "A new rising edge of in while q is true does not extend the pulse; it ends pt after the first edge",
+      "page": "stdpou",
+      "section": "stdfb.tp",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tp.pulse_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tp.et_after_pulse",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tp: パルス後の et",
+      "title_en": "tp: et after the pulse",
+      "criterion": "pt = t#1s の tp で in を true にしたまま 2 秒呼び続けると、q が false に戻ったあとも et は t#1s のままで、in を false にすると et が t#0s になる",
+      "criterion_en": "A tp with pt = t#1s called for 2 s with in kept true has et = t#1s after q has gone false, and et becomes t#0s once in is false",
+      "page": "stdpou",
+      "section": "stdfb.tp",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfb.tp.pulse_timer"
+        }
+      ]
+    },
+    {
+      "id": "stdfb.tp.pt_change_while_timing",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "計時中に pt を変えたときの tp の動作",
+      "title_en": "Effect on tp of changing pt while timing",
+      "criterion": "pt := t#8s で出しているパルスの 3 秒後に tp に pt := t#1s を渡す。次の呼び出しで q が false なら new_pt_at_once、q が 8 秒まで true なら old_pt_kept、それ以外は other",
+      "criterion_en": "tp pulse with pt := t#8s; 3 s after it started, pt := t#1s: q false at the next call: new_pt_at_once; q true until 8 s: old_pt_kept; else other",
+      "choices": [
+        "new_pt_at_once",
+        "old_pt_kept",
+        "other"
+      ],
+      "choice_labels": {
+        "new_pt_at_once": "新しい pt がすぐ効く",
+        "old_pt_kept": "元の pt のまま計時"
+      },
+      "choice_labels_en": {
+        "new_pt_at_once": "new pt at once",
+        "old_pt_kept": "old pt kept"
+      },
+      "page": "stdpou",
+      "section": "stdfb.tp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "stdfb.tp.pt_zero",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "pt = t#0s の tp の動作",
+      "title_en": "tp with pt = t#0s",
+      "criterion": "pt := t#0s の tp で、in が true になったその呼び出しの後に q が false なら no_pulse、q が true で次の呼び出しの後に false なら one_call、それ以外は other",
+      "criterion_en": "tp with pt := t#0s: q false after the call in which in becomes true: no_pulse; q true after that call and false after the next: one_call; else other",
+      "choices": [
+        "no_pulse",
+        "one_call",
+        "other"
+      ],
+      "choice_labels": {
+        "no_pulse": "q が true にならない",
+        "one_call": "1 回の呼び出しの間だけ q が true"
+      },
+      "choice_labels_en": {
+        "no_pulse": "q never true",
+        "one_call": "q true for one call"
+      },
+      "page": "stdpou",
+      "section": "stdfb.tp",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

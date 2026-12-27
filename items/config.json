@@ -1,0 +1,1299 @@
+{
+  "area": "config",
+  "title": "コンフィグレーションとタスク",
+  "title_en": "Configuration and tasks",
+  "items": [
+    {
+      "id": "config.configuration.configuration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "configuration の定義",
+      "title_en": "Defining a configuration",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration を定義し、その中に resource を置ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a configuration can be defined and can contain a resource",
+      "page": "index",
+      "section": "config.configuration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.configuration.configuration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "configuration 〜 end_configuration",
+      "title_en": "configuration ... end_configuration",
+      "criterion": "configuration 名 〜 end_configuration を書き、その中に resource を置ける",
+      "criterion_en": "configuration name ... end_configuration can be written, with a resource inside",
+      "page": "index",
+      "section": "config.configuration",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.configuration.configuration"
+        }
+      ]
+    },
+    {
+      "id": "config.configuration.configuration_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "configuration のグローバル変数",
+      "title_en": "Global variable of a configuration",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration にグローバル変数を宣言し、その変数を POU から外部変数として使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a global variable declared in a configuration can be used by POUs as an external variable",
+      "page": "index",
+      "section": "config.configuration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.configuration.configuration_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "configuration の中の var_global",
+      "title_en": "var_global in a configuration",
+      "criterion": "configuration 〜 end_configuration の中（resource の外）に var_global 〜 end_var を書き、resource の中のプログラムから使える",
+      "criterion_en": "var_global ... end_var can be written in a configuration (outside its resources) and used by the programs in its resources",
+      "page": "index",
+      "section": "config.configuration",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.configuration.configuration"
+        },
+        {
+          "row": "variables.var_global.in_configuration"
+        }
+      ]
+    },
+    {
+      "id": "config.resource.resource_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "resource の定義",
+      "title_en": "Defining a resource",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration の中に機器を指定して resource を定義し、タスクとプログラムを置ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), inside a configuration, a resource can be defined for a device and can hold tasks and programs",
+      "page": "index",
+      "section": "config.resource",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.resource.resource",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "resource 〜 on 〜 end_resource",
+      "title_en": "resource ... on ... end_resource",
+      "criterion": "configuration の中に resource 名 on 型名 〜 end_resource を書ける（中に書くタスクとプログラムのインスタンスは別の項目）",
+      "criterion_en": "resource name on type name ... end_resource can be written in a configuration (the tasks and program instances inside are separate items)",
+      "page": "index",
+      "section": "config.resource",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.resource.resource"
+        }
+      ]
+    },
+    {
+      "id": "config.resource.resource_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "resource のグローバル変数",
+      "title_en": "Global variable of a resource",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource にグローバル変数を宣言し、その resource で動く POU から外部変数として使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a global variable declared in a resource can be used as an external variable by POUs running there",
+      "page": "index",
+      "section": "config.resource",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.resource.resource_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "resource の中の var_global",
+      "title_en": "var_global in a resource",
+      "criterion": "resource の中に var_global を書き、その resource で動く POU から var_external で使える",
+      "criterion_en": "A var_global block written in a resource defines variables that POUs running there can use through var_external",
+      "page": "index",
+      "section": "config.resource",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var_global.in_resource"
+        },
+        {
+          "row": "variables.var_external.in_resource"
+        }
+      ]
+    },
+    {
+      "id": "config.task.periodic_task_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "周期を持つタスク",
+      "title_en": "Task with an interval",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、周期 15 ms のように周期を持つタスクを宣言し、その周期でプログラムが動く",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a task declared with an interval, such as 15 ms, runs its programs at that interval",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.periodic_task",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "task 名前 (interval := …) による定周期タスクの宣言",
+      "title_en": "Periodic task declaration with task name(interval := ...)",
+      "criterion": "task 名 (interval := t#15ms, priority := 4); のように周期を持つタスクを宣言し、その周期でプログラムが動く（priority の値は問わない）",
+      "criterion_en": "A task declared with an interval, such as task name(interval := t#15ms, priority := 4);, runs its programs at that interval (any priority value)",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.task.fixed_interval_task"
+        },
+        {
+          "row": "config.task.fixed_interval_task_text"
+        }
+      ]
+    },
+    {
+      "id": "config.task.task_priority",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "task 名前 (… priority := …) によるタスクの優先度",
+      "title_en": "Task priority with task name(... priority := ...)",
+      "criterion": "task 名 (interval := t#15ms, priority := 4); のように優先度を持つタスクを宣言できる",
+      "criterion_en": "A task can be declared with a priority, such as task name(interval := t#15ms, priority := 4);",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.task.fixed_interval_task"
+        },
+        {
+          "row": "config.task.fixed_interval_task_text"
+        }
+      ]
+    },
+    {
+      "id": "config.task.event_task",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "イベントタスクの宣言",
+      "title_en": "Event task declaration",
+      "criterion": "周期の代わりに起動条件を持つタスクを宣言し、条件が成り立ったときにプログラムが動く",
+      "criterion_en": "A task declared with a start condition instead of an interval runs its programs when the condition occurs",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.task.single_event_task"
+        },
+        {
+          "row": "config.task.event_task_text"
+        }
+      ]
+    },
+    {
+      "id": "config.program_instance.program_with_task_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムのインスタンスのタスクへの割り付け",
+      "title_en": "Program instance assigned to a task",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムの型からインスタンスを作り、タスクに割り付けられる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program instance can be created from a program type and assigned to a task",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_with_task",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "with によるプログラムのタスクへの割り付け",
+      "title_en": "Assigning a program to a task with the with keyword",
+      "criterion": "program 名 with タスク名: 型名; と書いて、プログラムのインスタンスをタスクに割り付けられる",
+      "criterion_en": "Writing program name with task name: type name; creates a program instance assigned to that task",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.program_instance.program_given_to_task"
+        },
+        {
+          "row": "config.program_instance.program_given_to_task_text"
+        }
+      ]
+    },
+    {
+      "id": "config.program_instance.input_from_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムのインスタンスの入力にグローバル変数を結び付ける",
+      "title_en": "Global variable connected to an input of a program instance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource のプログラムのインスタンスで、グローバル変数をプログラムの入力変数に結び付けて値を渡せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), for a program instance of a resource, a global variable can be tied to an input variable of the program to feed it",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_input_from_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "resource の program 宣言でグローバル変数をプログラムの入力に結び付ける",
+      "title_en": "Global variable connected to a program input in the program declaration of a resource",
+      "criterion": "resource の program 宣言で、グローバル変数をプログラムの var_input に結び付けて値を渡せる",
+      "criterion_en": "In the program declaration of a resource, a global variable can be tied to a var_input of the program to feed it",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.program_instance.program_input_from_global"
+        }
+      ]
+    },
+    {
+      "id": "config.program_instance.output_to_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムのインスタンスの出力をグローバル変数に結び付ける",
+      "title_en": "Output of a program instance connected to a global variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource のプログラムのインスタンスで、プログラムの出力変数をグローバル変数に結び付けて値を受け取れる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), for a program instance of a resource, an output variable of the program can be tied to a global variable to receive its value",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_output_to_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "resource の program 宣言でプログラムの出力をグローバル変数に結び付ける",
+      "title_en": "Program output connected to a global variable in the program declaration of a resource",
+      "criterion": "resource の program 宣言で、プログラムの var_output をグローバル変数に結び付けて値を受け取れる",
+      "criterion_en": "In the program declaration of a resource, a var_output of the program can be tied to a global variable to receive its value",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.program_instance.program_output_to_global"
+        }
+      ]
+    },
+    {
+      "id": "config.task.priority_zero_highest",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "優先度 0 が最も高い",
+      "title_en": "Priority 0 is the highest",
+      "criterion": "priority := 0 のタスクと priority := 3 のタスクが同時に起動したとき、0 のタスクのプログラムが先に実行される",
+      "criterion_en": "When tasks with priority := 0 and priority := 3 become ready together, the program of the priority 0 task runs first",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_without_task_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "タスクに割り付けないプログラムのインスタンス",
+      "title_en": "Program instance not assigned to a task",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource の中にタスクに割り付けないプログラムのインスタンス p1（型 Main）を置け、実行が終わるたびにまた実行される",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program instance p1 (type Main) not assigned to a task can be placed in a resource, and it runs again each time it ends",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_without_task",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "with を書かない program 名前: 型 によるプログラム",
+      "title_en": "A program declared as program name: type without with",
+      "criterion": "resource の中に program p1: Main; と with なしで書いたプログラムが受け付けられ、実行が終わるたびにまた実行される",
+      "criterion_en": "program p1: Main; written in a resource without with is accepted, and the program runs again each time it ends",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.program_instance.program_without_task"
+        }
+      ]
+    },
+    {
+      "id": "config.task.non_preemptive",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "非プリエンプティブなスケジューリング",
+      "title_en": "Non-preemptive scheduling",
+      "criterion": "優先度の高いタスクが起動しても、実行中の低い優先度のプログラムを中断せず、その実行が終わってから実行する（製品の設定で選ぶ場合を含む）",
+      "criterion_en": "A higher-priority task that becomes ready does not interrupt the running lower-priority program and runs after it ends (also when chosen by a product setting)",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.task.non_preemptive"
+        }
+      ]
+    },
+    {
+      "id": "config.task.preemptive",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プリエンプティブなスケジューリング",
+      "title_en": "Preemptive scheduling",
+      "criterion": "優先度の高いタスクが起動すると、実行中の低い優先度のプログラムを中断して先に実行する",
+      "criterion_en": "When a higher-priority task becomes ready, it interrupts the running lower-priority program and runs first",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.task.preemptive"
+        }
+      ]
+    },
+    {
+      "id": "config.program_instance.input_from_direct_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムのインスタンスの入力に直接表現変数を接続",
+      "title_en": "Directly represented variable connected to an input of a program instance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource のプログラムのインスタンス p（型 Main）の入力 in1 に %IX1.0 を結び付けられ、in1 に %IX1.0 の値が入る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), the input in1 of a program instance p (type Main) of a resource can be tied to %IX1.0, and in1 gets the value of %IX1.0",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_input_from_direct",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "program 名前: 型 (入力 := %IX…) による直接表現変数からプログラムの入力へ",
+      "title_en": "Directly represented variable to a program input with program name: type(input := %IX...)",
+      "criterion": "resource の program 宣言で program p: Main(in1 := %IX1.0); と書け、入力 in1 に %IX1.0 の値が入る",
+      "criterion_en": "program p: Main(in1 := %IX1.0); in a resource is accepted, and the input in1 gets the value of %IX1.0",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.program_instance.program_input_from_direct"
+        }
+      ]
+    },
+    {
+      "id": "config.program_instance.output_to_direct_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムのインスタンスの出力を直接表現変数に接続",
+      "title_en": "Output of a program instance connected to a directly represented variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource のプログラムのインスタンス p（型 Main）の出力 out1 を %QX2.0 に結び付けられ、out1 の値が %QX2.0 に出る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), the output out1 of a program instance p (type Main) of a resource can be tied to %QX2.0, and the value of out1 goes to %QX2.0",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.program_output_to_direct",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "program 名前: 型 (出力 => %QX…) によるプログラムの出力から直接表現変数へ",
+      "title_en": "Program output to a directly represented variable with program name: type(output => %QX...)",
+      "criterion": "resource の program 宣言で program p: Main(out1 => %QX2.0); と書け、出力 out1 の値が %QX2.0 に出る",
+      "criterion_en": "program p: Main(out1 => %QX2.0); in a resource is accepted, and the value of the output out1 goes to %QX2.0",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.program_instance.program_output_to_direct"
+        }
+      ]
+    },
+    {
+      "id": "config.program_instance.empty_parentheses_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "空の括弧を付けたプログラムのインスタンスの宣言のエラー",
+      "title_en": "Error for empty parentheses in a program instance declaration",
+      "criterion": "resource の中で program ctrl_c with fast: conveyor(); のように、接続のない空の括弧を書くと拒否される",
+      "criterion_en": "In a resource, program ctrl_c with fast: conveyor(); with empty parentheses and no connection is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.same_task_order",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "同じタスクのプログラムのインスタンスは宣言の順に実行",
+      "title_en": "Program instances of one task run in declaration order",
+      "criterion": "同じタスクに結び付けたプログラムのインスタンス p_a、p_b を resource の中でこの順に宣言すると、毎回 p_a、p_b の順に実行される（グローバル変数に書く順番で確かめる）",
+      "criterion_en": "Program instances p_a and p_b given to one task and declared in this order in the resource run as p_a, then p_b, each time (checked by the order in which they write a global variable)",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.retain_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのプログラムのインスタンス",
+      "title_en": "Program instance with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource の中でプログラムのインスタンス p1（型 Main）を retain 属性付きで宣言でき、retain も non_retain も付けていない Main の内部変数の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program instance p1 (type Main) with the retain attribute: a Main variable without either qualifier survives a warm restart",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.retain",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "program retain 名前 with … によるプログラムのインスタンスの retain",
+      "title_en": "retain on a program instance with program retain name with ...",
+      "criterion": "resource の中で program retain p1 with fast: Main; と宣言でき、retain も non_retain も付けていない Main の var の変数の値がウォームスタート後も残る",
+      "criterion_en": "program retain p1 with fast: Main; can be declared in a resource, and a var of Main declared without retain or non_retain keeps its value after a warm restart",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.non_retain_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きのプログラムのインスタンス",
+      "title_en": "Program instance with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource の中でプログラムのインスタンス p1（型 Main）を non_retain 属性付きで宣言でき、retain も non_retain も付けていない Main の内部変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program instance p1 (type Main) with the non_retain attribute: a warm restart resets a Main variable without either qualifier",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.program_instance.non_retain",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "program non_retain 名前 with … によるプログラムのインスタンスの non_retain",
+      "title_en": "non_retain on a program instance with program non_retain name with ...",
+      "criterion": "resource の中で program non_retain p1 with fast: Main; と宣言でき、retain も non_retain も付けていない Main の var の変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "program non_retain p1 with fast: Main; can be declared in a resource, and a var of Main declared without retain or non_retain returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "config.program_instance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.configuration.no_resource_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "resource を置かずにタスクとプログラムを持つ configuration",
+      "title_en": "Configuration holding tasks and programs without a resource",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration の中に resource を置かず、タスクと、タスクに割り付けたプログラムのインスタンスを直接置いた構成が受け付けられる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a configuration that holds tasks and program instances assigned to them directly, without a resource, is accepted",
+      "page": "index",
+      "section": "config.configuration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.configuration.no_resource",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "resource を書かず task と program 〜 with を直接書いた構成",
+      "title_en": "A configuration with task and program ... with written directly, without a resource block",
+      "criterion": "configuration の中に resource を書かず、task と program 〜 with 〜 を直接書いた構成が受け付けられる",
+      "criterion_en": "A configuration that holds task and program ... with ... directly, without a resource block, is accepted",
+      "page": "index",
+      "section": "config.configuration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.execution_model",
+      "kind": "behavior",
+      "basis": "page_interpretation",
+      "title": "タスクとプログラムの実行のしかた",
+      "title_en": "How tasks and their programs are run",
+      "criterion": "タスクに付けたプログラムをどう実行するか（マニュアルか試験）。タスクごとに優先度に従って切り替えて実行するなら priority_scheduled、全プログラムを 1 つのメインタスクで順に実行し、優先度を使わないなら main_task_sequential、それ以外は other。メーカーの仕様を notes に書いてもよい",
+      "criterion_en": "How task programs run (manual or test). Switched by priority: priority_scheduled; all in turn in one main task, no priority: main_task_sequential; else other. Notes may give the maker's specification",
+      "choices": [
+        "priority_scheduled",
+        "main_task_sequential",
+        "other"
+      ],
+      "choice_labels": {
+        "priority_scheduled": "優先度に従って切り替える",
+        "main_task_sequential": "1 つのメインタスクで順に実行"
+      },
+      "choice_labels_en": {
+        "priority_scheduled": "scheduled by priority",
+        "main_task_sequential": "run in turn in one main task"
+      },
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.first_program",
+      "kind": "behavior",
+      "basis": "page_interpretation",
+      "title": "同時に起動した定周期タスクのうち最初に動くプログラム",
+      "title_en": "Which program runs first among periodic tasks started together",
+      "criterion": "interval := t#15ms のタスク A（先に宣言）と、A より優先度の高いタスク B を同時に始める。B のプログラムが先なら priority、A が先なら declaration_order、決まらないなら no_fixed_order、それ以外は other",
+      "criterion_en": "Task A (declared first) and task B of higher priority, both interval := t#15ms, start together. B's program runs first: priority; A's: declaration_order; it varies: no_fixed_order; else other",
+      "choices": [
+        "priority",
+        "declaration_order",
+        "no_fixed_order",
+        "other"
+      ],
+      "choice_labels": {
+        "priority": "優先度の高い B が先",
+        "declaration_order": "先に宣言した A が先",
+        "no_fixed_order": "順は決まっていない"
+      },
+      "choice_labels_en": {
+        "priority": "higher priority (B) first",
+        "declaration_order": "declared first (A) first",
+        "no_fixed_order": "no fixed order"
+      },
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.max_tasks",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "1 つのリソースに置けるタスクの最大数",
+      "title_en": "Largest number of tasks in one resource",
+      "criterion": "1 つのリソースのタスクの数に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Tasks in one resource: a fixed number (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.interval_resolution",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "タスクの周期の分解能",
+      "title_en": "Resolution of the task interval",
+      "criterion": "周期タスクの interval := t#... に設定できる最小の刻み（マニュアルか試験）が 1 ms より細かいなら finer_than_1ms、1 ms なら one_ms、粗いなら coarser_than_1ms、それ以外は other。メーカーの仕様を notes に書いてもよい",
+      "criterion_en": "Smallest step of interval := t#... of a cyclic task (manual or test): finer than 1 ms: finer_than_1ms; 1 ms: one_ms; coarser: coarser_than_1ms; else other. Notes may give the maker's specification",
+      "choices": [
+        "finer_than_1ms",
+        "one_ms",
+        "coarser_than_1ms",
+        "other"
+      ],
+      "choice_labels": {
+        "finer_than_1ms": "1 ms より細かい",
+        "one_ms": "1 ms",
+        "coarser_than_1ms": "1 ms より粗い"
+      },
+      "choice_labels_en": {
+        "finer_than_1ms": "finer than 1 ms",
+        "one_ms": "1 ms",
+        "coarser_than_1ms": "coarser than 1 ms"
+      },
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.deadline_overrun",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "タスクが周期内に終わらないときのエラー",
+      "title_en": "Error when a task does not finish within its interval",
+      "criterion": "interval := t#15ms のタスクのプログラムが毎回 40 ms かかると、実行時にエラーとして知らされる",
+      "criterion_en": "A program of a task with interval := t#15ms that takes 40 ms each run is reported as an error at run time",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.priority_omitted_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "priority を省いたタスクの宣言のエラー",
+      "title_en": "Error for a task declared without priority",
+      "criterion": "task bad(interval := t#5ms); のように priority を書かずにタスクを宣言すると拒否される",
+      "criterion_en": "A task declared without priority, such as task bad(interval := t#5ms);, is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.single_with_interval_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "single 入力と周期を両方設定したタスク",
+      "title_en": "Task with both the single input and an interval set",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、single に変数 hold、周期 10 ms、優先度 2 を設定したタスク t1 を宣言でき、hold が false の間は 10 ms ごとに実行され、hold が true の間は周期では実行されない",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a task t1 with single hold, interval 10 ms, priority 2 runs every 10 ms while hold is false, not periodically while hold is true",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.task.single_with_interval",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "single と interval を両方書いたタスク",
+      "title_en": "Task with both single and interval",
+      "criterion": "task t1(single := hold, interval := t#10ms, priority := 2); を宣言でき、hold が false の間は 10 ms ごとに実行され、hold が true の間は周期では実行されない",
+      "criterion_en": "task t1(single := hold, interval := t#10ms, priority := 2); can be declared; it runs every 10 ms while hold is false and does not run periodically while hold is true",
+      "page": "index",
+      "section": "config.task",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.synchronization.mutex_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "タスク間の排他制御",
+      "title_en": "Mutual exclusion between tasks",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、2 つのタスクが同じグローバル変数を読み書きする区間を、同時に実行しないようにできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), the sections in which two tasks read and write the same global variable can be kept from running at the same time",
+      "page": "index",
+      "section": "config.synchronization",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.synchronization.mutex",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "mutex 型と mutex_lock・mutex_trylock・mutex_unlock",
+      "title_en": "mutex type with mutex_lock, mutex_trylock and mutex_unlock",
+      "criterion": "グローバル変数 m: mutex; を宣言して、mutex_lock(m) から mutex_unlock(m) までの区間を 2 つのタスクが同時に実行しないようにでき、mutex_trylock(m) はほかのタスクがロックしているとき待たずに false を返す",
+      "criterion_en": "With a global m: mutex;, two tasks do not run the section from mutex_lock(m) to mutex_unlock(m) at the same time; mutex_trylock(m) returns false without waiting while another task holds the lock",
+      "page": "index",
+      "section": "config.synchronization",
+      "group": null,
+      "rows": [
+        {
+          "row": "synchronization.mutex_data_type"
+        },
+        {
+          "row": "synchronization.mutex_unlock_function"
+        },
+        {
+          "row": "synchronization.mutex_lock_function"
+        },
+        {
+          "row": "synchronization.mutex_trylock_function"
+        }
+      ]
+    },
+    {
+      "id": "config.synchronization.mutex_methods",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "mutex のメソッド lock・trylock・unlock",
+      "title_en": "Methods lock, trylock and unlock of mutex",
+      "criterion": "mutex 型の変数のメソッド lock()・trylock()・unlock() を呼び出せ、ファンクション mutex_lock・mutex_trylock・mutex_unlock と同じ動作になる",
+      "criterion_en": "The methods lock(), trylock() and unlock() of a mutex variable can be called and work like the functions mutex_lock, mutex_trylock and mutex_unlock",
+      "page": "index",
+      "section": "config.synchronization",
+      "group": null,
+      "rows": [
+        {
+          "row": "synchronization.unlock_method_mutex"
+        },
+        {
+          "row": "synchronization.lock_method_mutex"
+        },
+        {
+          "row": "synchronization.trylock_method_mutex"
+        }
+      ]
+    },
+    {
+      "id": "config.synchronization.semaphore",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "sema 型と sema_acquire・sema_try_acquire・sema_release",
+      "title_en": "sema type with sema_acquire, sema_try_acquire and sema_release",
+      "criterion": "グローバル変数 s: sema := 2; を宣言して、sema_acquire(s) が値を 1 減らし（0 なら増えるまで待つ）、sema_release(s) が 1 増やし、sema_try_acquire(s) は 0 のとき待たずに false を返す",
+      "criterion_en": "With a global variable s: sema := 2;, sema_acquire(s) takes 1 from the value (at 0 it waits until the value grows), sema_release(s) adds 1, and sema_try_acquire(s) returns false at 0 without waiting",
+      "page": "index",
+      "section": "config.synchronization",
+      "group": null,
+      "rows": [
+        {
+          "row": "synchronization.semaphore_type_sema"
+        },
+        {
+          "row": "synchronization.sema_release_function"
+        },
+        {
+          "row": "synchronization.sema_acquire_function"
+        },
+        {
+          "row": "synchronization.sema_try_acquire_function"
+        }
+      ]
+    },
+    {
+      "id": "config.synchronization.semaphore_methods",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "sema のメソッド acquire・try_acquire・release",
+      "title_en": "Methods acquire, try_acquire and release of sema",
+      "criterion": "sema 型の変数のメソッド acquire()・try_acquire()・release() を呼び出せ、ファンクション sema_acquire・sema_try_acquire・sema_release と同じ動作になる",
+      "criterion_en": "The methods acquire(), try_acquire() and release() of a sema variable can be called and work like the functions sema_acquire, sema_try_acquire and sema_release",
+      "page": "index",
+      "section": "config.synchronization",
+      "group": null,
+      "rows": [
+        {
+          "row": "synchronization.release_method_semaphore"
+        },
+        {
+          "row": "synchronization.acquire_method_semaphore"
+        },
+        {
+          "row": "synchronization.try_acquire_method_semaphore"
+        }
+      ]
+    },
+    {
+      "id": "config.var_access.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "configuration の中の var_access",
+      "title_en": "var_access in a configuration",
+      "criterion": "configuration の中に var_access 〜 end_var を書き、resource・プログラムインスタンス・変数の名前をドットでつないだパスに、アクセスパスの名前を付けられる",
+      "criterion_en": "var_access ... end_var can be written in a configuration and gives an access path name to a path of resource, program instance and variable names joined by dots",
+      "page": "index",
+      "section": "config.var_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "program_config.access_path_declaration"
+        }
+      ]
+    },
+    {
+      "id": "config.var_access.in_program",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プログラムの中の var_access",
+      "title_en": "var_access in a program",
+      "criterion": "program 〜 end_program の中に var_access 〜 end_var を書き、そのプログラムの変数にアクセスパスの名前を付けられる",
+      "criterion_en": "var_access ... end_var can be written in a program and gives an access path name to a variable of that program",
+      "page": "index",
+      "section": "config.var_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "program_config.var_access_in_program"
+        }
+      ]
+    },
+    {
+      "id": "config.var_access.default_read_only",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "向きを省いたアクセスパスは read_only",
+      "title_en": "An access path without a direction is read_only",
+      "criterion": "var_access で read_write も read_only も書かずに宣言したアクセスパスは、通信で読めるが書き込めない",
+      "criterion_en": "An access path declared in var_access with neither read_write nor read_only can be read but not written through communication",
+      "page": "index",
+      "section": "config.var_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_access.read_write",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "read_write のアクセスパス",
+      "title_en": "read_write access path",
+      "criterion": "var_access で read_write を付けて宣言したアクセスパスは、通信で読み書きできる",
+      "criterion_en": "An access path declared with read_write in var_access can be read and written through communication",
+      "page": "index",
+      "section": "config.var_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_access.constant_read_write_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "constant の変数への read_write のアクセスパスのエラー",
+      "title_en": "Error for a read_write access path to a constant",
+      "criterion": "constant の変数に read_write のアクセスパスを宣言するとエラーになる",
+      "criterion_en": "Declaring a read_write access path to a constant variable is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.var_config_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インスタンスごとのアドレスと初期値の設定",
+      "title_en": "Address and initial value set for each instance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration でインスタンスのパスを指定して、インスタンスごとに別のアドレスと初期値を与えられる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), in a configuration, each instance can be given its own address and initial value by the instance path",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.var_config",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_config 〜 end_var によるアドレスの設定",
+      "title_en": "Addresses set with var_config ... end_var",
+      "criterion": "configuration の var_config に インスタンスのパス at アドレス : 型; を書き、インスタンスごとに別のアドレスを与えられる",
+      "criterion_en": "In the var_config of a configuration, instance path at address : type; gives each instance its own address",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.var_config"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.initial_value_only_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インスタンスごとの初期値だけの設定",
+      "title_en": "Only an initial value set for one instance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の内部変数 k（int、初期値 1）に対し、configuration でパス rsc.p.inst.k を指定してアドレスなしで初期値 5 を与えると、そのインスタンスの k だけが 5 で始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), for k (int, initially 1) in an FB, rsc.p.inst.k set to 5 (no address) in the configuration starts only that instance's k at 5",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.initial_value_only",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_config で初期値だけを与える",
+      "title_en": "Giving only an initial value in var_config",
+      "criterion": "FB の var k: int := 1; に対し、var_config に at なしで rsc.p.inst.k : int := 5; と書くと、そのインスタンスの k だけが 5 で始まる",
+      "criterion_en": "For var k: int := 1; of an FB, rsc.p.inst.k : int := 5; (no at) in var_config makes only that instance's k start at 5",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.var_config"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.partly_specified_input_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "アドレスを後から決める FB の変数（%I*）",
+      "title_en": "FB variable whose address is decided later (%I*)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の変数を %I* のアドレス（大きさの文字なし）で宣言し、具体的なアドレスを configuration で後から決められる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB variable can be declared at %I* (no size letter), the address being given later in the configuration",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.partly_specified_input",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の変数のアドレスを未決定にした at %I*",
+      "title_en": "FB variable address left open with at %I*",
+      "criterion": "FB の変数を at %I*（% の後は I と * だけで、大きさの文字は書かない）で宣言し、具体的なアドレスを var_config で後から決められる",
+      "criterion_en": "A variable of a function_block can be declared at %I* (only I and * after %, no size letter), and the actual address is supplied later in var_config",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.partly_specified"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.partly_specified_output_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "アドレスを後から決める FB の変数（%Q*）",
+      "title_en": "FB variable whose address is decided later (%Q*)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の変数を %Q* のアドレス（大きさの文字なし）で宣言し、具体的なアドレスを configuration で後から決められる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB variable can be declared at %Q* (no size letter), the address being given later in the configuration",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.partly_specified_output",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の変数のアドレスを未決定にした at %Q*",
+      "title_en": "FB variable address left open with at %Q*",
+      "criterion": "FB の変数を at %Q*（% の後は Q と * だけで、大きさの文字は書かない）で宣言し、具体的なアドレスを var_config で後から決められる",
+      "criterion_en": "A variable of a function_block can be declared at %Q* (only Q and * after %, no size letter), and the actual address is supplied later in var_config",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.partly_specified"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.partly_specified_memory_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "アドレスを後から決める FB の変数（%M*）",
+      "title_en": "FB variable whose address is decided later (%M*)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の変数を %M* のアドレス（大きさの文字なし）で宣言し、具体的なアドレスを configuration で後から決められる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB variable can be declared at %M* (no size letter), the address being given later in the configuration",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.partly_specified_memory",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の変数のアドレスを未決定にした at %M*",
+      "title_en": "FB variable address left open with at %M*",
+      "criterion": "FB の変数を at %M*（% の後は M と * だけで、大きさの文字は書かない）で宣言し、具体的なアドレスを var_config で後から決められる",
+      "criterion_en": "A variable of a function_block can be declared at %M* (only M and * after %, no size letter), and the actual address is supplied later in var_config",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.partly_specified"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.partly_specified_prog_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "アドレスを後から決めるプログラムの変数（%I*）",
+      "title_en": "Program variable whose address is decided later (%I*)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムの変数を %I* のアドレス（大きさの文字なし）で宣言し、具体的なアドレスを configuration で後から決められる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program variable can be declared at %I* (no size letter), the address being given later in the configuration",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.partly_specified_prog",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの変数のアドレスを未決定にした at %I*",
+      "title_en": "Program variable address left open with at %I*",
+      "criterion": "プログラムの変数を at %I*（% の後は I と * だけで、大きさの文字は書かない）で宣言し、具体的なアドレスを var_config で後から決められる",
+      "criterion_en": "A variable of a program can be declared at %I* (only I and * after %, no size letter), and the actual address is supplied later in var_config",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.partly_specified"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.unassigned_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "未決定のアドレスが残ったときのエラー",
+      "title_en": "Error when an open address is left unassigned",
+      "criterion": "* を付けた変数のどれかに var_config でアドレスを与えないと、実行前にエラーになる",
+      "criterion_en": "If any variable declared with * gets no address from var_config, an error is reported before the program runs",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.percent_star_any_form",
+      "kind": "feature",
+      "basis": "extension",
+      "asks": "function",
+      "title": "位置も幅も後から決めるアドレス",
+      "title_en": "Address whose location and size are both decided later",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、変数のアドレスを %* として、位置と幅も含めてアドレス全体を configuration に任せられる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a variable at the address %* leaves the whole address, including location and size, to the configuration",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.percent_star",
+      "kind": "feature",
+      "basis": "extension",
+      "asks": "syntax",
+      "title": "位置も幅も省いた %* の指定",
+      "title_en": "%* leaving out location and size",
+      "criterion": "at %* と書いて位置と幅も含めてアドレス全体を var_config に任せられる",
+      "criterion_en": "Writing at %* leaves the whole address, including location and size, to var_config",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.struct_member_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インスタンスごとの構造体のメンバの初期値",
+      "title_en": "Initial value of a structure member set for one instance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration でパス rsc.p.s.m を指定して初期値 5 を与えると、プログラム p の構造体の変数 s のメンバ m だけが 5 で始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), giving rsc.p.s.m the initial value 5 in the configuration makes only member m of the structure s of program p start at 5",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.struct_member",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_config で構造体のメンバに初期値を与える",
+      "title_en": "Initial value for a member of a structure in var_config",
+      "criterion": "var_config に rsc.p.s.m : int := 5; と書くと、プログラム p の構造体の変数 s のメンバ m だけが 5 で始まる",
+      "criterion_en": "rsc.p.s.m : int := 5; in var_config makes only member m of the structured variable s of program p start at 5",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": [
+        {
+          "row": "config.var_config.struct_member"
+        }
+      ]
+    },
+    {
+      "id": "config.var_config.forbidden_sections_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out の変数への var_config のエラー",
+      "title_en": "Error for var_config for a var_in_out variable",
+      "criterion": "var_config で、FB の var_in_out の変数に初期値を与えると拒否される",
+      "criterion_en": "An initial value in var_config for an FB variable declared in var_in_out is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.init_temp_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_temp の変数への var_config のエラー",
+      "title_en": "Error for var_config for a var_temp variable",
+      "criterion": "var_config で、FB の var_temp の変数に初期値を与えると拒否される",
+      "criterion_en": "An initial value in var_config for an FB variable declared in var_temp is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.init_external_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_external の変数への var_config のエラー",
+      "title_en": "Error for var_config for a var_external variable",
+      "criterion": "var_config で、FB の var_external の変数に初期値を与えると拒否される",
+      "criterion_en": "An initial value in var_config for an FB variable declared in var_external is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.init_constant_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var constant の変数への var_config のエラー",
+      "title_en": "Error for var_config for a var constant variable",
+      "criterion": "var_config で、FB の var constant の変数に初期値を与えると拒否される",
+      "criterion_en": "An initial value in var_config for an FB variable declared in var constant is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.fb_instance_init_value_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インスタンスごとの FB インスタンスの入力の初期値",
+      "title_en": "Initial value of an input of an FB instance set for one instance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラム p の ctu のインスタンス cnt について、configuration でパス `rsc.p.cnt` を指定して pv の初期値 10 を与えると、cnt の pv が 10 で始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), for a ctu instance cnt of program p, giving pv the value 10 by the path `rsc.p.cnt` in the configuration starts pv of cnt at 10",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.fb_instance_initial_value",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_config で FB インスタンスの入力に初期値を与える",
+      "title_en": "Initial values for the inputs of an FB instance in var_config",
+      "criterion": "プログラム p の ctu のインスタンス cnt について、var_config に `rsc.p.cnt: ctu := (pv := 10);` と書くと、cnt の pv が 10 で始まる",
+      "criterion_en": "For a ctu instance cnt of program p, `rsc.p.cnt: ctu := (pv := 10);` in var_config makes pv of cnt start at 10",
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.partly_located_input_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_input の at %I* などのエラー",
+      "title_en": "Error for at %I* and similar in var_input",
+      "criterion": "FB の var_input に x at %I*: bool; を宣言すると拒否される",
+      "criterion_en": "In an FB, x at %I*: bool; in var_input is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "config.var_config.in_out_partly_located_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out の at %Q* などのエラー",
+      "title_en": "Error for at %Q* and similar in var_in_out",
+      "criterion": "FB の var_in_out に y at %Q*: word; を宣言すると拒否される",
+      "criterion_en": "In an FB, y at %Q*: word; in var_in_out is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "config.var_config",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

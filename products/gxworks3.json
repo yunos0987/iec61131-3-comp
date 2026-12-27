@@ -1,0 +1,17 @@
+{
+  "id": "gxworks3",
+  "vendor": "Mitsubishi Electric Corporation",
+  "name": "MELSOFT GX Works3",
+  "short_name": "GX Works3",
+  "aliases": ["GXW3"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://www.mitsubishielectric.com/fa/products/cnt/plceng/smerit/gx_works3/",
+  "variants": [
+    {"id": "iq-r", "name": "MELSEC iQ-R"},
+    {"id": "iq-f", "name": "MELSEC iQ-F"},
+    {"id": "mx", "name": "MELSEC MX Controller"}
+  ],
+  "default_variant": "iq-r",
+  "versions": [{"id": "Ver.1.130L", "date": "2026-10-30"}]
+}

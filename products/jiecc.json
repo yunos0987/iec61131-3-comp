@@ -1,0 +1,21 @@
+{
+  "id": "jiecc",
+  "vendor": "graviness",
+  "name": "Jiecc",
+  "short_name": "Jiecc",
+  "aliases": [],
+  "st_name": null,
+  "based_on": null,
+  "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+  "variants": [
+    {"id": "default", "name": "Default"}
+  ],
+  "default_variant": "default",
+  "versions": [
+    {"id": "9.2.0", "date": "2026-11-01"},
+    {"id": "9.4.0", "date": "2026-11-08"},
+    {"id": "9.6.0", "date": "2026-11-15"},
+    {"id": "9.14.0", "date": "2026-12-19"},
+    {"id": "9.16.0", "date": "2026-12-26"}
+  ]
+}

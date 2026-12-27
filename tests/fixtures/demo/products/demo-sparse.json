@@ -1,0 +1,13 @@
+{
+  "id": "demo-sparse",
+  "vendor": "Demo Vendor C",
+  "name": "Demo Studio C",
+  "short_name": "Demo C",
+  "aliases": ["Demo C Lite"],
+  "st_name": null,
+  "based_on": null,
+  "url": null,
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": []
+}

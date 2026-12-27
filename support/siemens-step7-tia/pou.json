@@ -1,0 +1,1527 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-functions",
+      "title": "Calling functions - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/block-declaration-and-return-value",
+      "title": "Block declaration and return value - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/overview-of-the-block-interface",
+      "title": "Overview of the block interface - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-sections",
+      "title": "Declaration sections - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/rules-for-declaring-the-block-interface/general-rules-for-declaring-the-block-interface",
+      "title": "General rules for declaring the block interface - STEP 7 V21.1 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/rules-for-declaring-the-block-interface/valid-data-types-in-the-block-interface-s7-1200-s7-1500",
+      "title": "Valid data types in the block interface - STEP 7 V21.1 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-of-instances",
+      "title": "Declaration of instances - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/blocks-in-the-user-program/function-blocks-fb",
+      "title": "Function blocks (FB) - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/blocks-in-the-user-program/overview-of-the-block-types",
+      "title": "Overview of the block types - STEP 7 V21.1 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/variable-declaration-and-initialization",
+      "title": "Variable declaration and initialization - STEP 7 V21.1 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-function-blocks",
+      "title": "Calling function blocks - STEP 7 V21.1 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/block-calls/parameter-transfer-at-block-call/parameter-assignment-to-functions",
+      "title": "Parameter assignment to functions - STEP 7 V21.1 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/block-calls/parameter-transfer-at-block-call/parameter-assignment-to-function-blocks",
+      "title": "Parameter assignment to function blocks - STEP 7 V21.1 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/using-and-addressing-operands/addressing-operands/addressing-variables-in-data-blocks/addressing-instance-data",
+      "title": "Addressing instance data - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameter list"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arguments are given by name. Only a call with a single argument may leave the name out.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameter list"
+        }
+      ]
+    },
+    "pou.function.call_without_result": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Call options"
+        }
+      ]
+    },
+    "pou.function.recursion": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Up to 24 calls deep.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Recursive block calls"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The return type is void.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Return value"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "partial",
+      "notes": "The return type void is written: `function \"f\" : void`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Return value"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Return value"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Return value"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only function blocks have static data (`var`); a function uses `var_temp`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only function blocks have static data (`var`); a function uses `var_temp`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Every parameter of a function must be supplied in the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Every parameter of a function must be supplied in the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Temporary data cannot be given default values.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Temporary data cannot be given default values.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Temporary data cannot be given default values.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Temporary data cannot be given default values.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "pou.function_declaration.array_result": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The result cannot be an any, array, struct or variant.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function value"
+        }
+      ]
+    },
+    "pou.function_declaration.result_elementary": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function value"
+        }
+      ]
+    },
+    "pou.function_call.formal_partial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Every parameter of a function must be supplied in the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_call.formal_outputs_omitted": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Every parameter of a function must be supplied in the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_call.in_out_omitted_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameter list"
+        }
+      ]
+    },
+    "pou.generic_parameter.function_input_variant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block, as a multi-instance.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Declaration of multi-instances"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block, as a multi-instance.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Declaration of multi-instances"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Instances of function blocks"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The parameters of an instance cannot be initialized in the textual interface.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Declaration of multi-instances"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Function blocks (FB)"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        },
+        {
+          "ref": "s10",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        },
+        {
+          "ref": "s10",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        },
+        {
+          "ref": "s10",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        },
+        {
+          "ref": "s10",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        },
+        {
+          "ref": "s10",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        },
+        {
+          "ref": "s10",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Parameter list"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Parameter list"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arguments are given by name. Only when the called block has a single parameter may the name be left out.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "partial",
+      "notes": "Organization blocks (ob) take the place of programs.",
+      "alt_name": "organization block (ob)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Organization blocks (OB)"
+        }
+      ]
+    },
+    "pou.program.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Organization blocks (`organization_block`) take the place of programs.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Block declaration"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_input": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_output": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_in_out": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In an organization block, which takes the place of a program.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.program.var_temp": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In an organization block, which takes the place of a program.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        },
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.program.var_external": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "pou.parameter_passing.by_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Input parameters (Input)"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "In/out parameters (InOut)"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "copy_in_copy_out",
+      "notes": "Structured types such as arrays and structures are passed by reference.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "In/out parameters (InOut)"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the temporary data (temp).",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local data"
+        }
+      ]
+    },
+    "pou.function_declaration.result_struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With a PLC data type (UDT).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function value"
+        }
+      ]
+    },
+    "pou.function_declaration.result_array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The result cannot be an any, array, struct or variant.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function value"
+        }
+      ]
+    },
+    "pou.function_call.mixed_notation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arguments are given by name. Only a call with a single argument may leave the name out.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_block_call.mixed_notation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arguments are given by name. Only when the called block has a single parameter may the name be left out.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Block declaration"
+        }
+      ]
+    },
+    "pou.program.var_input_at_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_input_at": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_output_at_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_output_at": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_input_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_output_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Temporary data cannot be given default values.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Temporary data cannot be given default values.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Supplying parameters of function blocks (FB)"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Supplying parameters of function blocks (FB)"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "partial",
+      "notes": "Only for a structured type of an optimized block; for an elementary type the stored value is used.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Supplying parameters of function blocks (FB)"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Description"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The calling block can address the tags of its multi-instances.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Description"
+        }
+      ]
+    }
+  }
+}

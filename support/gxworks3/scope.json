@@ -1,0 +1,25 @@
+{
+  "product": "gxworks3",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    }
+  },
+  "statements": {
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "Program blocks and function blocks use global labels directly.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.1 グローバルラベル"
+        }
+      ]
+    }
+  }
+}

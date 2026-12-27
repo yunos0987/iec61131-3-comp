@@ -1,0 +1,797 @@
+{
+  "product": "kv-studio",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV-8000シリーズ ST言語プログラミングマニュアル (084699, 3訂1版)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "1 STの機能（制御文について, 1-6）"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "1 STの機能（制御文について, 1-6）"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "1 STの機能（制御文について, 1-6）"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（CASE～文, 4-11）"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（CASE～文, 4-11）"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（CASE～文, 4-11）"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（CASE～文, 4-11）"
+        }
+      ]
+    },
+    "statements.case.max_selections": {
+      "variants": [
+        "kv-8000"
+      ],
+      "value": "fixed_limit",
+      "limit": 200,
+      "notes": "Up to 200 constants and else in one case statement.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4 制御文（CASE～文, 4-11）"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（FOR～END_FOR文, 4-12）"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（FOR～END_FOR文, 4-12）"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（WHILE文, 4-14）"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "notes": "A scan longer than 300 ms is a scan time over error; the CPU goes to PROGRAM mode.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文（制御文を使う時の注意）"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（制御文を使う時の注意, 4-16）"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（EXIT処理, 4-15）"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（EXIT処理, 4-15）"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（EXIT処理, 4-15）"
+        }
+      ]
+    },
+    "statements.return.in_program": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s2",
+          "loc": "4 制御文（RETURN処理, 4-15）"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no bit string types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no bit string types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no bit string types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no bit string types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "statements.case.enum_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "statements.assignment.struct_copy": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ転送 MOVE"
+        }
+      ]
+    },
+    "statements.assignment.array_copy": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ転送 MOVE"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no bit string types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.case.bool_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The selector must be word data.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The selector must be word data.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-8 ファンクションの戻り値（4-105）"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.return.with_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The result is assigned to the name of the function.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        },
+        {
+          "ref": "s3",
+          "loc": "4-8 ファンクションの戻り値（4-105）"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Not among the control statements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Not among the control statements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.exception.finally": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Not among the control statements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 制御文"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s2",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    }
+  }
+}

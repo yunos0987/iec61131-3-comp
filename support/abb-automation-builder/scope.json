@@ -1,0 +1,26 @@
+{
+  "product": "abb-automation-builder",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable_var_external.html",
+      "title": "Variable: VAR_EXTERNAL - Automation Builder 2.9 online help"
+    }
+  },
+  "statements": {
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A POU can use a global variable by its name without declaring it in var_external.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_EXTERNAL"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fpwin-pro7",
+  "vendor": "Panasonic",
+  "name": "Control FPWIN Pro7",
+  "short_name": "FPWIN Pro7",
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000005099.html",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": []
+}

@@ -1,0 +1,451 @@
+{
+  "product": "jiecc",
+  "area": "namespace",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "Each item was written as an ST program and run with `jiecc --run`; the program prints the values with puts. Also converted with `jiecc -c`. yes: the run printed the expected values; an error message is quoted in notes."
+    }
+  },
+  "statements": {
+    "namespace.declaration.namespace_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_declaration.st"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.namespace_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_declaration.st"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.namespace_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_declaration.st"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace"
+    },
+    "namespace.declaration.namespace_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_declaration.st"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace"
+    },
+    "namespace.declaration.nested_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_nested.st"
+        }
+      ]
+    },
+    "namespace.declaration.nested": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_nested.st"
+        }
+      ]
+    },
+    "namespace.declaration.dotted_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_dotted_name.st"
+        }
+      ]
+    },
+    "namespace.declaration.extension": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_extension.st"
+        }
+      ]
+    },
+    "namespace.declaration.mixed_nesting": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_mixed_nesting.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_default": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "POUs and types outside every namespace are used without a qualifier in every POU; inside a namespace, `jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_global_default_outside.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "namespace_global_default.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.qualified_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_declaration.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_global.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_global.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_namespace_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_namespace.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_namespace": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_namespace.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_pou_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_pou.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_pou": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_pou.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_method_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_method.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_method": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_method.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_nested_qualified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_nested_qualified.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_global_prefix.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_using_list.st"
+        }
+      ]
+    },
+    "namespace.name_resolution.parent_unqualified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_parent_unqualified.st"
+        }
+      ]
+    },
+    "namespace.access_modifier.internal_namespace_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_internal_namespace.st"
+        }
+      ]
+    },
+    "namespace.access_modifier.internal_namespace": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_internal_namespace.st"
+        }
+      ]
+    },
+    "namespace.access_modifier.element_specifier_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_element_specifier.st"
+        }
+      ]
+    },
+    "namespace.access_modifier.element_specifier": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_element_specifier.st"
+        }
+      ]
+    },
+    "namespace.access_modifier.element_public": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_element_specifier.st"
+        }
+      ]
+    },
+    "namespace.access_modifier.element_default_public": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_element_default_public.st"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_type.st"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_type.st"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_program.st"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "namespace_program.st"
+        }
+      ]
+    }
+  }
+}

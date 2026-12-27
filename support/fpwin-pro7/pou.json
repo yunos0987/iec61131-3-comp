@@ -1,0 +1,804 @@
+{
+  "product": "fpwin-pro7",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014699.html",
+      "title": "Functions - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014715.html",
+      "title": "Variables classes - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014695.html",
+      "title": "Local variables list - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014696.html",
+      "title": "Programs - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014680.html",
+      "title": "Tasks - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014702.html",
+      "title": "Function blocks - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014945.html",
+      "title": "Function calls - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014943.html",
+      "title": "Assignments - Control FPWIN Pro7 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014854.html",
+      "title": "Generic data types - Control FPWIN Pro7 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014944.html",
+      "title": "Function block calls - Control FPWIN Pro7 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014700.html",
+      "title": "User-defined functions - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "pou.function.recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Note"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Written with the result type `void`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Functions"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Functions"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Functions"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Functions"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Functions"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Functions"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_input_at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_output_at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local variables list"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Programs"
+        },
+        {
+          "ref": "s5",
+          "loc": "Tasks"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says only a program or a function block can call a function block.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Note"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function calls"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function calls"
+        }
+      ]
+    },
+    "pou.function_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Note"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Assignments"
+        }
+      ]
+    },
+    "pou.generic_parameter.function_input_any_num": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A POU you write yourself needs a concrete type for each input.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Note"
+        }
+      ]
+    },
+    "pou.generic_parameter.function_input_any": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A POU you write yourself needs a concrete type for each input.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Note"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Function blocks"
+        },
+        {
+          "ref": "s10",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Function blocks"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Function blocks"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_before_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "An input can be read from outside the block.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "VAR_INPUT, input variables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local variables list"
+        },
+        {
+          "ref": "s2",
+          "loc": "VAR, non-hold variables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local variables list"
+        },
+        {
+          "ref": "s2",
+          "loc": "VAR_OUTPUT, output variables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "pou.program.call_in_fb_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Programs"
+        }
+      ]
+    },
+    "pou.program.not_callable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Programs"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "default"
+      ],
+      "value": "copy_in_copy_out",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "VAR_IN_OUT, input/output variables"
+        },
+        {
+          "ref": "s11",
+          "loc": "User-defined functions"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "VAR_IN_OUT, input/output variables"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "product": "plcnext-engineer",
+  "area": "namespace",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Namespaces_Define_POU.htm",
+      "title": "Defining Namespaces for POUs - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Namespaces_General.htm",
+      "title": "General Information on Namespaces - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Namespaces_Define_DataTypes.htm",
+      "title": "Defining Namespaces for User-defined Data Types - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "namespace.declaration.namespace_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Set in the Namespace field of the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        },
+        {
+          "ref": "s2",
+          "loc": "Accessing elements of a namespace"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.namespace_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Set in the Namespace field of the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        },
+        {
+          "ref": "s2",
+          "loc": "Accessing elements of a namespace"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.nested_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        },
+        {
+          "ref": "s2",
+          "loc": "Nested namespaces"
+        }
+      ]
+    },
+    "namespace.declaration.nested": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Shown for data type worksheets.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Defining Namespaces for User-defined Data Types"
+        },
+        {
+          "ref": "s2",
+          "loc": "Nested namespaces"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_default": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Global namespace and local namespace"
+        }
+      ]
+    },
+    "namespace.name_resolution.qualified_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Accessing elements of a namespace"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_pou_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A 'Usings' list in the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining 'Usings' for a POU"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_nested_qualified": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Nested namespaces"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Global namespace and local namespace"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_list_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Several namespaces can be added to the 'Usings' list.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining 'Usings' for a POU"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Written with `namespace` and `end_namespace` in a data type worksheet.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Defining Namespaces for User-defined Data Types"
+        },
+        {
+          "ref": "s2",
+          "loc": "What are namespaces?"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In a data type worksheet.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Defining Namespaces for User-defined Data Types"
+        },
+        {
+          "ref": "s2",
+          "loc": "What are namespaces?"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Set in the Namespace field of the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        },
+        {
+          "ref": "s2",
+          "loc": "What are namespaces?"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Set in the Namespace field of the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Set in the Namespace field of the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Set in the Namespace field of the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining a namespace in the 'Settings' editor of the POU"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_pou": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A 'Usings' list in the POU's Settings editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining 'Usings' for a POU"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Namespaces are added to the 'Usings' list of the POU.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Defining 'Usings' for a POU"
+        }
+      ]
+    }
+  }
+}

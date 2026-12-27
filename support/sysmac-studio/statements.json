@@ -1,0 +1,875 @@
+{
+  "product": "sysmac-studio",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ コマンドリファレンスマニュアル 基本編 (SBCA-468, X)"
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（代入）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（暗黙のキャスト）"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（代入）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（代入）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（代入）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（代入）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（代入）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no ldate, ltod and ldt types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no wstring, char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no wstring, char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no wstring, char and wchar types. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.assignment.struct_copy": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.assignment.array_copy": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（IF）"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（IF）"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（IF）"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.enum_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.empty_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.bool_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable. There is no wstring type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The selector may only be of an integer or enumerated type; the manual marks other types as not usable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（CASE）"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "statements.for.mixed_integer_types_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.for.final_value_modified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the number of passes does not change. Sysmac Studio Ver.1.08 or later; the final value and the increment are evaluated before the loop starts.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.for.value_after_loop": {
+      "variants": [
+        "default"
+      ],
+      "value": "final_plus_step",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.for.zero_step": {
+      "variants": [
+        "default"
+      ],
+      "value": "endless_loop",
+      "notes": "The loop does not end and the task period is exceeded.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.for.control_variable_modified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message. The manual advises against it; the loop may then behave unexpectedly or not end.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FOR）"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（WHILE）"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The loop makes the task exceed its period, a minor fault; the controller keeps running.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（WHILE）"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-10 タスク関連の異常"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（REPEAT）"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（EXIT）"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（EXIT）"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（EXIT）"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（RETURN）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（RETURN）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "statements.return.in_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（RETURN）"
+        }
+      ]
+    },
+    "statements.return.in_loop": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（RETURN）"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "JMP is a ladder diagram instruction; the manual gives it no ST form.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス制御命令 JMP (P.2-84)"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2223 @@
+{
+  "area": "pou",
+  "title": "POU（ファンクション・FB・プログラム）",
+  "title_en": "Program organization units",
+  "items": [
+    {
+      "id": "pou.function.call_without_result",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "戻り値のないファンクションの呼び出し",
+      "title_en": "Calling a function with no result type",
+      "criterion": "戻り値の型を持たないファンクションを、swap_int(x1, x2); のように文として呼び出せる",
+      "criterion_en": "A function without a result type can be called as a statement, for example swap_int(x1, x2);",
+      "page": "index",
+      "section": "pou.function",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function.call_without_result"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.no_result_in_expression_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "戻り値のないファンクションを式の中で呼び出したときのエラー",
+      "title_en": "Calling a function without a result inside an expression is an error",
+      "criterion": "戻り値の型を持たないファンクション f を y := f(1) + 1; のように式の中で呼び出すと拒否される",
+      "criterion_en": "Calling a function f that has no result type inside an expression, as in y := f(1) + 1;, is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function.recursion",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ファンクションの再帰呼び出し",
+      "title_en": "Recursive function calls",
+      "criterion": "n が 0 なら 1、それ以外は n * fact(n - 1) を返す function fact : dint（var_input n : dint）を書け、fact(5) が 120 を返す",
+      "criterion_en": "function fact : dint (var_input n : dint), returning 1 for n = 0 and else n * fact(n - 1), is accepted and fact(5) returns 120",
+      "page": "index",
+      "section": "pou.function",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.without_result_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "戻り値の型を持たないファンクション",
+      "title_en": "Function without a result type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、戻り値の型を持たないファンクションを定義でき、出力変数や入出力変数で結果を返せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can be defined without a result type and return results through output or in-out variables",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.without_result",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "function 名前 〜 end_function による戻り値のないファンクションの定義",
+      "title_en": "Function definition without a result type with function name ... end_function",
+      "criterion": "function の名前の後ろにコロンと型を書かずに定義でき、出力変数や入出力変数で結果を返せる",
+      "criterion_en": "A function can be defined with no colon and type after its name and return results through output or in-out variables",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.without_result"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.with_result_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "戻り値の型を持つファンクション",
+      "title_en": "Function with a result type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、戻り値の型を持つファンクションを定義し、名前への代入で戻り値を決められる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can be defined with a result type and returns the value assigned to its name",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.with_result",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "function 名前 : 型 〜 end_function による戻り値のあるファンクションの定義",
+      "title_en": "Function definition with a result type with function name : type ... end_function",
+      "criterion": "function 名前 : 型 〜 end_function で定義し、名前への代入で戻り値を決められる",
+      "criterion_en": "A function defined as function name: type ... end_function returns the value assigned to its name",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.with_result"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.overloading",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ユーザー定義ファンクションのオーバーロード（同名で引数の型が違うファンクション）",
+      "title_en": "Overloading of user-defined functions (same name, different parameter types)",
+      "criterion": "同じ名前 f で var_input の型が int のものと real のものの 2 つのファンクションを定義でき、f(1) と f(1.5) で引数の型に合うほうが呼ばれる",
+      "criterion_en": "Two functions named f, one with an int var_input and one with a real var_input, can be defined, and f(1) and f(1.5) each call the one that matches the argument type",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_input_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ファンクションの入力変数",
+      "title_en": "Input variable of a function",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに入力変数を宣言し、呼び出しで渡した値を読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare an input variable and read the values passed in the call",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_input",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "ファンクションの入力変数 var_input",
+      "title_en": "var_input in a function",
+      "criterion": "ファンクションに var_input を宣言し、呼び出しで渡した値を読める",
+      "criterion_en": "A function can declare var_input and read the values passed in the call",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_input"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_output_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ファンクションの出力変数",
+      "title_en": "Output variable of a function",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに出力変数を宣言し、本体でその変数に値を代入できる（呼び出し側の受け取り方は別の項目）",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare an output variable and assign it in its body (how the caller receives the value is a separate item)",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_output",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "ファンクションの出力変数 var_output",
+      "title_en": "var_output in a function",
+      "criterion": "ファンクションに var_output を宣言し、本体でその変数に値を代入できる（呼び出し側の受け取り方は別の項目）",
+      "criterion_en": "A function can declare var_output and assign a value to it in its body (how the caller receives the value is a separate item)",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_output"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_in_out_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ファンクションの入出力変数",
+      "title_en": "In-out variable of a function",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに入出力変数を宣言し、渡した変数を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare an in-out variable and read and change the variable passed in",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_in_out",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "ファンクションの入出力変数 var_in_out",
+      "title_en": "var_in_out in a function",
+      "criterion": "ファンクションに var_in_out を宣言し、渡した変数を読み書きできる",
+      "criterion_en": "A function can declare var_in_out and read and change the variable passed in",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_in_out"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_temp_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ファンクションの一時変数",
+      "title_en": "Temporary variable of a function",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに一時変数を宣言し、本体で作業用に使える（呼び出しごとに初期化される内部変数は数えない）",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare a temporary variable, not just an internal one, and use it as work storage",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_temp",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "ファンクションの一時変数 var_temp",
+      "title_en": "var_temp in a function",
+      "criterion": "ファンクションに var_temp を宣言し、本体で作業用に使える",
+      "criterion_en": "A function can declare var_temp and use those variables as work storage in its body",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_temp"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ファンクションの内部変数（値を保持しない）",
+      "title_en": "Internal variable of a function (not kept between calls)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに内部変数を宣言でき、その値は次の呼び出しまで残らない",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare an internal variable, and its value is not carried over to the next call",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "ファンクションの var（値を保持しない）",
+      "title_en": "var in a function (not kept between calls)",
+      "criterion": "ファンクションに var を宣言でき、その値は次の呼び出しまで残らない",
+      "criterion_en": "A function can declare var, and those values are not carried over to the next call",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_external_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ファンクションの外部変数",
+      "title_en": "External variable of a function",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに外部変数を宣言し、グローバル変数を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare an external variable and read and write the matching global",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_external",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "ファンクションの外部変数 var_external",
+      "title_en": "var_external in a function",
+      "criterion": "ファンクションに var_external を宣言し、グローバル変数を読み書きできる",
+      "criterion_en": "A function can declare var_external and read and write the matching global",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_external"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_input_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのファンクションの入力変数",
+      "title_en": "Function input variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションの入力変数を初期値付きで宣言でき、呼び出しで省略したときにその値が使われる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function input can be declared with an initial value, which is used when a call leaves the input out",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_input_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_input の := によるファンクションの入力変数の初期値",
+      "title_en": "Initial value of a function input with := in var_input",
+      "criterion": "ファンクションの var_input に初期値を書くと、呼び出しで省略したときにその値が使われる",
+      "criterion_en": "When a function input with an initial value is left out of a call, the function sees that initial value",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_input_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_output_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのファンクションの出力変数",
+      "title_en": "Function output variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションの出力変数を初期値付きで宣言でき、本体で代入しなかったときにその値が返る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function output can be declared with an initial value, which the caller receives when the body does not assign it",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_output_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_output の := によるファンクションの出力変数の初期値",
+      "title_en": "Initial value of a function output with := in var_output",
+      "criterion": "ファンクションの var_output に初期値を書くと、本体で代入しなかったときにその値が返る",
+      "criterion_en": "When a function output that has an initial value is not assigned in the body, the caller receives that initial value",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.var_output_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.temp_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのファンクションの一時変数",
+      "title_en": "Function temporary variables declared with initial values",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションの一時変数を初期値付きで宣言でき、呼び出しのたびにその値から始まる（内部変数は数えない）",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), temporary (not internal) variables of a function can be declared with initial values, and each call starts from them",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.temp_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_temp の := によるファンクションの一時変数の初期値",
+      "title_en": "Initial value of function temporaries with := in var_temp",
+      "criterion": "ファンクションの var_temp に書いた初期値から、呼び出しのたびに始まる",
+      "criterion_en": "Each call of a function starts its var_temp variables from the initial values written for them",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.temp_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.var_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのファンクションの内部変数",
+      "title_en": "Function internal variables declared with initial values",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションの内部変数を初期値付きで宣言でき、呼び出しのたびにその値から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), internal variables of a function can be declared with initial values, and each call starts them from those values",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.var_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var の := によるファンクションの内部変数の初期値",
+      "title_en": "Initial value of function internal variables with := in var",
+      "criterion": "ファンクションの var に書いた初期値から、呼び出しのたびに始まる",
+      "criterion_en": "Each call of a function starts its var variables from the initial values written for them",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_declaration.temp_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_declaration.array_result",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "配列型を戻り値の型に直接書く記述",
+      "title_en": "Array type written directly as the result type",
+      "criterion": "function f : array[1..3] of int のように戻り値の型に配列型を直接書き、f() の値を同じ型の変数に代入できる",
+      "criterion_en": "The array type can be written directly as the result type, function f : array[1..3] of int, and f() assigned to a variable of the same type",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.fb_instance_in_function_any_form",
+      "kind": "feature",
+      "basis": "extension",
+      "asks": "function",
+      "title": "ファンクションの内部変数の FB インスタンス",
+      "title_en": "FB instance as an internal variable of a function",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ファンクションに FB 型の内部変数を宣言し、本体でそのインスタンスを呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function can declare an internal variable of a function_block type and call that instance in its body",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.fb_instance_in_function",
+      "kind": "feature",
+      "basis": "extension",
+      "asks": "syntax",
+      "title": "ファンクションの var での FB インスタンスの宣言",
+      "title_en": "FB instance declared in var of a function",
+      "criterion": "ファンクションの var に FB 型の変数を宣言し、本体でそのインスタンスを呼び出せる",
+      "criterion_en": "A variable of a function_block type can be declared in a function and called in its body",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_call.formal_complete",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "全引数を書いたフォーマル呼び出し",
+      "title_en": "Formal call naming every parameter",
+      "criterion": "absmax(input1 := 2.0, input2 := 3.0) のように、すべての仮引数を名前付きで書いて呼び出せる",
+      "criterion_en": "A call such as absmax(input1 := 2.0, input2 := 3.0) that names every parameter is accepted",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_call.formal_complete"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_call.formal_partial",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入力を省略したフォーマル呼び出し",
+      "title_en": "Formal call with inputs left out",
+      "criterion": "仮引数名付きの呼び出しで、入力の一部を書かずに呼び出せる（absmax(input1 := 2.0) で input2 を省くなど）",
+      "criterion_en": "A call with parameter names may leave out some inputs (for example absmax(input1 := 2.0) without input2)",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_call.formal_partial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_call.formal_outputs_omitted",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "出力を受け取らないフォーマル呼び出し",
+      "title_en": "Formal call with outputs not received",
+      "criterion": "仮引数名付きの呼び出しで、出力の一部を => で受け取らずに呼び出せる",
+      "criterion_en": "A call with parameter names may leave out some outputs (not received with =>)",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_call.formal_partial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_call.in_out_omitted_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション呼び出しで入出力変数を省いたときのエラー",
+      "title_en": "Error for leaving out an in-out parameter in a function call",
+      "criterion": "var_in_out を持つファンクションを仮引数名付きで呼び出し、その var_in_out を書かないとエラーになる",
+      "criterion_en": "Calling a function that has a var_in_out with parameter names and leaving that var_in_out out is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_call.positional",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インフォーマル呼び出し（位置指定）",
+      "title_en": "Informal call by position",
+      "criterion": "absmax(13, -17) のように、宣言の順に引数を並べて呼び出せる",
+      "criterion_en": "A call such as absmax(13, -17) that lists the arguments in declaration order is accepted",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_call.positional"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_call.output_assign",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション呼び出しでの出力の受け取り =>",
+      "title_en": "Receiving a function output with =>",
+      "criterion": "function f : int var_input a : int; end_var var_output q : int; end_var 〜 end_function があるとき、r := f(a := 3, q => v); のように呼び出しの中で q => v と書くと、出力 q の値が変数 v に入る",
+      "criterion_en": "Given function f : int var_input a : int; end_var var_output q : int; end_var ... end_function, writing q => v in a call such as r := f(a := 3, q => v); stores the value of output q into v",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_call.output_negated",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション呼び出しでの not 付きの出力の受け取り",
+      "title_en": "Receiving a negated function output",
+      "criterion": "bool の出力について not q => v と書くと、v に反転した値が入る",
+      "criterion_en": "For a bool output, writing not q => v stores the inverted value into v",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_call.mixed_notation",
+      "kind": "feature",
+      "basis": "page_interpretation",
+      "title": "1 回のファンクション呼び出しでの位置の引数と名前付きの引数の混在",
+      "title_en": "Positional and named arguments in one function call",
+      "criterion": "absmax(13.0, input2 := 2.0) のように、1 回のファンクション呼び出しで位置で並べた引数と名前付きの引数を混ぜて書ける",
+      "criterion_en": "One function call can mix positional and named arguments, as in absmax(13.0, input2 := 2.0)",
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_call.positional_incomplete_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "引数が足りないインフォーマル呼び出しのエラー",
+      "title_en": "An informal call with arguments missing is an error",
+      "criterion": "入力が 2 つの absmax を absmax(13.0) のように引数を 1 つだけ並べて呼び出すと拒否される",
+      "criterion_en": "Calling absmax, which has two inputs, with only one positional argument, as in absmax(13.0), is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.generic_parameter.function_input_any_num",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ユーザー定義ファンクションの any_num の入力",
+      "title_en": "any_num input of a user-defined function",
+      "criterion": "製品の書き方で、var_input の型を any_num にしたユーザー定義ファンクションを、int の変数と real の変数でそれぞれ呼び出すプログラムがコンパイルできれば yes",
+      "criterion_en": "In the product's syntax, a user-defined function whose var_input has type any_num compiles when called once with an int variable and once with a real variable: yes",
+      "page": "index",
+      "section": "pou.generic_parameter",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.generic_parameter.function_input_any",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ユーザー定義ファンクションの any の入力",
+      "title_en": "any input of a user-defined function",
+      "criterion": "製品の書き方で、var_input の型を any にしたユーザー定義ファンクションを、int の変数と real の変数でそれぞれ呼び出すプログラムがコンパイルできれば yes",
+      "criterion_en": "In the product's syntax, a user-defined function whose var_input has type any compiles when called once with an int variable and once with a real variable: yes",
+      "page": "index",
+      "section": "pou.generic_parameter",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.generic_parameter.function_input_variant",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ユーザー定義ファンクションの variant の入力",
+      "title_en": "variant input of a user-defined function",
+      "criterion": "製品の書き方で、var_input の型を variant にしたユーザー定義ファンクションを、int の変数と real の変数でそれぞれ呼び出すプログラムがコンパイルできれば yes",
+      "criterion_en": "In the product's syntax, a user-defined function whose var_input has type variant compiles when called once with an int variable and once with a real variable: yes",
+      "page": "index",
+      "section": "pou.generic_parameter",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block.instance_declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB 型の変数の宣言",
+      "title_en": "Declaring a variable of a function_block type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB 型の変数を宣言し、インスタンスとして呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a variable of a function_block type can be declared and called as an instance",
+      "page": "index",
+      "section": "pou.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block.instance_declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "c: Counter; による FB インスタンスの宣言",
+      "title_en": "FB instance declaration c: Counter;",
+      "criterion": "c: Counter; のように FB 型の変数を宣言し、インスタンスとして呼び出せる",
+      "criterion_en": "A variable of an FB type can be declared as in c: Counter; and called as an instance",
+      "page": "index",
+      "section": "pou.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block.instance_declaration"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block.instance_declaration_list",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "a, b: Mean; による複数の FB インスタンスの宣言",
+      "title_en": "Several FB instances in one declaration, a, b: Mean;",
+      "criterion": "a, b: Mean; のように、カンマで並べた複数の FB 型の変数を 1 つの宣言で書け、それぞれインスタンスとして呼び出せる",
+      "criterion_en": "Several variables of an FB type can be declared at once, separated by commas as in a, b: Mean;, and each called as an instance",
+      "page": "index",
+      "section": "pou.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block.instance_declaration"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block.independent_instances",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インスタンスごとに独立した状態",
+      "title_en": "Each instance keeps its own state",
+      "criterion": "同じ FB 型の 2 つのインスタンスを別々に呼び出すと、それぞれの内部の値が別に保たれる",
+      "criterion_en": "Two instances of one function_block type that are called separately keep separate internal values",
+      "page": "index",
+      "section": "pou.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block.instance_initial_values_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "入力に初期値を与えた FB インスタンス",
+      "title_en": "FB instance with an initial value given to an input",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ton のインスタンスを pt の初期値 t#4s 付きで宣言でき、最初の呼び出しで pt を省略しても pt は t#4s になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an instance of ton can be declared with t#4s as the initial value of pt, and pt is t#4s at a first call that leaves pt out",
+      "page": "index",
+      "section": "pou.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block.instance_initial_values",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "t1: ton := (pt := t#4s); による初期値を指定した FB インスタンスの宣言",
+      "title_en": "FB instance declared with initial values as t1: ton := (pt := t#4s);",
+      "criterion": "t1: ton := (pt := t#4s); のように宣言でき、最初の呼び出しで pt を省略しても pt は t#4s になる",
+      "criterion_en": "An instance can be declared as t1: ton := (pt := t#4s); and pt is t#4s at a first call that leaves pt out",
+      "page": "index",
+      "section": "pou.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block.instance_initial_values"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の定義",
+      "title_en": "Defining a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB 型を定義し、その型のインスタンスを宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block type can be defined and used to declare instances",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "function_block 〜 end_function_block による FB の定義",
+      "title_en": "FB definition with function_block ... end_function_block",
+      "criterion": "function_block 名 〜 end_function_block で FB 型を定義し、その型のインスタンスを宣言できる",
+      "criterion_en": "A type defined with function_block name ... end_function_block can be used to declare instances",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.declaration"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_input_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の入力変数",
+      "title_en": "Input variable of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB に入力変数を宣言し、インスタンス呼び出しで渡した値を読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an input variable and read the values passed when an instance is called",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_input",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の入力変数 var_input",
+      "title_en": "var_input in a function_block",
+      "criterion": "FB に var_input を宣言し、インスタンス呼び出しで渡した値を読める",
+      "criterion_en": "A function_block can declare var_input and read the values passed when an instance is called",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_input"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_output_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の出力変数",
+      "title_en": "Output variable of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB に出力変数を宣言し、呼び出し側が => やインスタンス名経由で値を受け取れる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an output variable, and the caller gets its values with => or through the instance name",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_output",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の出力変数 var_output",
+      "title_en": "var_output in a function_block",
+      "criterion": "FB に var_output を宣言できる",
+      "criterion_en": "A var_output can be declared in an FB",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_output"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_in_out_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の入出力変数",
+      "title_en": "In-out variable of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB に入出力変数を宣言し、呼び出しで渡した変数を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an in-out variable and read and change the variable passed in the call",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_in_out",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の入出力変数 var_in_out",
+      "title_en": "var_in_out in a function_block",
+      "criterion": "FB に var_in_out を宣言し、呼び出しで渡した変数を読み書きできる",
+      "criterion_en": "A function_block can declare var_in_out and read and change the variable passed in the call",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_in_out"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_temp_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の一時変数",
+      "title_en": "Temporary variable of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB に一時変数を宣言し、本体で作業用に使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare a temporary variable and use it as work storage in its body",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_temp",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の一時変数 var_temp",
+      "title_en": "var_temp in a function_block",
+      "criterion": "FB に var_temp を宣言し、本体で作業用に使える",
+      "criterion_en": "A function_block can declare var_temp and use those variables as work storage in its body",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_temp"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の内部変数（静的）",
+      "title_en": "Static internal variable of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB に内部変数を宣言でき、その値がインスタンスの中で次の呼び出しまで残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an internal variable, and its value stays in the instance until the next call",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の内部変数 var（静的）",
+      "title_en": "Static var in a function_block",
+      "criterion": "FB に var を宣言でき、その値がインスタンスの中で次の呼び出しまで残る",
+      "criterion_en": "A function_block can declare var, and the values stay in the instance until the next call",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_external_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の外部変数",
+      "title_en": "External variable of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB に外部変数を宣言し、グローバル変数を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an external variable and read and write the matching global",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_external",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の外部変数 var_external",
+      "title_en": "var_external in a function_block",
+      "criterion": "FB に var_external を宣言し、グローバル変数を読み書きできる",
+      "criterion_en": "A function_block can declare var_external and read and write the matching global",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_external"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_input_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きの FB の入力変数",
+      "title_en": "FB input variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の入力変数を初期値付きで宣言でき、初回の呼び出しで省略したときにその値が使われる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block input can be declared with an initial value, which the body sees when the first call leaves the input out",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_input_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_input の := による FB の入力変数の初期値",
+      "title_en": "Initial value of a function_block input with := in var_input",
+      "criterion": "FB の var_input に初期値を書くと、初回の呼び出しで省略したときにその値が使われる",
+      "criterion_en": "When a function_block input with an initial value is left out of the first call, the body sees that initial value",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_input_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_output_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きの FB の出力変数",
+      "title_en": "FB output variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の出力変数を初期値付きで宣言でき、インスタンスの出力がその値から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block output variable can be declared with an initial value, and each new instance starts with that value",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_output_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_output の := による FB の出力変数の初期値",
+      "title_en": "Initial value of a function_block output with := in var_output",
+      "criterion": "FB の var_output に初期値を書くと、インスタンスの出力がその値から始まる",
+      "criterion_en": "A function_block output with an initial value starts each new instance with that value",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_output_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きの FB の内部変数",
+      "title_en": "FB internal variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の内部変数を初期値付きで宣言でき、インスタンスの内部の値がその値から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block internal variable can be declared with an initial value, and each new instance starts with that value",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var の := による FB の内部変数の初期値",
+      "title_en": "Initial value of a function_block var with := in var",
+      "criterion": "FB の var に初期値を書くと、インスタンスの内部の値がその値から始まる",
+      "criterion_en": "A var of a function_block with an initial value starts each new instance with that value",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.var_temp_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きの FB の一時変数",
+      "title_en": "FB temporary variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の一時変数を初期値付きで宣言でき、呼び出しのたびにその値から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block temporary variable can be declared with an initial value and starts from that value in every call",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.var_temp_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_temp の := による FB の一時変数の初期値",
+      "title_en": "Initial value of a function_block var_temp with := in var_temp",
+      "criterion": "FB の var_temp に初期値を書くと、呼び出しのたびにその値から始まる",
+      "criterion_en": "A var_temp of a function_block with an initial value starts from that value in every call",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_declaration.var_temp_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.instance_in_var_temp_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_temp での FB インスタンスの宣言のエラー",
+      "title_en": "Declaring an FB instance in var_temp is an error",
+      "criterion": "function_block の var_temp に t: ton; を宣言すると拒否される",
+      "criterion_en": "Declaring t: ton; in the var_temp section of a function_block is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_call.formal_complete",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "全引数を書いた FB のフォーマル呼び出し",
+      "title_en": "Formal instance call naming every parameter",
+      "criterion": "ton_instance(in := start, pt := t#5s, q => up, et => cur) のように全部の入出力を名前付きで書いて呼び出せる",
+      "criterion_en": "An instance call that names every input and output, such as ton_instance(in := start, pt := t#5s, q => up, et => cur), is accepted",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.naming_every_argument"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.positional",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB のインフォーマル呼び出し（位置指定）",
+      "title_en": "Informal instance call by position",
+      "criterion": "ton_instance(start, t#5s, up, cur) のように、宣言の順に入力と出力を並べて呼び出せる",
+      "criterion_en": "An instance call that lists inputs and outputs in declaration order, such as ton_instance(start, t#5s, up, cur), is accepted",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.positional"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.formal_partial",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入力を省略した FB のフォーマル呼び出し",
+      "title_en": "Formal instance call with inputs left out",
+      "criterion": "ctu_int_instance(cu := c, pv := 17, q => up) のように、一部の入力（r）を書かずに呼び出せる",
+      "criterion_en": "An instance call with parameter names that leaves some inputs (r) out, such as ctu_int_instance(cu := c, pv := 17, q => up), is accepted",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.formal_partial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.formal_outputs_omitted",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "出力を受け取らない FB のフォーマル呼び出し",
+      "title_en": "Formal instance call with outputs not received",
+      "criterion": "ctu_int_instance(cu := c, r := false, pv := 17, q => up) のように、一部の出力（cv）を受け取らずに呼び出せる",
+      "criterion_en": "An instance call with parameter names that does not receive some outputs (cv), such as ctu_int_instance(cu := c, r := false, pv := 17, q => up), is accepted",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.formal_partial"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.output_assign",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB 呼び出しでの出力の受け取り =>",
+      "title_en": "Receiving an instance output with =>",
+      "criterion": "インスタンス呼び出しの中で q => v と書くと、呼び出し後の出力 q の値が v に入る",
+      "criterion_en": "Writing q => v inside an instance call copies output q into v once the call ends",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.naming_every_argument"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.output_negated",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB 呼び出しでの not 付きの出力の受け取り",
+      "title_en": "Receiving a negated instance output",
+      "criterion": "インスタンス呼び出しの中で not q => v と書くと、bool 出力 q を反転した値が v に入る",
+      "criterion_en": "Writing not q => v inside an instance call copies the inverted bool output q into v",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.inputs_before_call_text"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.omitted_keeps_previous",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "省略した入力の前回値の保持",
+      "title_en": "Left-out inputs keep their previous value",
+      "criterion": "フォーマル呼び出しで書かなかった入力が、前回の呼び出しの値（初回は初期値）のまま使われる",
+      "criterion_en": "An input not named in a formal instance call keeps the value from the previous call, or its initial value at the first call",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_call.en_eno",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB 呼び出しでの en",
+      "title_en": "en in an instance call",
+      "criterion": "ctu_int_instance(en := ok, cu := c, pv := 19) のように FB の呼び出しで en を書ける",
+      "criterion_en": "An instance call can name en, for example ctu_int_instance(en := ok, cu := c, pv := 19)",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_call.eno",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB 呼び出しでの eno",
+      "title_en": "eno in an instance call",
+      "criterion": "ctu_int_instance(cu := c, pv := 19, eno => st) のように FB の呼び出しで eno を受け取れる",
+      "criterion_en": "An instance call can receive eno, for example ctu_int_instance(cu := c, pv := 19, eno => st)",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_call.other_output_as_input",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ほかのインスタンスの出力を入力に渡す",
+      "title_en": "Output of another instance passed as a call input",
+      "criterion": "tp_instance(in := ton_instance.q, pt := t#1s); のように、別のインスタンスの出力を入力の実引数に書け、その値が渡る",
+      "criterion_en": "An output of another instance can be written as an input argument, as in tp_instance(in := ton_instance.q, pt := t#1s);, and its value is passed",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.other_output_as_input"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.other_output_negated_as_input",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ほかのインスタンスの出力を否定して入力に渡す",
+      "title_en": "Negated output of another instance passed as a call input",
+      "criterion": "r_trig_instance(clk := not ton_instance.q); のように、別のインスタンスの bool 出力を not で否定して入力に渡せる",
+      "criterion_en": "A negated bool output of another instance can be passed as an input, as in r_trig_instance(clk := not ton_instance.q);",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.other_output_negated_as_input"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_call.positional_incomplete_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "引数が足りない FB インスタンスのインフォーマル呼び出しのエラー",
+      "title_en": "An informal instance call with arguments missing is an error",
+      "criterion": "ton のインスタンスを ton_instance(start, t#5s); のように出力 q・et を書かずにインフォーマルに呼び出すと拒否される",
+      "criterion_en": "An informal call of a ton instance that leaves out the outputs q and et, as in ton_instance(start, t#5s);, is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_declaration.fb_input_member_read",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入力として渡した FB インスタンスの出力の参照",
+      "title_en": "Reading the outputs of an instance passed as var_input",
+      "criterion": "var_input に t: ton; を持つ FB に ton のインスタンスを渡し、FB の本体で t.q を読める",
+      "criterion_en": "An FB with var_input t: ton; can be given a ton instance and read t.q in its body",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.fb_input_member_read"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.fb_external_called",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "外部変数の FB インスタンスの呼び出し",
+      "title_en": "Calling an instance reached through var_external",
+      "criterion": "var_global の ton インスタンスを var_external で宣言した FB の本体から呼び出せる",
+      "criterion_en": "An FB can call a ton instance declared in var_global through its var_external declaration",
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.fb_external_called"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_declaration.fb_input_call_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入力として渡した FB インスタンスの呼び出しのエラー",
+      "title_en": "Calling an instance received as var_input is an error",
+      "criterion": "var_input に t: ton; を持つ FB の本体で t(in := true); と呼び出すと拒否される",
+      "criterion_en": "Calling t(in := true); in the body of an FB whose var_input is t: ton; is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_call.mixed_notation",
+      "kind": "feature",
+      "basis": "page_interpretation",
+      "title": "1 回の呼び出しでの位置の引数と名前付きの引数の混在",
+      "title_en": "Positional and named arguments in one call",
+      "criterion": "ton_instance(start, pt := t#3s); のように、1 回のインスタンス呼び出しで位置で並べた引数と名前付きの引数を混ぜて書ける",
+      "criterion_en": "One instance call can mix positional and named arguments, as in ton_instance(start, pt := t#3s);",
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_call.in_out_omitted",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "FB インスタンスの呼び出しで入出力変数を省いたときのエラー",
+      "title_en": "Error when a var_in_out is left out in an instance call",
+      "criterion": "var_in_out io を持つ FB のインスタンスを inst(io := a); と呼んだ後に inst(); と書くとエラーになる",
+      "criterion_en": "For an FB with var_in_out io, inst(); after inst(io := a); is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.input_before_call",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "呼び出し前のインスタンスの入力への代入",
+      "title_en": "Setting instance inputs before the call",
+      "criterion": "インスタンス名とドットに続けて入力名を書いて値を代入し、その後に引数なしで呼び出すと、その値で動く",
+      "criterion_en": "Assigning a value to an input written as instance name, period, input name, and then calling the instance with no arguments runs the body with that value",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.inputs_before_call_text"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_member_access.output_after_call",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "呼び出し後のインスタンスの出力の参照",
+      "title_en": "Reading instance outputs after the call",
+      "criterion": "呼び出しの後に、インスタンス名とドットに続けて出力名を書いて出力の値を読める",
+      "criterion_en": "After the call, an output value can be read by writing the instance name, a period and the output name",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.output_after_call"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_member_access.en_eno_member",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "インスタンスの en・eno をメンバとして読み書き",
+      "title_en": "Instance en and eno used as members",
+      "criterion": "呼び出しの外で `ton_instance.en := true;` と代入してから `ton_instance();` と呼び出し、呼び出し後に `no_error := ton_instance.eno;` と読める",
+      "criterion_en": "Outside a call, `ton_instance.en := true;` can be assigned before `ton_instance();` is called, and `no_error := ton_instance.eno;` can be read after the call",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_hidden",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インスタンスの内部変数へのアクセスのエラー",
+      "title_en": "Error for access to internal variables of an instance",
+      "criterion": "アクセス指定のない var の変数をインスタンス名経由で読み書きする式（x := inst.v1;）が拒否される",
+      "criterion_en": "Reading or writing a var variable without an access specifier through the instance name (x := inst.v1;) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_public_read_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "public を指定した FB の内部変数",
+      "title_en": "FB internal variable specified as public",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の内部変数に public を指定すると、その変数の値をインスタンス名経由で外から読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block internal variable can be specified as public, and its value can be read from outside through the instance name",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_public_read",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var public による FB の内部変数の外部からの読み取り",
+      "title_en": "Reading a var public variable of a function_block from outside",
+      "criterion": "FB に var public を宣言すると、その変数の値をインスタンス名経由で外から読める",
+      "criterion_en": "A function_block variable declared in var public can be read from outside through the instance name",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.var_public_read"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_member_access.var_public_write",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "public を付けた FB の内部変数への外部からの書き込み",
+      "title_en": "Writing a var public variable of a function_block from outside",
+      "criterion": "function_block FB1 に var public x : int; end_var を書き、インスタンス fb1 の外から fb1.x := 5; を書け、x が 5 になる",
+      "criterion_en": "With var public x : int; end_var in function_block FB1, fb1.x := 5; outside instance fb1 is accepted and x becomes 5",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.input_read_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB インスタンスの入力変数の外部からの読み取りのエラー",
+      "title_en": "Reading a var_input of a function_block instance from outside is an error",
+      "criterion": "インスタンス名とドットに続けて入力名を書いて、FB の外から入力の値を読む式（x := inst.in1;）が拒否される",
+      "criterion_en": "Reading an input from outside the function_block, written as instance name, dot and input name (x := inst.in1;), is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.in_out_access_specifier_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out へのアクセス指定子のエラー",
+      "title_en": "An access specifier on var_in_out is an error",
+      "criterion": "function_block に var_in_out public io: int; end_var のようにアクセス指定子を付けた var_in_out を書くと拒否される",
+      "criterion_en": "Writing var_in_out with an access specifier in a function_block, as in var_in_out public io: int; end_var, is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.external_specifier_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_external へのアクセス指定子のエラー",
+      "title_en": "An access specifier on var_external is an error",
+      "criterion": "function_block に var_external public g: int; end_var のようにアクセス指定子を付けた var_external を書くと拒否される",
+      "criterion_en": "Writing var_external with an access specifier in a function_block, as in var_external public g: int; end_var, is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_private_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "private を指定した FB の内部変数",
+      "title_en": "FB internal variable specified as private",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の内部変数に private を指定し、その FB の本体とメソッドから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block internal variable can be specified as private and used in the body and the methods of its own function_block",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_private",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var private",
+      "title_en": "var private in a function_block",
+      "criterion": "var private で宣言した FB の変数を、その FB の本体とメソッドから使える",
+      "criterion_en": "A variable declared in var private can be used in the body and the methods of its own function_block",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.var_private"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_member_access.var_internal_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "internal を指定した FB の内部変数",
+      "title_en": "FB internal variable specified as internal",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の内部変数に internal を指定し、同じ名前空間の中から使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block internal variable can be specified as internal and used inside its own namespace",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_internal",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var internal",
+      "title_en": "var internal in a function_block",
+      "criterion": "var internal で宣言した FB の変数を、同じ名前空間の中から使える",
+      "criterion_en": "A variable of a function_block declared in var internal can be used inside its own namespace",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.var_internal"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_member_access.var_protected_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "protected を指定した FB の内部変数",
+      "title_en": "FB internal variable specified as protected",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の内部変数に protected を指定して、その FB と派生 FB の本体とメソッドから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block internal variable specified as protected can be used in it and in derived function_blocks",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_block_member_access.var_protected",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var protected",
+      "title_en": "var protected in a function_block",
+      "criterion": "var protected で宣言した FB の変数を、その FB と派生 FB の本体とメソッドから使える",
+      "criterion_en": "A variable of a function_block in var protected can be used in that function_block and in derived function_blocks",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.var_protected"
+        }
+      ]
+    },
+    {
+      "id": "pou.function_block_member_access.var_default_protected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB のアクセス指定のない var の派生 FB からの使用",
+      "title_en": "Using a var without a specifier of a function_block from a derived function_block",
+      "criterion": "アクセス指定のない var で宣言した FB の変数を、派生 FB の本体とメソッドから使える",
+      "criterion_en": "A variable of a function_block in a var block without a specifier can be used in derived function_blocks",
+      "page": "index",
+      "section": "pou.function_block_member_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_member_access.var_protected"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの定義",
+      "title_en": "Defining a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムを定義し、タスクに割り付けて実行できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can be defined, assigned to a task and run",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "program 〜 end_program によるプログラムの定義",
+      "title_en": "Program definition with program ... end_program",
+      "criterion": "program 名 〜 end_program でプログラムを定義し、タスクに割り付けて実行できる",
+      "criterion_en": "A program defined with program name ... end_program can be assigned to a task and runs",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.declaration"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_input_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの入力変数",
+      "title_en": "Input variable of a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに入力変数を宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare input variables",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_input",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの入力変数 var_input",
+      "title_en": "var_input in a program",
+      "criterion": "プログラムに var_input を宣言できる",
+      "criterion_en": "A program can declare var_input",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_input"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_input_at_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "位置を割り付けたプログラムの入力変数",
+      "title_en": "Program input variable placed at a location",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに位置を割り付けた入力変数を宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare input variables placed at a location",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_input_at",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの at 付きの入力変数",
+      "title_en": "Program var_input placed with at",
+      "criterion": "プログラムに at 付きの var_input を宣言できる（x at %IX0.0: bool; など）",
+      "criterion_en": "A program can declare var_input variables placed with at (for example x at %IX0.0: bool;)",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_input"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_output_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの出力変数",
+      "title_en": "Output variable of a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに出力変数を宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare output variables",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_output",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの出力変数 var_output",
+      "title_en": "var_output in a program",
+      "criterion": "プログラムに var_output を宣言できる",
+      "criterion_en": "A program can declare var_output",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_output"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_output_at_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "位置を割り付けたプログラムの出力変数",
+      "title_en": "Program output variable placed at a location",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに位置を割り付けた出力変数を宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare output variables placed at a location",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_output_at",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの at 付きの出力変数",
+      "title_en": "Program var_output placed with at",
+      "criterion": "プログラムに at 付きの var_output を宣言できる（x at %QX0.0: bool; など）",
+      "criterion_en": "A program can declare var_output variables placed with at (for example x at %QX0.0: bool;)",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_output"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_in_out_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの入出力変数",
+      "title_en": "In-out variable of a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに入出力変数を宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an in-out variable",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_in_out",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの入出力変数 var_in_out",
+      "title_en": "var_in_out in a program",
+      "criterion": "プログラムに var_in_out を宣言できる",
+      "criterion_en": "A program can declare var_in_out",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_in_out"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_temp_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの一時変数",
+      "title_en": "Temporary variable of a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに一時変数を宣言し、本体で作業用に使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare a temporary variable and use it as work storage in its body",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_temp",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの一時変数 var_temp",
+      "title_en": "var_temp in a program",
+      "criterion": "プログラムに var_temp を宣言し、本体で作業用に使える",
+      "criterion_en": "A program can declare var_temp and use those variables as work storage in its body",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_temp"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの内部変数（静的）",
+      "title_en": "Static internal variable of a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに内部変数を宣言でき、その値が次のタスク周期まで残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an internal variable, and its value remains until the next task cycle",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの内部変数 var（静的）",
+      "title_en": "Static var in a program",
+      "criterion": "プログラムに var を宣言でき、その値が次のタスク周期まで残る",
+      "criterion_en": "A program can declare var, and the values remain until the next task cycle",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_external_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "プログラムの外部変数",
+      "title_en": "External variable of a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムに外部変数を宣言し、グローバル変数を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an external variable and read and write the matching global",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_external",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの外部変数 var_external",
+      "title_en": "var_external in a program",
+      "criterion": "プログラムに var_external を宣言し、グローバル変数を読み書きできる",
+      "criterion_en": "A program can declare var_external and read and write the matching global",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_external"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのプログラムの内部変数",
+      "title_en": "Program internal variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムの内部変数を初期値付きで宣言でき、実行開始時にその値を持っている",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program internal variable can be declared with an initial value and holds that value when execution starts",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var の := によるプログラムの内部変数の初期値",
+      "title_en": "Program var with an initial value given with :=",
+      "criterion": "プログラムの var に初期値を書くと、実行開始時にその値を持っている",
+      "criterion_en": "A program var given an initial value holds that value when execution starts",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.not_callable",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの中のプログラムの呼び出しのエラー",
+      "title_en": "Error for a program call inside a function",
+      "criterion": "ファンクションの本体でプログラムを呼び出す文が拒否される（FB の本体の場合は別の項目）",
+      "criterion_en": "A call of a program written inside a function body is rejected (inside a function_block body: a separate item)",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.call_in_fb_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の中のプログラムの呼び出しのエラー",
+      "title_en": "Error for a program call inside a function_block",
+      "criterion": "FB の本体でプログラムを呼び出す文が拒否される",
+      "criterion_en": "A call of a program written inside a function_block body is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_input_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのプログラムの入力変数",
+      "title_en": "Program input variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムの入力変数を初期値付きで宣言でき、外から値を与えないとき実行開始時にその値を持っている",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program input can be declared with an initial value and holds it when execution starts and nothing is assigned to it",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_input_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_input の := によるプログラムの入力変数の初期値",
+      "title_en": "Initial value of a program var_input with :=",
+      "criterion": "プログラムの var_input に初期値を書くと、外から値を与えないとき実行開始時にその値を持っている",
+      "criterion_en": "A program var_input given an initial value holds that value when execution starts and nothing is assigned to it",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_input_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_output_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのプログラムの出力変数",
+      "title_en": "Program output variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムの出力変数を初期値付きで宣言でき、実行開始時にその値を持っている",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program output variable can be declared with an initial value and holds that value when execution starts",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_output_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_output の := によるプログラムの出力変数の初期値",
+      "title_en": "Initial value of a program var_output with :=",
+      "criterion": "プログラムの var_output に初期値を書くと、実行開始時にその値を持っている",
+      "criterion_en": "A program var_output given an initial value holds that value when execution starts",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_output_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.program.var_temp_initial_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのプログラムの一時変数",
+      "title_en": "Program temporary variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、プログラムの一時変数を初期値付きで宣言でき、実行のたびにその値から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program temporary variable can be declared with an initial value and starts from that value in every execution",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.program.var_temp_initial",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_temp の := によるプログラムの一時変数の初期値",
+      "title_en": "Initial value of a program var_temp with :=",
+      "criterion": "プログラムの var_temp に初期値を書くと、実行のたびにその値から始まる",
+      "criterion_en": "A program var_temp given an initial value starts from that value in every execution",
+      "page": "index",
+      "section": "pou.program",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.program.var_temp_initial"
+        }
+      ]
+    },
+    {
+      "id": "pou.parameter_passing.by_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入力変数の値渡し",
+      "title_en": "Inputs passed by value",
+      "criterion": "POU の中で var_input の値を変えても、呼び出し側の実引数の変数は変わらない",
+      "criterion_en": "The caller's argument variable stays unchanged by whatever happens to the var_input inside the POU",
+      "page": "index",
+      "section": "pou.parameter_passing",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.parameter_passing.in_out_writes_caller",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への数値型の変数の受け渡し",
+      "title_en": "Passing a numeric variable to var_in_out",
+      "criterion": "数値型（int・lreal など）の変数を、同じ型の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a variable of a numeric type (int, lreal and so on) to a var_in_out parameter of the same type is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "pou.parameter_passing",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.parameter_passing.in_out_mechanism",
+      "kind": "behavior",
+      "basis": "page_interpretation",
+      "title": "入出力変数の受け渡しの実現方法",
+      "title_en": "How var_in_out passing is implemented",
+      "criterion": "グローバル変数 g（初期値 0）を var_in_out io : int に渡して呼び、中で io := 5; の直後に var_external の g を読む（マニュアルか試験）。g が 5 なら reference、0 のままで呼び出しの後に 5 になるなら copy_in_copy_out、それ以外は other",
+      "criterion_en": "Pass the global g (initially 0) to var_in_out io : int; inside, read g (var_external) just after io := 5; (manual or test). g = 5: reference; 0, and 5 after the call: copy_in_copy_out; else other",
+      "choices": [
+        "reference",
+        "copy_in_copy_out",
+        "other"
+      ],
+      "choice_labels": {
+        "reference": "参照で渡す",
+        "copy_in_copy_out": "写して渡し、戻りに書き戻す"
+      },
+      "choice_labels_en": {
+        "reference": "by reference",
+        "copy_in_copy_out": "copy in, copy out"
+      },
+      "page": "index",
+      "section": "pou.parameter_passing",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.result_elementary",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "基本データ型の戻り値",
+      "title_en": "Return value of an elementary type",
+      "criterion": "function f : int のように、戻り値の型に基本データ型（bool・整数型・実数型・ビット列型・持続時間型・日付型・文字列型など）を書け、f() の値を同じ型の変数に代入できる",
+      "criterion_en": "The result type can be an elementary type (bool, integer, real, bit string, duration, date, string types and so on), as in function f : int, and f() can be assigned to a variable of that type",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.result_struct",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "構造体型の戻り値",
+      "title_en": "Return value of a structure type",
+      "criterion": "type で宣言した構造体型 Point を function f : Point のように戻り値の型に書け、f() の値を Point 型の変数に代入できる",
+      "criterion_en": "A structure type Point declared with type can be the result type, as in function f : Point, and f() can be assigned to a variable of type Point",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.result_enum",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "列挙型の戻り値",
+      "title_en": "Return value of an enumerated type",
+      "criterion": "type で宣言した列挙型 Color を function f : Color のように戻り値の型に書け、f() の値を Color 型の変数に代入できる",
+      "criterion_en": "An enumerated type Color declared with type can be the result type, as in function f : Color, and f() can be assigned to a variable of type Color",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function_declaration.result_array",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "配列型の戻り値",
+      "title_en": "Return value of an array type",
+      "criterion": "type で宣言した配列型 Arr3（array[1..3] of int）を function f : Arr3 のように戻り値の型に書け、f() の値を Arr3 型の変数に代入できる（配列型を直接書く形は別の項目）",
+      "criterion_en": "An array type Arr3 (array[1..3] of int) declared with type can be the result type (function f : Arr3), and f() can be assigned to an Arr3 variable; writing the array type directly is another item",
+      "page": "index",
+      "section": "pou.function_declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.parameter_passing.input_to_in_out_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の var_input を var_in_out に渡したときのエラー",
+      "title_en": "Error when an FB passes its own var_input to var_in_out",
+      "criterion": "FB の本体で、その FB の var_input の変数 x を、別の POU の var_in_out の引数に渡すとエラーになる",
+      "criterion_en": "In the body of an FB, passing its own var_input x to a var_in_out parameter of another POU is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "pou.parameter_passing",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "pou.function.method_recursion",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "メソッドの再帰呼び出し",
+      "title_en": "Recursive method calls",
+      "criterion": "FB のメソッド fact : dint（var_input n : dint）が n = 0 なら 1、それ以外は n * `this.fact(n - 1)` を返すように書け、fact(5) が 120 を返す",
+      "criterion_en": "Method fact : dint (var_input n : dint) of an FB, returning 1 for n = 0 and else n * `this.fact(n - 1)`, is accepted and fact(5) returns 120",
+      "page": "index",
+      "section": "pou.function",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

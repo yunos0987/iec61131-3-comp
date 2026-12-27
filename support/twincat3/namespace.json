@@ -1,0 +1,149 @@
+{
+  "product": "twincat3",
+  "area": "namespace",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529203339.html",
+      "title": "Library namespace - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529192587.html",
+      "title": "Global namespace - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528776587.html",
+      "title": "Global Variables - VAR_GLOBAL - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529197963.html",
+      "title": "Namespace for Global Variables Lists - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "namespace.declaration.namespace_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Libraries have namespaces, set in the library manager or the project information; `Lib_A.FB_Sample` names a block of the library.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.namespace_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Libraries have namespaces, set in the library manager or the project information; `Lib_A.FB_Sample` names a block of the library.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.name_resolution.qualified_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Namespaces of libraries.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ]
+    },
+    "namespace.name_resolution.leading_dot_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Global namespace"
+        },
+        {
+          "ref": "s3",
+          "loc": "Global Variables - VAR_GLOBAL"
+        }
+      ]
+    },
+    "namespace.name_resolution.gvl_qualified": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Namespace for Global Variables Lists"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace of a library is set in the project information or the Library Manager.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace of a library is set in the project information or the Library Manager.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace of a library is set in the project information or the Library Manager.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace of a library is set in the project information or the Library Manager.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Library namespace"
+        }
+      ]
+    }
+  }
+}

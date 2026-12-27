@@ -1,0 +1,1221 @@
+{
+  "product": "twincat3",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2526557579.html",
+      "title": "Declaring variables - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528755083.html",
+      "title": "Local Variables - VAR - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529481355.html",
+      "title": "Structure - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528781963.html",
+      "title": "Temporary Variable - VAR_TEMP - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528760459.html",
+      "title": "Input Variables - VAR_INPUT - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528765835.html",
+      "title": "Output Variables - VAR_OUTPUT - Beckhoff Information System"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528771211.html",
+      "title": "Input/Output Variables - VAR_IN_OUT, VAR_IN_OUT CONSTANT - Beckhoff Information System"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528792715.html",
+      "title": "External Variables - VAR_EXTERNAL - Beckhoff Information System"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21253090443.html",
+      "title": "Compiler Error C0237 - Beckhoff Information System"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21252127243.html",
+      "title": "Compiler Error C0236 - Beckhoff Information System"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21253093643.html",
+      "title": "Compiler Error C0238 - Beckhoff Information System"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/11982693643.html",
+      "title": "Constant variables - CONSTANT - Beckhoff Information System"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21025446411.html",
+      "title": "Compiler Error C0018 - Beckhoff Information System"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21251775115.html",
+      "title": "Compiler Error C0228 - Beckhoff Information System"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/11948825611.html",
+      "title": "AT-Declaration - Beckhoff Information System"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529360523.html",
+      "title": "Addresses - Beckhoff Information System"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528803467.html",
+      "title": "Remanent Variables - PERSISTENT, RETAIN - Beckhoff Information System"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528848523.html",
+      "title": "Variable types - attribute keywords - Beckhoff Information System"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530284939.html",
+      "title": "Object Function - Beckhoff Information System"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529388939.html",
+      "title": "Data types - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable initialization"
+        }
+      ]
+    },
+    "variables.initial_value.elementary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable initialization"
+        }
+      ]
+    },
+    "variables.initial_value.constant_expression_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable initialization"
+        }
+      ]
+    },
+    "variables.initial_value.constant_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable initialization"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Local Variables - VAR"
+        }
+      ]
+    },
+    "variables.var.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Local Variables - VAR"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Accessing a structure component"
+        }
+      ]
+    },
+    "variables.var.user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Accessing a structure component"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Only in programs and function blocks.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Only in programs and function blocks.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "There are no `char` and `wchar` variables.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Temporary Variable - VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Input Variables - VAR_INPUT"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Input Variables - VAR_INPUT"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Output Variables - VAR_OUTPUT"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Output Variables - VAR_OUTPUT"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Input/Output Variables - VAR_IN_OUT, VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "variables.var_in_out.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Input/Output Variables - VAR_IN_OUT, VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Shown with bool.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Input/Output Variables - VAR_IN_OUT, VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "variables.var_in_out.string_length_mismatch": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. A string variable shorter than the parameter is a compile error.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Transfer variable VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "variables.var_external.missing_global_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "External Variables - VAR_EXTERNAL"
+        },
+        {
+          "ref": "s9",
+          "loc": "Compiler Error C0237"
+        }
+      ]
+    },
+    "variables.var_external.type_mismatch_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Compiler Error C0236"
+        }
+      ]
+    },
+    "variables.var_external.initial_value_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Compiler Error C0238"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "External Variables - VAR_EXTERNAL"
+        }
+      ]
+    },
+    "variables.var_external.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "External Variables - VAR_EXTERNAL"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Constant variables - CONSTANT"
+        }
+      ]
+    },
+    "variables.constant.var_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Constant variables - CONSTANT"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Compiler Error C0018"
+        }
+      ]
+    },
+    "variables.constant.without_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0228"
+        }
+      ]
+    },
+    "variables.constant.on_var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Constant variables - CONSTANT"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        },
+        {
+          "ref": "s18"
+        }
+      ]
+    },
+    "variables.constant.on_var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        },
+        {
+          "ref": "s18"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Transfer variable VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "variables.constant.on_var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Transfer variable VAR_IN_OUT CONSTANT"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "AT-Declaration"
+        }
+      ]
+    },
+    "variables.at.at": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "AT-Declaration"
+        }
+      ]
+    },
+    "variables.at.location_i": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.location_q": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_x": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_b": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_w": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_l": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The address syntax gives the size prefixes X, B, W and D; L is not among them.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        },
+        {
+          "ref": "s15",
+          "loc": "AT-Declaration"
+        }
+      ]
+    },
+    "variables.at.single_level": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.hierarchical": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.bit_without_size": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.address_numbering": {
+      "variants": [
+        "default"
+      ],
+      "value": "both",
+      "notes": "For example `%IW215` and `%IX7.5`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.cold_start_reset": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A cold reset and a download keep the values; Reset origin initializes them.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s5"
+        },
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s5"
+        },
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s6"
+        },
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s6"
+        },
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.non_retain_instance_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.non_retain_instance_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable Declaration"
+        },
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.retain.global_with_non_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration syntax offers the qualifiers constant, retain and persistent; non_retain is not among them.",
+      "src": [
+        {
+          "ref": "s18"
+        }
+      ]
+    },
+    "variables.retain.persistent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Written when TwinCAT shuts down.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Persistent Variables"
+        }
+      ]
+    },
+    "variables.retain.function_var_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Object Function"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Kept after a power failure; needs a memory area on the controller that keeps data (NovRam).",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.retain.unqualified_warm_restart": {
+      "variants": [
+        "default"
+      ],
+      "value": "initialized",
+      "notes": "When the program starts again, retain and persistent variables keep their values and the others get their initial values.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "RETAIN variables"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.r_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.f_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The attribute keywords for variables are `retain`, `persistent` and `constant`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable types - attribute keywords"
+        }
+      ]
+    }
+  }
+}

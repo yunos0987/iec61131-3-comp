@@ -1,0 +1,912 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "Comparison list for programming languages (S7-1200, S7-1500), 02/2025, A5E33285102-AK",
+      "url": "https://cache.industry.siemens.com/dl/files/777/109986777/att_1322640/v1/s7_1500_compare_table_en.pdf"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/bit-logic-operations-s7-1200-s7-1200-g2-s7-1500/r_trig-detect-positive-signal-edge-s7-1200-s7-1200-g2-s7-1500",
+      "title": "R_TRIG: Detect positive signal edge - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/bit-logic-operations-s7-1200-s7-1200-g2-s7-1500/f_trig-detect-negative-signal-edge-s7-1200-s7-1200-g2-s7-1500",
+      "title": "F_TRIG: Detect negative signal edge - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/counter-operations-s7-1200-s7-1200-g2-s7-1500/ctu-count-up-s7-1200-s7-1200-g2-s7-1500",
+      "title": "CTU: Count up - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/counter-operations-s7-1200-s7-1200-g2-s7-1500/ctd-count-down-s7-1200-s7-1200-g2-s7-1500",
+      "title": "CTD: Count down - STEP 7 V21.1 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/counter-operations-s7-1200-s7-1200-g2-s7-1500/ctud-count-up-and-down-s7-1200-s7-1200-g2-s7-1500",
+      "title": "CTUD: Count up and down - STEP 7 V21.1 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/timer-operations-s7-1200-s7-1200-g2-s7-1500/tp-generate-pulse-s7-1200-s7-1200-g2-s7-1500",
+      "title": "TP: Generate pulse - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/timer-operations-s7-1200-s7-1200-g2-s7-1500/ton-generate-on-delay-s7-1200-s7-1200-g2-s7-1500",
+      "title": "TON: Generate on-delay - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/timer-operations-s7-1200-s7-1200-g2-s7-1500/tof-generate-off-delay-s7-1200-s7-1200-g2-s7-1500",
+      "title": "TOF: Generate off-delay - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Not an instruction of SCL; the list says that simple statements replace it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Bit logic operations, Set/reset flip-flop"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Not an instruction of SCL; the list says that simple statements replace it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Bit logic operations, Reset/set flip-flop"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.f_trig.cold_restart": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "partial",
+      "notes": "Only when the static variable Stat_Bit of the instance is initialized with true.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Behavior after CPU startup"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "interface": "ctu(cu: bool, r: bool, pv: any_int; q: bool, cv: any_int)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "interface": "ctd(cd: bool, ld: bool, pv: any_int; q: bool, cv: any_int)",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "interface": "ctud(cu: bool, cd: bool, r: bool, ld: bool, pv: any_int; qu: bool, qd: bool, cv: any_int)",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Example"
+        }
+      ]
+    },
+    "stdfb.ctu.saturation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Example"
+        }
+      ]
+    },
+    "stdfb.ctd.saturation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Example"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation_min": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctud.simultaneous_edges": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctud.load_over_count": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "On S7-1500, pt and et also take ltime.",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "On S7-1500, pt and et also take ltime.",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "On S7-1500, pt and et also take ltime.",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.ton.et_saturation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.tof.et_saturation": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.tp.no_retrigger": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.tp.et_after_pulse": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Not an instruction of SCL; the list says that simple statements replace it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Bit logic operations, Set/reset flip-flop"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Not an instruction of SCL; the list says that simple statements replace it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Bit logic operations, Set/reset flip-flop"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Not an instruction of SCL; the list says that simple statements replace it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Bit logic operations, Reset/set flip-flop"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Not an instruction of SCL; the list says that simple statements replace it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Bit logic operations, Reset/set flip-flop"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Written as `\"db\".ctu(...)`, with an IEC counter as the instance.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Written as `\"db\".ctd(...)`, with an IEC counter as the instance.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Written as `\"db\".ctud(...)`, with an IEC counter as the instance.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s6",
+          "loc": "Description"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Written as `\"db\".tp(...)`, with an IEC timer as the instance.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Written as `\"db\".ton(...)`, with an IEC timer as the instance.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Written as `\"db\".tof(...)`, with an IEC timer as the instance.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Parameters"
+        }
+      ]
+    }
+  }
+}

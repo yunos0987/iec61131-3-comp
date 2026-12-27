@@ -1,0 +1,25 @@
+{
+  "product": "kv-studio",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    }
+  },
+  "statements": {
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Global variables are used by name in every program.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    }
+  }
+}

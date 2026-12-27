@@ -1,0 +1,18 @@
+# These paths are never merged automatically (policy/automerge.json, class "protected").
+/.github/   @yunos0987
+/policy/    @yunos0987
+/schema/    @yunos0987
+/tools/     @yunos0987
+/tests/     @yunos0987
+/docs/      @yunos0987
+/compat.py  @yunos0987
+/README.md  @yunos0987
+/README.ja.md  @yunos0987
+/CONTRIBUTING.md  @yunos0987
+/SECURITY.md  @yunos0987
+/LICENSE  @yunos0987
+/.gitignore  @yunos0987
+/.gitattributes  @yunos0987
+# Neither are these (policy/automerge.json, classes "items" and "spec"): the owner reviews every change.
+/items/     @yunos0987
+/spec/      @yunos0987

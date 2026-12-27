@@ -1,0 +1,604 @@
+{
+  "area": "namespace",
+  "title": "名前空間",
+  "title_en": "Namespaces",
+  "items": [
+    {
+      "id": "namespace.declaration.namespace_function_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の定義（ファンクション）",
+      "title_en": "Defining a namespace (functions)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間を定義してその中にファンクションを定義し、名前空間名で修飾して使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be defined with functions in it, and they can be used with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.declaration.namespace_function",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "namespace 〜 end_namespace による宣言（ファンクション）",
+      "title_en": "Namespace declaration with namespace ... end_namespace (functions)",
+      "criterion": "namespace 名 〜 end_namespace の中にファンクションを定義し、名前空間名で修飾して使える",
+      "criterion_en": "Functions defined between namespace name and end_namespace can be used with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.namespace"
+        }
+      ]
+    },
+    {
+      "id": "namespace.declaration.namespace_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の定義（FB）",
+      "title_en": "Defining a namespace (FBs)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間を定義してその中に FB を定義し、名前空間名で修飾して使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be defined with function_blocks in it, and they can be used with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.declaration.namespace_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "namespace 〜 end_namespace による宣言（FB）",
+      "title_en": "Namespace declaration with namespace ... end_namespace (FBs)",
+      "criterion": "namespace 名 〜 end_namespace の中に FB を定義し、名前空間名で修飾して使える",
+      "criterion_en": "Function_blocks defined between namespace name and end_namespace can be used with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.namespace"
+        }
+      ]
+    },
+    {
+      "id": "namespace.declaration.namespace_type_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の定義（データ型）",
+      "title_en": "Defining a namespace (data types)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間を定義してその中にユーザー定義データ型を定義し、名前空間名で修飾して変数の宣言に使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be defined with user-defined data types in it, and declarations can use them with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.declaration.namespace_type",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "namespace 〜 end_namespace による宣言（データ型）",
+      "title_en": "Namespace declaration with namespace ... end_namespace (data types)",
+      "criterion": "namespace 名 〜 end_namespace の中に type 〜 end_type でデータ型を定義し、名前空間名で修飾して変数の宣言に使える",
+      "criterion_en": "Data types defined with type ... end_type between namespace name and end_namespace can be used in declarations with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.namespace"
+        }
+      ]
+    },
+    {
+      "id": "namespace.declaration.namespace_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の定義（プログラム）",
+      "title_en": "Defining a namespace (programs)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間を定義してその中にプログラムを定義し、名前空間名で修飾してタスクに割り付けられる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be defined with programs in it, and they can be assigned to a task with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.declaration.namespace_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "namespace 〜 end_namespace による宣言（プログラム）",
+      "title_en": "Namespace declaration with namespace ... end_namespace (programs)",
+      "criterion": "namespace 名 〜 end_namespace の中にプログラムを定義し、名前空間名で修飾してタスクに割り付けられる",
+      "criterion_en": "Programs defined between namespace name and end_namespace can be assigned to a task with the namespace name as qualifier",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.namespace"
+        }
+      ]
+    },
+    {
+      "id": "namespace.declaration.nested_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の中への名前空間の定義",
+      "title_en": "Defining a namespace inside another namespace",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間の中に別の名前空間を定義し、外側と内側の名前で修飾して要素を使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be defined inside another namespace, and its elements are reached with both names as qualifiers",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.declaration.nested",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "namespace の中の namespace による名前空間の入れ子",
+      "title_en": "Nested namespaces with a namespace inside a namespace",
+      "criterion": "namespace の中に別の namespace を書き、外側と内側の名前で修飾して要素を使える",
+      "criterion_en": "A namespace written inside another namespace is accepted, and its elements are reached with both names as qualifiers",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.inside_another_namespace"
+        },
+        {
+          "row": "namespace.declaration.nested_by_writing_inside"
+        }
+      ]
+    },
+    {
+      "id": "namespace.declaration.dotted_name",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ドット区切りの名前による入れ子の宣言",
+      "title_en": "Nested namespace declared with a dotted name",
+      "criterion": "namespace A.B のようにドットで区切った名前で宣言でき、A の中に B を書いたのと同じになる",
+      "criterion_en": "A declaration such as namespace A.B with a period in the name is accepted and acts as B written inside A",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.dotted_name"
+        }
+      ]
+    },
+    {
+      "id": "namespace.declaration.extension",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "同名の名前空間の再宣言による拡張",
+      "title_en": "Extending a namespace by declaring it again",
+      "criterion": "同じ名前の namespace を 2 回宣言すると、両方の要素が 1 つの名前空間に属する",
+      "criterion_en": "Declaring namespace blocks with the same name twice puts the elements of both into one namespace",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.declaration.mixed_nesting",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "完全修飾名と入れ子を混ぜた名前空間の宣言",
+      "title_en": "Namespace declaration mixing a qualified name and lexical nesting",
+      "criterion": "namespace A.B の中に namespace C を書いた宣言が受け付けられ、その中のファンクション f を A.B.C.f() で呼べる",
+      "criterion_en": "namespace C written inside namespace A.B is accepted, and a function f in it can be called as A.B.C.f()",
+      "page": "index",
+      "section": "namespace.declaration",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.declaration.mixed_nesting"
+        }
+      ]
+    },
+    {
+      "id": "namespace.name_resolution.global_default",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "名前空間を指定しない要素のグローバル名前空間への所属",
+      "title_en": "Elements outside any namespace are global",
+      "criterion": "どの namespace にも入れずに定義した POU や型を、どこからでも修飾なしで使える",
+      "criterion_en": "A POU or type defined outside every namespace can be used anywhere without a qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.qualified_name",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "名前空間名による修飾",
+      "title_en": "Qualifying a name with the namespace",
+      "criterion": "名前空間の外から 名前空間名.要素名 の形で要素を使える",
+      "criterion_en": "From outside the namespace, an element can be used by writing the namespace name, a period and the element name",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "グローバル名前空間での名前空間の取り込み",
+      "title_en": "Importing a namespace at the global level",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、どの名前空間にも入らない位置で名前空間を取り込む指定をし、その後の宣言で修飾を省ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be imported at the global level, outside every namespace, so that the following declarations omit the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "グローバル名前空間での using",
+      "title_en": "using in the global namespace",
+      "criterion": "どの namespace にも入らない位置に using を書き、その後の宣言で修飾を省ける",
+      "criterion_en": "A using directive at the global level, outside every namespace, lets the following declarations omit the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.name_resolution.using_global"
+        }
+      ]
+    },
+    {
+      "id": "namespace.name_resolution.using_namespace_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の中での名前空間の取り込み",
+      "title_en": "Importing a namespace inside a namespace",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間の中で別の名前空間を取り込む指定をし、その名前空間の中で修飾を省ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be imported in the body of a namespace so that code in that namespace omits the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_namespace",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "名前空間の中での using",
+      "title_en": "using inside a namespace",
+      "criterion": "namespace の本体に using を書き、その名前空間の中で修飾を省ける",
+      "criterion_en": "A using directive in the body of a namespace lets code in that namespace omit the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.name_resolution.using_namespace"
+        }
+      ]
+    },
+    {
+      "id": "namespace.name_resolution.using_pou_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "POU の中での名前空間の取り込み",
+      "title_en": "Importing a namespace inside a POU",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program などの POU で名前空間を取り込む指定をし、その POU の中で修飾を省ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be imported in a POU such as a program so that code in that POU omits the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_pou",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "POU の中での using",
+      "title_en": "using inside a POU",
+      "criterion": "program などの POU の本体に using を書き、その POU の中で修飾を省ける",
+      "criterion_en": "A using directive in a POU such as a program lets code in that POU omit the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.name_resolution.using_in_pou"
+        }
+      ]
+    },
+    {
+      "id": "namespace.name_resolution.using_method_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "メソッドの中での名前空間の取り込み",
+      "title_en": "Importing a namespace inside a method",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、メソッドで名前空間を取り込む指定をし、そのメソッドの中で修飾を省ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be imported in a method so that code in that method omits the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_method",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "メソッドの中での using",
+      "title_en": "using inside a method",
+      "criterion": "メソッドの本体に using を書き、そのメソッドの中で修飾を省ける",
+      "criterion_en": "A using directive in a method lets code in that method omit the qualifier",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.name_resolution.using_in_pou"
+        }
+      ]
+    },
+    {
+      "id": "namespace.name_resolution.using_not_nested_unqualified",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "using で取り込んでいない入れ子の名前空間の要素を修飾なしで使ったときのエラー",
+      "title_en": "Error for using an element of a nested namespace unqualified when only the outer namespace is imported",
+      "criterion": "using A のあと、A の中の名前空間 B の要素 x を修飾なし（x）で書くとエラーになる",
+      "criterion_en": "After using A, writing an element x of a namespace B inside A without qualification (x) is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_nested_qualified",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "using した名前空間の入れ子の名前空間名による修飾",
+      "title_en": "Qualifying with a nested namespace after using",
+      "criterion": "using A のあと、A の中の名前空間 B の要素 x を B.x と書いて使える",
+      "criterion_en": "After using A, an element x of a namespace B inside A can be used as B.x",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.global_prefix",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "グローバル名前空間を示す _. プレフィックス",
+      "title_en": "The _. prefix for the global namespace",
+      "criterion": "名前空間の中に同名の要素があっても、_. を前に付けるとグローバル名前空間の要素（標準 FB の ton など）を指せる",
+      "criterion_en": "Even when a namespace defines its own element called ton, writing _. before the name selects the standard ton in the global namespace",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.name_resolution.global_prefix"
+        }
+      ]
+    },
+    {
+      "id": "namespace.name_resolution.leading_dot_global",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "同じ名前のローカル変数に隠れたグローバル変数の指定（先頭のドット .x など）",
+      "title_en": "Naming a global variable hidden by a local one (a leading dot, .x, and the like)",
+      "criterion": "製品の書き方で、同じ名前のローカル変数 x を持つ POU の中からグローバル変数 x を指せる（例: 先頭にドットを付けた .x）",
+      "criterion_en": "In the product's syntax, the global variable x can be named inside a POU that has a local variable x of the same name (example: a leading dot, .x)",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.gvl_qualified",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "宣言したまとまりの名前によるグローバル変数の修飾（GVL_A.g など）",
+      "title_en": "Qualifying a global variable with the name of the list that declares it (GVL_A.g and the like)",
+      "criterion": "製品の書き方で、グローバル変数 g を、それを宣言したまとまり（グローバル変数リストなど）の名前で修飾して読み書きできる（例: GVL_A.g）",
+      "criterion_en": "In the product's syntax, a global variable g can be read and written qualified with the name of the list or block that declares it (example: GVL_A.g)",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_list_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "複数の名前空間の取り込み",
+      "title_en": "Importing several namespaces",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間 A と B を取り込む指定をし、A のファンクション fa と B のファンクション fb をどちらも修飾なしで呼べる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), namespaces A and B can both be imported so that fa of A and fb of B can be called without qualification",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.using_list",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "複数の名前空間を並べた using",
+      "title_en": "using with a list of namespaces",
+      "criterion": "using A, B; と書くと、A のファンクション fa と B のファンクション fb をどちらも修飾なしで呼べる",
+      "criterion_en": "After using A, B; both fa of A and fb of B can be called without qualification",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.name_resolution.parent_unqualified",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入れ子の名前空間から親の要素を修飾なしで使う",
+      "title_en": "Using an element of the parent namespace without qualification",
+      "criterion": "namespace na の中の namespace nb のファンクションから、na のファンクション fa を fa(); と修飾なしで呼べる",
+      "criterion_en": "A function in namespace nb nested in na can call fa of na as fa(); without qualification",
+      "page": "index",
+      "section": "namespace.name_resolution",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.access_modifier.internal_namespace_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "internal を指定した名前空間",
+      "title_en": "Namespace specified as internal",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間に internal を指定し、その要素をすぐ外側の名前空間の中から使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a namespace can be specified as internal, and what it contains can be used from the namespace directly around it",
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.access_modifier.internal_namespace",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "namespace internal による名前空間",
+      "title_en": "Namespace declared with namespace internal",
+      "criterion": "namespace internal 名 で宣言した名前空間の要素を、すぐ外側の名前空間の中から使える",
+      "criterion_en": "What a namespace declared with namespace internal contains can be used from the namespace directly around it",
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.access_modifier.internal_namespace"
+        }
+      ]
+    },
+    {
+      "id": "namespace.access_modifier.internal_namespace_use_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "internal を付けた名前空間をそれより外から使うことのエラー",
+      "title_en": "Use of an internal namespace from further outside is an error",
+      "criterion": "namespace internal 名 で宣言した名前空間の要素を、すぐ外側の名前空間より外から使うと拒否される",
+      "criterion_en": "Using an element of a namespace declared with namespace internal from outside the namespace directly around it is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.access_modifier.element_specifier_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の要素への public・internal の指定",
+      "title_en": "Specifying public or internal on namespace elements",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、POU や型に internal を指定して同じ名前空間の中から使え、public を指定したものは外からも使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a POU or type specified as internal can be used inside its namespace, and one specified as public can also be used from outside",
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.access_modifier.element_specifier",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "function internal などによる名前空間の要素の internal",
+      "title_en": "internal on namespace elements, as in function internal",
+      "criterion": "function internal 名 のように POU や型に internal を付けて同じ名前空間の中から使える",
+      "criterion_en": "A POU or type marked internal can be used inside its namespace",
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.access_modifier.element_specifier"
+        }
+      ]
+    },
+    {
+      "id": "namespace.access_modifier.element_public",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "名前空間の要素の public",
+      "title_en": "public on namespace elements",
+      "criterion": "POU や型に public を付けると名前空間の外からも使える",
+      "criterion_en": "A POU or type marked public can also be used from outside its namespace",
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "namespace.access_modifier.element_specifier"
+        }
+      ]
+    },
+    {
+      "id": "namespace.access_modifier.element_internal_use_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "internal を付けた POU・型を名前空間の外から使うことのエラー",
+      "title_en": "Use of an internal POU or type from outside its namespace is an error",
+      "criterion": "function internal 名 のように internal を付けた POU や型を、その名前空間の外から使うと拒否される",
+      "criterion_en": "Using a POU or type marked internal, such as function internal name, from outside its namespace is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "namespace.access_modifier.element_default_public",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "要素のアクセス指定子のデフォルト public",
+      "title_en": "Elements are public by default",
+      "criterion": "アクセス指定子を書かない名前空間の要素を、名前空間の外から修飾して使える",
+      "criterion_en": "An element of a namespace written without an access specifier can be used from outside with a qualifier",
+      "page": "index",
+      "section": "namespace.access_modifier",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

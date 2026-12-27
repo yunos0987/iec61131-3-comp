@@ -1,0 +1,442 @@
+{
+  "exceptions": [
+    {
+      "item": "operators.comparison.gt",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.gt.comparison_greater"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol > only, so it refers to that row and to the symbol aspect of `stdfunc.gt.comparison_greater`."
+    },
+    {
+      "item": "operators.comparison.ge",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.ge.comparison_greater_equal"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol >= only, so it refers to that row and to the symbol aspect of `stdfunc.ge.comparison_greater_equal`."
+    },
+    {
+      "item": "operators.comparison.le",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.le.comparison_less_equal"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol <= only, so it refers to that row and to the symbol aspect of `stdfunc.le.comparison_less_equal`."
+    },
+    {
+      "item": "operators.comparison.lt",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.lt.comparison_less"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol < only, so it refers to that row and to the symbol aspect of `stdfunc.lt.comparison_less`."
+    },
+    {
+      "item": "operators.comparison.gt_unsigned",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.gt.comparison_greater"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol > on unsigned integers only, so it refers to that row and to the symbol aspect of `stdfunc.gt.comparison_greater`."
+    },
+    {
+      "item": "operators.comparison.ge_unsigned",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.ge.comparison_greater_equal"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol >= on unsigned integers only, so it refers to that row and to the symbol aspect of `stdfunc.ge.comparison_greater_equal`."
+    },
+    {
+      "item": "operators.comparison.le_unsigned",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.le.comparison_less_equal"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol <= on unsigned integers only, so it refers to that row and to the symbol aspect of `stdfunc.le.comparison_less_equal`."
+    },
+    {
+      "item": "operators.comparison.lt_unsigned",
+      "rows": [
+        "operators.comparison.operator_ordering",
+        "stdfunc.lt.comparison_less"
+      ],
+      "reason": "`operators.comparison.operator_ordering` is one row for all four ordering operators and is not a mirror of any single comparison function row. The item covers the symbol < on unsigned integers only, so it refers to that row and to the symbol aspect of `stdfunc.lt.comparison_less`."
+    },
+    {
+      "item": "oop.inheritance_and_interface.implements_one.class",
+      "rows": [
+        "oop.inheritance_and_interface.class_implements_one",
+        "oop.inheritance_and_interface.implements_one_interface"
+      ],
+      "reason": "Among the interface features, one row repeats the class feature: both rows describe a class that implements one interface. No mirror pair is set; a second item for the same construct would duplicate the statement."
+    },
+    {
+      "item": "oop.inheritance_and_interface.implements_several.class",
+      "rows": [
+        "oop.inheritance_and_interface.class_implements_several",
+        "oop.inheritance_and_interface.implements_several_interfaces"
+      ],
+      "reason": "Among the interface features, one row repeats the class feature: both rows describe a class that implements several interfaces. No mirror pair is set; a second item for the same construct would duplicate the statement."
+    },
+    {
+      "item": "oop.inheritance_and_interface.interface_variable.class",
+      "rows": [
+        "oop.inheritance_and_interface.interface_variable_in_class",
+        "oop.inheritance_and_interface.interface_typed_variable"
+      ],
+      "reason": "Among the interface features, one row repeats the class feature: both rows describe a variable whose declared type is an interface. No mirror pair is set; a second item for the same construct would duplicate the statement."
+    },
+    {
+      "item": "oop.member_variable.internal",
+      "rows": [
+        "oop.member_variable.internal_in_class",
+        "oop.member_variable.internal_in_namespace"
+      ],
+      "reason": "Among the namespace features, one row repeats the class feature: both rows describe a variable declared internal that is used inside its own namespace. No mirror pair is set; a second item for the same construct would duplicate the statement."
+    },
+    {
+      "item": "oop.method.internal",
+      "rows": [
+        "oop.method.internal_in_class",
+        "oop.method.internal_in_namespace"
+      ],
+      "reason": "Among the namespace features, one row repeats the class feature: both rows describe a method declared internal that is called inside its own namespace. No mirror pair is set; a second item for the same construct would duplicate the statement."
+    },
+    {
+      "item": "operators.add_sub.add_duration",
+      "rows": [
+        "stdfunc.time.add.add_durations",
+        "stdfunc.time.add.add_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.add_duration_ltime",
+      "rows": [
+        "stdfunc.time.add.add_durations",
+        "stdfunc.time.add.add_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.add_tod_time",
+      "rows": [
+        "stdfunc.time.add.add_duration_to_tod",
+        "stdfunc.time.add.add_tod_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.add_ltod_ltime",
+      "rows": [
+        "stdfunc.time.add.add_duration_to_tod",
+        "stdfunc.time.add.add_ltod_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.add_dt_time",
+      "rows": [
+        "stdfunc.time.add.add_duration_to_dt",
+        "stdfunc.time.add.add_dt_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.add_ldt_ltime",
+      "rows": [
+        "stdfunc.time.add.add_duration_to_dt",
+        "stdfunc.time.add.add_ldt_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_duration",
+      "rows": [
+        "stdfunc.time.sub.sub_durations",
+        "stdfunc.time.sub.sub_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_duration_ltime",
+      "rows": [
+        "stdfunc.time.sub.sub_durations",
+        "stdfunc.time.sub.sub_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_date_date",
+      "rows": [
+        "stdfunc.time.sub.sub_dates",
+        "stdfunc.time.sub.sub_date_date_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_ldate_ldate",
+      "rows": [
+        "stdfunc.time.sub.sub_dates",
+        "stdfunc.time.sub.sub_ldate_ldate_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_tod_time",
+      "rows": [
+        "stdfunc.time.sub.sub_duration_from_tod",
+        "stdfunc.time.sub.sub_tod_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_ltod_ltime",
+      "rows": [
+        "stdfunc.time.sub.sub_duration_from_tod",
+        "stdfunc.time.sub.sub_ltod_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_tod_tod",
+      "rows": [
+        "stdfunc.time.sub.sub_times_of_day",
+        "stdfunc.time.sub.sub_tod_tod_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_ltod_ltod",
+      "rows": [
+        "stdfunc.time.sub.sub_times_of_day",
+        "stdfunc.time.sub.sub_ltod_ltod_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_dt_time",
+      "rows": [
+        "stdfunc.time.sub.sub_duration_from_dt",
+        "stdfunc.time.sub.sub_dt_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_ldt_ltime",
+      "rows": [
+        "stdfunc.time.sub.sub_duration_from_dt",
+        "stdfunc.time.sub.sub_ldt_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_dt_dt",
+      "rows": [
+        "stdfunc.time.sub.sub_dates_and_times",
+        "stdfunc.time.sub.sub_dt_dt_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.add_sub.sub_ldt_ldt",
+      "rows": [
+        "stdfunc.time.sub.sub_dates_and_times",
+        "stdfunc.time.sub.sub_ldt_ldt_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.mul_div_mod.multiply_duration",
+      "rows": [
+        "stdfunc.time.mul_div.mul_duration_by_number",
+        "stdfunc.time.mul_div.mul_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.mul_div_mod.multiply_duration_ltime",
+      "rows": [
+        "stdfunc.time.mul_div.mul_duration_by_number",
+        "stdfunc.time.mul_div.mul_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.mul_div_mod.divide_duration_number",
+      "rows": [
+        "stdfunc.time.mul_div.div_duration_by_number",
+        "stdfunc.time.mul_div.div_time_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.mul_div_mod.divide_duration_number_ltime",
+      "rows": [
+        "stdfunc.time.mul_div.div_duration_by_number",
+        "stdfunc.time.mul_div.div_ltime_function"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.mul_div_mod.divide_duration_duration",
+      "rows": [
+        "stdfunc.time.mul_div.div_durations_to_lint",
+        "stdfunc.time.mul_div.div_time_lint_result"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "operators.mul_div_mod.divide_duration_duration_ltime",
+      "rows": [
+        "stdfunc.time.mul_div.div_durations_to_lint",
+        "stdfunc.time.mul_div.div_ltime_lint_result"
+      ],
+      "reason": "For the functions of time data types, the overloaded and the typed function name are separate rows for the same operator expression."
+    },
+    {
+      "item": "config.synchronization.mutex",
+      "rows": [
+        "synchronization.mutex_data_type",
+        "synchronization.mutex_unlock_function",
+        "synchronization.mutex_lock_function",
+        "synchronization.mutex_trylock_function"
+      ],
+      "reason": "The type and its three functions are of no use without each other, so one item asks for them together; a product that has only some of them is partial."
+    },
+    {
+      "item": "config.synchronization.mutex_methods",
+      "rows": [
+        "synchronization.unlock_method_mutex",
+        "synchronization.lock_method_mutex",
+        "synchronization.trylock_method_mutex"
+      ],
+      "reason": "The three methods come together with the object-oriented form of the type, so one item asks for them; a product that has only some of them is partial."
+    },
+    {
+      "item": "config.synchronization.semaphore",
+      "rows": [
+        "synchronization.semaphore_type_sema",
+        "synchronization.sema_release_function",
+        "synchronization.sema_acquire_function",
+        "synchronization.sema_try_acquire_function"
+      ],
+      "reason": "The type and its three functions are of no use without each other, so one item asks for them together; a product that has only some of them is partial."
+    },
+    {
+      "item": "config.synchronization.semaphore_methods",
+      "rows": [
+        "synchronization.release_method_semaphore",
+        "synchronization.acquire_method_semaphore",
+        "synchronization.try_acquire_method_semaphore"
+      ],
+      "reason": "The three methods come together with the object-oriented form of the type, so one item asks for them; a product that has only some of them is partial."
+    },
+    {
+      "item": "types.unicode_string.literal_u",
+      "rows": [
+        "literals.u_prefix_one_character",
+        "literals.u_prefix_several_characters"
+      ],
+      "reason": "The same prefix u# makes the literal of one character and the literal of a string; the criterion asks for both."
+    },
+    {
+      "item": "types.unicode_string.literal_typed",
+      "rows": [
+        "literals.uchar_prefix",
+        "literals.ustring_prefix"
+      ],
+      "reason": "The two typed forms belong to the two types of the section; the criterion asks for both."
+    },
+    {
+      "item": "config.resource.resource_global",
+      "rows": [
+        "variables.var_global.in_resource",
+        "variables.var_external.in_resource"
+      ],
+      "reason": "A resource has no var_external block of its own: the externals are those of its POUs, and the criterion asks for a global of the resource used through them."
+    },
+    {
+      "item": "variables.var_global.constant_in_resource",
+      "rows": [
+        "variables.var_global.constant_in_resource",
+        "variables.var_external.constant_in_resource"
+      ],
+      "reason": "A resource has no var_external block of its own: the value of the constant is read through a constant external of one of its POUs."
+    },
+    {
+      "item": "types.character.char_literal_to_string",
+      "rows": [
+        "types.elementary.char_literal",
+        "literals.single_quoted_one_space"
+      ],
+      "reason": "The criterion asks for a literal of one character and for the literal of one space, which is a row of its own."
+    },
+    {
+      "item": "types.character.wchar_literal_to_wstring",
+      "rows": [
+        "types.elementary.wchar_literal",
+        "literals.double_quoted_one_space"
+      ],
+      "reason": "The criterion asks for a literal of one character and for the literal of one space, which is a row of its own."
+    },
+    {
+      "item": "types.string.escape_dollar",
+      "rows": [
+        "types.string.escape_dollar",
+        "lexical.dollar_sign"
+      ],
+      "reason": "The row of the character $ asks for nothing but its use in string literals, which this item shows."
+    },
+    {
+      "item": "types.integer.literal_typed",
+      "rows": [
+        "types.integer.typed_literal",
+        "lexical.number_sign"
+      ],
+      "reason": "The row of the character # asks for nothing but its use in literals, which this item shows."
+    },
+    {
+      "item": "oop.function_block.method",
+      "rows": [
+        "oop.function_block.method",
+        "oop.function_block.oofb"
+      ],
+      "reason": "The row of the object-oriented function block is the function block that has methods, which this item declares and calls."
+    },
+    {
+      "item": "config.configuration.configuration_global",
+      "rows": [
+        "config.configuration.configuration",
+        "variables.var_global.in_configuration"
+      ],
+      "reason": "The criterion writes var_global in a configuration, which is a row of its own besides the one of the configuration."
+    },
+    {
+      "item": "types.string.escape_quote",
+      "rows": [
+        "types.string.escape_quote",
+        "types.string.literal_quote_in_single"
+      ],
+      "reason": "The pair $' is used inside single quotes, so the row of the single-quoted literal that holds it asks for the same thing."
+    },
+    {
+      "item": "types.reference.ref_of_variable",
+      "rows": [
+        "types.reference.ref_of_variable",
+        "types.reference.assignment"
+      ],
+      "reason": "The criterion assigns the reference value that ref() returns, which is the row of the assignment too."
+    },
+    {
+      "item": "types.string.escape_double_quote",
+      "rows": [
+        "types.string.escape_double_quote",
+        "types.string.literal_dquote_in_double"
+      ],
+      "reason": "The pair $\" is used inside double quotes, so the row of the double-quoted literal that holds it asks for the same thing."
+    }
+  ]
+}

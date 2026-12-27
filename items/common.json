@@ -1,0 +1,579 @@
+{
+  "area": "common",
+  "title": "共通要素（コメント・文字集合・キーワード・識別子・プラグマ）",
+  "title_en": "Common elements (comments, character set, keywords, identifiers, pragmas)",
+  "items": [
+    {
+      "id": "common.comment.line",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "行コメント //",
+      "title_en": "Line comment //",
+      "criterion": "// から行末までが無視され、文の右側にも行頭にも書ける",
+      "criterion_en": "Text from // up to the end of the line is ignored, whether it starts a line or follows a statement",
+      "page": "index",
+      "section": "common.comment",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.comment.line"
+        }
+      ]
+    },
+    {
+      "id": "common.comment.block_paren_star",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "複数行コメント (* *)",
+      "title_en": "Block comment (* *)",
+      "criterion": "(* と *) で囲んだ部分が複数行にわたっても無視される",
+      "criterion_en": "Text enclosed in (* and *) is ignored, also when it spans several lines",
+      "page": "index",
+      "section": "common.comment",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.comment.block_paren_star"
+        }
+      ]
+    },
+    {
+      "id": "common.comment.block_slash_star",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "複数行コメント /* */",
+      "title_en": "Block comment /* */",
+      "criterion": "/* と */ で囲んだ部分が複数行にわたっても無視される",
+      "criterion_en": "Text enclosed in /* and */ is ignored, also when it spans several lines",
+      "page": "index",
+      "section": "common.comment",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.comment.block_slash_star"
+        }
+      ]
+    },
+    {
+      "id": "common.comment.nested_paren_star",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入れ子のコメント（(* *)）",
+      "title_en": "Nested comments with (* *)",
+      "criterion": "(* a (* b *) c *) を書くと、内側の *) で閉じずに全体が 1 つのコメントになり、コンパイルできる",
+      "criterion_en": "(* a (* b *) c *) is one whole comment (the inner *) does not close it) and compiles",
+      "page": "index",
+      "section": "common.comment",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.comment.nested_paren_star"
+        }
+      ]
+    },
+    {
+      "id": "common.comment.nested_slash_star",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入れ子のコメント（/* */）",
+      "title_en": "Nested comments with /* */",
+      "criterion": "/* a /* b */ c */ を書くと、内側の */ で閉じずに全体が 1 つのコメントになり、コンパイルできる",
+      "criterion_en": "/* a /* b */ c */ is one whole comment (the inner */ does not close it) and compiles",
+      "page": "index",
+      "section": "common.comment",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.comment.nested_slash_star"
+        }
+      ]
+    },
+    {
+      "id": "common.comment.in_string_literal",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字列リテラルの中のコメントの記号",
+      "title_en": "Comment marks inside a string literal",
+      "criterion": "s := 'a (* b *) // c'; で、文字列リテラルの中の (* や // がコメントの始まりとして扱われず、s が 'a (* b *) // c' になる",
+      "criterion_en": "In s := 'a (* b *) // c';, the (* and // inside the string literal do not start a comment, and s becomes 'a (* b *) // c'",
+      "page": "index",
+      "section": "common.comment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.character_set.iso10646",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ISO/IEC 10646 の文字集合（コメント）",
+      "title_en": "ISO/IEC 10646 character set (comments)",
+      "criterion": "日本語など ASCII 以外の文字（基本多言語面の文字）をコメントに書いてもコンパイルできる",
+      "criterion_en": "Non-ASCII characters of the basic multilingual plane, such as Japanese, are accepted in comments",
+      "page": "index",
+      "section": "common.character_set",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.character_set.iso10646"
+        }
+      ]
+    },
+    {
+      "id": "common.character_set.iso10646_string_literal",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ISO/IEC 10646 の文字集合（文字列リテラル）",
+      "title_en": "ISO/IEC 10646 character set (string literals)",
+      "criterion": "日本語など ASCII 以外の文字（基本多言語面の文字）を文字列リテラルに書いてもコンパイルできる",
+      "criterion_en": "Non-ASCII characters of the basic multilingual plane, such as Japanese, are accepted in string literals",
+      "page": "index",
+      "section": "common.character_set",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.character_set.iso10646"
+        }
+      ]
+    },
+    {
+      "id": "common.character_set.comment_range",
+      "kind": "behavior",
+      "basis": "standard",
+      "title": "コメントに書ける文字の範囲",
+      "title_en": "Range of characters in comments",
+      "criterion": "é、温、基本多言語面の外の文字（U+20BB7 など）をコメントに書いて試す（マニュアルか試験）。どれも書けるなら iso10646_all、基本多言語面の外の文字だけ書けないなら bmp_only、温 か é も書けないなら some_languages、ASCII だけなら ascii_only、それ以外は other",
+      "criterion_en": "Write é, 温 and U+20BB7 (non-BMP) in a comment (manual or test). All accepted: iso10646_all; all but U+20BB7: bmp_only; 温 or é also rejected: some_languages; ASCII only: ascii_only; else other",
+      "choices": [
+        "iso10646_all",
+        "bmp_only",
+        "some_languages",
+        "ascii_only",
+        "other"
+      ],
+      "choice_labels": {
+        "iso10646_all": "ISO/IEC 10646 の全体（基本多言語面の外も）",
+        "bmp_only": "基本多言語面だけ",
+        "some_languages": "一部の言語の文字だけ（Shift_JIS の範囲など）",
+        "ascii_only": "ASCII だけ"
+      },
+      "choice_labels_en": {
+        "iso10646_all": "all of ISO/IEC 10646 (outside the BMP too)",
+        "bmp_only": "basic multilingual plane only",
+        "some_languages": "some languages only (such as the Shift_JIS range)",
+        "ascii_only": "ASCII only"
+      },
+      "page": "index",
+      "section": "common.character_set",
+      "rows": []
+    },
+    {
+      "id": "common.character_set.string_literal_range",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "文字列リテラルに書ける文字の範囲",
+      "title_en": "Range of characters in string literals",
+      "criterion": "é、温、基本多言語面の外の文字（U+20BB7 など）を、製品にあるどれかの文字列リテラル（'…'、\"…\"、U#'…' など）に書いて試す（マニュアルか試験）。どれも書けるなら iso10646_all、基本多言語面の外の文字だけ書けないなら bmp_only、温 か é も書けないなら some_languages、ASCII だけなら ascii_only、それ以外は other",
+      "criterion_en": "Write é, 温, U+20BB7 (non-BMP) in any string literal (manual or test). All accepted: iso10646_all; all but U+20BB7: bmp_only; 温 or é also rejected: some_languages; ASCII only: ascii_only; else other",
+      "choices": [
+        "iso10646_all",
+        "bmp_only",
+        "some_languages",
+        "ascii_only",
+        "other"
+      ],
+      "choice_labels": {
+        "iso10646_all": "ISO/IEC 10646 の全体（基本多言語面の外も）",
+        "bmp_only": "基本多言語面だけ",
+        "some_languages": "一部の言語の文字だけ（Shift_JIS の範囲など）",
+        "ascii_only": "ASCII だけ"
+      },
+      "choice_labels_en": {
+        "iso10646_all": "all of ISO/IEC 10646 (outside the BMP too)",
+        "bmp_only": "basic multilingual plane only",
+        "some_languages": "some languages only (such as the Shift_JIS range)",
+        "ascii_only": "ASCII only"
+      },
+      "page": "index",
+      "section": "common.character_set",
+      "rows": []
+    },
+    {
+      "id": "common.character_set.source_encoding",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "ソースコードのエンコーディング",
+      "title_en": "Encoding of the source text",
+      "criterion": "ASCII 以外の文字（é や 温）をコメントに入れた ST のソースファイルを各方式で保存して読ませる（マニュアルか試験）。文字化けもエラーもなく読める方式が UTF-8 なら utf8、UTF-16 なら utf16、Shift_JIS なら shift_jis、Latin-1 なら latin1、それ以外（複数の方式を含む）は other",
+      "criterion_en": "Save ST source with é or 温 in a comment in each encoding (manual or test). Read cleanly as UTF-8: utf8; UTF-16: utf16; Shift_JIS: shift_jis; Latin-1: latin1; else (several too) other",
+      "choices": [
+        "utf8",
+        "utf16",
+        "shift_jis",
+        "latin1",
+        "other"
+      ],
+      "choice_labels": {
+        "utf8": "UTF-8",
+        "utf16": "UTF-16",
+        "shift_jis": "Shift_JIS",
+        "latin1": "Latin-1（ISO 8859-1）"
+      },
+      "choice_labels_en": {
+        "utf8": "UTF-8",
+        "utf16": "UTF-16",
+        "shift_jis": "Shift_JIS",
+        "latin1": "Latin-1 (ISO 8859-1)"
+      },
+      "page": "index",
+      "section": "common.character_set",
+      "rows": []
+    },
+    {
+      "id": "common.keyword.case_insensitive",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "キーワードの大文字・小文字を区別しない",
+      "title_en": "Keywords are not case sensitive",
+      "criterion": "end_if と END_IF のように大文字・小文字を変えて書いたキーワードを同じものとして受け付ける",
+      "criterion_en": "A keyword written in lower case, upper case or mixed case, for example end_if and END_IF, is accepted as the same keyword",
+      "page": "index",
+      "section": "common.keyword",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.identifier.lower_case_letters"
+        }
+      ]
+    },
+    {
+      "id": "common.keyword.reserved_variable_name",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "キーワードを変数名に使ったときのエラー",
+      "title_en": "Error for a keyword used as a variable name",
+      "criterion": "キーワード（例: var、repeat）を変数名に使うと拒否される",
+      "criterion_en": "Using a keyword such as var or repeat to name a variable is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "common.keyword",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.keyword.reserved_type_name",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "キーワードを型名に使ったときのエラー",
+      "title_en": "Error for a keyword used as a type name",
+      "criterion": "キーワード（例: var、repeat）を型名に使うと拒否される",
+      "criterion_en": "Using a keyword such as var or repeat to name a type is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "common.keyword",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.identifier.upper_case_and_digits",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "英大文字と数字の識別子",
+      "title_en": "Identifiers of capital letters and digits",
+      "criterion": "PUMP12 のように英大文字で始まり数字を含む名前を変数名に使える",
+      "criterion_en": "A name such as PUMP12, starting with a capital letter and containing digits, can name a variable",
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.identifier.upper_case_and_digits"
+        }
+      ]
+    },
+    {
+      "id": "common.identifier.mixed_case_inner_underscore",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "大小文字混在の識別子",
+      "title_en": "Identifiers with mixed case",
+      "criterion": "MotorSpd2 のように大小文字を混ぜた名前を使える",
+      "criterion_en": "Names mixing cases, like MotorSpd2, are accepted",
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.identifier.mixed_case_inner_underscore"
+        }
+      ]
+    },
+    {
+      "id": "common.identifier.inner_underscore",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "途中のアンダースコアを含む識別子",
+      "title_en": "Identifiers with inner underscores",
+      "criterion": "D2E_F3 のように途中に 1 つずつアンダースコアを入れた名前を使える",
+      "criterion_en": "Names holding single underscores between characters, like D2E_F3, are accepted",
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.identifier.mixed_case_inner_underscore"
+        }
+      ]
+    },
+    {
+      "id": "common.identifier.leading_underscore",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "アンダースコアで始まる識別子",
+      "title_en": "Identifiers starting with an underscore",
+      "criterion": "_hi_jk_lmn のように 1 つのアンダースコアで始まる名前を使える",
+      "criterion_en": "A name that begins with one underscore, such as _hi_jk_lmn, is accepted",
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.identifier.leading_underscore"
+        }
+      ]
+    },
+    {
+      "id": "common.identifier.case_insensitive",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "識別子の大文字・小文字を区別しない",
+      "title_en": "Identifiers are not case sensitive",
+      "criterion": "Abc、abc、ABC が同じ変数を指す",
+      "criterion_en": "Abc, abc and ABC refer to the same variable",
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.identifier.lower_case_letters"
+        }
+      ]
+    },
+    {
+      "id": "common.identifier.invalid_forms_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "数字で始まる識別子のエラー",
+      "title_en": "Error for identifiers that start with a digit",
+      "criterion": "数字で始まる名前（5op）が拒否される",
+      "criterion_en": "A name that starts with a digit (5op) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.identifier.double_underscore_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "連続するアンダースコアを含む識別子のエラー",
+      "title_en": "Error for identifiers with two underscores in a row",
+      "criterion": "連続するアンダースコアを含む名前（s__t）が拒否される",
+      "criterion_en": "A name that holds two underscores in a row (s__t) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.identifier.trailing_underscore_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "末尾がアンダースコアの識別子のエラー",
+      "title_en": "Error for identifiers that end with an underscore",
+      "criterion": "末尾がアンダースコアの名前（uvw_）が拒否される",
+      "criterion_en": "A name that ends with an underscore (uvw_) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.identifier.non_ascii_letters",
+      "kind": "feature",
+      "basis": "page_interpretation",
+      "title": "多バイト文字を含む識別子",
+      "title_en": "Identifiers with multibyte letters",
+      "criterion": "日本語などの印刷可能な多バイト文字を含む名前を変数名に使える",
+      "criterion_en": "A variable name containing printable multibyte characters such as Japanese is accepted",
+      "page": "index",
+      "section": "common.identifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "common.identifier.max_length",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "識別子の最大文字数",
+      "title_en": "Maximum length of an identifier",
+      "criterion": "1 つの変数名の文字数に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Characters in one variable name: a fixed number (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "common.identifier",
+      "rows": []
+    },
+    {
+      "id": "common.pragma.braces",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プラグマ { }",
+      "title_en": "Pragma { }",
+      "criterion": "{ と } で囲んだプラグマを宣言や文の間に書いてもコンパイルできる",
+      "criterion_en": "A pragma enclosed in { and } may be written between declarations or statements and the program still compiles",
+      "page": "index",
+      "section": "common.pragma",
+      "group": null,
+      "rows": [
+        {
+          "row": "common.pragma.braces"
+        }
+      ]
+    },
+    {
+      "id": "common.pragma.escaping",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "プラグマ内で使えない文字とエスケープ方法",
+      "title_en": "Characters not allowed inside a pragma and how to escape them",
+      "criterion": "プラグマの値に } を入れる方法: 引用符の中に書ける（{attribute 'x' := 'a}b'}）なら inside_quotes、エスケープ文字を使うなら escaped、入れられないなら not_possible、ほかの方法なら other（方法を notes に書く）",
+      "criterion_en": "How a pragma can hold } in a value: between quotes ({attribute 'x' := 'a}b'}): inside_quotes; with an escape character: escaped; not at all: not_possible; another way: other (say how in notes)",
+      "choices": [
+        "inside_quotes",
+        "escaped",
+        "not_possible",
+        "other"
+      ],
+      "choice_labels": {
+        "inside_quotes": "引用符の中なら書ける",
+        "escaped": "エスケープ文字で書く",
+        "not_possible": "入れられない"
+      },
+      "choice_labels_en": {
+        "inside_quotes": "allowed inside quotes",
+        "escaped": "with an escape character",
+        "not_possible": "not possible"
+      },
+      "page": "index",
+      "section": "common.pragma",
+      "rows": []
+    },
+    {
+      "id": "common.pragma.syntax",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "プラグマ内のキーと値の構文",
+      "title_en": "Syntax of keys and values inside a pragma",
+      "criterion": "名前に値を与えるプラグマの書き方: {k := 40} の形なら key_value、{attribute 'k' := '40'} の形なら attribute、両方の形があれば both、そのようなプラグマがなければ none、それ以外は other（形を notes に書く）",
+      "criterion_en": "How a pragma gives a value to a name: {k := 40}: key_value; {attribute 'k' := '40'}: attribute; both forms: both; no such pragma: none; another form: other (write the form in notes)",
+      "choices": [
+        "key_value",
+        "attribute",
+        "both",
+        "none",
+        "other"
+      ],
+      "choice_labels": {
+        "key_value": "{k := 40} の形",
+        "attribute": "{attribute 'k' := '40'} の形",
+        "both": "両方の形を使える",
+        "none": "値を与えるプラグマがない"
+      },
+      "choice_labels_en": {
+        "key_value": "{k := 40} form",
+        "attribute": "{attribute 'k' := '40'} form",
+        "both": "both forms",
+        "none": "no such pragma"
+      },
+      "page": "index",
+      "section": "common.pragma",
+      "rows": []
+    },
+    {
+      "id": "common.pragma.unknown",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "未知のプラグマ",
+      "title_en": "Unknown pragmas",
+      "criterion": "x := 1; の前に製品が知らないプラグマ {zz_unknown} を書いても、ビルドが通る",
+      "criterion_en": "With a pragma the product does not know, {zz_unknown}, put before x := 1;, the build passes",
+      "page": "index",
+      "section": "common.pragma",
+      "rows": []
+    },
+    {
+      "id": "common.conditional_compilation.defined_name",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "名前の定義の有無による条件付きコンパイル",
+      "title_en": "Conditional compilation on a defined name",
+      "criterion": "製品の書き方で名前を定義し、定義したときだけ有効な部分と、定義しないときだけ有効な部分を書く。定義の有無に応じて片方だけがコンパイルされれば yes",
+      "criterion_en": "In the product's syntax, define a name and write one part valid only when it is defined and one only when it is not; only the matching part is compiled: yes",
+      "page": "index",
+      "section": "common.conditional_compilation",
+      "rows": []
+    },
+    {
+      "id": "common.conditional_compilation.value_condition",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "値を調べる条件付きコンパイル",
+      "title_en": "Conditional compilation on a value",
+      "criterion": "値を持つ名前（定義した名前や定数）を製品の書き方で用意し、その値を調べる条件（値が 1 か、など）を書く。条件に合う部分だけがコンパイルされれば yes",
+      "criterion_en": "Provide a name with a value (a defined name or a constant) in the product's syntax and test its value (is it 1, ...) in the condition; only the matching part is compiled: yes",
+      "page": "index",
+      "section": "common.conditional_compilation",
+      "rows": []
+    },
+    {
+      "id": "common.conditional_compilation.syntax",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "条件付きコンパイルの書き方",
+      "title_en": "Form of conditional compilation",
+      "criterion": "条件付きコンパイルの書き方が {if 条件} 〜 {end_if} の形なら pragma_if、{#if 条件}・{#ifdef 名前} 〜 {#endif} の形なら preprocessor、ほかの形なら other とし、備考に書き方を書く",
+      "criterion_en": "pragma_if for the form {if condition} ... {end_if}, preprocessor for {#if condition} or {#ifdef name} ... {#endif}, other for any other form (write the form in the note)",
+      "choices": [
+        "pragma_if",
+        "preprocessor",
+        "other"
+      ],
+      "choice_labels": {
+        "pragma_if": "{if 条件} 〜 {end_if} の形",
+        "preprocessor": "{#if}・{#ifdef} 〜 {#endif} の形"
+      },
+      "choice_labels_en": {
+        "pragma_if": "{if ...} ... {end_if} form",
+        "preprocessor": "{#if} or {#ifdef} ... {#endif} form"
+      },
+      "page": "index",
+      "section": "common.conditional_compilation",
+      "rows": []
+    }
+  ]
+}

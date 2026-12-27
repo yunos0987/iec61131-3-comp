@@ -1,0 +1,144 @@
+{
+  "product": "kv-studio",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV-8000シリーズ ST言語プログラミングマニュアル (084699, 3訂1版)"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "There are no tasks: a program (module) of the fixed-cycle kind gets its own period in the CPU system settings; 4 in a project.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-7 モジュール（定周期モジュール, 4-83）"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "There are no tasks: a program (module) of the interrupt kind gets a cause of a unit in the CPU system settings; 64 in a project.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-7 モジュール（割り込みモジュール, 4-85）"
+        }
+      ]
+    },
+    "config.task.preemptive": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Between modules of the fixed-cycle and interrupt kinds; three priorities.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-7 モジュール（定周期モジュール, 4-83）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-7 モジュール（割り込みモジュール, 4-85）"
+        }
+      ]
+    },
+    "config.task.interval_resolution": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "finer_than_1ms",
+      "notes": "0.01 ms, for periods up to 6000 ms.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-7 モジュール（定周期モジュール, 4-83）"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s2",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s2",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s2",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s2",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    }
+  }
+}

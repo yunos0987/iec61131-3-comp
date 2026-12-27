@@ -1,0 +1,18 @@
+{
+  "id": "studio5000",
+  "vendor": "Rockwell Automation, Inc.",
+  "name": "Studio 5000 Logix Designer",
+  "short_name": "Studio 5000",
+  "aliases": ["Logix Designer", "RSLogix 5000"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://compatibility.rockwellautomation.com/",
+  "variants": [
+    {"id": "controllogix", "name": "ControlLogix"},
+    {"id": "guardlogix", "name": "GuardLogix"},
+    {"id": "compactlogix", "name": "CompactLogix"},
+    {"id": "compact-guardlogix", "name": "Compact GuardLogix"}
+  ],
+  "default_variant": "controllogix",
+  "versions": [{"id": "v38.00.00", "date": "2025-09"}]
+}

@@ -1,0 +1,10 @@
+{
+  "product": "demo-alpha",
+  "sources": {
+    "s1": {"type": "vendor_statement", "url": "https://docs.demo-alpha.example/manual/conformance.html", "title": "Demo conformance list"}
+  },
+  "rows": {
+    "demo.sfc.step": {"status": "yes", "src": [{"ref": "s1"}]},
+    "alpha.lit.two": {"status": "yes", "src": [{"ref": "s1"}]}
+  }
+}

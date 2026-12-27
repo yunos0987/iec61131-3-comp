@@ -1,0 +1,2770 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/pointer/references-s7-1200-g2-s7-1500/basic-information-about-references-s7-1200-g2-s7-1500",
+      "title": "Basic information about references - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/pointer/references-s7-1200-g2-s7-1500/declaring-references-s7-1200-g2-s7-1500",
+      "title": "Declaring references - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/array/basic-information-on-array",
+      "title": "Basic information on ARRAY - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/array/addressing-array-components",
+      "title": "Addressing ARRAY components - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/struct-data-structure-anonymous-structures/addressing-struct-elements",
+      "title": "Addressing STRUCT elements - STEP 7 V21.1 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/value-assignments",
+      "title": "Value assignments - STEP 7 V21.1 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/operators-and-operator-precedence",
+      "title": "Operators and operator precedence - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/logical-expressions",
+      "title": "Logical expressions - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/arithmetic-expressions",
+      "title": "Arithmetic expressions - STEP 7 V21.1 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/overview-of-the-valid-data-types",
+      "title": "Overview of the valid data types - STEP 7 V21.1 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/using-and-addressing-operands/constants/data-types-of-constants",
+      "title": "Data types of constants - STEP 7 V21.1 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/relational-expressions",
+      "title": "Relational expressions - STEP 7 V21.1 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/floating-point-numbers/invalid-floating-point-numbers",
+      "title": "Invalid floating-point numbers - STEP 7 V21.1 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/using-and-addressing-operands/addressing-operands/addressing-variables-in-data-blocks/addressing-areas-of-a-tag-with-slice-access-s7-1200-s7-1500",
+      "title": "Addressing areas of a tag with slice access - STEP 7 V21.1 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://cache.industry.siemens.com/dl/files/040/90885040/att_970576/v1/81318674_Programming_guideline_DOC_v16_en.pdf",
+      "title": "Programming Guideline for S7-1200/1500, V1.6"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-functions",
+      "title": "Calling functions - STEP 7 V21.1 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-function-blocks",
+      "title": "Calling function blocks - STEP 7 V21.1 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/conversion-operations-s7-1200-s7-1200-g2-s7-1500/ref-create-a-reference-to-a-tag-s7-1500",
+      "title": "REF: Create a reference to a tag - STEP 7 V21.1 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/floating-point-numbers-s7-1200-g2-s7-1500/implicit-conversion-of-lreal-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of LREAL - STEP 7 V21.1 online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/floating-point-numbers-s7-1200/implicit-conversion-of-lreal-s7-1200",
+      "title": "Implicit conversion of LREAL - STEP 7 V21.1 online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/overview-of-data-type-conversion-s7-1200-g2-s7-1500",
+      "title": "Overview of data type conversion - STEP 7 V21.1 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/overview-of-data-type-conversion-s7-1200",
+      "title": "Overview of data type conversion - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "operators.dereference.read_write": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Examples"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.dereference.null_error": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "A programming error is reported at run time.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "Initialization"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.array_access.array_of_array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "An array cannot be the element type of an array.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.array_access.max_dimensions": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "fixed_limit",
+      "limit": 6,
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.array_access.max_index_range": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "fixed_limit",
+      "notes": "-2147483648 to 2147483647; -32768 to 32767 in blocks with standard access.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Introduction"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Introduction"
+        }
+      ]
+    },
+    "operators.array_access.runtime_subscript_out_of_range": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The S7-1500 goes to stop unless the error is handled; the S7-1200 writes a diagnostic entry and stays in run.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Error handling for ARRAY access"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Addressing STRUCT elements"
+        }
+      ]
+    },
+    "operators.member_access.chained": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Addressing STRUCT elements"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Addressing STRUCT elements"
+        }
+      ]
+    },
+    "operators.assignment.chained": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Multiple value assignments"
+        }
+      ]
+    },
+    "operators.precedence.parentheses": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.precedence.levels": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.expt.left_associative": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Data types of logical expressions"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.mixed_width": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.expt.integer_base": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The result is a floating-point number.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The signs take integers, floating-point numbers, time and ltime.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The signs take integers, floating-point numbers, time and ltime.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_number": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not usable while the IEC check is set (the default).",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        },
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s22",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.unary_plus_minus.plus_duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.add_duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.mul_div_mod.multiply_duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.mul_div_mod.divide_duration_number_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.add_ltod_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_ltod_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_ltod_ltod": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.add_dt_time": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_dt_time": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_dt_dt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.add_ldt_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_ldt_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_date_date": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "partial",
+        "notes": "The result is an ltime. Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "Not usable while the IEC check is set (the default).",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Data types of arithmetic expressions"
+          },
+          {
+            "ref": "s22",
+            "loc": "Implicit conversion"
+          }
+        ]
+      }
+    ],
+    "operators.add_sub.sub_ldate_ldate": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "A duration can be divided only by an integer.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration_ltime": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "A duration can be divided only by an integer.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.mul_div_mod.number_times_duration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The duration is the first operand.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Data types of arithmetic expressions"
+        }
+      ]
+    },
+    "operators.add_sub.mixed_int_real": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "With the IEC check switched off. With it on, the default, 1.5 counts as an lreal, which a real does not take; `i + real#1.5` is accepted.",
+        "src": [
+          {
+            "ref": "s11",
+            "loc": "Data types of non-typed constants"
+          },
+          {
+            "ref": "s19",
+            "loc": "Implicit conversion options"
+          },
+          {
+            "ref": "s21",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "1.5 counts as an lreal, and the S7-1200 has no implicit conversion from lreal to real; `i + real#1.5` is accepted.",
+        "src": [
+          {
+            "ref": "s11",
+            "loc": "Data types of non-typed constants"
+          },
+          {
+            "ref": "s20",
+            "loc": "Options for implicit conversion"
+          }
+        ]
+      }
+    ],
+    "operators.comparison.gt": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.eq_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.ne_unsigned": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data types of relational expressions"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.equality.duration_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.comparison.ltod": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.equality.ltod": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.comparison.dt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.equality.dt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.comparison.ldt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.equality.ldt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Data types of relational expressions"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "operators.comparison.string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.comparison.string_unequal_length": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.comparison.wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.equality.string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.equality.wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.equality.multi_element": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "From firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Availability of comparison of structures"
+        }
+      ]
+    },
+    "operators.equality.array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "From firmware V2.0 of the S7-1500 and V4.2 of the S7-1200.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Availability of comparison of structures"
+        }
+      ]
+    },
+    "operators.mul_div_mod.denormal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "flush_to_zero",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.X0`, the programming guideline `v.%X0`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.word_bit": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.X0`, the programming guideline `v.%X0`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.dword_bit": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.X0`, the programming guideline `v.%X0`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.write_target": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.X0`, the programming guideline `v.%X0`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.word_byte": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.B0`. The examples with `%` in the programming guideline are for a bit, a word and a dword.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.dword_byte": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.B0`. The examples with `%` in the programming guideline are for a bit, a word and a dword.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.dword_word": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The help writes `v.W0`, the programming guideline `v.%W0`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s15",
+          "loc": "3.6.6 Slice access"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "The help writes `v.X0`, the programming guideline `v.%X0`.",
+        "src": [
+          {
+            "ref": "s14",
+            "loc": "Syntax"
+          },
+          {
+            "ref": "s15",
+            "loc": "3.6.6 Slice access"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lword type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.partial_access.lword_byte": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "The help writes `v.B0`. The examples with `%` in the programming guideline are for a bit, a word and a dword.",
+        "src": [
+          {
+            "ref": "s14",
+            "loc": "Syntax"
+          },
+          {
+            "ref": "s15",
+            "loc": "3.6.6 Slice access"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lword type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.partial_access.lword_word": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "The help writes `v.W0`, the programming guideline `v.%W0`.",
+        "src": [
+          {
+            "ref": "s14",
+            "loc": "Syntax"
+          },
+          {
+            "ref": "s15",
+            "loc": "3.6.6 Slice access"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lword type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.partial_access.lword_dword": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "The help writes `v.D0`, the programming guideline `v.%D0`.",
+        "src": [
+          {
+            "ref": "s14",
+            "loc": "Syntax"
+          },
+          {
+            "ref": "s15",
+            "loc": "3.6.6 Slice access"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lword type.",
+        "src": [
+          {
+            "ref": "s10",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "operators.partial_access.on_literal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants cannot be addressed this way.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Call options"
+        }
+      ]
+    },
+    "operators.call.nested_call": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "operators.call.function_statement": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Call options"
+        }
+      ]
+    },
+    "operators.call.discarded_result": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Call options"
+        }
+      ]
+    },
+    "operators.call.function_statement_informal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arguments are given by name. Only a call with a single argument may leave the name out.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Parameter list"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and_then": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The operators are and, &, or and xor.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or_else": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The operators are and, &, or and xor.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operators and their order of evaluation"
+        }
+      ]
+    },
+    "operators.ref.assign": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference is set with `:=` and ref().",
+        "src": [
+          {
+            "ref": "s7",
+            "loc": "Operators and their order of evaluation"
+          },
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.ref.targets": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference is set with `:=` and ref().",
+        "src": [
+          {
+            "ref": "s7",
+            "loc": "Operators and their order of evaluation"
+          },
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.ref.target_struct_member": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference is set with `:=` and ref().",
+        "src": [
+          {
+            "ref": "s7",
+            "loc": "Operators and their order of evaluation"
+          },
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.ref.target_fb_instance": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference is set with `:=` and ref().",
+        "src": [
+          {
+            "ref": "s7",
+            "loc": "Operators and their order of evaluation"
+          },
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.ref.distinct_from_assignment": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference is set with `:=` and ref().",
+        "src": [
+          {
+            "ref": "s7",
+            "loc": "Operators and their order of evaluation"
+          },
+          {
+            "ref": "s18",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ],
+    "operators.partial_access.bit_shorthand": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The form is `v.X6` or `v.%X6`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Comparison of character strings"
+        }
+      ]
+    },
+    "operators.array_access.max_elements": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "other",
+      "notes": "No number of elements is given: the bounds are dint values in blocks with optimized access and int values in the others, and the size of the data block and the memory of the CPU set the limit.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "operators.dereference.multiple": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "A reference cannot point to a reference.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "References need an S7-1500.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Using references in the program"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2791 @@
+{
+  "product": "kv-studio",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "KV-8000シリーズ ST言語プログラミングマニュアル (084699, 3訂1版)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "KV STUDIO Ver.12 for KV-X500/X300 シリーズ ユーザーズマニュアル (084916, 2045-1)"
+    }
+  },
+  "statements": {
+    "types.integer.sint": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.lint": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.lint_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.integer.ulint": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.ulint_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.integer.literal_decimal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.real.lreal_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.real.integer_literal_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.lword": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bit_string.lword_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.bool.literal_typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        },
+        {
+          "ref": "s2",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "types.duration.time": [
+      {
+        "variants": [
+          "kv-x"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+          },
+          {
+            "ref": "s1",
+            "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "kv-8000"
+        ],
+        "status": "no",
+        "notes": "Not in the manual's table of variable data types.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "2 変数プログラミング（データ型, 2-16）"
+          }
+        ]
+      }
+    ],
+    "types.duration.time_initial_value": [
+      {
+        "variants": [
+          "kv-x"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+          },
+          {
+            "ref": "s1",
+            "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "kv-8000"
+        ],
+        "status": "no",
+        "notes": "Not in the manual's table of variable data types.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "2 変数プログラミング（データ型, 2-16）"
+          }
+        ]
+      }
+    ],
+    "types.duration.ltime": [
+      {
+        "variants": [
+          "kv-x"
+        ],
+        "status": "no",
+        "notes": "Not in the manual's table of variable data types; `time` has 1 ns steps.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "kv-8000"
+        ],
+        "status": "no",
+        "notes": "Not in the manual's table of variable data types.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "2 変数プログラミング（データ型, 2-16）"
+          }
+        ]
+      }
+    ],
+    "types.duration.ltime_initial_value": [
+      {
+        "variants": [
+          "kv-x"
+        ],
+        "status": "no",
+        "notes": "Not in the manual's table of variable data types; `time` has 1 ns steps.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "kv-8000"
+        ],
+        "status": "no",
+        "notes": "Not in the manual's table of variable data types.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "2 変数プログラミング（データ型, 2-16）"
+          }
+        ]
+      }
+    ],
+    "types.duration.unit_d": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_d_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_h": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_h_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_m": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_m_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_s": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_s_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_ms": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_ms_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_ns": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_ns_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_ns_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "same_as_ltime",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "same_as_ltime",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        },
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.dt": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "A double-byte character such as Shift-JIS takes 2 bytes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.string.string_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.literal_typed_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        },
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "crlf",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "value": "other",
+      "notes": "The character code set for the project language, such as Shift-JIS for Japanese.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.string.storage_size": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "value": "other",
+      "notes": "(characters + 1) bytes rounded up to an even number of bytes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct.fb_member_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Function block types are not among the member types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct.max_members": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "fixed_limit",
+      "limit": 2048,
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct.max_nesting": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "fixed_limit",
+      "limit": 8,
+      "notes": "s.a counts as 1 level; structures and unions together.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列型変数の記載, 4-17）"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列型変数の記載, 4-17）"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Element numbers run from 0 to 1073741824.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        }
+      ]
+    },
+    "types.array.element_string_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "With the type in front, such as `uint#16#a6`, or as `H00A6`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "With the type in front, such as `uint#2#1010_0110`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "With the type in front, such as `uint#8#246`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-62）"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "nonzero_is_true",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "types.duration.unit_us_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "The unit is printed as μs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-5 定数（4-63）"
+        }
+      ]
+    },
+    "types.duration.unit_us": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.duration.unit_us_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.duration.prefix_short_lt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Not in the table of special characters.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.enum.default_first_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.enum.unqualified_literal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.named_value.without_base_type_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.named_value.initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only structures and unions can be defined as types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no reference types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.reference.variable_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no reference types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.reference.initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no reference types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.array.element_reference_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no reference types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.array.element_enum_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A member has a name, a type, an offset and a comment, but no initial value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.struct.fb_member_initial_value_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Function block types are not among the member types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "types.struct_relative_location.at_offset_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The offset is a number of words, and for a `bool` member also a bit.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体メンバのオフセット指定, 4-22）"
+        }
+      ]
+    },
+    "types.struct_relative_location.overlap_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Two members at one offset are an error; the union type is separate.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付録 変換で発生するエラー（785）"
+        }
+      ]
+    },
+    "types.struct_absolute_location.full_address_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A member has a name, a type, an offset and a comment, but no address.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "Defined in a window. The members share their memory, but there are no `byte` and `word` types: a `uint` and an array of 16 `bool` can overlap, for example.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（共用体, 4-23）"
+        }
+      ]
+    },
+    "types.array.fb_element_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The variable itself is declared as an array of `ton`; an array type cannot be given a name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体・共用体の定義, 4-28）"
+        }
+      ]
+    },
+    "types.array.element_struct_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "An array is not among the element types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（配列の仕様, 4-16）"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（種類, 4-97）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Only in-out arguments can have a variable length.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.string.wchar_access": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "Not in the manual's table of variable data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    }
+  }
+}

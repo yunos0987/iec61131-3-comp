@@ -1,0 +1,732 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-function-blocks",
+      "title": "Calling function blocks - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-functions",
+      "title": "Calling functions - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/overview-of-data-type-conversion-s7-1200-g2-s7-1500",
+      "title": "Overview of data type conversion - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/overview-of-data-type-conversion-s7-1200",
+      "title": "Overview of data type conversion - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/arithmetic-expressions",
+      "title": "Arithmetic expressions - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character-strings/wstring-s7-1200-s7-1200-g2-s7-1500",
+      "title": "WSTRING - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/string-s7-1200-g2-s7-1500/implicit-conversion-of-wchar-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of WCHAR - STEP 7 V21.1 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/character-strings-s7-1200/implicit-conversion-of-wchar-s7-1200",
+      "title": "Implicit conversion of WCHAR - STEP 7 V21.1 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/integers-s7-1200-g2-s7-1500/implicit-conversion-of-int-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/integers-s7-1200/implicit-conversion-of-int-s7-1200",
+      "title": "Implicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/integers-s7-1200-g2-s7-1500/implicit-conversion-of-uint-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of UINT - STEP 7 V21.1 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/integers-s7-1200/implicit-conversion-of-uint-s7-1200",
+      "title": "Implicit conversion of UINT - STEP 7 V21.1 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/integers-s7-1200-g2-s7-1500/implicit-conversion-of-dint-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of DINT - STEP 7 V21.1 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/integers-s7-1200/implicit-conversion-of-dint-s7-1200",
+      "title": "Implicit conversion of DINT - STEP 7 V21.1 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/floating-point-numbers-s7-1200-g2-s7-1500/implicit-conversion-of-real-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of REAL - STEP 7 V21.1 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/floating-point-numbers-s7-1200/implicit-conversion-of-real-s7-1200",
+      "title": "Implicit conversion of REAL - STEP 7 V21.1 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/floating-point-numbers-s7-1200-g2-s7-1500/implicit-conversion-of-lreal-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of LREAL - STEP 7 V21.1 online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/floating-point-numbers-s7-1200/implicit-conversion-of-lreal-s7-1200",
+      "title": "Implicit conversion of LREAL - STEP 7 V21.1 online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/timers-s7-1200-g2-s7-1500/implicit-conversion-of-ltime-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of LTIME - STEP 7 V21.1 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/timers-s7-1200-g2-s7-1500/implicit-conversion-of-time-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of TIME - STEP 7 V21.1 online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/overview-of-the-valid-data-types",
+      "title": "Overview of the valid data types - STEP 7 V21.1 online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/date-and-time-of-day-s7-1200-g2-s7-1500/implicit-conversion-of-tod-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of TOD - STEP 7 V21.1 online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/date-and-time-of-day-s7-1200-g2-s7-1500/implicit-conversion-of-dt-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of DT - STEP 7 V21.1 online help"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/binary-numbers-s7-1200-g2-s7-1500/implicit-conversion-of-bool-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of BOOL - STEP 7 V21.1 online help"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/binary-numbers-s7-1200/implicit-conversion-of-bool-s7-1200",
+      "title": "Implicit conversion of BOOL - STEP 7 V21.1 online help"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/string-s7-1200-g2-s7-1500/implicit-conversion-of-string-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of STRING - STEP 7 V21.1 online help"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/character-strings-s7-1200/implicit-conversion-of-string-s7-1200",
+      "title": "Implicit conversion of STRING - STEP 7 V21.1 online help"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/string-s7-1200-g2-s7-1500/implicit-conversion-of-char-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of CHAR - STEP 7 V21.1 online help"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/character-strings-s7-1200/implicit-conversion-of-char-s7-1200",
+      "title": "Implicit conversion of CHAR - STEP 7 V21.1 online help"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/binary-numbers-s7-1200-g2-s7-1500/bit-strings-s7-1200-g2-s7-1500/implicit-conversion-of-byte-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of BYTE - STEP 7 V21.1 online help"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/binary-numbers-s7-1200/bit-strings-s7-1200/implicit-conversion-of-byte-s7-1200",
+      "title": "Implicit conversion of BYTE - STEP 7 V21.1 online help"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/explicit-conversions-s7-1200-g2-s7-1500/timers-s7-1200-g2-s7-1500/explicit-conversion-of-time-s7-1200-g2-s7-1500",
+      "title": "Explicit conversion of TIME - STEP 7 V21.1 online help"
+    },
+    "s35": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/timers-s7-1200/implicit-conversion-of-time-s7-1200",
+      "title": "Implicit conversion of TIME - STEP 7 V21.1 online help"
+    },
+    "s36": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/explicit-conversions-s7-1200/timers-s7-1200/explicit-conversion-of-time-s7-1200",
+      "title": "Explicit conversion of TIME - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters_output": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Rules for supplying parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.in_out_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "The bit length of an in-out argument must be the same.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s4",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.operands": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "expressions.type_conversion.result_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Description"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_sets_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Conversion of WSTRING tags"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_char_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s10",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.signed_unsigned_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s12",
+          "loc": "Options for implicit conversion"
+        },
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s4",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.unsigned_signed_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s14",
+          "loc": "Options for implicit conversion"
+        },
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s4",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dint_to_real_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s16",
+          "loc": "Options for implicit conversion"
+        },
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s4",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_integer_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s18",
+          "loc": "Options for implicit conversion"
+        },
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s4",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.lreal_to_real_rejected": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "With the IEC check, the default setting.",
+        "src": [
+          {
+            "ref": "s19",
+            "loc": "Implicit conversion options"
+          },
+          {
+            "ref": "s3",
+            "loc": "Implicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "With and without the IEC check.",
+        "src": [
+          {
+            "ref": "s20",
+            "loc": "Options for implicit conversion"
+          }
+        ]
+      }
+    ],
+    "expressions.type_conversion.implicit.ltime_to_time_rejected": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.time_to_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s22",
+            "loc": "Implicit conversion options"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "expressions.type_conversion.implicit.tod_to_ltod": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s24",
+            "loc": "Implicit conversion options"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "expressions.type_conversion.implicit.dt_to_ldt": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s25",
+            "loc": "Implicit conversion options"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt and ldt types.",
+        "src": [
+          {
+            "ref": "s23",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "bool is never converted implicitly.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s27",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_word": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "bool is never converted implicitly.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s27",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.string_to_wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s29",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s31",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s31",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s10",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_lreal": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s18",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bit_string_widening": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s33",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.undefined_pairs": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s22",
+            "loc": "Implicit conversion options"
+          },
+          {
+            "ref": "s34",
+            "loc": "Options for explicit conversion"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s35",
+            "loc": "Options for implicit conversion"
+          },
+          {
+            "ref": "s36",
+            "loc": "Options for explicit conversion"
+          }
+        ]
+      }
+    ],
+    "expressions.type_conversion.implicit.narrowing_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting. Without it the conversion is done.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s16",
+          "loc": "Options for implicit conversion"
+        },
+        {
+          "ref": "s3",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s4",
+          "loc": "Implicit conversion"
+        }
+      ]
+    }
+  }
+}

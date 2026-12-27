@@ -1,0 +1,20 @@
+{
+  "product": "demo-alpha",
+  "area": "alpha",
+  "sources": {
+    "s1": {"type": "manual", "url": "https://docs.demo-alpha.example/manual/ch1.html", "title": "Demo manual A", "revision": "2023-02"},
+    "s2": {"type": "tested", "version_tested": "V3", "method": "Compiled and ran a small test program"},
+    "s3": {"type": "vendor_statement", "url": "https://docs.demo-alpha.example/manual/decl.html?id=5", "title": "Demo declaration"}
+  },
+  "statements": {
+    "alpha.lit.one": {"status": "yes", "version_added": "V1", "src": [{"ref": "s1", "loc": "Section 2"}]},
+    "alpha.lit.two": [
+      {"variants": ["std"], "status": "yes", "src": [{"ref": "s1"}]},
+      {"variants": ["lite"], "status": "no", "src": [{"ref": "s2"}]}
+    ],
+    "alpha.func.name_form": {"status": "partial", "notes": "名前の形は一部の型だけ", "alt_name": "MULX", "src": [{"ref": "s2"}]},
+    "alpha.func.symbol_form": {"status": "yes", "conditions": [{"type": "setting", "value": "Strict mode on"}], "src": [{"ref": "s3"}]},
+    "alpha.lit.old": {"status": "yes", "version_added": "V1", "version_removed": "V3", "src": [{"ref": "s1"}]},
+    "alpha.lit.overflow": {"value": "wrap", "src": [{"ref": "s2"}]}
+  }
+}

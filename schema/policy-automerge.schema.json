@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "policy-automerge.schema.json",
+  "title": "Automatic merge rules (policy/automerge.json): switches, limits and the path classes of the rules in CONTRIBUTING.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["enabled", "repository", "limits", "paths", "classes", "product_changes", "unfavourable_weaker_source"],
+  "properties": {
+    "$comment": {"type": "string", "display": "text"},
+    "enabled": {"type": "boolean"},
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["full_name", "default_branch", "dist_branch", "bot_logins", "automation_login",
+                   "issue_branch_prefix", "result_page"],
+      "properties": {
+        "full_name": {"type": "string", "pattern": "^[A-Za-z0-9-]{1,39}/[A-Za-z0-9._-]{1,100}$"},
+        "default_branch": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{0,31}$"},
+        "dist_branch": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{0,31}$"},
+        "bot_logins": {"type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true,
+                       "items": {"type": "string", "pattern": "^[A-Za-z0-9-]{1,39}(\\[bot\\])?$"}},
+        "automation_login": {"type": "string", "pattern": "^[A-Za-z0-9-]{1,39}(\\[bot\\])?$",
+                             "description": "merged_by login of merges made by the workflows (counts of the day)"},
+        "issue_branch_prefix": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{0,15}/[a-z][a-z0-9_-]{0,15}-$"},
+        "result_page": {"type": "string", "pattern": "^https://[a-z0-9.-]{1,100}(/[A-Za-z0-9._~-]{1,100}){0,8}$"}
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min_account_age_days", "max_open_per_author", "max_merges_per_author_per_day",
+                   "max_statements_per_submission", "max_changed_files", "max_unfavourable_per_product_per_day",
+                   "max_new_products_per_day", "max_deleted_statements"],
+      "properties": {
+        "min_account_age_days": {"type": "integer", "minimum": 0, "maximum": 3650},
+        "max_open_per_author": {"type": "integer", "minimum": 1, "maximum": 100},
+        "max_merges_per_author_per_day": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "unlimited_account_types": {"type": "array", "maxItems": 3, "uniqueItems": true,
+                                    "items": {"type": "string", "enum": ["User", "Bot", "Organization"]},
+                                    "$comment": "GitHub account types (the type of /users/<login>) that min_account_age_days, max_open_per_author, max_merges_per_author_per_day, max_unfavourable_per_product_per_day and the switches unfavourable_weaker_source and product_changes.statements_deleted do not apply to (judge.author_limited); the other product_changes switches (for example file_deleted, version_removed, variants_changed) still hold them when set to hold; absent: none. User is a person's account; a GitHub App's account is Bot"},
+        "max_statements_per_submission": {"type": "integer", "minimum": 1, "maximum": 100000},
+        "max_changed_files": {"type": "integer", "minimum": 1, "maximum": 3000},
+        "max_unfavourable_per_product_per_day": {"type": "integer", "minimum": 0, "maximum": 100000},
+        "max_new_products_per_day": {"type": "integer", "minimum": 0, "maximum": 100},
+        "max_deleted_statements": {"type": "integer", "minimum": 0, "maximum": 100000}
+      }
+    },
+    "paths": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["class", "pattern"],
+        "properties": {
+          "class": {"type": "string", "enum": ["support", "product", "items", "spec", "protected"]},
+          "pattern": {"type": "string", "pattern": "^\\^[!-~]{1,300}\\$$"}
+        }
+      }
+    },
+    "classes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["support", "product", "items", "spec", "protected"],
+      "properties": {
+        "support": {"type": "string", "enum": ["auto", "owner-review"]},
+        "product": {"type": "string", "enum": ["auto", "owner-review"]},
+        "items": {"type": "string", "enum": ["auto", "owner-review"]},
+        "spec": {"type": "string", "enum": ["auto", "owner-review"]},
+        "protected": {"type": "string", "const": "owner-review"}
+      }
+    },
+    "product_changes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["new_product", "display_names", "aliases", "versions_added", "statements_deleted",
+                   "file_deleted", "version_removed", "url_changed", "variants_changed"],
+      "properties": {
+        "new_product": {"type": "string", "enum": ["auto", "hold"]},
+        "display_names": {"type": "string", "enum": ["auto", "hold"]},
+        "aliases": {"type": "string", "enum": ["auto", "hold"]},
+        "versions_added": {"type": "string", "enum": ["auto", "hold"]},
+        "statements_deleted": {"type": "string", "enum": ["auto", "hold"]},
+        "file_deleted": {"type": "string", "enum": ["auto", "hold"]},
+        "version_removed": {"type": "string", "enum": ["auto", "hold"]},
+        "url_changed": {"type": "string", "enum": ["auto", "hold"]},
+        "variants_changed": {"type": "string", "enum": ["auto", "hold"]}
+      }
+    },
+    "unfavourable_weaker_source": {"type": "string", "enum": ["auto", "hold"]}
+  }
+}

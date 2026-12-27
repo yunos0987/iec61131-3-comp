@@ -1,0 +1,4412 @@
+{
+  "product": "codesys",
+  "area": "stdfunc",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_div.html",
+      "title": "Operator: DIV - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_mod.html",
+      "title": "Operator: MOD - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_and_then.html",
+      "title": "Operator: AND_THEN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_array.html",
+      "title": "Data Type: ARRAY OF - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_to_xxx.html",
+      "title": "Overloading conversion - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_abs.html",
+      "title": "Operator: ABS - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_sqrt.html",
+      "title": "Operator: SQRT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_ln.html",
+      "title": "Operator: LN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_log.html",
+      "title": "Operator: LOG - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_exp.html",
+      "title": "Operator: EXP - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_sin.html",
+      "title": "Operator: SIN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_cos.html",
+      "title": "Operator: COS - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_tan.html",
+      "title": "Operator: TAN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_asin.html",
+      "title": "Operator: ASIN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_acos.html",
+      "title": "Operator: ACOS - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_atan.html",
+      "title": "Operator: ATAN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_expt.html",
+      "title": "Operator: EXPT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_sel.html",
+      "title": "Operator: SEL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_max.html",
+      "title": "Operator: MAX - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_min.html",
+      "title": "Operator: MIN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_limit.html",
+      "title": "Operator: LIMIT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_mux.html",
+      "title": "Operator: MUX - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_move.html",
+      "title": "Operator: MOVE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_shl.html",
+      "title": "Operator: SHL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_shr.html",
+      "title": "Operator: SHR - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_rol.html",
+      "title": "Operator: ROL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_ror.html",
+      "title": "Operator: ROR - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/LEN.html",
+      "title": "LEN (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/LEFT.html",
+      "title": "LEFT (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/RIGHT.html",
+      "title": "RIGHT (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/MID.html",
+      "title": "MID (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/CONCAT.html",
+      "title": "CONCAT (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/INSERT.html",
+      "title": "INSERT (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/DELETE.html",
+      "title": "DELETE (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s35": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/REPLACE.html",
+      "title": "REPLACE (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s36": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/String-Functions/FIND.html",
+      "title": "FIND (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s37": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_conversion_operators.html",
+      "title": "Operators for type conversion - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s38": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_convert_integer.html",
+      "title": "Conversion: Integer - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s39": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_string_to.html",
+      "title": "Conversion: STRING, WSTRING - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s40": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_real_to.html",
+      "title": "Conversion: REAL, LREAL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s41": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_bool_to.html",
+      "title": "Conversion: BOOL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s42": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_time_to.html",
+      "title": "Time Conversion - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s43": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_date_to.html",
+      "title": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s45": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard64/Current/index.html",
+      "title": "Standard64 Library Documentation - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s46": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Util/Current/BCD-Conversions/BCD_TO_INT.html",
+      "title": "BCD_TO_INT (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s47": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Util/Current/BCD-Conversions/INT_TO_BCD.html",
+      "title": "INT_TO_BCD (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s48": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Util/Current/TimerSwitch/Functions/DayOfWeek.html",
+      "title": "DayOfWeek (FUN) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s49": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Util/Current/TimerSwitch/Enums/WEEKDAY.html",
+      "title": "WEEKDAY (ENUM) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s50": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_trunc_int.html",
+      "title": "Operator: TRUNC_INT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s51": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_trunc.html",
+      "title": "Operator: TRUNC - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s52": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_struct_reference_operators.html",
+      "title": "Operators - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s53": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_add.html",
+      "title": "Operator: ADD - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s54": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_sub.html",
+      "title": "Operator: SUB - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s55": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/index.html",
+      "title": "Standard Library Documentation - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s56": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_reference_datatypes.html",
+      "title": "Data Types - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "stdfunc.arithmetic.non_extensible.mod_sign": {
+      "status": "partial",
+      "notes": "The help says the remainder is never negative.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operator: MOD"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.short_circuit": {
+      "value": "all_inputs",
+      "notes": "The help says a plain `and` always evaluates every operand.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Operator: AND_THEN"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.variable_length": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Array of variable length"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.variable_length_upper": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Array of variable length"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.overloaded_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Overloading conversion"
+        }
+      ]
+    },
+    "stdfunc.abs.abs": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator: ABS"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operator: SQRT"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operator: SQRT"
+        }
+      ]
+    },
+    "stdfunc.ln.ln": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operator: LN"
+        }
+      ]
+    },
+    "stdfunc.ln.ln_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operator: LN"
+        }
+      ]
+    },
+    "stdfunc.log.log": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Operator: LOG"
+        }
+      ]
+    },
+    "stdfunc.exp.exp": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Operator: EXP"
+        }
+      ]
+    },
+    "stdfunc.sin.sin": {
+      "status": "yes",
+      "notes": "The permitted input range is -2^63 to +2^63; on x86 and x64 systems an input outside it is returned unchanged.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: SIN"
+        }
+      ]
+    },
+    "stdfunc.cos.cos": {
+      "status": "yes",
+      "notes": "The permitted input range is -2^63 to +2^63; on x86 and x64 systems an input outside it is returned unchanged.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Operator: COS"
+        }
+      ]
+    },
+    "stdfunc.tan.tan": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Operator: TAN"
+        }
+      ]
+    },
+    "stdfunc.asin.asin": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Operator: ASIN"
+        }
+      ]
+    },
+    "stdfunc.acos.acos": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Operator: ACOS"
+        }
+      ]
+    },
+    "stdfunc.atan.atan": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Operator: ATAN"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_integer_exponent": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Operator: EXPT"
+        }
+      ]
+    },
+    "stdfunc.sel.sel": {
+      "status": "yes",
+      "interface": "sel(g: bool, in0: any, in1: any): any",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Operator: SEL"
+        }
+      ]
+    },
+    "stdfunc.max.max": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        }
+      ]
+    },
+    "stdfunc.selection.max_non_numeric": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        }
+      ]
+    },
+    "stdfunc.min.min": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_non_numeric": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.limit.limit": {
+      "status": "yes",
+      "notes": "The help writes the call as limit(min, in, max), the bounds first and last.",
+      "interface": "limit(min: any, in: any, max: any): any",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Operator: LIMIT"
+        }
+      ]
+    },
+    "stdfunc.limit.input_names": {
+      "status": "partial",
+      "notes": "The help calls the bounds min and max; mn and mx are not given.",
+      "alt_name": "min, max",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Operator: LIMIT"
+        }
+      ]
+    },
+    "stdfunc.mux.k_too_large": {
+      "status": "no",
+      "notes": "The help says a k beyond the inputs gives the last input instead of an error.",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Operator: MUX"
+        }
+      ]
+    },
+    "stdfunc.mux.mux": {
+      "status": "yes",
+      "notes": "k may also be byte, word, dword or lword.",
+      "interface": "mux(k: any_int, in0: any, ..., inn: any): any",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Operator: MUX"
+        }
+      ]
+    },
+    "stdfunc.move.move": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Operator: MOVE"
+        }
+      ]
+    },
+    "stdfunc.shl.count_exceeds_width": {
+      "status": "partial",
+      "notes": "The help says it depends on the target: zeros, or n modulo the register size.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Operator: SHL"
+        }
+      ]
+    },
+    "stdfunc.shl.shl": {
+      "status": "yes",
+      "interface": "shl(in: any_bit, n): any_bit",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Operator: SHL"
+        }
+      ]
+    },
+    "stdfunc.shr.count_exceeds_width": {
+      "status": "partial",
+      "notes": "The help says it depends on the target: zeros, or n modulo the register width.",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Operator: SHR"
+        }
+      ]
+    },
+    "stdfunc.shr.shr": {
+      "status": "yes",
+      "interface": "shr(in: any_bit, n): any_bit",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Operator: SHR"
+        }
+      ]
+    },
+    "stdfunc.rol.rol": {
+      "status": "yes",
+      "interface": "rol(in: any_bit, n): any_bit",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Operator: ROL"
+        }
+      ]
+    },
+    "stdfunc.ror.ror": {
+      "status": "yes",
+      "interface": "ror(in: any_bit, n): any_bit",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Operator: ROR"
+        }
+      ]
+    },
+    "stdfunc.len.len": {
+      "status": "yes",
+      "interface": "len(str: string(255)): int",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        }
+      ]
+    },
+    "stdfunc.left.left": {
+      "status": "yes",
+      "interface": "left(str: string(255), size: int): string(255)",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "LEFT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.right.right": {
+      "status": "yes",
+      "interface": "right(str: string(255), size: int): string(255)",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "RIGHT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.mid.mid": {
+      "status": "yes",
+      "interface": "mid(str: string(255), len: int, pos: int): string(255)",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "MID (FUN)"
+        }
+      ]
+    },
+    "stdfunc.mid.input_names": {
+      "status": "partial",
+      "notes": "The inputs are called str, len and pos.",
+      "alt_name": "str, len, pos",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "MID (FUN)"
+        }
+      ]
+    },
+    "stdfunc.string.common.one_based_position": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s31",
+          "loc": "MID (FUN)"
+        }
+      ]
+    },
+    "stdfunc.concat.concat": {
+      "status": "yes",
+      "interface": "concat(str1: string(255), str2: string(255)): string(255)",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "CONCAT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.string.common.too_long_error": {
+      "status": "no",
+      "notes": "The help says a result over 255 characters is cut off without an error.",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "CONCAT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.insert.insert": {
+      "status": "yes",
+      "interface": "insert(str1: string(255), str2: string(255), pos: int): string(255)",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "INSERT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.insert.position_zero": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "INSERT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.delete.delete": {
+      "status": "yes",
+      "interface": "delete(str: string(255), len: int, pos: int): string(255)",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "DELETE (FUN)"
+        }
+      ]
+    },
+    "stdfunc.delete.input_names": {
+      "status": "partial",
+      "notes": "The inputs are called str, len and pos.",
+      "alt_name": "str, len, pos",
+      "src": [
+        {
+          "ref": "s34",
+          "loc": "DELETE (FUN)"
+        }
+      ]
+    },
+    "stdfunc.replace.replace": {
+      "status": "yes",
+      "interface": "replace(str1: string(255), str2: string(255), l: int, p: int): string(255)",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "REPLACE (FUN)"
+        }
+      ]
+    },
+    "stdfunc.replace.input_names": {
+      "status": "partial",
+      "notes": "The two string inputs are called str1 and str2; l and p match.",
+      "alt_name": "str1, str2",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "REPLACE (FUN)"
+        }
+      ]
+    },
+    "stdfunc.find.find": {
+      "status": "yes",
+      "interface": "find(str1: string(255), str2: string(255)): int",
+      "src": [
+        {
+          "ref": "s36",
+          "loc": "FIND (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.typed_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "Conversion: Integer, Examples"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_wstring": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Conversion: STRING, WSTRING"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_string": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Conversion: STRING, WSTRING"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lreal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL, Rounding"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "Conversion: BOOL"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltime_to_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s42",
+          "loc": "Time Conversion"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.time_to_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s42",
+          "loc": "Time Conversion"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.date_to_ldate": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_date": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldate": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ltod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldate_to_date": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_date": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_dt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ldate": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ltod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltod_to_tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.tod_to_ltod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "Conversion: DATE, DT, TOD, LDATE, LDT, LTOD"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Util library function; it reads one byte (two bcd digits) and returns an int.",
+      "alt_name": "bcd_to_int",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "BCD_TO_INT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The Util library function takes a byte only.",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "BCD_TO_INT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Util library function; its input is a byte (two bcd digits).",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "BCD_TO_INT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The Util library function takes a byte only.",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "BCD_TO_INT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The Util library function takes a byte only.",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "BCD_TO_INT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Util library function; it turns an int of 0 to 99 into one bcd byte.",
+      "alt_name": "int_to_bcd",
+      "src": [
+        {
+          "ref": "s47",
+          "loc": "INT_TO_BCD (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Util library function; the input is an int and the result one bcd byte (0 to 99).",
+      "alt_name": "int_to_bcd",
+      "src": [
+        {
+          "ref": "s47",
+          "loc": "INT_TO_BCD (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_invalid_digit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Util's bcd_to_int returns -1 for a byte that is not bcd; no error.",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "BCD_TO_INT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_too_many_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Util's int_to_bcd returns 255 for a value above 99; no error.",
+      "src": [
+        {
+          "ref": "s47",
+          "loc": "INT_TO_BCD (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Util's int_to_bcd returns 255 for a value below 0; no error.",
+      "src": [
+        {
+          "ref": "s47",
+          "loc": "INT_TO_BCD (FUN)"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.real_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converts the number, not the bit pattern: real_to_dword(1.234) gives 1.",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "Conversion: REAL, LREAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.string_representation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Conversion: STRING, WSTRING"
+        },
+        {
+          "ref": "s42",
+          "loc": "Time Conversion"
+        },
+        {
+          "ref": "s43",
+          "loc": "Converting to a string"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.from_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A string converts when it is a valid literal of the target type, a number with a `16#` prefix included.",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "Conversion: STRING, WSTRING"
+        }
+      ]
+    },
+    "stdfunc.abs.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator: ABS"
+        }
+      ]
+    },
+    "stdfunc.abs.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator: ABS"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Operator: SEL"
+        },
+        {
+          "ref": "s22",
+          "loc": "Operator: MUX"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types_sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Operator: SEL"
+        },
+        {
+          "ref": "s22",
+          "loc": "Operator: MUX"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types_mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Operator: SEL"
+        },
+        {
+          "ref": "s22",
+          "loc": "Operator: MUX"
+        }
+      ]
+    },
+    "stdfunc.selection.limit_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Operator: LIMIT"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: MAX"
+        },
+        {
+          "ref": "s20",
+          "loc": "Operator: MIN"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "len takes string only; the Standard64 library has wlen for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "left takes string only; the Standard64 library has wleft for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "right takes string only; the Standard64 library has wright for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "mid takes string only; the Standard64 library has wmid for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "concat takes string only; the Standard64 library has wconcat for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "insert takes string only; the Standard64 library has winsert for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "delete takes string only; the Standard64 library has wdelete for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "replace takes string only; the Standard64 library has wreplace for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "find takes string only; the Standard64 library has wfind for wstring.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        },
+        {
+          "ref": "s45",
+          "loc": "String Functions"
+        }
+      ]
+    },
+    "stdfunc.len.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "int",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "LEN (FUN)"
+        }
+      ]
+    },
+    "stdfunc.concat.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Declared with two inputs, str1 and str2.",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "CONCAT (FUN)"
+        }
+      ]
+    },
+    "stdfunc.find.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "int",
+      "src": [
+        {
+          "ref": "s36",
+          "loc": "FIND (FUN)"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.day_of_week": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Util library function; it returns a value of the enumeration WEEKDAY, not an integer.",
+      "alt_name": "DayOfWeek",
+      "src": [
+        {
+          "ref": "s48",
+          "loc": "DayOfWeek (FUN)"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.numbering": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Monday is 1 and Sunday 7 (0 means unknown), so Sunday is not 0.",
+      "src": [
+        {
+          "ref": "s48",
+          "loc": "DayOfWeek (FUN)"
+        },
+        {
+          "ref": "s49",
+          "loc": "WEEKDAY (ENUM)"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.output_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "Returns the enumeration WEEKDAY (values 0 to 7).",
+      "src": [
+        {
+          "ref": "s48",
+          "loc": "DayOfWeek (FUN)"
+        },
+        {
+          "ref": "s49",
+          "loc": "WEEKDAY (ENUM)"
+        }
+      ]
+    },
+    "stdfunc.enum.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Operator: SEL"
+        }
+      ]
+    },
+    "stdfunc.enum.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Operator: MUX"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded": {
+      "status": "yes",
+      "notes": "The help lists trunc_int and trunc (which gives a dint).",
+      "interface": "trunc_int(real): int",
+      "src": [
+        {
+          "ref": "s50",
+          "loc": "Operator: TRUNC_INT"
+        },
+        {
+          "ref": "s51",
+          "loc": "Operator: TRUNC"
+        }
+      ]
+    },
+    "stdfunc.limit.mn_greater_than_mx": {
+      "status": "no",
+      "notes": "Defined as min(max(in, mn), mx), so the result is mx.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Operator: LIMIT"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time": {
+      "status": "no",
+      "notes": "There is no function of this name; write `+`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s53",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name; write `+`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s53",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_tod_time": {
+      "status": "no",
+      "notes": "There is no function of this name; write `+`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s53",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltod_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name; write `+`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s53",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_dt_time": {
+      "status": "no",
+      "notes": "There is no function of this name; write `+`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s53",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ldt_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name; write `+`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s53",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_date_date": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldate_ldate": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_time": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_tod": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltod": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_time": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_dt": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ldt": {
+      "status": "no",
+      "notes": "There is no function of this name; write `-`.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s54",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_to_lint": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_to_lint": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mod_time": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mod_ltime": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_lreal": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_lreal": {
+      "status": "no",
+      "notes": "There is no function of this name among the operators and in the standard library.",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "Arithmetic operators"
+        },
+        {
+          "ref": "s55",
+          "loc": "Contents:"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_byte": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_word": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_dword": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_lword": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_word": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_dword": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_lword": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_dword": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_lword": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_uchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_string": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_wstring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_ustring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_ustring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_uchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring` and no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_string": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_wstring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_ustring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar` and no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar` and no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar` and no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar` and no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char` and no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_uchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char` and no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar` and no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_usint": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uint": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_udint": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.usint_to_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uint_to_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.udint_to_uchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_array_of_byte": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_ustring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.selection.max_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.selection.min_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_left": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_right": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_mid": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_concat": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_insert": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_delete": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_replace": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_find": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.len.len_ustring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.concat.char_inputs": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.concat.wchar_inputs": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.insert.char_input": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.insert.wchar_input": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.replace.char_input": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.replace.wchar_input": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.find.char_input": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.find.wchar_input": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.endian.wchar_values": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.endian.uchar_values": {
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Operator: EXPT"
+        }
+      ]
+    }
+  }
+}

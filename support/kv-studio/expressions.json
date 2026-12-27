@@ -1,0 +1,269 @@
+{
+  "product": "kv-studio",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.operands": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Operands of different sizes are computed in the larger type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 演算子"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.signed_unsigned_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Assignment converts between `uint`, `int`, `udint`, `dint`, `real` and `lreal`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.unsigned_signed_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Assignment converts between `uint`, `int`, `udint`, `dint`, `real` and `lreal`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dint_to_real_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Assignment converts between `uint`, `int`, `udint`, `dint`, `real` and `lreal`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_integer_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Assignment converts between `uint`, `int`, `udint`, `dint`, `real` and `lreal`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.lreal_to_real_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Assignment converts between `uint`, `int`, `udint`, `dint`, `real` and `lreal`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "For example from `uint` to `dint`; there is no `usint` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "概要 サフィックス（データ型の自動変換）"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters_output": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "概要 サフィックス（データ型の自動変換）"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.time_to_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.tod_to_ltod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dt_to_ldt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.narrowing_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The integer and real types are converted without a message.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST 代入文"
+        }
+      ]
+    }
+  }
+}

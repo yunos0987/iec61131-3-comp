@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "policy-source-hosts.schema.json",
+  "title": "Allowed source URL hosts and path prefixes per product (policy/source-hosts.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["products"],
+  "properties": {
+    "products": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}$"},
+      "additionalProperties": {
+        "type": "array",
+        "maxItems": 32,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["host", "path_prefix"],
+          "properties": {
+            "host": {"type": "string", "pattern": "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$"},
+            "path_prefix": {"type": "string", "pattern": "^/([A-Za-z0-9._~-]+/)*$"},
+            "query_params": {"type": "array", "maxItems": 8, "uniqueItems": true,
+                             "items": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,32}$"}}
+          }
+        }
+      }
+    }
+  }
+}

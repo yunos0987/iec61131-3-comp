@@ -1,0 +1,159 @@
+{
+  "product": "abb-automation-builder",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://library.e.abb.com/public/b8ce6722f06d4e59a47152622513cc2f/LVD-EOTKN125U-EN_AC500V3PLC-StandardLibraryFunctionblocks_RevA.pdf",
+      "title": "Technical Note 125: AC500 V3 PLC - Bistable, Counter, Timer & Trigger, REV A, 2023-02-23"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The inputs are named `set1` and `reset`.",
+      "alt_name": "set1, reset",
+      "interface": "sr(set1: bool, reset: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 1, Bistable function blocks"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 1, Bistable function blocks"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The note says that the inputs act on rising edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 1, Bistable function blocks"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The inputs are named `set` and `reset1`.",
+      "alt_name": "set, reset1",
+      "interface": "rs(set: bool, reset1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 1, Bistable function blocks"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 1, Bistable function blocks"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The note says that the inputs act on rising edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 1, Bistable function blocks"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 4, Trigger"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 4, Trigger"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The reset and load inputs are called reset and load.",
+      "alt_name": "reset, load",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 2, Counter"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 3, Timer"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Part 3, Timer"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1833 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/pointer/references-s7-1200-g2-s7-1500/declaring-references-s7-1200-g2-s7-1500",
+      "title": "Declaring references - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-sections",
+      "title": "Declaration sections - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/variable-declaration-and-initialization",
+      "title": "Variable declaration and initialization - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-of-struct",
+      "title": "Declaration of STRUCT - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/overview-of-the-block-interface",
+      "title": "Overview of the block interface - STEP 7 V21.1 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/rules-for-declaring-the-block-interface/valid-data-types-in-the-block-interface-s7-1200-s7-1500",
+      "title": "Valid data types in the block interface - STEP 7 V21.1 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/using-and-addressing-operands/constants/declaration-of-symbolic-names-for-constants",
+      "title": "Declaration of symbolic names for constants - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-plc-tags/rules-for-plc-tags/permissible-addresses-and-data-types-of-plc-tags",
+      "title": "Permissible addresses and data types of PLC tags - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/attributes-for-variables",
+      "title": "Attributes for variables - STEP 7 V21.1 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/rules-for-declaring-the-block-interface/setting-the-retentivity-of-local-tags",
+      "title": "Setting the retentivity of local tags - STEP 7 V21.1 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-plc-tags/declaring-plc-tags/setting-the-retentivity-of-plc-tags/retentive-behavior-of-plc-tags",
+      "title": "Retentive behavior of PLC tags - STEP 7 V21.1 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-data-blocks/setting-retentivity/retentivity-of-tags-in-data-blocks",
+      "title": "Retentivity of tags in data blocks - STEP 7 V21.1 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/entering-scl-instructions/insert-block-calls-in-scl/basic-information-on-the-block-call-in-scl/calling-functions",
+      "title": "Calling functions - STEP 7 V21.1 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/rules-for-declaring-the-block-interface/general-rules-for-declaring-the-block-interface",
+      "title": "General rules for declaring the block interface - STEP 7 V21.1 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/block-calls/parameter-transfer-at-block-call/parameter-assignment-to-functions",
+      "title": "Parameter assignment to functions - STEP 7 V21.1 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/array/addressing-array-components",
+      "title": "Addressing ARRAY components - STEP 7 V21.1 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/block-calls/instances/parameter-instances",
+      "title": "Parameter instances - STEP 7 V21.1 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/editing-the-properties-of-local-tags-and-constants/properties-of-local-tags-and-constants",
+      "title": "Properties of local tags and constants - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "variables.var_in_out.reference_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Description"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.declared_constant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.constant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.declared_retain": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.retain": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.const_writable_global_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.constant_for_writable_global": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_external.shared_between_programs": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "variables.initial_value.elementary": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "variables.var.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the name of the PLC data type in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "variables.var.user_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the name of the PLC data type in double quotes.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_temp.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Local data"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_in_out.declaration": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Block parameters"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.duration_date_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.string_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "A length cannot be declared in the in-out section, only string or wstring.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.wstring_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "A length cannot be declared in the in-out section, only string or wstring.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_global.const_in_configuration_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Global constants are declared in the PLC tag table.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Declaration of constants"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s7",
+          "loc": "Declaration of constants"
+        }
+      ]
+    },
+    "variables.constant.var_constant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s7",
+          "loc": "Declaration of constants"
+        }
+      ]
+    },
+    "variables.constant.struct_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants of an array or structure type are not permitted.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.constant.struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants of an array or structure type are not permitted.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.constant.array_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants of an array or structure type are not permitted.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.constant.array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants of an array or structure type are not permitted.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.constant.without_initial_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The value is a required part of the declaration.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.on_var_input": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.on_var_output": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.on_var_in_out": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.temp_with_constant": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.constant.on_var_temp": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Constants are declared only in the section `var constant`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declaration and initialization of variables or constants"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "As a tag with an address in the PLC tag table.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.at": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "`at` places a variable over another one; addresses are given in the PLC tag table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Overlaying variables with AT"
+        }
+      ]
+    },
+    "variables.at.location_i": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table, such as %I0.0, %QW3 or %MD10.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operand areas"
+        }
+      ]
+    },
+    "variables.at.location_q": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table, such as %I0.0, %QW3 or %MD10.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operand areas"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table, such as %I0.0, %QW3 or %MD10.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operand areas"
+        }
+      ]
+    },
+    "variables.at.size_x": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The address of a bit has no size letter: %I0.7.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_b": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_w": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_d": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.single_level": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In the PLC tag table.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.size_l": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Tags of 64 bits have an address such as %I0.0, without a size letter.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.hierarchical": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Byte and bit, such as %I0.7.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.address_numbering": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "hierarchical",
+      "notes": "Byte and bit, such as %I0.7.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.edge.r_edge": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes of the textual interface do not include it.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        },
+        {
+          "ref": "s9",
+          "loc": "Attributes for variables"
+        }
+      ]
+    },
+    "variables.edge.f_edge": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes of the textual interface do not include it.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        },
+        {
+          "ref": "s9",
+          "loc": "Attributes for variables"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The properties of a block parameter in the interface do not include it.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Properties"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The properties of a block parameter in the interface do not include it.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Properties"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The properties of a block parameter in the interface do not include it.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Properties"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The properties of a block parameter in the interface do not include it.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Properties"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes of the textual interface do not include it.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        },
+        {
+          "ref": "s9",
+          "loc": "Attributes for variables"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes of the textual interface do not include it.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        },
+        {
+          "ref": "s9",
+          "loc": "Attributes for variables"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Retentivity for optimized block access"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Retentivity for optimized block access"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Retentivity for optimized block access"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        },
+        {
+          "ref": "s10",
+          "loc": "Retentivity for optimized block access"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        },
+        {
+          "ref": "s10",
+          "loc": "Retentivity for optimized block access"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        },
+        {
+          "ref": "s10",
+          "loc": "Retentivity for optimized block access"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_fb_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Non-retentive"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_fb_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Non-retentive"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_fb_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "In a function block with optimized access.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Non-retentive"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes are retain and db_specific; without an attribute the section is non-retentive.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes are retain and db_specific; without an attribute the section is non-retentive.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The attributes are retain and db_specific; without an attribute the section is non-retentive.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_input_program_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_input_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_output_program_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_output_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_instance_program_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.retain_instance_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.temp_with_retain": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The section var_temp takes no attribute.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.retain.retain_var_temp": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The section var_temp takes no attribute.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.retain.in_out_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "The section var_in_out takes the attribute retain.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Tags of the bit memory and of global data blocks.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Retentive PLC tags"
+        },
+        {
+          "ref": "s12",
+          "loc": "Retentive behavior"
+        }
+      ]
+    },
+    "variables.retain.unqualified_warm_restart": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "value": "initialized",
+      "notes": "Without an attribute the data is non-retentive.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Attributes for declaration section"
+        }
+      ]
+    },
+    "variables.en_eno.en_only": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "en cannot be used when calling functions in SCL; the help says to use an if statement.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "variables.en_eno.en_and_eno": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "en cannot be used when calling functions in SCL; the help says to use an if statement.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Call in an expression for functions with a function value"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_program_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_prog_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_prog_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_inst_program_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.retain.non_retain_instance_program": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "In an organization block, which takes the place of a program, you declare only temporary data and constants.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the default of the type, in blocks with optimized access.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Optimized access"
+        },
+        {
+          "ref": "s14",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the default of the type, in blocks with optimized access.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Optimized access"
+        },
+        {
+          "ref": "s14",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the default of the type, in blocks with optimized access.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Optimized access"
+        },
+        {
+          "ref": "s14",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the default of the type, in blocks with optimized access.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Optimized access"
+        },
+        {
+          "ref": "s14",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the default of the type, in blocks with optimized access.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Optimized access"
+        },
+        {
+          "ref": "s14",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the default of the type, in blocks with optimized access.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Optimized access"
+        },
+        {
+          "ref": "s14",
+          "loc": "Assigning default values to block parameters"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Valid data types in the block interface"
+        }
+      ]
+    },
+    "variables.var_in_out.array_element": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Addressing ARRAY components using variable index"
+        }
+      ]
+    },
+    "variables.var_in_out.positional": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Arguments are given by name. Only a call with a single argument may leave the name out.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Rules for supplying parameters"
+        }
+      ]
+    },
+    "variables.var_in_out.fb_in_out_called": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "As a parameter instance.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Creating parameter instances"
+        }
+      ]
+    },
+    "variables.at.located_any_form": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "As a tag with an address in the PLC tag table.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Addresses"
+        }
+      ]
+    },
+    "variables.at.located": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "`at` places a variable over another one; addresses are given in the PLC tag table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Overlaying variables with AT"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+# Issue route (CONTRIBUTING.md, Issue forms): a newly opened form Issue becomes a pull request created by the bot.
+# Only "opened" is processed; edits are ignored. The Issue body is read by Python
+# from the event file, never through the shell.
+# Started by hand (workflow_dispatch, docs/operations.md chapter 1), it takes in the open form Issue whose number the
+# owner gives, with the same code as for "opened"; the number reaches Python only through the environment. The
+# hourly sweep takes in form Issues that intake never processed by itself (sweep.yml).
+name: Issue intake
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Number of the form Issue to take in"
+        required: true
+        type: number
+permissions: {}
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/main' && github.repository != 'OWNER/REPO'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: compat-issue-${{ github.event.issue.number || inputs.issue }}
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Turn the Issue into a pull request
+        if: github.event_name == 'issues'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -I -B compat.py issue-to-pr --execute
+      - name: Take in the Issue named by the owner
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          COMPAT_ISSUE_NUMBER: ${{ inputs.issue }}
+        run: python -I -B compat.py issue-to-pr --execute --manual

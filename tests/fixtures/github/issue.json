@@ -1,0 +1,17 @@
+{
+  "url": "https://api.github.com/repos/OWNER/REPO/issues/1",
+  "id": 4000001,
+  "node_id": "I_synthetic",
+  "number": 1,
+  "title": "[support] <img src=x onerror=alert(1)> @someone",
+  "user": {"login": "example-user", "id": 2000001, "type": "User"},
+  "labels": [{"id": 5000001, "name": "submission", "color": "ededed", "default": false}],
+  "state": "open",
+  "locked": false,
+  "comments": 0,
+  "created_at": "2026-11-10T09:00:00Z",
+  "updated_at": "2026-11-10T09:00:00Z",
+  "closed_at": null,
+  "author_association": "NONE",
+  "body": ""
+}

@@ -1,0 +1,35 @@
+# Judge a pull request (rules 1-12 of CONTRIBUTING.md). Runs the workflow and the tools of the default branch
+# (pull_request_target); the pull request's files are read through the API as data only.
+# A merge decision only labels the pull request merge-queued and starts sweep.yml, which merges
+# inside the single merge/build group.
+name: Judge pull request
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, unlabeled]
+    # No branches filter: a pull request against another branch is judged too, and judge-pr rejects it with
+    # base-not-main (rule 1), so the contributor gets an answer.
+permissions: {}
+jobs:
+  judge:
+    if: github.repository != 'OWNER/REPO'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: compat-pr-${{ github.event.pull_request.number }}
+      cancel-in-progress: true
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Judge
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -I -B compat.py judge-pr --execute

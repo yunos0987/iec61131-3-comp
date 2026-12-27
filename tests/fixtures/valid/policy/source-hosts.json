@@ -1,0 +1,6 @@
+{
+  "products": {
+    "demo-alpha": [{"host": "docs.demo-alpha.example", "path_prefix": "/manual/", "query_params": ["id"]}],
+    "demo-beta": [{"host": "docs.demo-beta.example", "path_prefix": "/plc/"}]
+  }
+}

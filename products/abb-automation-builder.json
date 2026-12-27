@@ -1,0 +1,12 @@
+{
+  "id": "abb-automation-builder",
+  "vendor": "ABB",
+  "name": "Automation Builder",
+  "short_name": "Automation Builder",
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://help.plc.abb.com/AB290_en/_cds_f_programming_language_st.html",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": []
+}

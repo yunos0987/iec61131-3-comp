@@ -1,0 +1,92 @@
+{
+  "product": "plcnext-engineer",
+  "area": "oop",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/POU_Method.htm",
+      "title": "Methods of FBs in PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SEM1222ThisNotAllowedInFunctions.htm",
+      "title": "Semantic Error (SEM1222) - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "oop.method.this.method_call.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.function_block.method_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on FB methods"
+        },
+        {
+          "ref": "s1",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.public_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Public' access specifier in the method's 'Settings' editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on FB methods"
+        },
+        {
+          "ref": "s1",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.private_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Private' access specifier in the method's 'Settings' editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on FB methods"
+        },
+        {
+          "ref": "s1",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.this_in_function_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Semantic Error (SEM1222)"
+        }
+      ]
+    }
+  }
+}

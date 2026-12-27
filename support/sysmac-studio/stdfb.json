@@ -1,0 +1,973 @@
+{
+  "product": "sysmac-studio",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ コマンドリファレンスマニュアル 基本編 (SBCA-468, X)"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "s1 and r from Sysmac Studio Ver.1.03; the long names set1 and reset work in every version.",
+      "interface": "sr(set1: bool, reset: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス出力命令 SR (P.2-57)"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス出力命令 SR (P.2-57)"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス出力命令 SR (P.2-57)"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "s and r1 from Sysmac Studio Ver.1.03; the long names set and reset1 work in every version.",
+      "interface": "rs(set: bool, reset1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス出力命令 RS (P.2-54)"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス出力命令 RS (P.2-54)"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス出力命令 RS (P.2-54)"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス入力命令 R_TRIG, Up / F_TRIG, Down (P.2-46)"
+        }
+      ]
+    },
+    "stdfb.r_trig.cold_restart": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "CPU unit Ver.1.02 or later; with Ver.1.01 or earlier q stays false.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス入力命令 R_TRIG, Up / F_TRIG, Down (P.2-46)"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス入力命令 R_TRIG, Up / F_TRIG, Down (P.2-46)"
+        }
+      ]
+    },
+    "stdfb.f_trig.cold_restart": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "q is false on the first call whatever clk is.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "シーケンス入力命令 R_TRIG, Up / F_TRIG, Down (P.2-46)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctu; there is no ctu_int name.",
+      "alt_name": "ctu",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        },
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU_** (P.2-153)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU_** (P.2-153)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU_** (P.2-153)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU_** (P.2-153)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU_** (P.2-153)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint, lint, udint and ulint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        },
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU_** (P.2-153)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctd; there is no ctd_int name.",
+      "alt_name": "ctd",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        },
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD_** (P.2-148)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD_** (P.2-148)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD_** (P.2-148)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD_** (P.2-148)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD_** (P.2-148)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint, lint, udint and ulint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        },
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD_** (P.2-148)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctud; there is no ctud_int name.",
+      "alt_name": "ctud",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        },
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD_** (P.2-161)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD_** (P.2-161)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD_** (P.2-161)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD_** (P.2-161)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD_** (P.2-161)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint, lint, udint and ulint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        },
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD_** (P.2-161)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.counter.pv_max_min.pv_max": {
+      "variants": [
+        "default"
+      ],
+      "value": "type_max",
+      "notes": "Counting stops at pv; with pv = 32767, cv stays at 32767.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.counter.pv_max_min.pv_min": {
+      "variants": [
+        "default"
+      ],
+      "value": "above_type_min",
+      "notes": "cd does not count below 0; a negative pv is loaded into cv and stays there.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "cv stops at pv, not at pvmax: once cv >= pv, further rising edges of cu leave it unchanged.",
+      "interface": "ctu(cu: bool, reset: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "r from Sysmac Studio Ver.1.03; the long name reset works in every version.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.ctu.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at pv.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.ctu.pv_change": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTU (P.2-151)"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "cv stops at 0, not at pvmin: once cv <= 0, further rising edges of cd leave it unchanged.",
+      "interface": "ctd(cd: bool, load: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "ld from Sysmac Studio Ver.1.03; the long name load works in every version.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.ctd.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTD (P.2-146)"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "cv stops at pv going up and at 0 going down, not at pvmax and pvmin.",
+      "interface": "ctud(cu: bool, cd: bool, reset: bool, load: bool, pv: int; qu: bool, qd: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "r and ld from Sysmac Studio Ver.1.03; the long names reset and load work in every version.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.ctud.simultaneous_edges": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at pv and at 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation_min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at pv and at 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.ctud.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "カウンタ命令 CTUD (P.2-156)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TOF (P.2-131)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.time_source_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "finer_than_1ms",
+      "notes": "1 ns; q may come up to 100 ns plus one task period late.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_call",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The time on-delay timer is plain ton; there is no ton_time name.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.ton.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.ton.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TON (P.2-126)"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TOF (P.2-131)"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The time off-delay timer is plain tof; there is no tof_time name.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TOF (P.2-131)"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TOF (P.2-131)"
+        }
+      ]
+    },
+    "stdfb.tof.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TOF (P.2-131)"
+        }
+      ]
+    },
+    "stdfb.tof.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TOF (P.2-131)"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The time pulse timer is plain tp; there is no tp_time name.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    },
+    "stdfb.tp.no_retrigger": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    },
+    "stdfb.tp.et_after_pulse": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    },
+    "stdfb.tp.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    },
+    "stdfb.tp.pt_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_pulse",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "タイマ命令 TP (P.2-134)"
+        }
+      ]
+    }
+  }
+}

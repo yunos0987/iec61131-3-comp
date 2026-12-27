@@ -1,0 +1,130 @@
+{
+  "product": "fpwin-pro7",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `wstring` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    }
+  }
+}

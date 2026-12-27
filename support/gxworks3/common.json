@@ -1,0 +1,277 @@
+{
+  "product": "gxworks3",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（プログラム設計編） (SH-081225, S)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "GX Works3 オペレーティングマニュアル (SH-081214, AO)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 コメント"
+        },
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 コメント"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 コメント"
+        },
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 コメント"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 コメント"
+        },
+        {
+          "ref": "s2",
+          "loc": "付1 ST言語仕様 コメント"
+        }
+      ]
+    },
+    "common.character_set.iso10646": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Characters of the Unicode basic multilingual plane; characters outside it are not supported.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "2.1 使用できる文字"
+        }
+      ]
+    },
+    "common.character_set.iso10646_string_literal": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Characters of the Unicode basic multilingual plane; characters outside it are not supported.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "2.1 使用できる文字"
+        }
+      ]
+    },
+    "common.character_set.comment_range": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "bmp_only",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "2.1 使用できる文字"
+        }
+      ]
+    },
+    "common.character_set.string_literal_range": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "bmp_only",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "2.1 使用できる文字"
+        }
+      ]
+    },
+    "common.keyword.case_insensitive": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "The ST editor turns keywords into upper case.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.4 STプログラムの作成"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付4 使用できない文字列(予約語)"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付4 使用できない文字列(予約語)"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "5.2 ラベルの登録"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "4.7 注意事項（ラベル名の制限）"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "2.1 使用できる文字"
+        },
+        {
+          "ref": "s3",
+          "loc": "5.2 ラベルの登録"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "fixed_limit",
+      "limit": 256,
+      "notes": "256 characters.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "5.1 ラベルについて"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A comment must not contain the closing mark.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 コメント"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 プログラムの構成要素"
+        },
+        {
+          "ref": "s5",
+          "loc": "ラベル名の制限"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 プログラムの構成要素"
+        },
+        {
+          "ref": "s5",
+          "loc": "ラベル名の制限"
+        }
+      ]
+    }
+  }
+}

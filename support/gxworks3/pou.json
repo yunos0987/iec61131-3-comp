@@ -1,0 +1,761 @@
+{
+  "product": "gxworks3",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（プログラム設計編） (SH-081225, S)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "GX Works3 オペレーティングマニュアル (SH-081214, AO)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    }
+  },
+  "statements": {
+    "pou.function.call_without_result": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（戻り値）"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（戻り値）"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（戻り値）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.2 ファンクション(FUN)"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.2 ファンクション(FUN)"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "Function labels can be var, var_constant, var_input and var_output only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.2 ファンクション(FUN)"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.2 ファンクション(FUN)"
+        }
+      ]
+    },
+    "pou.function_declaration.var": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.2 ファンクション(FUN)"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_call.formal_partial": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "10.1 ファンクションブロックの作成"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB) 初期値の設定"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB) 初期値の設定"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB) 初期値の設定"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Example FBADD1(IN1 := Input1); reads the output as FBADD1.OUT1 after the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        },
+        {
+          "ref": "s2",
+          "loc": "6.1 構成 構文"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_before_call": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_public_read_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for external labels; a global label is used directly.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s4",
+          "loc": "23.1 グローバルラベル"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for external labels; a global label is used directly.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s4",
+          "loc": "23.1 グローバルラベル"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for external labels, and global labels are not for functions.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels; the labels of a function are all in a temporary area.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels; the labels of a function are all in a temporary area.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The labels of a function take no initial values.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The labels of a function take no initial values.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The labels of a function take no initial values.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "An instance is declared as a global label or as a local label of a program block or function block.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "インスタンスの作成"
+        },
+        {
+          "ref": "s4",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_input_at_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_output_at_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s3",
+          "loc": "有効範囲"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": [
+      {
+        "variants": [
+          "iq-r"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "定義可能なデータ型と初期値"
+          },
+          {
+            "ref": "s3",
+            "loc": "有効範囲"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "iq-f"
+        ],
+        "status": "no",
+        "notes": "Initial values of labels cannot be set.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "初期値"
+          }
+        ]
+      }
+    ],
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ステップ数(サブルーチン型ファンクションブロック)"
+        },
+        {
+          "ref": "s4",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s4",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "other",
+      "notes": "A block of the subroutine type copies the values before and after the call; the body of a block of the macro type is put in place of the call, and the manual does not say when `g` changes there.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ステップ数(サブルーチン型ファンクションブロック)"
+        },
+        {
+          "ref": "s2",
+          "loc": "ステップ数(マクロ型ファンクションブロック)"
+        }
+      ]
+    }
+  }
+}

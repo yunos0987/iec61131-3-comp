@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "support.schema.json",
+  "title": "Statements of one product for the items of one area (support/<product>/<area>.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["product", "area", "sources", "statements"],
+  "properties": {
+    "product": {"$ref": "common.schema.json#/$defs/product_id"},
+    "area": {"$ref": "common.schema.json#/$defs/area_id"},
+    "sources": {"$ref": "common.schema.json#/$defs/sources"},
+    "statements": {
+      "type": "object",
+      "maxProperties": 3000,
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){1,7}$"},
+      "additionalProperties": {"$ref": "common.schema.json#/$defs/statement"}
+    }
+  }
+}

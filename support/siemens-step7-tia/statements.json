@@ -1,0 +1,1157 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/creating-scl-programs/basics-of-scl/value-assignments",
+      "title": "Value assignments - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/byte",
+      "title": "BYTE - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/word",
+      "title": "WORD - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/dword",
+      "title": "DWORD - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bit-strings/lword-s7-1200-g2-s7-1500",
+      "title": "LWORD - STEP 7 V21.1 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/overview-of-the-valid-data-types",
+      "title": "Overview of the valid data types - STEP 7 V21.1 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/binary-numbers/bool-bit",
+      "title": "BOOL (bit) - STEP 7 V21.1 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/timers/time-iec-time",
+      "title": "TIME (IEC time) - STEP 7 V21.1 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/timers/ltime-iec-time-s7-1200-g2-s7-1500",
+      "title": "LTIME (IEC time) - STEP 7 V21.1 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/date",
+      "title": "DATE - STEP 7 V21.1 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/time_of_day-tod",
+      "title": "TIME_OF_DAY (TOD) - STEP 7 V21.1 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/date_and_time-date-and-time-of-day-s7-1500",
+      "title": "DATE_AND_TIME (date and time of day) - STEP 7 V21.1 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/ltod-ltime_of_day-s7-1200-g2-s7-1500",
+      "title": "LTOD (LTIME_OF_DAY) - STEP 7 V21.1 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/date-and-time/ldt-date_and_ltime-s7-1200-g2-s7-1500",
+      "title": "LDT (DATE_AND_LTIME) - STEP 7 V21.1 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character-strings/wstring-s7-1200-s7-1200-g2-s7-1500",
+      "title": "WSTRING - STEP 7 V21.1 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character/char",
+      "title": "CHAR - STEP 7 V21.1 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/character-strings/character/wchar-s7-1200-s7-1200-g2-s7-1500",
+      "title": "WCHAR - STEP 7 V21.1 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/implicit-conversions-s7-1200-g2-s7-1500/integers-s7-1200-g2-s7-1500/implicit-conversion-of-int-s7-1200-g2-s7-1500",
+      "title": "Implicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/implicit-conversions-s7-1200/integers-s7-1200/implicit-conversion-of-int-s7-1200",
+      "title": "Implicit conversion of INT - STEP 7 V21.1 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/if-run-conditionally-s7-1200-s7-1200-g2-s7-1500",
+      "title": "IF: Run conditionally - STEP 7 V21.1 online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/case-create-multiway-branch-s7-1200-s7-1200-g2-s7-1500",
+      "title": "CASE: Create multiway branch - STEP 7 V21.1 online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/for-run-in-counting-loop-s7-1200-s7-1200-g2-s7-1500",
+      "title": "FOR: Run in counting loop - STEP 7 V21.1 online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/while-run-if-condition-is-met-s7-1200-s7-1200-g2-s7-1500",
+      "title": "WHILE: Run if condition is met - STEP 7 V21.1 online help"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/repeat-run-if-condition-is-not-met-s7-1200-s7-1200-g2-s7-1500",
+      "title": "REPEAT: Run if condition is not met - STEP 7 V21.1 online help"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/continue-recheck-loop-condition-s7-1200-s7-1200-g2-s7-1500",
+      "title": "CONTINUE: Recheck loop condition - STEP 7 V21.1 online help"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/exit-exit-loop-immediately-s7-1200-s7-1200-g2-s7-1500",
+      "title": "EXIT: Exit loop immediately - STEP 7 V21.1 online help"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/return-exit-block-s7-1200-s7-1200-g2-s7-1500",
+      "title": "RETURN: Exit block - STEP 7 V21.1 online help"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/scl-s7-1200-s7-1200-g2-s7-1500/program-control-operations-s7-1200-s7-1200-g2-s7-1500/goto-jump-s7-1200-s7-1200-g2-s7-1500",
+      "title": "GOTO: Jump - STEP 7 V21.1 online help"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-g2-s7-1500-s7-1200-g2-s7-1500/overview-of-data-type-conversion-s7-1200-g2-s7-1500",
+      "title": "Overview of data type conversion - STEP 7 V21.1 online help"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/data-types/data-type-conversion-for-s7-1200-s7-1200/overview-of-data-type-conversion-s7-1200",
+      "title": "Overview of data type conversion - STEP 7 V21.1 online help"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1500-cpus-s7-1500/setting-the-operating-behavior-s7-1500/cpu-properties-s7-1500/cycle-time-and-maximum-cycle-time-cycle-monitoring-time-s7-1500",
+      "title": "Cycle time and maximum cycle time (cycle monitoring time) - STEP 7 V21.1 online help"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1200-cpus-s7-1200/setting-the-operating-behavior-s7-1200/cpu-properties-s7-1200/cycle-time-and-maximum-cycle-time-s7-1200",
+      "title": "Cycle time and maximum cycle time - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Single value assignments"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_word": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_dword": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_lword": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no lword type.",
+        "src": [
+          {
+            "ref": "s6",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "statements.assignment.bool_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s9",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltime type.",
+        "src": [
+          {
+            "ref": "s6",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Format"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Format"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s12",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no dt type; it has the type dtl.",
+        "src": [
+          {
+            "ref": "s6",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no ldate type.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Validity of data type groups"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s13",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ltod type.",
+        "src": [
+          {
+            "ref": "s6",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "statements.assignment.ldt_value": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s14",
+            "loc": "Format"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The S7-1200 has no ldt type.",
+        "src": [
+          {
+            "ref": "s6",
+            "loc": "Validity of data type groups"
+          }
+        ]
+      }
+    ],
+    "statements.assignment.string_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Value assignments for the STRING data type"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "partial",
+      "notes": "The value is written `wstring#'abc'`, not \"abc\".",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "partial",
+      "notes": "The value is written `wchar#'A'`, not `wchar#\"A\"`.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.assignment.struct_copy": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Value assignments for STRUCT data type or PLC data types"
+        }
+      ]
+    },
+    "statements.assignment.array_copy": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Value assignments for the ARRAY data type"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s19",
+          "loc": "Options for implicit conversion"
+        }
+      ]
+    },
+    "statements.assignment.int_bit_same_width": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "With the IEC check, the default setting.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Implicit conversion options"
+        },
+        {
+          "ref": "s19",
+          "loc": "Options for implicit conversion"
+        },
+        {
+          "ref": "s31",
+          "loc": "Implicit conversion"
+        },
+        {
+          "ref": "s32",
+          "loc": "Implicit conversion"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.if.nested_elsif_else": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.if.non_bool_condition_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Example"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Example"
+        }
+      ]
+    },
+    "statements.case.label_mixed": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Example"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Only integers and bit strings can be used as selector.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.for.expression_bounds": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Not with an unsigned run tag.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Using the data types and direction of movement"
+        }
+      ]
+    },
+    "statements.for.non_integer_control_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.for.control_variable_modified": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "Changing the run tag in the loop is a syntax error.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Information on the number of runs and the run tag"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.while.non_bool_condition_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.repeat.non_bool_condition_rejected": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.continue.in_repeat": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.continue.innermost_only": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.exit.innermost_only": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "notes": "`goto L1;` and the label `L1:` in the same block.",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.jump.into_block": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "A jump from outside into a loop is not permitted; a jump out of a loop is.",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Description"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "When the maximum cycle time is exceeded.",
+        "src": [
+          {
+            "ref": "s33",
+            "loc": "Maximum cycle time (cycle monitoring time)"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "When the maximum cycle time is exceeded.",
+        "src": [
+          {
+            "ref": "s34",
+            "loc": "Maximum cycle time"
+          }
+        ]
+      }
+    ],
+    "statements.return.in_loop": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Description"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "product": "twincat3",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528792715.html",
+      "title": "External Variables - VAR_EXTERNAL - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/11951162891.html",
+      "title": "Shading rules - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A POU can use a global variable by its name without var_external.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "External Variables - VAR_EXTERNAL"
+        }
+      ]
+    },
+    "scope.name_conflict.method_var_same_name_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted: the method's variable hides the one of the function block, which `this^.` still reaches.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Ambiguous accesses and qualified accesses"
+        }
+      ]
+    }
+  }
+}

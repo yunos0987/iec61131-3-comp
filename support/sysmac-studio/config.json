@@ -1,0 +1,258 @@
+{
+  "product": "sysmac-studio",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The priority is fixed by the kind of task (4, 5, 16, 17 or 18) and the periods allowed depend on the CPU.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-2-1 タスクとは"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-3-1 形NX701 のタスクの仕様"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Started by the ActEventTask instruction or when a variable meets a set condition.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-2-1 タスクとは"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A program is assigned to a task itself; the same program cannot go to two tasks, so there are no program instances.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-8-2 プログラムのタスクへの割付"
+        }
+      ]
+    },
+    "config.task.priority_zero_highest": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A smaller number is a higher priority, but the numbers are fixed (4 is the highest); 0 does not exist.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-3 形NX701 のタスクの基本動作"
+        }
+      ]
+    },
+    "config.program_instance.program_without_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Every program must be assigned to a task.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-2 形NX701 のタスク分割の考え方"
+        }
+      ]
+    },
+    "config.task.preemptive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-3 形NX701 のタスクの基本動作"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-6-3 NJ シリーズのタスクの基本動作"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The order is set in the task settings.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-2-1 タスクとは"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-8-2 プログラムのタスクへの割付"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority_scheduled",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-3 形NX701 のタスクの基本動作"
+        }
+      ]
+    },
+    "config.task.first_program": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-3 形NX701 のタスクの基本動作"
+        }
+      ]
+    },
+    "config.task.max_tasks": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "One primary periodic task, up to 4 periodic tasks (NX701; 3 on NX502 and NJ, 2 on NX102 and NX1P2) and up to 32 event tasks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-1 形NX701 のタスクの仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-4-1 形NX502 のタスクの仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-5-1 形NX102 および形NX1P2 のタスクの仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-6-1 NJ シリーズのタスクの仕様"
+        }
+      ]
+    },
+    "config.task.interval_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "Depends on the CPU: steps of 250 us on NX CPUs, fixed lists from 500 us on NJ CPUs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-3-1 形NX701 のタスクの仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "5-6-1 NJ シリーズのタスクの仕様"
+        }
+      ]
+    },
+    "config.task.deadline_overrun": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Task period exceeded is a minor fault and the controller keeps running; its detection can be switched off.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-10 タスク関連の異常"
+        }
+      ]
+    },
+    "config.synchronization.mutex_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With the instructions Lock and Unlock, which take a lock number.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "5-8-1 タスク間での変数の値の同時性を確保する方法"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    }
+  }
+}

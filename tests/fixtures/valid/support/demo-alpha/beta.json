@@ -1,0 +1,10 @@
+{
+  "product": "demo-alpha",
+  "area": "beta",
+  "sources": {
+    "s1": {"type": "manual", "url": "https://docs.demo-alpha.example/manual/parts.html", "title": "Demo manual A, parts"}
+  },
+  "statements": {
+    "beta.obj.make": {"status": "no", "src": [{"ref": "s1"}]}
+  }
+}

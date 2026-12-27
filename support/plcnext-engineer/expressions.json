@@ -1,0 +1,316 @@
+{
+  "product": "plcnext-engineer",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1189.htm",
+      "title": "Semantic Error (SEM1189) - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/DataTypes_ImpliciteTypeConversion.htm",
+      "title": "Implicit Data Type Conversion - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/elementarydatatypes.htm",
+      "title": "Elementary Data Types according to IEC 61131-3 - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TO_BOOL.htm",
+      "title": "TO_BOOL - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.char_sets_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.signed_unsigned_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.unsigned_signed_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The list of implicit conversions has no uint to int; any other combination is this error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dint_to_real_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_integer_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.lreal_to_real_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.ltime_to_time_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.operands": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bit_string_widening": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Implicit Data Type Conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Use `to_wstring`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Implicit Data Type Conversion"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "expressions.type_conversion.undefined_pairs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        },
+        {
+          "ref": "s4",
+          "loc": "TO_BOOL"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.narrowing_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1189)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "product": "abb-automation-builder",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_operands_constants_numeric.html",
+      "title": "Constant: Numeric - Automation Builder 2.9 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_cmp_error_c0201.html",
+      "title": "Compiler Error C0201 - Automation Builder 2.9 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_ref_datatypes.html",
+      "title": "Data Types - Automation Builder 2.9 online help"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.untyped_literal_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "integer_division",
+      "notes": "The help says number constants are integers, so 1/10 gives 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Compile error C0201.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Compiler Error C0201"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char` and no `wchar`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

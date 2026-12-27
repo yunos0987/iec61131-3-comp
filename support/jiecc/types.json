@@ -1,0 +1,3887 @@
+{
+  "product": "jiecc",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "Each item was written as an ST program and run with `jiecc --run`; the program prints the values with puts. Also converted with `jiecc -c`. yes: the run printed the expected values; an error message is quoted in notes."
+    }
+  },
+  "statements": {
+    "types.integer.sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.lint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.ulint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_types.st"
+        }
+      ]
+    },
+    "types.integer.literal_decimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literals.st"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literals.st"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literals.st"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal_lower": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literals.st"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literals.st"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literal_octal.st"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "integer_literals.st"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_types.st"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_types.st"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_types.st"
+        }
+      ]
+    },
+    "types.real.lreal_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_types.st"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_literals.st"
+        }
+      ]
+    },
+    "types.real.literal_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_literals.st"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_literals.st"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_literals.st"
+        }
+      ]
+    },
+    "types.real.integer_literal_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "real_literals.st"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.lword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_types.st"
+        }
+      ]
+    },
+    "types.bit_string.unsigned_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_literals.st"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_literals.st"
+        }
+      ]
+    },
+    "types.bit_string.negative_literal_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted with a warning; dwordv gets 16#FFFFFFFF.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bit_string_negative_literal_rejected.st"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bool_type.st"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bool_type.st"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bool_type.st"
+        }
+      ]
+    },
+    "types.bool.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bool_type.st"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bool_literal_zero_one.st"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "variants": [
+        "default"
+      ],
+      "value": "nonzero_is_true",
+      "notes": "`dint_to_bool(5)` and `dint_to_bool(-1)` give true, `dint_to_bool(0)` false.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bool_from_number_conversion.st"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_types.st"
+        }
+      ]
+    },
+    "types.duration.time_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_types.st"
+        }
+      ]
+    },
+    "types.duration.ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_types.st"
+        }
+      ]
+    },
+    "types.duration.ltime_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_types.st"
+        }
+      ]
+    },
+    "types.duration.unit_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_d_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_h": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_h_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_m_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_s": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_s_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_ms": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_ms_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_us": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_us_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_us_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_ns": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_ns_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.unit_ns_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_units.st"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_prefixes.st"
+        }
+      ]
+    },
+    "types.duration.prefix_short_lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_prefixes.st"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_prefixes.st"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_prefixes.st"
+        }
+      ]
+    },
+    "types.duration.underscore_short_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.underscore_long_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.fraction_inner_unit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_fraction_inner_unit.st"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_forms.st"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ltime",
+      "notes": "time and ltime both count nanoseconds; neither literal is limited to 2^63-1 ns (one more is accepted for both).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_time_over_max.st"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ltime",
+      "notes": "`t#1ns` is kept as 1 ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "duration_time_limits.st"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.long_types_calendar": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_long_types_calendar.st"
+        }
+      ]
+    },
+    "types.date_and_time.long_types_no_leap_seconds": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_long_types_calendar.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_literals.st"
+        }
+      ]
+    },
+    "types.date_and_time.date_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldate",
+      "notes": "Neither date nor ldate stops at 2262-04-11: `d#9999-12-31` and `ld#9999-12-31` are both accepted.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_beyond_largest.st"
+        }
+      ]
+    },
+    "types.date_and_time.dt_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldt",
+      "notes": "Neither dt nor ldt stops at the ldt limit: `dt#9999-12-31-23:59:59` and the ldt literal are both accepted.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_beyond_largest.st"
+        }
+      ]
+    },
+    "types.date_and_time.tod_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ltod",
+      "notes": "A tod keeps 1 ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_resolution.st"
+        }
+      ]
+    },
+    "types.date_and_time.dt_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldt",
+      "notes": "A dt keeps 1 ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_resolution.st"
+        }
+      ]
+    },
+    "types.date_and_time.date_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldate",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.dt_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "same_as_ldt",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_types.st"
+        }
+      ]
+    },
+    "types.date_and_time.calendar_validation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`d#2026-02-30` and `d#2023-02-29` are rejected when compiling; `d#2024-02-29` is accepted.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_calendar_validation.st"
+        }
+      ]
+    },
+    "types.date_and_time.calendar_leap_second": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_leap_second_dt.st"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A char variable can be declared, but no character can be put into it: a literal, `char#` and `s[i]` are refused, and `=` has no signature for char.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_char.st"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A wchar variable can be declared, but no character can be put into it: a literal and `wchar#` are refused, and `=` has no signature for wchar.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_wchar.st"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "'k' cannot be assigned to a char (type mismatch: \"expected CHAR but got STRING\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_char_literal.st"
+        }
+      ]
+    },
+    "types.character.char_literal_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_char_literal.st"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "\"k\" cannot be assigned to a wchar (type mismatch: \"expected WCHAR but got WSTRING\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_wchar_literal.st"
+        }
+      ]
+    },
+    "types.character.wchar_literal_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_wchar_literal.st"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_char_literal_typed.st"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_wchar_literal_typed.st"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_wchar_literal_typed_single.st"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Characters are held in UTF-8 (see the item on the character set).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.string_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.wstring_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.wstring_length_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.length_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.wstring_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_double_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_types.st"
+        }
+      ]
+    },
+    "types.string.literal_empty_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_empty_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_pairs_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_hex4": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literals.st"
+        }
+      ]
+    },
+    "types.string.literal_typed_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literal_typed_string.st"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literal_typed_wstring.st"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.escape_double_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.char_access": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reading `s[3]` stops with an internal message `(GET_ARY s (LIST 3))`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_char_access_read.st"
+        }
+      ]
+    },
+    "types.string.char_write": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reading a character with `t[2]` already stops with `(GET_ARY t (LIST 2))`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_char_write.st"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literal_typed_wstring_single.st"
+        }
+      ]
+    },
+    "types.string.literal_dquote_in_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literal_dquote_in_single.st"
+        }
+      ]
+    },
+    "types.string.literal_quote_in_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_literal_quote_in_double.st"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "variants": [
+        "default"
+      ],
+      "value": "lf",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_escapes.st"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "variants": [
+        "default"
+      ],
+      "value": "utf8",
+      "notes": "Unicode in UTF-8; `$hh` pairs are UTF-8 bytes ('$C3$A9' is one character) and len counts characters.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_charset.st"
+        }
+      ]
+    },
+    "types.string.wstring_charset": {
+      "variants": [
+        "default"
+      ],
+      "value": "utf16",
+      "notes": "Characters outside the BMP are accepted; len counts such a character as 1.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_wstring_charset.st"
+        }
+      ]
+    },
+    "types.string.wstring_surrogate_pairs": {
+      "variants": [
+        "default"
+      ],
+      "value": "one_character",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_wstring_surrogate_pairs.st"
+        }
+      ]
+    },
+    "types.string.default_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "grows",
+      "notes": "A string without [n] took 3000 characters.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_default_max_length.st"
+        }
+      ]
+    },
+    "types.string.assign_too_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops: \"string length 6 exceeds the declared type STRING[3]\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_assign_too_long.st"
+        }
+      ]
+    },
+    "types.string.invalid_numeric_conversion": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error. `string_to_dint('abc')` and `string_to_dint('12abc')` both give 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_invalid_numeric_conversion.st"
+        }
+      ]
+    },
+    "types.string.number_to_string_format": {
+      "variants": [
+        "default"
+      ],
+      "value": "plain",
+      "notes": "Gives 10000000000.0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_number_to_string_format.st"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_declaration.st"
+        }
+      ]
+    },
+    "types.enum.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_declaration.st"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_initial_value.st"
+        }
+      ]
+    },
+    "types.enum.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_initial_value.st"
+        }
+      ]
+    },
+    "types.enum.default_first_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_declaration.st"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_declaration.st"
+        }
+      ]
+    },
+    "types.enum.unqualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_declaration.st"
+        }
+      ]
+    },
+    "types.enum.same_name_in_two_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The declaration is rejected: 'the member 'eRed' of the enumeration 'alarm' has the name of a member of the enumeration 'Color'' (DUPLICATE_SYMBOL).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_ambiguous_literal_rejected.st"
+        }
+      ]
+    },
+    "types.enum.integer_assignment_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_integer_assignment_rejected.st"
+        }
+      ]
+    },
+    "types.enum.other_enum_assignment_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "enum_other_enum_assignment_rejected.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "enum_other_enum_literal_assignment_rejected.st"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_declaration.st"
+        }
+      ]
+    },
+    "types.named_value.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_declaration.st"
+        }
+      ]
+    },
+    "types.named_value.to_base_type_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Type mismatch: \"expected INT but got ErrorCode\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_to_base_type_variable.st"
+        }
+      ]
+    },
+    "types.named_value.from_base_type_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Type mismatch: \"expected ErrorCode but got INT\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_from_base_type_value.st"
+        }
+      ]
+    },
+    "types.named_value.without_base_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_without_base_type.st"
+        }
+      ]
+    },
+    "types.named_value.implicit_successor_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_implicit_successor_value.st"
+        }
+      ]
+    },
+    "types.named_value.type_name_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_type_name_to_dint.st"
+        }
+      ]
+    },
+    "types.named_value.default_first_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_default_first_value.st"
+        }
+      ]
+    },
+    "types.named_value.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The type initial value works with an integer base type (dint); the base type dword is refused (must be an integer type).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_initial_value.st"
+        }
+      ]
+    },
+    "types.named_value.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The type initial value works with an integer base type (dint); the base type dword is refused (must be an integer type).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "named_value_initial_value.st"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_declaration.st"
+        }
+      ]
+    },
+    "types.struct.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_declaration.st"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_member_types.st"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_member_types.st"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_member_types.st"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_member_initial_value.st"
+        }
+      ]
+    },
+    "types.struct.member_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_member_initial_value.st"
+        }
+      ]
+    },
+    "types.struct.fb_member_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_fb_member.st"
+        }
+      ]
+    },
+    "types.struct.fb_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_fb_member.st"
+        }
+      ]
+    },
+    "types.struct.fb_member_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_fb_member_initial_value.st"
+        }
+      ]
+    },
+    "types.struct.fb_member_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_fb_member_initial_value.st"
+        }
+      ]
+    },
+    "types.struct.different_type_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_different_type_rejected.st"
+        }
+      ]
+    },
+    "types.struct_init.initializer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_init.st"
+        }
+      ]
+    },
+    "types.struct_init.omitted_members": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_init.st"
+        }
+      ]
+    },
+    "types.struct_init.nested": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_init.st"
+        }
+      ]
+    },
+    "types.struct_init.in_code": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_init_in_code.st"
+        }
+      ]
+    },
+    "types.struct_relative_location.at_offset_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_relative_location_at_offset.st"
+        }
+      ]
+    },
+    "types.struct_relative_location.at_offset": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_relative_location_at_offset.st"
+        }
+      ]
+    },
+    "types.struct_relative_location.overlap_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` writes overlap into the XML; --run accepts it but the members do not share memory (after w := 16#1234, b[0] and b[1] stay 16#00).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_relative_location_overlap.st"
+        }
+      ]
+    },
+    "types.struct_relative_location.overlap": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` writes overlap into the XML; --run accepts it but the members do not share memory (after w := 16#1234, b[0] and b[1] stay 16#00).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_relative_location_overlap.st"
+        }
+      ]
+    },
+    "types.struct_absolute_location.full_address_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_absolute_location_full_address.st"
+        }
+      ]
+    },
+    "types.struct_absolute_location.full_address": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_absolute_location_full_address.st"
+        }
+      ]
+    },
+    "types.struct_absolute_location.partly_specified_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_absolute_location_partly_specified.st"
+        }
+      ]
+    },
+    "types.struct_absolute_location.partly_specified": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_absolute_location_partly_specified.st"
+        }
+      ]
+    },
+    "types.struct_absolute_location.partly_specified_init_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_absolute_location_partly_specified_init.st"
+        }
+      ]
+    },
+    "types.struct_absolute_location.partly_specified_init": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_absolute_location_partly_specified_init.st"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: union types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "union_declaration.st"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_declaration.st"
+        }
+      ]
+    },
+    "types.subrange.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_declaration.st"
+        }
+      ]
+    },
+    "types.subrange.base_type_compatibility": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_base_type_compatibility.st"
+        }
+      ]
+    },
+    "types.subrange.to_base_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_base_type_compatibility.st"
+        }
+      ]
+    },
+    "types.subrange.typed_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_typed_literal.st"
+        }
+      ]
+    },
+    "types.subrange.default_lower_limit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_default_lower_limit.st"
+        }
+      ]
+    },
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_initial_value.st"
+        }
+      ]
+    },
+    "types.subrange.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: subrange types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "subrange_initial_value.st"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.ref_to": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.variable_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.null_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.ref_of_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.ref_of_array_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_ref_of_array_element.st"
+        }
+      ]
+    },
+    "types.reference.ref_of_struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_ref_of_struct_member.st"
+        }
+      ]
+    },
+    "types.reference.deref_array_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_deref_array_element.st"
+        }
+      ]
+    },
+    "types.reference.ref_of_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_ref_of_instance.st"
+        }
+      ]
+    },
+    "types.reference.assignment_null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_basic.st"
+        }
+      ]
+    },
+    "types.reference.as_argument": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_ref_of_instance.st"
+        }
+      ]
+    },
+    "types.reference.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_initial_value.st"
+        }
+      ]
+    },
+    "types.reference.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_initial_value.st"
+        }
+      ]
+    },
+    "types.pointer.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`pointer to int` is a syntax error; no other pointer type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pointer_declaration.st"
+        }
+      ]
+    },
+    "types.pointer.address_operator": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`adr` is not defined; no pointer type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pointer_address_operator.st"
+        }
+      ]
+    },
+    "types.pointer.dynamic_allocate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`__new` is not defined; no allocation function in the standard library of jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pointer_dynamic_allocation.st"
+        }
+      ],
+      "split_from": "types.pointer.dynamic_allocation"
+    },
+    "types.pointer.dynamic_release": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`__new` is not defined; no allocation function in the standard library of jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pointer_dynamic_allocation.st"
+        }
+      ],
+      "split_from": "types.pointer.dynamic_allocation"
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.multidimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.named_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_declaration.st"
+        }
+      ]
+    },
+    "types.array.fb_element_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_fb_element.st"
+        }
+      ]
+    },
+    "types.array.fb_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_fb_element.st"
+        }
+      ]
+    },
+    "types.array.fb_element_init_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: a default value in a type declaration of an array is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_fb_element_initial_value.st"
+        }
+      ]
+    },
+    "types.array.fb_element_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: a default value in a type declaration of an array is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_fb_element_initial_value.st"
+        }
+      ]
+    },
+    "types.array.element_string_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_types.st"
+        }
+      ]
+    },
+    "types.array.element_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_types.st"
+        }
+      ]
+    },
+    "types.array.element_struct_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_types.st"
+        }
+      ]
+    },
+    "types.array.element_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_types.st"
+        }
+      ]
+    },
+    "types.array.element_enum_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_types.st"
+        }
+      ]
+    },
+    "types.array.element_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_types.st"
+        }
+      ]
+    },
+    "types.array.element_reference_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_reference.st"
+        }
+      ]
+    },
+    "types.array.element_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_element_reference.st"
+        }
+      ]
+    },
+    "types.array.type_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: a default value in a type declaration of an array is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_type_initial_value.st"
+        }
+      ]
+    },
+    "types.array.type_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: a default value in a type declaration of an array is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_type_initial_value.st"
+        }
+      ]
+    },
+    "types.array.empty_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The lower bound 5 above the upper bound 4 is an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_empty_range.st"
+        }
+      ]
+    },
+    "types.array.assignment_compatibility": {
+      "variants": [
+        "default"
+      ],
+      "value": "rejected",
+      "notes": "Both b := a and c := a are type mismatches.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_assignment_compatibility_b.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "array_assignment_compatibility_c.st"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_direct_nesting.st"
+        }
+      ]
+    },
+    "types.array.direct_nesting": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_direct_nesting.st"
+        }
+      ]
+    },
+    "types.array_init.initializer_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init.st"
+        }
+      ]
+    },
+    "types.array_init.multidimensional_flat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init.st"
+        }
+      ]
+    },
+    "types.array_init.repetition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init.st"
+        }
+      ]
+    },
+    "types.array_init.repetition_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init.st"
+        }
+      ]
+    },
+    "types.array_init.nested_brackets": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init_nested_brackets.st"
+        }
+      ]
+    },
+    "types.array_init.in_code": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init_in_code.st"
+        }
+      ]
+    },
+    "types.array_init.fewer_values_filled": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init.st"
+        }
+      ]
+    },
+    "types.array_init.fewer_values_warning": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No warning; a[2] to a[4] start at 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init_fewer_values.st"
+        }
+      ]
+    },
+    "types.array_init.excess_values_ignored": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "An error: the array literal has more elements than the array holds.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init_excess_values.st"
+        }
+      ]
+    },
+    "types.array_init.excess_values_warning": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Reported as an error (the program does not run), not as a warning.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init_excess_values.st"
+        }
+      ]
+    },
+    "types.array_init.list_repetition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_init.st"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_in_out.st"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_in_out.st"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_multidimensional.st"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_multidimensional.st"
+        }
+      ]
+    },
+    "types.array_variable_length.fb_input_output_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_fb_input_output_rejected.st"
+        }
+      ]
+    },
+    "types.array_variable_length.fb_output_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_fb_output_rejected.st"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Refused: array[*] may be declared only in var_in_out.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_function_input.st"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Refused: array[*] may be declared only in var_in_out.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_variable_length_function_input.st"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_declaration.st"
+        }
+      ]
+    },
+    "types.directly_derived.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_declaration.st"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_from_user_type.st"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_from_user_type.st"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: a default value in the declaration of a derived type is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_initial_value.st"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: a default value in the declaration of a derived type is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_initial_value.st"
+        }
+      ]
+    },
+    "types.directly_derived.typed_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal is not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_typed_literal.st"
+        }
+      ]
+    },
+    "types.directly_derived.implicit_conversion": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "f := m with Meters and Feet, both of lreal, runs without a message.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "directly_derived_implicit_conversion.st"
+        }
+      ]
+    },
+    "types.date_and_time.representation": {
+      "variants": [
+        "default"
+      ],
+      "value": "before_1970",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "date_and_time_representation.st"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unicode_string_ustring.st"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unicode_string_uchar.st"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unicode_string_literal_u.st"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unicode_string_literal_typed.st"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unicode_string_ustring.st"
+        }
+      ]
+    },
+    "types.string.literal_code_point": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The literal is refused: INVALID_STRING_ESCAPE_SEQUENCE.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "string_code_point.st"
+        }
+      ]
+    },
+    "types.struct_relative_location.at_offset_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "struct_offset_initial_value.st"
+        }
+      ]
+    },
+    "types.reference.type_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "reference_type_initial_value.st"
+        }
+      ]
+    }
+  }
+}

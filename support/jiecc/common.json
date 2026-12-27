@@ -1,0 +1,407 @@
+{
+  "product": "jiecc",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0 as a user would: `jiecc -c` and --run, which call the preprocessor jiepp. Comments, names and pragmas were judged from the printed values, the warnings and errors, and the XML that -c wrote."
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comment_line.st"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comment_block_paren_star.st"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comment_block_slash_star.st"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inner *) closes the comment; the rest is a syntax error (INVALID_SYNTAX).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comment_nested_paren_star.st"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inner */ closes the comment; the rest is a syntax error (INVALID_SYNTAX).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comment_nested_slash_star.st"
+        }
+      ]
+    },
+    "common.character_set.iso10646": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_set_iso10646.st"
+        }
+      ]
+    },
+    "common.character_set.iso10646_string_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_set_iso10646.st"
+        }
+      ]
+    },
+    "common.character_set.comment_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "iso10646_all",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_set_latin_comment.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "character_set_outside_bmp_comment.st"
+        }
+      ]
+    },
+    "common.character_set.string_literal_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "iso10646_all",
+      "notes": "Both string ('…') and wstring (\"…\") literals accept them; len counts a character outside the BMP as one character in both.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "character_set_latin_comment.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "character_set_outside_bmp_string.st"
+        }
+      ]
+    },
+    "common.character_set.source_encoding": {
+      "variants": [
+        "default"
+      ],
+      "value": "utf8",
+      "notes": "A Shift_JIS file is rejected (byte 0x83 is not valid UTF-8).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "source_encoding_utf8.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "source_encoding_shift_jis.st"
+        }
+      ]
+    },
+    "common.keyword.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "keyword_case_insensitive.st"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "keyword_reserved_var.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "keyword_reserved_type.st"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "keyword_reserved_var.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "keyword_reserved_type.st"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_upper_case_and_digits.st"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_mixed_case_inner_underscore.st"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_mixed_case_inner_underscore.st"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_leading_underscore.st"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_case_insensitive.st"
+        }
+      ]
+    },
+    "common.identifier.invalid_forms_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_invalid_digit.st"
+        }
+      ]
+    },
+    "common.identifier.double_underscore_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "s__t is accepted and works as a variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_invalid_double_underscore.st"
+        }
+      ]
+    },
+    "common.identifier.trailing_underscore_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "uvw_ is accepted and works as a variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_invalid_trailing_underscore.st"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_non_ascii_letters.st"
+        }
+      ]
+    },
+    "common.pragma.braces": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pragma_braces.st"
+        }
+      ]
+    },
+    "common.pragma.escaping": {
+      "variants": [
+        "default"
+      ],
+      "value": "escaped",
+      "notes": "$ followed by two hex digits: {doc a$7Db} gives the text a}b. Quotes do not help: {doc 'a}b'} is an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pragma_escaping_dollar.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "pragma_escaping_quotes.st"
+        }
+      ]
+    },
+    "common.pragma.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "{key value} or {key:value}, for example {doc: counter}. {attribute ...} is an unknown pragma.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pragma_syntax_key_value.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "pragma_syntax_assign.st"
+        }
+      ]
+    },
+    "common.pragma.unknown": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Warning UNKNOWN_PRAGMA_WARNING; the program is converted and runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "pragma_unknown.st"
+        }
+      ]
+    },
+    "common.conditional_compilation.defined_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "{#define}, {#ifdef} ... {#else} ... {#endif}.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "conditional_defined_name.st"
+        }
+      ]
+    },
+    "common.conditional_compilation.value_condition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "{#if LEVEL = 1} ... {#elif LEVEL = 2}; the condition uses the ST operators (= not ==).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "conditional_value_condition_st_operator.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "conditional_value_condition.st"
+        }
+      ]
+    },
+    "common.conditional_compilation.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "preprocessor",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "conditional_defined_name.st"
+        }
+      ]
+    }
+  }
+}

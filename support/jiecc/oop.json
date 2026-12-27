@@ -1,0 +1,1942 @@
+{
+  "product": "jiecc",
+  "area": "oop",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run to execute. --run stops at every class, interface and method with \"CLASS / INTERFACE / METHOD is not supported by jier\"; what runs was judged from the values printed with puts."
+    }
+  },
+  "statements": {
+    "oop.class.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "class_declaration.st"
+        }
+      ]
+    },
+    "oop.class.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "class_declaration.st"
+        }
+      ]
+    },
+    "oop.class.instance_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "class_instance.st"
+        }
+      ]
+    },
+    "oop.class.instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "class_instance.st"
+        }
+      ]
+    },
+    "oop.member_variable.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_var.st"
+        }
+      ]
+    },
+    "oop.member_variable.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_var.st"
+        }
+      ]
+    },
+    "oop.member_variable.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_initial_value.st"
+        }
+      ]
+    },
+    "oop.member_variable.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_initial_value.st"
+        }
+      ]
+    },
+    "oop.member_variable.public_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_public.st"
+        }
+      ]
+    },
+    "oop.member_variable.public": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_public.st"
+        }
+      ]
+    },
+    "oop.member_variable.private_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_private.st"
+        }
+      ]
+    },
+    "oop.member_variable.private": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_private.st"
+        }
+      ]
+    },
+    "oop.member_variable.internal_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (namespaces and classes are not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_internal.st"
+        }
+      ]
+    },
+    "oop.member_variable.internal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (namespaces and classes are not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_internal.st"
+        }
+      ]
+    },
+    "oop.member_variable.protected_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_protected.st"
+        }
+      ]
+    },
+    "oop.member_variable.protected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_protected.st"
+        }
+      ]
+    },
+    "oop.member_variable.default_protected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_protected.st"
+        }
+      ]
+    },
+    "oop.member_variable.instance_initial_values_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_instance_initial_values.st"
+        }
+      ]
+    },
+    "oop.member_variable.instance_initial_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_instance_initial_values.st"
+        }
+      ]
+    },
+    "oop.member_variable.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_var_external.st"
+        }
+      ]
+    },
+    "oop.member_variable.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_var_external.st"
+        }
+      ]
+    },
+    "oop.member_variable.var_external_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_var_external_constant.st"
+        }
+      ]
+    },
+    "oop.member_variable.var_external_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_var_external_constant.st"
+        }
+      ]
+    },
+    "oop.member_variable.retain_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_retain.st"
+        }
+      ]
+    },
+    "oop.member_variable.retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_retain.st"
+        }
+      ]
+    },
+    "oop.member_variable.non_retain_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_non_retain.st"
+        }
+      ]
+    },
+    "oop.member_variable.non_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_non_retain.st"
+        }
+      ]
+    },
+    "oop.member_variable.constant_with_access_specifier": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_constant_with_access_specifier.st"
+        }
+      ]
+    },
+    "oop.member_variable.access_specifier_before_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In a class, `jiecc -c` also converts it (the run tool does not run classes).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_variable_access_specifier_then_constant_fb.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "member_variable_access_specifier_then_constant.st"
+        }
+      ]
+    },
+    "oop.method.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "class_declaration.st"
+        }
+      ]
+    },
+    "oop.method.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "class_declaration.st"
+        }
+      ]
+    },
+    "oop.method.result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_result.st"
+        }
+      ]
+    },
+    "oop.method.result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_result.st"
+        }
+      ]
+    },
+    "oop.method.public_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_public.st"
+        }
+      ]
+    },
+    "oop.method.public": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_public.st"
+        }
+      ]
+    },
+    "oop.method.private_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_private.st"
+        }
+      ]
+    },
+    "oop.method.private": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_private.st"
+        }
+      ]
+    },
+    "oop.method.internal_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (namespaces and classes are not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_internal.st"
+        }
+      ]
+    },
+    "oop.method.internal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (namespaces and classes are not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_internal.st"
+        }
+      ]
+    },
+    "oop.method.protected_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_protected.st"
+        }
+      ]
+    },
+    "oop.method.protected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_protected.st"
+        }
+      ]
+    },
+    "oop.method.default_protected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_protected.st"
+        }
+      ]
+    },
+    "oop.method.temporary_variables": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_temporary_variables.st"
+        }
+      ]
+    },
+    "oop.method.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_var_temp.st"
+        }
+      ]
+    },
+    "oop.method.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_var_temp.st"
+        }
+      ]
+    },
+    "oop.method.overloading": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_overloading.st"
+        }
+      ]
+    },
+    "oop.method.this.method_call.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_class.st"
+        }
+      ]
+    },
+    "oop.method.this.variable.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_class.st"
+        }
+      ]
+    },
+    "oop.method.this.value.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_value_class.st"
+        }
+      ]
+    },
+    "oop.method.this.value_ref.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_value_class.st"
+        }
+      ]
+    },
+    "oop.method.this.no_dereference.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_no_dereference_class.st"
+        }
+      ]
+    },
+    "oop.method.this.method_call.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_method_call_fb.st"
+        }
+      ]
+    },
+    "oop.method.this.variable.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run stops at `this.count` in a function_block body with INVALID_FIELD_ACCESS (`this^.count` too).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_variable_fb_body.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "this_variable_fb_body_caret.st"
+        }
+      ]
+    },
+    "oop.method.this.value.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "this cannot be passed to a function: the function and the function block would each have to be defined before the other (UNDEFINED_SYMBOL).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_value_fb_argument.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "this_value_fb_argument_order.st"
+        }
+      ]
+    },
+    "oop.method.this.value_ref.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run refuses ref(this) (\"reference types are not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_value_fb.st"
+        }
+      ]
+    },
+    "oop.method.this.no_dereference.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts `this.x` and `this.m()`; --run stops at `this.x` with INVALID_FIELD_ACCESS and does not support methods (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "this_variable_fb_body.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "this_method_call_fb.st"
+        }
+      ]
+    },
+    "oop.method.super.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "super_class.st"
+        }
+      ]
+    },
+    "oop.method.super.no_dereference.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "super_no_dereference_class.st"
+        }
+      ]
+    },
+    "oop.method.super.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "super_fb.st"
+        }
+      ]
+    },
+    "oop.method.super.no_dereference.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "super_no_dereference_fb.st"
+        }
+      ]
+    },
+    "oop.method.super_chain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "super_chain.st"
+        }
+      ]
+    },
+    "oop.method.override_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_override.st"
+        }
+      ]
+    },
+    "oop.method.override": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_override.st"
+        }
+      ]
+    },
+    "oop.method.default_parameter_binding": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_default_parameter_binding.st"
+        }
+      ]
+    },
+    "oop.method.abstract_method_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_abstract_method.st"
+        }
+      ]
+    },
+    "oop.method.abstract_method": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_abstract_method.st"
+        }
+      ]
+    },
+    "oop.method.abstract_class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_abstract_class.st"
+        }
+      ]
+    },
+    "oop.method.abstract_class": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_abstract_class.st"
+        }
+      ]
+    },
+    "oop.method.final_method_decl_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_final_method_declaration.st"
+        }
+      ]
+    },
+    "oop.method.final_method_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_final_method_declaration.st"
+        }
+      ]
+    },
+    "oop.method.final_class_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_final_class_declaration.st"
+        }
+      ]
+    },
+    "oop.method.final_class_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "method_final_class_declaration.st"
+        }
+      ]
+    },
+    "oop.property.get.class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_class.st"
+        }
+      ]
+    },
+    "oop.property.get.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_class.st"
+        }
+      ]
+    },
+    "oop.property.set.class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_class.st"
+        }
+      ]
+    },
+    "oop.property.set.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_class.st"
+        }
+      ]
+    },
+    "oop.property.get.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_fb.st"
+        }
+      ]
+    },
+    "oop.property.get.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_fb.st"
+        }
+      ]
+    },
+    "oop.property.set.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_fb.st"
+        }
+      ]
+    },
+    "oop.property.set.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_fb.st"
+        }
+      ]
+    },
+    "oop.property.get.interface_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_interface.st"
+        }
+      ]
+    },
+    "oop.property.get.interface": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_interface.st"
+        }
+      ]
+    },
+    "oop.property.set.interface_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_interface.st"
+        }
+      ]
+    },
+    "oop.property.set.interface": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_interface.st"
+        }
+      ]
+    },
+    "oop.property.one_side_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_one_side_only.st"
+        }
+      ]
+    },
+    "oop.property.set_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_one_side_only.st"
+        }
+      ]
+    },
+    "oop.property.one_side_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_one_side_only.st"
+        }
+      ]
+    },
+    "oop.property.set_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not supported: `jiecc -c` and --run stop with INVALID_SYNTAX at the name after property_get.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "property_one_side_only.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.extends.class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "extends_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.extends.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "extends_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.single_inheritance": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`jiecc -c` stops with INVALID_SYNTAX at the list after extends; --run stops earlier, at the class (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "single_inheritance.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.method_prototype_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.method_prototype": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_one.class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implements_one_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_one.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implements_one_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implements_several_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implements_several_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_variable_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable_null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_variable_null.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "polymorphism_in_out_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_reference.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "polymorphism_reference_class.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_equality": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_equality.st"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_one_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_extends_one.st"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_one": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_extends_one.st"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_several_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_extends_several.st"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_several": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_extends_several.st"
+        }
+      ]
+    },
+    "oop.assignment_attempt.interface": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_attempt_interface.st"
+        }
+      ]
+    },
+    "oop.assignment_attempt.reference.class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_attempt_reference_class.st"
+        }
+      ]
+    },
+    "oop.assignment_attempt.reference.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"reference types are not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_attempt_reference_fb.st"
+        }
+      ]
+    },
+    "oop.assignment_attempt.interface_to_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_attempt_interface_to_reference.st"
+        }
+      ]
+    },
+    "oop.function_block.method_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_method.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "oofb.st"
+        }
+      ]
+    },
+    "oop.function_block.method": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_method.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "oofb.st"
+        }
+      ]
+    },
+    "oop.method.public_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_method_public.st"
+        }
+      ]
+    },
+    "oop.method.public_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_method_public.st"
+        }
+      ]
+    },
+    "oop.function_block.extends_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run accepts extends, but B does not get A's variables: reading `ch.vv` of a B instance stops with INVALID_FIELD_ACCESS, and vv in B's body is UNDEFINED_SYMBOL. Methods are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_extends_fb.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_extends_fb_body.st"
+        }
+      ]
+    },
+    "oop.function_block.extends_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run accepts extends, but B does not get A's variables: reading `ch.vv` of a B instance stops with INVALID_FIELD_ACCESS, and vv in B's body is UNDEFINED_SYMBOL. Methods are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_extends_fb.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_extends_fb_body.st"
+        }
+      ]
+    },
+    "oop.function_block.extends_class_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_extends_class.st"
+        }
+      ]
+    },
+    "oop.function_block.extends_class": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"CLASS is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_extends_class.st"
+        }
+      ]
+    },
+    "oop.function_block.implements_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_implements.st"
+        }
+      ]
+    },
+    "oop.function_block.implements": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_implements.st"
+        }
+      ]
+    },
+    "oop.function_block.override_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_override.st"
+        }
+      ]
+    },
+    "oop.function_block.override": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_override.st"
+        }
+      ]
+    },
+    "oop.function_block.super_body_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run stops at super() with IR_CONTRACT_VIOLATION (the callee is not callable).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_super_body_call.st"
+        }
+      ]
+    },
+    "oop.method.final_fb_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "final_fb_declaration.st"
+        }
+      ]
+    },
+    "oop.method.final_fb_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "final_fb_declaration.st"
+        }
+      ]
+    },
+    "oop.method.final_fb_extends_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted: function_block FbChild extends FbFinal runs without an error or warning.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "final_fb_extends_rejected.st"
+        }
+      ]
+    },
+    "oop.method.final_method_decl_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "final_method_declaration_fb.st"
+        }
+      ]
+    },
+    "oop.method.final_method_declaration_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "final_method_declaration_fb.st"
+        }
+      ]
+    },
+    "oop.method.private_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "private_fb.st"
+        }
+      ]
+    },
+    "oop.method.private_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "private_fb.st"
+        }
+      ]
+    },
+    "oop.method.internal_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (namespaces and methods are not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "internal_fb.st"
+        }
+      ]
+    },
+    "oop.method.internal_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (namespaces and methods are not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "internal_fb.st"
+        }
+      ]
+    },
+    "oop.method.protected_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "protected_fb.st"
+        }
+      ]
+    },
+    "oop.method.protected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "protected_fb.st"
+        }
+      ]
+    },
+    "oop.method.default_protected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "protected_fb.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implements_several_fb.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implements_several_fb.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"INTERFACE is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interface_variable_fb.st"
+        }
+      ]
+    },
+    "oop.method.abstract_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "abstract_fb.st"
+        }
+      ]
+    },
+    "oop.method.abstract_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "abstract_fb.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.fb_equal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "polymorphism_in_out_fb_equal.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.fb_compatible": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "polymorphism_in_out_fb_compatible.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_reference.fb_equal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "polymorphism_reference_fb_equal.st"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_reference.fb_compatible": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it; --run does not support it (\"METHOD is not supported by jier\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "polymorphism_reference_fb_compatible.st"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "product": "kv-studio",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV STUDIO Ver.12 for KV-X500/X300 シリーズ ユーザーズマニュアル (084916, 2045-1)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "KV-8000シリーズ ST言語プログラミングマニュアル (084699, 3訂1版)"
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（構造体の仕様, 4-19）"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s2",
+          "loc": "付録 変換で発生するエラー（814）"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Among the arguments, only the in-out ones can be constant; variables that are not arguments can be constant too.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（保持, 4-109）"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（保持, 4-109）"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "variables.retain.unqualified_warm_restart": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "initialized",
+      "notes": "Variables without retain are initialized at power on and when RUN mode starts.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "variables.en_eno.user_write_eno": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックのイネーブル入出力（4-101）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションのイネーブル入出力（4-104）"
+        }
+      ]
+    },
+    "variables.en_eno.outside_eno_read_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "`inst.eno` can be read outside a call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックのイネーブル入出力（4-101）"
+        }
+      ]
+    },
+    "variables.en_eno.declared_by": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "implicit",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックのイネーブル入出力（4-101）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションのイネーブル入出力（4-104）"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションの戻り値（4-105）"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no declaration for this: programs use a global variable by its name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.retain.retain_input_program_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.retain.retain_output_program_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "`bool` only; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "variables.var_in_out.positional": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Among the arguments, only the in-out ones can be constant; variables that are not arguments can be constant too.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "variables.constant.temp_with_constant": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no temporary variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.retain.temp_with_retain": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no temporary variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "variables.en_eno.en_only": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "13-8 インデックス修飾と間接指定（併用例, 13-31）"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "概要 FUN/FBの共通の引数"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "概要 FUN/FBの共通の引数"
+        }
+      ]
+    },
+    "variables.en_eno.error_sets_eno_false": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "概要 FUN/FBの共通の引数"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s4",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s4",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The settings of an argument are its type, constant, data type, initial value, retain, hidden and comments; there is none for edges.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ファンクションブロック引数設定"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The settings of an argument are its type, constant, data type, initial value, retain, hidden and comments; there is none for edges.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ファンクションブロック引数設定"
+        }
+      ]
+    }
+  }
+}

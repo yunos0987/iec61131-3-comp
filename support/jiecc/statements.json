@@ -1,0 +1,1076 @@
+{
+  "product": "jiecc",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A behaviour was judged from the printed output; a restriction from the error of --run; an endless loop was stopped after 40 s."
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_numeric_value.st"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_int_to_real.st"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_bit_string_value.st"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_bit_string_value.st"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_bit_string_value.st"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_bit_string_value.st"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_bool_value.st"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_duration_value.st"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_duration_value.st"
+        }
+      ]
+    },
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_date_time_value.st"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_date_time_value.st"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_date_time_value.st"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_date_time_value.st"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_date_time_value.st"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_date_time_value.st"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_string_value.st"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run refuses it: the typed literal char#'A' is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_char_value.st"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run refuses it: the typed literal wchar#\"A\" is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_wchar_value.st"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_string_value.st"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_enum_value.st"
+        }
+      ]
+    },
+    "statements.assignment.struct_copy": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_struct_copy.st"
+        }
+      ]
+    },
+    "statements.assignment.array_copy": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_array_copy.st"
+        }
+      ]
+    },
+    "statements.assignment.fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_fb_instance.st"
+        }
+      ]
+    },
+    "statements.assignment.function_input_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted with a warning; the assignment changes the input (it reads 7 afterwards).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_read_only_input.st"
+        }
+      ]
+    },
+    "statements.assignment.int_bit_same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected WORD but got INT\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_int_bit_same_width.st"
+        }
+      ]
+    },
+    "statements.assignment.int_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run stops with a type mismatch (\"expected LTIME but got LINT\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_int_date_time.st"
+        }
+      ]
+    },
+    "statements.assignment.fb_instance_semantics": {
+      "variants": [
+        "default"
+      ],
+      "value": "copies_all",
+      "notes": "`b.out` is 6.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_fb_instance.st"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "if_if.st"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "if_else.st"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "if_elsif.st"
+        }
+      ]
+    },
+    "statements.if.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "if_non_bool_condition.st"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_case.st"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_label_list.st"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_label_range.st"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_else.st"
+        }
+      ]
+    },
+    "statements.case.enum_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_enum_selector.st"
+        }
+      ]
+    },
+    "statements.case.empty_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_empty_statement.st"
+        }
+      ]
+    },
+    "statements.case.reversed_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "error",
+      "notes": "--run refuses the label 7..5 before running and names the order 5..7.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_reversed_range.st"
+        }
+      ]
+    },
+    "statements.case.duplicate_labels_first_clause": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run rejects a value used in two clauses (case label '3' is already used earlier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_duplicate_labels.st"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run rejects the labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_duration_selector.st"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_unsigned_selector.st"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run rejects the labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_real_selector.st"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Labels written as 16#00FF and 16#FF00 (integer literals).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_bit_string_selector.st"
+        }
+      ]
+    },
+    "statements.case.bool_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects false and true as labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_bool_selector.st"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects the string labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_string_selector.st"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects the wstring labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_wstring_selector.st"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects 'p' as a label: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_char_selector.st"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects \"p\" as a label: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_wchar_selector.st"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects date, tod and dt labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_date_time_selector.st"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects date, tod and dt labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_date_time_selector.st"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects date, tod and dt labels: a case label must be an integer constant expression.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_date_time_selector.st"
+        }
+      ]
+    },
+    "statements.case.non_constant_label_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "case_non_constant_label.st"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_for.st"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_by.st"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_negative_step.st"
+        }
+      ]
+    },
+    "statements.for.non_integer_control_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_non_integer_control.st"
+        }
+      ]
+    },
+    "statements.for.mixed_integer_types_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_mixed_integer_types.st"
+        }
+      ]
+    },
+    "statements.for.final_value_modified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the number of passes does not change. Accepted without a message; for k := 5 to n with n set from 10 to 7 in the body runs 6 times.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_final_value_modified.st"
+        }
+      ]
+    },
+    "statements.for.value_after_loop": {
+      "variants": [
+        "default"
+      ],
+      "value": "final_plus_step",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_value_after_loop.st"
+        }
+      ]
+    },
+    "statements.for.zero_step": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_iteration",
+      "notes": "for k := 1 to 3 by 0 runs the body 0 times.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_zero_step.st"
+        }
+      ]
+    },
+    "statements.for.control_variable_modified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted with a warning; the body of for k := 1 to 10 with k := k + 1 still runs 10 times.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "for_control_variable_modified.st"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "while_while.st"
+        }
+      ]
+    },
+    "statements.while.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "while_non_bool_condition.st"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error. With --max-cycles 1 the run printed nothing and was still running after 40 s.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "while_no_termination.st"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "repeat_repeat.st"
+        }
+      ]
+    },
+    "statements.repeat.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "repeat_non_bool_condition.st"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "continue_in_for.st"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "continue_in_while.st"
+        }
+      ]
+    },
+    "statements.continue.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "continue_in_repeat.st"
+        }
+      ]
+    },
+    "statements.continue.innermost_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "continue_innermost.st"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "exit_in_for.st"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "exit_in_while.st"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "exit_in_repeat.st"
+        }
+      ]
+    },
+    "statements.exit.innermost_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "exit_innermost.st"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_in_function.st"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_in_function_block.st"
+        }
+      ]
+    },
+    "statements.return.in_method": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run rejects methods (`method` is not supported by jier).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_in_method.st"
+        }
+      ]
+    },
+    "statements.return.in_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_in_program.st"
+        }
+      ]
+    },
+    "statements.return.with_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c copies return aa * 2; into the XML as text; --run rejects it (an expression is not a statement).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_with_value.st"
+        }
+      ]
+    },
+    "statements.return.no_result_assigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error: the function returns 0, without a message.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_no_result_assigned.st"
+        }
+      ]
+    },
+    "statements.return.in_loop": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_in_loop.st"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "jmp L1; (goto L1; also works) and the label L1:.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "jump_label.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "jump_goto.st"
+        }
+      ]
+    },
+    "statements.jump.into_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. -c converts it; --run rejects it: the jump enters a nested statement list.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "jump_into_block.st"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No exception handling statement: __try ... __catch is a syntax error, and an integer division by zero stops the run (DIVISION_BY_ZERO).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "exception_try_catch.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "exception_division_by_zero.st"
+        }
+      ]
+    },
+    "statements.exception.finally": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No exception handling statement: __try ... __finally is a syntax error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "exception_finally.st"
+        }
+      ]
+    }
+  }
+}

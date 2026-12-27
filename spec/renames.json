@@ -1,0 +1,2148 @@
+{
+  "renames": [
+    {
+      "date": "2026-11-19",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_input_var_output.output_not_writable_by_caller",
+      "to": [
+        "operators.member_access.fb_output_write_rejected"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.subrange.out_of_range_error",
+      "to": [
+        "types.subrange.out_of_range_detection"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.array_access.computed_out_of_range_error",
+      "to": [
+        "operators.array_access.computed_out_of_range_detection"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.subrange.out_of_range_assignment",
+      "to": [
+        "types.subrange.out_of_range_detection"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.array_access.runtime_out_of_range",
+      "to": [
+        "operators.array_access.computed_out_of_range_detection"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.special_values",
+      "to": [
+        "types.real.division_by_zero",
+        "types.real.add_overflow",
+        "types.real.sub_overflow",
+        "types.real.mul_overflow",
+        "types.real.expt_overflow"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "operators.mul_div_mod.division_by_zero",
+      "to": [
+        "operators.mul_div_mod.integer_division_by_zero",
+        "operators.mul_div_mod.modulo_by_zero"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.error_reaction",
+      "to": [
+        "stdfunc.numeric.common.error_signal",
+        "stdfunc.arithmetic.extensible.add_integer_overflow",
+        "stdfunc.arithmetic.extensible.add_real_overflow",
+        "stdfunc.arithmetic.extensible.mul_integer_overflow",
+        "stdfunc.arithmetic.extensible.mul_real_overflow",
+        "stdfunc.arithmetic.non_extensible.sub_integer_overflow",
+        "stdfunc.arithmetic.non_extensible.sub_real_overflow",
+        "stdfunc.arithmetic.non_extensible.div_integer_by_zero",
+        "stdfunc.arithmetic.non_extensible.div_real_by_zero",
+        "stdfunc.arithmetic.non_extensible.mod_by_zero",
+        "stdfunc.arithmetic.non_extensible.expt_overflow"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.subrange.out_of_range_detection",
+      "to": [
+        "types.subrange.constant_value_out_of_range",
+        "types.subrange.runtime_value_out_of_range"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.array_access.computed_out_of_range_detection",
+      "to": [
+        "operators.array_access.runtime_subscript_out_of_range"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.integer.overflow",
+      "to": [
+        "types.integer.add_overflow",
+        "types.integer.sub_overflow",
+        "types.integer.mul_overflow",
+        "types.integer.div_overflow"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.mul_div.zero_divisor",
+      "to": [
+        "stdfunc.time.mul_div.div_time_number_zero_divisor",
+        "stdfunc.time.mul_div.div_time_time_zero_divisor",
+        "stdfunc.time.mul_div.mod_time_zero_divisor"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.division_by_zero",
+      "to": [
+        "types.real.nonzero_by_zero",
+        "types.real.zero_by_zero"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.non_extensible.div_real_by_zero",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.div_real_nonzero_by_zero",
+        "stdfunc.arithmetic.non_extensible.div_real_zero_by_zero"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.date_and_time.short_types_initial_value",
+      "to": [
+        "types.date_and_time.date_dt_initial_value",
+        "types.date_and_time.tod_initial_value"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.method.final_method",
+      "to": [
+        "oop.method.final_method_override_rejected"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.method.final_class",
+      "to": [
+        "oop.method.final_class_extends_rejected"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.named_value.type_name_to_int",
+      "to": [
+        "types.named_value.type_name_to_dint"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.real_overflow",
+      "to": [
+        "stdfunc.numeric.common.exp_overflow",
+        "stdfunc.numeric.common.div_real_overflow"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.exp_overflow",
+      "to": [
+        "stdfunc.exp.overflow"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.div_real_overflow",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.div_real_overflow"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_input_var_output.input_assignment",
+      "to": [
+        "variables.var_input_var_output.input_assignment_error"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.array_variable_length.fb_input_output",
+      "to": [
+        "types.array_variable_length.fb_input_output_rejected"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "scope.name_conflict.method_temp_shadowing",
+      "to": [
+        "scope.name_conflict.method_var_same_name_rejected"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "statements.case.duplicate_labels",
+      "to": [
+        "statements.case.duplicate_labels_first_clause"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "statements.for.bounds_evaluated_once",
+      "to": [
+        "statements.for.final_value_modified"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_member_access.in_out_access",
+      "to": [
+        "pou.function_block_member_access.in_out_access_specifier_rejected"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "command": "split-item",
+      "kind": "item",
+      "from": "namespace.name_resolution.using_not_nested",
+      "to": [
+        "namespace.name_resolution.using_not_nested_unqualified",
+        "namespace.name_resolution.using_nested_qualified"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.array_init.fewer_values",
+      "to": [
+        "types.array_init.fewer_values_filled",
+        "types.array_init.fewer_values_warning"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.array_init.excess_values",
+      "to": [
+        "types.array_init.excess_values_ignored",
+        "types.array_init.excess_values_warning"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.duration.most_significant_overflow",
+      "to": [
+        "types.duration.most_significant_overflow_time",
+        "types.duration.most_significant_overflow_ltime"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.duration.fraction_last_unit",
+      "to": [
+        "types.duration.fraction_last_unit_time",
+        "types.duration.fraction_last_unit_ltime"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.duration.prefix_short",
+      "to": [
+        "types.duration.prefix_short_t",
+        "types.duration.prefix_short_lt"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.duration.prefix_long",
+      "to": [
+        "types.duration.prefix_long_time",
+        "types.duration.prefix_long_ltime"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "operators.comparison.duration",
+      "to": [
+        "operators.comparison.duration_time",
+        "operators.comparison.duration_ltime"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.add.overloaded_time",
+      "to": [
+        "stdfunc.time.add.overloaded_time_short",
+        "stdfunc.time.add.overloaded_time_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.add.overloaded_tod",
+      "to": [
+        "stdfunc.time.add.overloaded_tod_short",
+        "stdfunc.time.add.overloaded_tod_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.add.overloaded_dt",
+      "to": [
+        "stdfunc.time.add.overloaded_dt_short",
+        "stdfunc.time.add.overloaded_dt_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.sub.overloaded_time",
+      "to": [
+        "stdfunc.time.sub.overloaded_time_short",
+        "stdfunc.time.sub.overloaded_time_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.sub.overloaded_date_date",
+      "to": [
+        "stdfunc.time.sub.overloaded_date_date_short",
+        "stdfunc.time.sub.overloaded_date_date_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.sub.overloaded_tod_time",
+      "to": [
+        "stdfunc.time.sub.overloaded_tod_time_short",
+        "stdfunc.time.sub.overloaded_tod_time_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.sub.overloaded_tod_tod",
+      "to": [
+        "stdfunc.time.sub.overloaded_tod_tod_short",
+        "stdfunc.time.sub.overloaded_tod_tod_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.sub.overloaded_dt_time",
+      "to": [
+        "stdfunc.time.sub.overloaded_dt_time_short",
+        "stdfunc.time.sub.overloaded_dt_time_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.sub.overloaded_dt_dt",
+      "to": [
+        "stdfunc.time.sub.overloaded_dt_dt_short",
+        "stdfunc.time.sub.overloaded_dt_dt_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.mul_div.overloaded_mul",
+      "to": [
+        "stdfunc.time.mul_div.overloaded_mul_short",
+        "stdfunc.time.mul_div.overloaded_mul_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.mul_div.overloaded_div_number",
+      "to": [
+        "stdfunc.time.mul_div.overloaded_div_number_short",
+        "stdfunc.time.mul_div.overloaded_div_number_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.mul_div.overloaded_div_time_lint",
+      "to": [
+        "stdfunc.time.mul_div.overloaded_div_time_lint_short",
+        "stdfunc.time.mul_div.overloaded_div_time_lint_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.mul_div.overloaded_mod",
+      "to": [
+        "stdfunc.time.mul_div.overloaded_mod_short",
+        "stdfunc.time.mul_div.overloaded_mod_long"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.nonzero_by_zero",
+      "to": [
+        "types.real.nonzero_by_zero_real",
+        "types.real.nonzero_by_zero_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.zero_by_zero",
+      "to": [
+        "types.real.zero_by_zero_real",
+        "types.real.zero_by_zero_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.add_overflow",
+      "to": [
+        "types.real.add_overflow_real",
+        "types.real.add_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.sub_overflow",
+      "to": [
+        "types.real.sub_overflow_real",
+        "types.real.sub_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.mul_overflow",
+      "to": [
+        "types.real.mul_overflow_real",
+        "types.real.mul_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.div_overflow",
+      "to": [
+        "types.real.div_overflow_real",
+        "types.real.div_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.real.expt_overflow",
+      "to": [
+        "types.real.expt_overflow_real",
+        "types.real.expt_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.exp.overflow",
+      "to": [
+        "stdfunc.exp.overflow_real",
+        "stdfunc.exp.overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.extensible.add_real_overflow",
+      "to": [
+        "stdfunc.arithmetic.extensible.add_overflow_real",
+        "stdfunc.arithmetic.extensible.add_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.extensible.mul_real_overflow",
+      "to": [
+        "stdfunc.arithmetic.extensible.mul_overflow_real",
+        "stdfunc.arithmetic.extensible.mul_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.non_extensible.sub_real_overflow",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.sub_overflow_real",
+        "stdfunc.arithmetic.non_extensible.sub_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.non_extensible.div_real_nonzero_by_zero",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.div_nonzero_by_zero_real",
+        "stdfunc.arithmetic.non_extensible.div_nonzero_by_zero_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.non_extensible.div_real_zero_by_zero",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.div_zero_by_zero_real",
+        "stdfunc.arithmetic.non_extensible.div_zero_by_zero_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.non_extensible.div_real_overflow",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.div_overflow_real",
+        "stdfunc.arithmetic.non_extensible.div_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.arithmetic.non_extensible.expt_overflow",
+      "to": [
+        "stdfunc.arithmetic.non_extensible.expt_overflow_real",
+        "stdfunc.arithmetic.non_extensible.expt_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.conversion.common.nan_infinity_to_integer",
+      "to": [
+        "stdfunc.conversion.common.nan_to_integer",
+        "stdfunc.conversion.common.infinity_to_integer"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.string.common.zero_length",
+      "to": [
+        "stdfunc.string.common.left_zero_length",
+        "stdfunc.string.common.right_zero_length",
+        "stdfunc.string.common.mid_zero_length"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.selection.non_numeric_elementary",
+      "to": [
+        "stdfunc.selection.max_non_numeric",
+        "stdfunc.selection.min_non_numeric",
+        "stdfunc.selection.limit_non_numeric"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.mul_div.real_factor",
+      "to": [
+        "stdfunc.time.mul_div.mul_time_real_factor",
+        "stdfunc.time.mul_div.div_time_real_factor"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.bit_shift.negative_count_error",
+      "to": [
+        "stdfunc.bit_shift.shl_negative_count_error",
+        "stdfunc.bit_shift.shr_negative_count_error",
+        "stdfunc.bit_shift.rol_negative_count_error",
+        "stdfunc.bit_shift.ror_negative_count_error"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.comparison.date_time_values",
+      "to": [
+        "stdfunc.comparison.gt_on_time",
+        "stdfunc.comparison.eq_on_tod",
+        "stdfunc.comparison.lt_on_date"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfb.counter.variants.plain_name_int",
+      "to": [
+        "stdfb.counter.variants.plain_ctu_int",
+        "stdfb.counter.variants.plain_ctd_int",
+        "stdfb.counter.variants.plain_ctud_int"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfb.timer.variants.plain_name_time",
+      "to": [
+        "stdfb.timer.variants.plain_tp_time",
+        "stdfb.timer.variants.plain_ton_time",
+        "stdfb.timer.variants.plain_tof_time"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.lower_upper_bound.return_type",
+      "to": [
+        "stdfunc.lower_upper_bound.lower_bound_return_type",
+        "stdfunc.lower_upper_bound.upper_bound_return_type"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.conversion.common.nan_to_integer",
+      "to": [
+        "stdfunc.conversion.common.nan_real_to_int",
+        "stdfunc.conversion.common.nan_lreal_to_int"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.conversion.common.infinity_to_integer",
+      "to": [
+        "stdfunc.conversion.common.infinity_real_to_int",
+        "stdfunc.conversion.common.infinity_lreal_to_int"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.nan_operand",
+      "to": [
+        "stdfunc.numeric.common.nan_operand_real",
+        "stdfunc.numeric.common.nan_operand_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.infinite_operand",
+      "to": [
+        "stdfunc.numeric.common.infinite_operand_real",
+        "stdfunc.numeric.common.infinite_operand_lreal"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfb.counter.pv_max_min.values",
+      "to": [
+        "stdfb.counter.pv_max_min.pv_max",
+        "stdfb.counter.pv_max_min.pv_min"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "stdfunc.time.split.output_types",
+      "to": [
+        "stdfunc.time.split.split_date_output_types",
+        "stdfunc.time.split.split_ldate_output_types",
+        "stdfunc.time.split.split_tod_output_types",
+        "stdfunc.time.split.split_ltod_output_types",
+        "stdfunc.time.split.split_dt_output_types",
+        "stdfunc.time.split.split_ldt_output_types"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.elementary.char_repertoire",
+      "to": [
+        "types.elementary.char_characters",
+        "types.elementary.wchar_characters"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.duration.time_range",
+      "to": [
+        "types.duration.time_largest_value",
+        "types.duration.time_resolution"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.date_and_time.short_types_range",
+      "to": [
+        "types.date_and_time.date_largest_value",
+        "types.date_and_time.dt_largest_value",
+        "types.date_and_time.tod_resolution",
+        "types.date_and_time.dt_resolution"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.date_and_time.date_dt_initial_value",
+      "to": [
+        "types.date_and_time.date_initial_value",
+        "types.date_and_time.dt_initial_value"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.date_and_time.long_types_update_accuracy",
+      "to": [
+        "types.date_and_time.ltod_update_accuracy",
+        "types.date_and_time.ldt_update_accuracy"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.string.max_length",
+      "to": [
+        "types.string.string_max_length",
+        "types.string.wstring_max_length"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.struct.limits",
+      "to": [
+        "types.struct.max_members",
+        "types.struct.max_size",
+        "types.struct.max_nesting"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.configuration",
+      "to": [
+        "config.configuration.configuration"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.no_resource",
+      "to": [
+        "config.configuration.no_resource"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.resource",
+      "to": [
+        "config.resource.resource"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.program_with_task",
+      "to": [
+        "config.program_instance.program_with_task"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.program_without_task",
+      "to": [
+        "config.program_instance.program_without_task"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.program_input_from_global",
+      "to": [
+        "config.program_instance.program_input_from_global"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.program_output_to_global",
+      "to": [
+        "config.program_instance.program_output_to_global"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.program_input_from_direct",
+      "to": [
+        "config.program_instance.program_input_from_direct"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.task.program_output_to_direct",
+      "to": [
+        "config.program_instance.program_output_to_direct"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.array.arbitrary_bounds",
+      "to": [
+        "types.array.positive_lower_bound",
+        "types.array.negative_lower_bound"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.elementary",
+      "to": [
+        "statements.assignment.numeric_value"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.implicit_conversion",
+      "to": [
+        "statements.assignment.int_to_real"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.narrowing_diagnostic",
+      "to": [
+        "statements.assignment.narrowing_diagnostic"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.int_bit_same_width",
+      "to": [
+        "statements.assignment.int_bit_same_width"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.int_date_time",
+      "to": [
+        "statements.assignment.int_date_time"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.fb_instance_semantics",
+      "to": [
+        "statements.assignment.fb_instance_semantics"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "statements.assignment.type_mismatch",
+      "to": [
+        "statements.assignment.real_to_integer"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.assignment.multi_element_type_match",
+      "to": [
+        "types.struct.different_type_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.struct.whole_assignment",
+      "to": [
+        "statements.assignment.struct_copy"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.array.whole_assignment",
+      "to": [
+        "statements.assignment.array_copy"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.char",
+      "to": [
+        "types.character.char"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.wchar",
+      "to": [
+        "types.character.wchar"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.char_literal",
+      "to": [
+        "types.character.char_literal"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.wchar_literal",
+      "to": [
+        "types.character.wchar_literal"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.char_literal_typed",
+      "to": [
+        "types.character.char_literal_typed"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.wchar_literal_typed",
+      "to": [
+        "types.character.wchar_literal_typed"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.wchar_literal_typed_single",
+      "to": [
+        "types.character.wchar_literal_typed_single"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.char_characters",
+      "to": [
+        "types.character.char_characters"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.elementary.wchar_characters",
+      "to": [
+        "types.character.wchar_characters"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_in_out.variables_only",
+      "to": [
+        "variables.var_in_out.bool_bit_string"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.at.user_type",
+      "to": [
+        "variables.at.array"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.located",
+      "to": [
+        "variables.at.located"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.return_value.result_type_range",
+      "to": [
+        "pou.function_declaration.result_type_range"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function.no_result_in_expression_rejected",
+      "to": [
+        "pou.function_declaration.no_result_in_expression_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_call.fb_input_member_read",
+      "to": [
+        "pou.function_block_declaration.fb_input_member_read"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_call.fb_input_call_rejected",
+      "to": [
+        "pou.function_block_declaration.fb_input_call_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_call.fb_external_called",
+      "to": [
+        "pou.function_block_declaration.fb_external_called"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_call.fb_in_out_called",
+      "to": [
+        "variables.var_in_out.fb_in_out_called"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_member_access.var_temp_hidden",
+      "to": [
+        "variables.var_temp.fb_member_hidden"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_in_out.caller_input_rejected",
+      "to": [
+        "pou.parameter_passing.input_to_in_out_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.array.max_dimensions",
+      "to": [
+        "operators.array_access.max_dimensions"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.array.max_elements",
+      "to": [
+        "operators.array_access.max_elements"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.array.max_index_range",
+      "to": [
+        "operators.array_access.max_index_range"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.array.constant_bounds",
+      "to": [
+        "operators.array_access.constant_bounds"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.final_declaration",
+      "to": [
+        "oop.method.final_fb_declaration"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.final_extends_rejected",
+      "to": [
+        "oop.method.final_fb_extends_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.final_method_declaration",
+      "to": [
+        "oop.method.final_method_declaration_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.final_method_override_rejected",
+      "to": [
+        "oop.method.final_override_rejected_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.method_internal",
+      "to": [
+        "oop.method.internal_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.method_private",
+      "to": [
+        "oop.method.private_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.method_protected",
+      "to": [
+        "oop.method.protected_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.method_public",
+      "to": [
+        "oop.method.public_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.abstract",
+      "to": [
+        "oop.method.abstract_fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.implements_several",
+      "to": [
+        "oop.inheritance_and_interface.implements_several.fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.interface_variable",
+      "to": [
+        "oop.inheritance_and_interface.interface_variable.fb"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.polymorphism_in_out.compatible",
+      "to": [
+        "oop.inheritance_and_interface.polymorphism_in_out.fb_compatible"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.polymorphism_in_out.equal",
+      "to": [
+        "oop.inheritance_and_interface.polymorphism_in_out.fb_equal"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.polymorphism_reference.compatible",
+      "to": [
+        "oop.inheritance_and_interface.polymorphism_reference.fb_compatible"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.polymorphism_reference.equal",
+      "to": [
+        "oop.inheritance_and_interface.polymorphism_reference.fb_equal"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.method.recursion",
+      "to": [
+        "pou.function.method_recursion"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.nan_operand_lreal",
+      "to": [
+        "stdfunc.sqrt.nan_operand_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.nan_operand_real",
+      "to": [
+        "stdfunc.sqrt.nan_operand_real"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.infinite_operand_lreal",
+      "to": [
+        "stdfunc.sqrt.infinite_operand_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.numeric.common.infinite_operand_real",
+      "to": [
+        "stdfunc.sqrt.infinite_operand_real"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.selection.max_min_enum",
+      "to": [
+        "stdfunc.enum.max_min"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "stdfunc.time.common.representation",
+      "to": [
+        "types.date_and_time.representation"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.add_overflow",
+      "to": [
+        "operators.add_sub.add_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.sub_overflow",
+      "to": [
+        "operators.add_sub.sub_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.unsigned_add_overflow",
+      "to": [
+        "operators.add_sub.unsigned_add_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.unsigned_sub_overflow",
+      "to": [
+        "operators.add_sub.unsigned_sub_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.constant_expression_overflow",
+      "to": [
+        "operators.add_sub.constant_expression_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.mul_overflow",
+      "to": [
+        "operators.mul_div_mod.mul_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.unsigned_mul_overflow",
+      "to": [
+        "operators.mul_div_mod.unsigned_mul_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.integer.div_overflow",
+      "to": [
+        "operators.mul_div_mod.div_overflow"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.add_overflow_real",
+      "to": [
+        "operators.add_sub.add_overflow_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.add_overflow_lreal",
+      "to": [
+        "operators.add_sub.add_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.sub_overflow_real",
+      "to": [
+        "operators.add_sub.sub_overflow_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.sub_overflow_lreal",
+      "to": [
+        "operators.add_sub.sub_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.mul_overflow_real",
+      "to": [
+        "operators.mul_div_mod.mul_overflow_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.mul_overflow_lreal",
+      "to": [
+        "operators.mul_div_mod.mul_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.div_overflow_real",
+      "to": [
+        "operators.mul_div_mod.div_overflow_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.div_overflow_lreal",
+      "to": [
+        "operators.mul_div_mod.div_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.nonzero_by_zero_real",
+      "to": [
+        "operators.mul_div_mod.nonzero_by_zero_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.nonzero_by_zero_lreal",
+      "to": [
+        "operators.mul_div_mod.nonzero_by_zero_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.zero_by_zero_real",
+      "to": [
+        "operators.mul_div_mod.zero_by_zero_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.zero_by_zero_lreal",
+      "to": [
+        "operators.mul_div_mod.zero_by_zero_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.denormal",
+      "to": [
+        "operators.mul_div_mod.denormal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.expt_overflow_real",
+      "to": [
+        "operators.expt.expt_overflow_real"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.real.expt_overflow_lreal",
+      "to": [
+        "operators.expt.expt_overflow_lreal"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.duration.number_times_duration",
+      "to": [
+        "operators.mul_div_mod.number_times_duration"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.inheritance_and_interface.implements_one.class_missing_rejected",
+      "to": [
+        "oop.inheritance_and_interface.implements_one.class_method_missing_rejected",
+        "oop.inheritance_and_interface.implements_one.class_method_not_public_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.inheritance_and_interface.implements_one.fb_missing_rejected",
+      "to": [
+        "oop.inheritance_and_interface.implements_one.fb_method_missing_rejected",
+        "oop.inheritance_and_interface.implements_one.fb_method_not_public_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.reference.null_comparison",
+      "to": [
+        "operators.equality.reference_null"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "pou.function_declaration.result_type_range",
+      "to": [
+        "pou.function_declaration.result_elementary",
+        "pou.function_declaration.result_struct",
+        "pou.function_declaration.result_enum",
+        "pou.function_declaration.result_array"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.in_configuration",
+      "to": [
+        "config.configuration.configuration_global"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "operators.call.mixed_notation_function",
+      "to": [
+        "pou.function_call.mixed_notation"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.oofb",
+      "to": [
+        "oop.function_block.method"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.function_block.oofb_any_form",
+      "to": [
+        "oop.function_block.method_any_form"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "pou.function_block_declaration.var_output_formal",
+      "to": [
+        "pou.function_block_call.output_assign"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var.static_value",
+      "to": [
+        "pou.function_block_declaration.var"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var.static_value_program",
+      "to": [
+        "pou.program.var"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_input_var_output.omitted_input_fb",
+      "to": [
+        "pou.function_block_call.omitted_keeps_previous"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_input_var_output.omitted_input_value",
+      "to": [
+        "pou.function_declaration.var_input_initial"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "statements.assignment.read_only_target_rejected",
+      "to": [
+        "variables.constant.assignment_error"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "statements.assignment.real_to_integer",
+      "to": [
+        "expressions.type_conversion.implicit.real_to_integer_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_external.omitted",
+      "to": [
+        "scope.identifier.global_needs_external"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.in_configuration_any_form",
+      "to": [
+        "config.configuration.configuration_global_any_form"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "config.var_config.partly_specified",
+      "to": [
+        "config.var_config.partly_specified_input",
+        "config.var_config.partly_specified_output",
+        "config.var_config.partly_specified_memory",
+        "config.var_config.partly_specified_prog"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "config.var_config.partly_specified_any_form",
+      "to": [
+        "config.var_config.partly_specified_input_any_form",
+        "config.var_config.partly_specified_output_any_form",
+        "config.var_config.partly_specified_memory_any_form",
+        "config.var_config.partly_specified_prog_any_form"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.method.this_super_outside_rejected",
+      "to": [
+        "oop.method.this_in_function_rejected",
+        "oop.method.this_in_program_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.method.super_outside_rejected",
+      "to": [
+        "oop.method.super_in_function_rejected",
+        "oop.method.super_in_program_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.property.io_sections_rejected",
+      "to": [
+        "oop.property.get.var_input_rejected",
+        "oop.property.set.var_input_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.inheritance_and_interface.implements_one.class_method_missing_rejected",
+      "to": [
+        "oop.inheritance_and_interface.implements_one.concrete_class_missing_rejected",
+        "oop.inheritance_and_interface.implements_one.abstract_class_missing_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.inheritance_and_interface.implements_one.fb_method_missing_rejected",
+      "to": [
+        "oop.inheritance_and_interface.implements_one.concrete_fb_missing_rejected",
+        "oop.inheritance_and_interface.implements_one.abstract_fb_missing_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.interface_inheritance.extends_unimplemented_rejected",
+      "to": [
+        "oop.interface_inheritance.concrete_unimplemented_rejected",
+        "oop.interface_inheritance.abstract_unimplemented_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.property.get.unimplemented_rejected",
+      "to": [
+        "oop.property.get.concrete_unimplemented_rejected",
+        "oop.property.get.abstract_unimplemented_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.property.set.unimplemented_rejected",
+      "to": [
+        "oop.property.set.concrete_unimplemented_rejected",
+        "oop.property.set.abstract_unimplemented_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.inheritance_and_interface.implements_one.class_method_not_public_rejected",
+      "to": [
+        "oop.inheritance_and_interface.implements_one.class_method_private_rejected",
+        "oop.inheritance_and_interface.implements_one.class_method_protected_rejected",
+        "oop.inheritance_and_interface.implements_one.class_method_internal_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.inheritance_and_interface.implements_one.fb_method_not_public_rejected",
+      "to": [
+        "oop.inheritance_and_interface.implements_one.fb_method_private_rejected",
+        "oop.inheritance_and_interface.implements_one.fb_method_protected_rejected",
+        "oop.inheritance_and_interface.implements_one.fb_method_internal_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "variables.var_in_out.string",
+      "to": [
+        "variables.var_in_out.string_type",
+        "variables.var_in_out.wstring_type",
+        "variables.var_in_out.char_type",
+        "variables.var_in_out.wchar_type"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "types.pointer.dynamic_allocation",
+      "to": [
+        "types.pointer.dynamic_allocate",
+        "types.pointer.dynamic_release"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "pou.generic_parameter.function_input",
+      "to": [
+        "pou.generic_parameter.function_input_any_num",
+        "pou.generic_parameter.function_input_any",
+        "pou.generic_parameter.function_input_variant"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "namespace.declaration.namespace_any_form",
+      "to": [
+        "namespace.declaration.namespace_function_any_form",
+        "namespace.declaration.namespace_fb_any_form"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "namespace.declaration.namespace",
+      "to": [
+        "namespace.declaration.namespace_function",
+        "namespace.declaration.namespace_fb"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "common.keyword.reserved",
+      "to": [
+        "common.keyword.reserved_variable_name",
+        "common.keyword.reserved_type_name"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "expressions.type_conversion.implicit.bool_to_bit_string",
+      "to": [
+        "expressions.type_conversion.implicit.bool_to_byte",
+        "expressions.type_conversion.implicit.bool_to_word"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "command": "split-item",
+      "kind": "item",
+      "from": "statements.assignment.bit_string_value",
+      "to": [
+        "statements.assignment.bit_string_value_byte",
+        "statements.assignment.bit_string_value_word",
+        "statements.assignment.bit_string_value_dword",
+        "statements.assignment.bit_string_value_lword"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "command": "split-item",
+      "kind": "item",
+      "from": "oop.method.result_type_range",
+      "to": [
+        "oop.method.result_elementary",
+        "oop.method.result_struct",
+        "oop.method.result_enum",
+        "oop.method.result_array"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.external_constant_program",
+      "to": [
+        "variables.var_external.constant"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.ext_constant_program_any_form",
+      "to": [
+        "variables.var_external.declared_constant"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.in_resource_any_form",
+      "to": [
+        "config.resource.resource_global_any_form"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "variables.var_global.in_resource",
+      "to": [
+        "config.resource.resource_global"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.string.literal_quote_in_single",
+      "to": [
+        "types.string.escape_quote"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.reference.assignment",
+      "to": [
+        "types.reference.ref_of_variable"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "config.var_config.var_config_initial_value",
+      "to": [
+        "config.var_config.initial_value_only"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "statements.assignment.narrowing_diagnostic",
+      "to": [
+        "expressions.type_conversion.implicit.narrowing_rejected"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "oop.assignment_attempt.no_error_on_failure",
+      "to": [
+        "oop.assignment_attempt.interface"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "command": "rename-item",
+      "kind": "item",
+      "from": "types.string.literal_dquote_in_double",
+      "to": [
+        "types.string.escape_double_quote"
+      ]
+    }
+  ]
+}

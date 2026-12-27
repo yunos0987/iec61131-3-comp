@@ -1,0 +1,15 @@
+{
+  "area": "beta",
+  "title": "デモ領域ベータ",
+  "title_en": "Demo area beta",
+  "items": [
+    {"id": "beta.obj.make", "kind": "feature", "basis": "page_interpretation",
+     "title": "デモ部品を作る", "title_en": "Make a demo part",
+     "criterion": "部品を宣言できる", "criterion_en": "A part can be declared",
+     "page": "oo", "section": "beta.obj", "group": null, "rows": []},
+    {"id": "beta.obj.call", "kind": "feature", "basis": "extension",
+     "title": "デモ部品を呼ぶ", "title_en": "Call a demo part",
+     "criterion": "部品を呼び出せる", "criterion_en": "A part can be called",
+     "page": "oo", "section": "beta.obj", "group": null, "rows": []}
+  ]
+}

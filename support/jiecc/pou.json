@@ -1,0 +1,1806 @@
+{
+  "product": "jiecc",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "Each item was written as an ST program and run with `jiecc --run`; the program prints the values with puts. Also converted with `jiecc -c`. yes: the run printed the expected values; an error message is quoted in notes."
+    },
+    "s2": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A value was judged from the printed output; a restriction from the error of --run (the semantic checks run there)."
+    },
+    "s3": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item or small group, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles 1 to execute and print values with puts. Values were judged from the printed output; a rejection from the error of --run."
+    }
+  },
+  "statements": {
+    "pou.function.call_without_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_without_result.st"
+        }
+      ]
+    },
+    "pou.function_declaration.no_result_in_expression_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "--run refuses it before running; `jiecc -c` converts it to XML without an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_no_result_in_expression_rejected.st"
+        }
+      ]
+    },
+    "pou.function.recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "fact(5) gives 120.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_recursion.st"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_without_result.st"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_without_result.st"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_with_result.st"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_with_result.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_vars.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "var_input_omitted_value.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_initials.st"
+        }
+      ]
+    },
+    "pou.function_declaration.array_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_array_result.st"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_fb_instance_in_function.st"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_fb_instance_in_function.st"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_forms.st"
+        }
+      ]
+    },
+    "pou.function_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_forms.st"
+        }
+      ]
+    },
+    "pou.function_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_forms.st"
+        }
+      ]
+    },
+    "pou.function_call.in_out_omitted_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_in_out_omitted_rejected.st"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_forms.st"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_output_assign.st"
+        }
+      ]
+    },
+    "pou.function_call.output_negated": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Refused, also by `jiecc -c`: the left side of `=>` must be a parameter name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_output_negated.st"
+        }
+      ]
+    },
+    "pou.function_call.mixed_notation": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. 'call mixes positional and named (formal) arguments' (IR_CONTRACT_VIOLATION).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_mixed_notation.st"
+        },
+        {
+          "ref": "s3",
+          "loc": "call_mixed_notation_function.st"
+        }
+      ]
+    },
+    "pou.function_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_call_positional_incomplete_rejected.st"
+        }
+      ]
+    },
+    "pou.generic_parameter.function_input_any_num": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: `any_num`, `any`, `any_int` and `variant` as the type of an input are undefined symbols.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "generic_parameter_function_input.st"
+        }
+      ],
+      "split_from": "pou.generic_parameter.function_input"
+    },
+    "pou.generic_parameter.function_input_any": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: `any_num`, `any`, `any_int` and `variant` as the type of an input are undefined symbols.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "generic_parameter_function_input.st"
+        }
+      ],
+      "split_from": "pou.generic_parameter.function_input"
+    },
+    "pou.generic_parameter.function_input_variant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: `any_num`, `any`, `any_int` and `variant` as the type of an input are undefined symbols.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "generic_parameter_function_input.st"
+        }
+      ],
+      "split_from": "pou.generic_parameter.function_input"
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_declaration.st"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_declaration.st"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_declaration.st"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_declaration.st"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_initial_values.st"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_initial_values.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_declaration.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_declaration.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "var_static_value.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_initials.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.instance_in_var_temp_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the ton instance in var_temp is called and the program runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_instance_in_var_temp_rejected.st"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_formal_complete.st"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_positional.st"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_formal_partial.st"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_formal_partial.st"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_formal_partial.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_call.output_negated": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Refused, also by `jiecc -c`: the left side of `=>` must be a parameter name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_output_negated.st"
+        }
+      ]
+    },
+    "pou.function_block_call.omitted_keeps_previous": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_omitted_keeps_previous.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "var_input_omitted_value.st"
+        }
+      ]
+    },
+    "pou.function_block_call.en_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`en := ok` and `eno => st` work; the negated form `not eno => err` is refused like every negated output.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_en_eno_plain.st"
+        }
+      ]
+    },
+    "pou.function_block_call.eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`en := ok` and `eno => st` work; the negated form `not eno => err` is refused like every negated output.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_en_eno_plain.st"
+        }
+      ]
+    },
+    "pou.function_block_call.other_output_as_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_other_output_as_input.st"
+        }
+      ]
+    },
+    "pou.function_block_call.other_output_negated_as_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_other_output_as_input.st"
+        }
+      ]
+    },
+    "pou.function_block_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the call runs without the outputs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_positional_incomplete_rejected.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_input_member_read": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_input_member_read.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_external_called": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_external_called.st"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_input_call_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the call runs on the FB's copy of the instance (the caller's instance stays unchanged).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_input_call_rejected.st"
+        }
+      ]
+    },
+    "pou.function_block_call.mixed_notation": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_mixed_notation.st"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_call_in_out_omitted.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_before_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_input_before_call.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_declaration_vars.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.en_eno_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_en_eno.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_hidden": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_hidden.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_public_read_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_public.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_public_read": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_public.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_public_write": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_public_write.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the read gives the input value (21).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_input_read_rejected.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.in_out_access_specifier_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the in-out works as without the specifier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_in_out_access_specifier_rejected.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.external_specifier_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the external works as without the specifier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_external_specifier_rejected.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_private_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Used in the body of its own function_block; methods: `jiecc -c` converts it to XML, but --run refuses it: methods are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_private_body.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_private.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_private": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Used in the body of its own function_block; methods: `jiecc -c` converts it to XML, but --run refuses it: methods are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_private_body.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_private.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_internal_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A var internal is treated like a private one: reading it through the instance name from a program in the same (global) namespace is refused; `jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_internal_global.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_internal.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_internal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A var internal is treated like a private one: reading it through the instance name from a program in the same (global) namespace is refused; `jiecc -c` converts it to XML, but --run refuses it: namespaces are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_internal_global.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_internal.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_protected_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Used in its own function_block; in a derived function_block (extends) the variable is an undefined symbol.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_protected_own.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_protected.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_protected": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Used in its own function_block; in a derived function_block (extends) the variable is an undefined symbol.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_protected_own.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_protected.st"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_default_protected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A variable in var without a specifier is an undefined symbol in the body of a derived function_block (extends).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "fb_member_var_default_in_derived.st"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_input_at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars_at.st"
+        }
+      ]
+    },
+    "pou.program.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_input_at": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars_at.st"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_output_at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars_at.st"
+        }
+      ]
+    },
+    "pou.program.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_output_at": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: located variables (`at`) are not supported.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars_at.st"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_var_in_out.st"
+        }
+      ]
+    },
+    "pou.program.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_var_in_out.st"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "var_static_value.st"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.not_callable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "--run refuses a variable of the program type in the function before running, and a call by the type name; `jiecc -c` converts the variable to XML without an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_instance_in_function.st"
+        }
+      ]
+    },
+    "pou.program.call_in_fb_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "--run refuses a variable of the program type in the function_block before running, and a call by the type name; `jiecc -c` converts the variable to XML without an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_instance_in_fb.st"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_vars.st"
+        }
+      ]
+    },
+    "pou.parameter_passing.by_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "parameter_passing.st"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "parameter_passing.st"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "default"
+      ],
+      "value": "copy_in_copy_out",
+      "notes": "Inside the function the global bound to the in-out keeps its old value after the in-out is written; the caller sees the new value after the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "parameter_passing_in_out_mechanism.st"
+        }
+      ]
+    },
+    "pou.function_declaration.result_elementary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Tested with bool, int, udint, lreal, word, time, date and string results.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_result_elementary.st"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_declaration.result_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_result_type_range.st"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_declaration.result_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_result_type_range.st"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_declaration.result_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "function_result_type_range.st"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.parameter_passing.input_to_in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted with a warning; the called function changes the FB's input x (the caller's variable stays unchanged).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "parameter_passing_input_to_in_out_rejected.st"
+        }
+      ]
+    }
+  }
+}

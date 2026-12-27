@@ -1,0 +1,7 @@
+{
+  "ref": "refs/heads/main",
+  "node_id": "REF_synthetic",
+  "url": "https://api.github.com/repos/OWNER/REPO/git/refs/heads/main",
+  "object": {"type": "commit", "sha": "7777777777777777777777777777777777777777",
+             "url": "https://api.github.com/repos/OWNER/REPO/git/commits/7777777777777777777777777777777777777777"}
+}

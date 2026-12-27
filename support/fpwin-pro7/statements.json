@@ -1,0 +1,578 @@
+{
+  "product": "fpwin-pro7",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014943.html",
+      "title": "Assignments - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014907.html",
+      "title": "Comparison of programming editors - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014944.html",
+      "title": "Function block calls - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014743.html",
+      "title": "STRING - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014715.html",
+      "title": "Variables classes - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014947.html",
+      "title": "Selection statements - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014948.html",
+      "title": "Iteration statements - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014946.html",
+      "title": "Return - Control FPWIN Pro7 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014896.html",
+      "title": "Declaring local variables - Control FPWIN Pro7 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000005072.html",
+      "title": "DUT pool - Control FPWIN Pro7 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014942.html",
+      "title": "Statements - Control FPWIN Pro7 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Assignments"
+        }
+      ]
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Boolean operations"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "How to use UTF-8 character encoding"
+        }
+      ]
+    },
+    "statements.assignment.function_input_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "VAR_INPUT, input variables"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "IF"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "IF"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "IF"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CASE"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CASE"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CASE"
+        }
+      ]
+    },
+    "statements.case.label_mixed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CASE"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CASE"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "FOR"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "FOR"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "WHILE"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "REPEAT"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "FOR"
+        },
+        {
+          "ref": "s7",
+          "loc": "EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "EXIT"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Return"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Return"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s10",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "statements.case.enum_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s10",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The loop statements are `for`, `while` and `repeat`, with `exit` to leave them.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Iteration statements"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The loop statements are `for`, `while` and `repeat`, with `exit` to leave them.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Iteration statements"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the statements of st.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the statements of st.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.exception.finally": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not among the statements of st.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Elementary data types"
+        }
+      ]
+    }
+  }
+}

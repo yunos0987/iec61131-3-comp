@@ -1,0 +1,684 @@
+{
+  "product": "codesys",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Bistable-Function-Blocks/SR.html",
+      "title": "SR (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Bistable-Function-Blocks/RS.html",
+      "title": "RS (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Trigger/R_TRIG.html",
+      "title": "R_TRIG (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Trigger/F_TRIG.html",
+      "title": "F_TRIG (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Counter/CTU.html",
+      "title": "CTU (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Counter/CTD.html",
+      "title": "CTD (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Counter/CTUD.html",
+      "title": "CTUD (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Timer/TON.html",
+      "title": "TON (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Timer/TOF.html",
+      "title": "TOF (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/Timer/TP.html",
+      "title": "TP (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard64/Current/Timer/LTP.html",
+      "title": "LTP (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard64/Current/Timer/LTON.html",
+      "title": "LTON (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard64/Current/Timer/LTOF.html",
+      "title": "LTOF (FB) - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard/Current/index.html",
+      "title": "Standard Library Documentation - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/libs/Standard64/Current/index.html",
+      "title": "Standard64 Library Documentation - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "stdfb.sr.long_input_names": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR (FB)"
+        }
+      ]
+    },
+    "stdfb.sr.sr": {
+      "status": "partial",
+      "notes": "The help names the inputs set1 and reset only; s1 and r are not given.",
+      "alt_name": "set1, reset",
+      "interface": "sr(set1: bool, reset: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR (FB)"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR (FB)"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS (FB)"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "status": "partial",
+      "notes": "The help names the inputs set and reset1 only; s and r1 are not given.",
+      "alt_name": "set, reset1",
+      "interface": "rs(set: bool, reset1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS (FB)"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "RS (FB)"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "R_TRIG (FB)"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "F_TRIG (FB)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "status": "no",
+      "notes": "pv and cv of ctu are of type `word`, not int.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU (FB)"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "status": "yes",
+      "interface": "ctu(cu: bool, reset: bool, pv: word; q: bool, cv: word)",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU (FB)"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "status": "partial",
+      "notes": "The reset input is called reset; cu, pv, q and cv match.",
+      "alt_name": "reset",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU (FB)"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "CTU (FB)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "status": "no",
+      "notes": "pv and cv of ctd are of type `word`, not int.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD (FB)"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "status": "yes",
+      "notes": "q is described as true when cv = 0; with the `word` type of cv this is the same as cv <= 0.",
+      "interface": "ctd(cd: bool, load: bool, pv: word; q: bool, cv: word)",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD (FB)"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "status": "partial",
+      "notes": "The load input is called load; cd, pv, q and cv match.",
+      "alt_name": "load",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD (FB)"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "CTD (FB)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "status": "no",
+      "notes": "pv and cv of ctud are of type `word`; the help notes the difference from the standard.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD (FB)"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "status": "yes",
+      "notes": "qd is described as true when cv = 0; with the `word` type of cv this is the same as cv <= 0.",
+      "interface": "ctud(cu: bool, cd: bool, reset: bool, load: bool, pv: word; qu: bool, qd: bool, cv: word)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD (FB)"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "status": "partial",
+      "notes": "The reset and load inputs are called reset and load; cu, cd, pv, qu, qd and cv match.",
+      "alt_name": "reset, load",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "CTUD (FB)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TON (FB)"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "TON (FB)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TOF (FB)"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TOF (FB)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "TP (FB)"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "TP (FB)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Function block of the Standard64 library.",
+      "alt_name": "ltp",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "LTP (FB)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Function block of the Standard64 library.",
+      "alt_name": "lton",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "LTON (FB)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Function block of the Standard64 library.",
+      "alt_name": "ltof",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "LTOF (FB)"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "TOF (FB)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "status": "no",
+      "notes": "The counters are `ctu`, `ctd` and `ctud` with `word` and `lctu`, `lctd` and `lctud` with `lword`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Counter"
+        },
+        {
+          "ref": "s15",
+          "loc": "Counter"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Timer"
+        },
+        {
+          "ref": "s8",
+          "loc": "TON (FB)"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Timer"
+        },
+        {
+          "ref": "s9",
+          "loc": "TOF (FB)"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Timer"
+        },
+        {
+          "ref": "s10",
+          "loc": "TP (FB)"
+        }
+      ]
+    }
+  }
+}

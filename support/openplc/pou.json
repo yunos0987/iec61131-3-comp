@@ -1,0 +1,1382 @@
+{
+  "product": "openplc",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/pous",
+      "title": "Program Organization Units (POUs) - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/variables-editor",
+      "title": "Variables editor - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/local-variables",
+      "title": "Variable classes inside a POU - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/library-manager/creating-a-library",
+      "title": "Creating a Library - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-basics",
+      "title": "ST Language Basics - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/using-custom-types",
+      "title": "Using custom types in code - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/structure-datatypes",
+      "title": "Structure data types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/global-variables",
+      "title": "Global variables - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/task-configuration/instance-management",
+      "title": "Instance Management - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/variables-datatypes",
+      "title": "Variables & Data Types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-examples",
+      "title": "ST Programming Examples - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-languages/cpp-blocks/cpp-structure",
+      "title": "C++ Function Block Structure - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s13": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Creating POUs in the IDE"
+        },
+        {
+          "ref": "s2",
+          "loc": "Function-specific fields"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Input, VAR_INPUT"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Example: the AnalogScale function"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Output, VAR_OUTPUT"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Class"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local, VAR"
+        }
+      ]
+    },
+    "pou.function_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Local, VAR"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function Calls"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Function block instances are also typed"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function Block"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function Block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Creating POUs in the IDE"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Input, VAR_INPUT"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Custom types as function-block parameters"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Output, VAR_OUTPUT"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Output, VAR_OUTPUT"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Class"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Using a structure in your code"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Class"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Temp, VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Class"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Example: the MovingAverage function block"
+        },
+        {
+          "ref": "s3",
+          "loc": "Local, VAR"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Reading a global from a POU, External"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Output, VAR_OUTPUT"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The example timer(in := ..., pt := t#5s); receives no output; Q is read as timer.Q.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function Block Calls"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function Block Calls"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Program"
+        },
+        {
+          "ref": "s9",
+          "loc": "What Is an Instance?"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Class"
+        }
+      ]
+    },
+    "pou.program.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Temp, VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Class"
+        }
+      ]
+    },
+    "pou.program.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Program"
+        },
+        {
+          "ref": "s3",
+          "loc": "Local, VAR"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Reading a global from a POU, External"
+        }
+      ]
+    },
+    "pou.program.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Reading a global from a POU, External"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "pou.parameter_passing.by_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Using a structure in your code"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "In Out, VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "default"
+      ],
+      "value": "reference",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "InOut"
+        },
+        {
+          "ref": "s3",
+          "loc": "In Out, VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.program.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Getting Started Examples"
+        },
+        {
+          "ref": "s10",
+          "loc": "Declaring Variables in the IDE"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Temp, VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Temp, VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Input"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Output"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "External, VAR_EXTERNAL"
+        },
+        {
+          "ref": "s12",
+          "loc": "Variables: Name in the Table = Name in the Code"
+        }
+      ]
+    },
+    "pou.function.recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The colon and the type are required.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The variable of the caller keeps its value when the function does not write the output.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The variable of the caller keeps its value when the function does not write the output.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.array_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type has to be a named array type.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only an input that is declared with an initial value can be left out.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.in_out_omitted_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.output_negated": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A syntax error.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.mixed_notation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The inputs without a name come first.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Not when the missing input is declared with an initial value.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only the inputs can be listed: `ton` takes two values without a name.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.output_negated": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A syntax error.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.omitted_keeps_previous": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.en_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.other_output_as_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.other_output_negated_as_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_input_member_read": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_input_call_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.mixed_notation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the block goes on with the variable of the last call.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_before_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_hidden": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the variable can be read from outside.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.program.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.result_elementary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.result_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.result_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "pou.function_declaration.result_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "product": "jiecc",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML and --run --max-cycles 1. A restriction was judged from the error of --run (UNDEFINED_SYMBOL); the other items from the printed values."
+    },
+    "s2": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A value was judged from the printed output; a restriction from the error of --run (the semantic checks run there)."
+    }
+  },
+  "statements": {
+    "scope.identifier.local_scope": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_local_scope.st"
+        }
+      ]
+    },
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_global_needs_external.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "var_external_omitted.st"
+        }
+      ]
+    },
+    "scope.identifier.external_constant_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_external_constant_fb.st"
+        }
+      ]
+    },
+    "scope.identifier.external_constant_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "identifier_external_constant_function.st"
+        }
+      ]
+    }
+  }
+}

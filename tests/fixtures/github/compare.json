@@ -1,0 +1,19 @@
+{
+  "url": "https://api.github.com/repos/OWNER/REPO/compare/a...b",
+  "status": "behind",
+  "ahead_by": 0,
+  "behind_by": 1,
+  "total_commits": 0,
+  "base_commit": {
+    "sha": "2222222222222222222222222222222222222222",
+    "commit": {"message": "synthetic", "tree": {"sha": "8888888888888888888888888888888888888888", "url": "https://api.github.com/repos/OWNER/REPO/git/trees/8888888888888888888888888888888888888888"}},
+    "parents": []
+  },
+  "merge_base_commit": {
+    "sha": "2222222222222222222222222222222222222222",
+    "commit": {"message": "synthetic", "tree": {"sha": "8888888888888888888888888888888888888888", "url": "https://api.github.com/repos/OWNER/REPO/git/trees/8888888888888888888888888888888888888888"}},
+    "parents": []
+  },
+  "commits": [],
+  "files": []
+}

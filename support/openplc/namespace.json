@@ -1,0 +1,25 @@
+{
+  "product": "openplc",
+  "area": "namespace",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/global-variable-lists",
+      "title": "Global Variable Lists - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    }
+  },
+  "statements": {
+    "namespace.name_resolution.gvl_qualified": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Using a member in a POU"
+        }
+      ]
+    }
+  }
+}

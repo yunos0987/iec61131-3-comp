@@ -1,0 +1,851 @@
+{
+  "product": "fpwin-pro7",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017594.html",
+      "title": "SR - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017596.html",
+      "title": "RS - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018624.html",
+      "title": "R_TRIG - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018626.html",
+      "title": "F_TRIG - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018477.html",
+      "title": "CTU - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018479.html",
+      "title": "CTD - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018481.html",
+      "title": "CTUD - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019253.html",
+      "title": "TP - Control FPWIN Pro7 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019251.html",
+      "title": "TON - Control FPWIN Pro7 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019249.html",
+      "title": "TOF - Control FPWIN Pro7 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018476.html",
+      "title": "Counter instructions - Control FPWIN Pro7 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019220.html",
+      "title": "Timer instructions - Control FPWIN Pro7 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The ST example of the help writes set and reset; the parameter table names the inputs s1 and r.",
+      "interface": "sr(s1: bool, r: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says that the inputs act on rising edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The ST example of the help writes set and reset; the parameter table names the inputs s and r1.",
+      "interface": "rs(s: bool, r1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says that the inputs act on rising edges.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctu(cu: bool, r: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctu.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Counting stops when cv reaches 0, and q is described as cv = 0.",
+      "interface": "ctd(cd: bool, ld: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "qd is described as true when cv = 0, while cv counts down to -32768.",
+      "interface": "ctud(cu: bool, cd: bool, r: bool, ld: bool, pv: int; qu: bool, qd: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfb.ctud.simultaneous_edges": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctud.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.tp.no_retrigger": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ctu",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ctd",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ctud",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctu` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctu` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctu` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctu` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctu` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctd` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctd` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctd` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctd` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctd` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctud` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctud` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctud` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctud` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only `ctud` of the standard library counts in `int`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Counter instructions"
+        },
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Timer instructions"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Timer instructions"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Timer instructions"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Count up (CU set to TRUE)"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation_min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Count down (CD set to TRUE)"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Elementary data types"
+        }
+      ]
+    }
+  }
+}

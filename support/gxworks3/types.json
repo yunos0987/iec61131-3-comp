@@ -1,0 +1,3074 @@
+{
+  "product": "gxworks3",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（プログラム設計編） (SH-081225, S)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "title": "GX Works3 オペレーティングマニュアル (SH-081214, AO)"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（CPUユニット用命令/汎用FUN/汎用FB編） (SH-081226, AE)"
+    }
+  },
+  "statements": {
+    "types.integer.sint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.lint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.lint_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.ulint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.ulint_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "`int#` and `dint#` work; `uint#` gives a word value, as there is no uint type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        }
+      ]
+    },
+    "types.real.lreal": [
+      {
+        "variants": [
+          "iq-f"
+        ],
+        "status": "no",
+        "notes": "Not among the elementary types the iQ-F manual lists.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "4.3 データ型"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "iq-r"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "23.4 データ型 基本データ型"
+          }
+        ]
+      }
+    ],
+    "types.real.lreal_initial_value": [
+      {
+        "variants": [
+          "iq-f"
+        ],
+        "status": "no",
+        "notes": "Not among the elementary types the iQ-F manual lists.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "4.3 データ型"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "iq-r"
+        ],
+        "status": "yes",
+        "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "インスタンスの初期値"
+          },
+          {
+            "ref": "s5",
+            "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+          },
+          {
+            "ref": "s3",
+            "loc": "ファンクションで定義するラベル"
+          }
+        ]
+      }
+    ],
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.bit_string.lword": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.bit_string.lword_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "`word#` and `dword#` work; there is no byte type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.bool.literal_typed": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.duration.ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.duration.ltime_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.duration.unit_us_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The units are d, h, m, s and ms only; digits below ms are dropped.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_us": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The units are d, h, m, s and ms only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_us_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The units are d, h, m, s and ms only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_ns_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The units are d, h, m, s and ms only; digits below ms are dropped.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_ns": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The units are d, h, m, s and ms only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_ns_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The units are d, h, m, s and ms only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.prefix_short_lt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Shown with `t#`; there is no ltime.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "smaller_than_ltime",
+      "notes": "time is a signed 32-bit count of milliseconds: up to `t#24d20h31m23s647ms`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "coarser_than_ltime",
+      "notes": "1 ms.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.dt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s4",
+          "loc": "4.3 文字列"
+        }
+      ]
+    },
+    "types.string.literal_double_quote": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "6.1 構成 定数の表記方法"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.escape_double_quote": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "crlf",
+      "notes": "`$N` is `$0D$0A`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文字列型の定数で「$」を使用する場合"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "shift_jis",
+      "notes": "ASCII and Shift JIS.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "types.string.string_max_length": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "fixed_limit",
+      "limit": 255,
+      "notes": "255 one-byte characters.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "types.string.wstring_max_length": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "fixed_limit",
+      "limit": 255,
+      "notes": "255 characters.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.6 構造体"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "Up to 3 dimensions.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "5.2 ラベルの登録"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "5.2 ラベルの登録"
+        }
+      ]
+    },
+    "types.array.element_struct_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.6 構造体"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": [
+      {
+        "variants": [
+          "iq-f"
+        ],
+        "status": "no",
+        "notes": "Initial values of labels cannot be set.",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "初期値"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "iq-r"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "定義可能なデータ型と初期値"
+          }
+        ]
+      }
+    ],
+    "types.struct_init.initializer": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A structured label starts from the values in the structure definition.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "partial",
+      "notes": "One type is both the integer without sign and the bit string of 16 bits.",
+      "alt_name": "word",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "partial",
+      "notes": "One type is both the integer without sign and the bit string of 32 bits.",
+      "alt_name": "dword",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.duration.time_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.string.string_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.string.wstring_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "For the labels of a function block. The labels of a function are undefined until the program sets them.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "ファンクションで定義するラベル"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "The type is called `word`. For the labels of a function block.",
+      "alt_name": "word",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "The type is called `dword`. For the labels of a function block.",
+      "alt_name": "dword",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "インスタンスの初期値"
+        },
+        {
+          "ref": "s5",
+          "loc": "6.7 FBプロパティの初期値を設定 \"FBプロパティ\"ウィンドウの表示対象となるデータ型"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 定数"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        }
+      ]
+    },
+    "types.duration.unit_d": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "With the prefix `t#`; there is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.duration.unit_h": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "With the prefix `t#`; there is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.duration.unit_m": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "With the prefix `t#`; there is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.duration.unit_s": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "With the prefix `t#`; there is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.duration.unit_ms": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "With the prefix `t#`; there is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 時間長の記述方法"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.enum.default_first_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.enum.unqualified_literal": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.named_value.without_base_type_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.named_value.initial_value_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.reference.variable_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.reference.initial_value_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.array.element_reference_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.array.element_enum_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "A label can have an elementary type, an array, a structure or a function block as its type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "An array type is not among the types for the elements; an array can have up to three dimensions.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 定義の書式"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.4 配列 定義の書式"
+        }
+      ]
+    },
+    "types.array.element_string_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 配列要素数の範囲"
+        }
+      ]
+    },
+    "types.array.fb_element_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "The label itself is declared as an array of `ton`; an array type cannot be given a name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 配列要素数の範囲"
+        }
+      ]
+    },
+    "types.array_init.initializer_list": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "An array has one initial value, which goes into all its elements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 初期値"
+        }
+      ]
+    },
+    "types.array_init.multidimensional_flat": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "An array has one initial value, which goes into all its elements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 初期値"
+        }
+      ]
+    },
+    "types.array_init.repetition": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "An array has one initial value, which goes into all its elements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 初期値"
+        }
+      ]
+    },
+    "types.array_init.nested_brackets": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "An array has one initial value, which goes into all its elements.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 初期値"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The number of elements must be given in the declaration.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 配列の要素"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The number of elements must be given in the declaration.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 配列の要素"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The number of elements must be given in the declaration.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.5 配列 配列の要素"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.6 構造体 指定可能なデータ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.5 構造体 指定可能なデータ型"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.6 構造体 指定可能なデータ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.5 構造体 指定可能なデータ型"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.6 構造体 指定可能なデータ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.5 構造体 指定可能なデータ型"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "nonzero_is_true",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "INT_TO_BOOL(_E)"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.string.wchar_access": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型"
+        }
+      ]
+    }
+  }
+}

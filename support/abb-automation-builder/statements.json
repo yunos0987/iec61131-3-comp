@@ -1,0 +1,619 @@
+{
+  "product": "abb-automation-builder",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_IF.html",
+      "title": "ST Statement: IF - Automation Builder 2.9 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_FOR.html",
+      "title": "ST Statement: FOR - Automation Builder 2.9 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_CASE.html",
+      "title": "ST Statement: CASE - Automation Builder 2.9 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_cmp_error_c0216.html",
+      "title": "Compiler Error C0216 - Automation Builder 2.9 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_cmp_error_c0218.html",
+      "title": "Compiler Error C0218 - Automation Builder 2.9 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_datatype_multidimensional.html",
+      "title": "Multi-dimensional array of fixed length - Automation Builder 2.9 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_WHILE.html",
+      "title": "ST Statement: WHILE - Automation Builder 2.9 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_REPEAT.html",
+      "title": "ST Statement: REPEAT - Automation Builder 2.9 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_continue.html",
+      "title": "EXST Statement: CONTINUE - Automation Builder 2.9 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_EXIT.html",
+      "title": "ST Statement: EXIT - Automation Builder 2.9 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_RETURN.html",
+      "title": "ST Statement: RETURN - Automation Builder 2.9 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_st_statement_JMP.html",
+      "title": "ST Statement: JMP - Automation Builder 2.9 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_operator_try_catch.html",
+      "title": "Operator: __TRY, __CATCH, __FINALLY, __ENDTRY - Automation Builder 2.9 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_operator_datatype.html",
+      "title": "Data Type '__System.ExceptionCode' - Automation Builder 2.9 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_exst_operator_expression.html",
+      "title": "ExST Assignment as An Expression - Automation Builder 2.9 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_ref_datatypes.html",
+      "title": "Data Types - Automation Builder 2.9 online help"
+    }
+  },
+  "statements": {
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Statement: IF"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Statement: IF"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Statement: IF"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST Statement: FOR"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST Statement: FOR"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST Statement: FOR"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.max_selections": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_fixed_limit",
+      "notes": "The help allows any number of labels, at least two.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.duplicate_labels_first_clause": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Labels must all differ; a value in two clauses is compile error C0216.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s4",
+          "loc": "Compiler Error C0216"
+        }
+      ]
+    },
+    "statements.case.non_constant_label_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Compile error C0218.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.empty_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example has a lone `;` as the body of a function block.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST Statement: WHILE"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says a loop whose condition stays true ends in a run-time error.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST Statement: WHILE"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "ST Statement: REPEAT"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "EXST Statement: CONTINUE"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "EXST Statement: CONTINUE"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST Statement: EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST Statement: EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST Statement: EXIT"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "ST Statement: RETURN"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Keyword `jmp`, label written before the statement.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "ST Statement: JMP"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Keywords `__try` and `__catch`; the exception codes include a division by zero.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Operator: __TRY, __CATCH, __FINALLY, __ENDTRY"
+        },
+        {
+          "ref": "s14",
+          "loc": "Data Type '__System.ExceptionCode'"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example assigns an int variable to real variables without a conversion.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "ExST Assignment as An Expression"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s5",
+          "loc": "Error correction"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s16",
+          "loc": "Integer data type"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "condition"
+        },
+        {
+          "ref": "s16",
+          "loc": "Integer data type"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

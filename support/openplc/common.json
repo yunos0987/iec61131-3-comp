@@ -1,0 +1,265 @@
+{
+  "product": "openplc",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-basics",
+      "title": "ST Language Basics - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/local-variables",
+      "title": "Variable classes inside a POU - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/pous",
+      "title": "Program Organization Units (POUs) - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/variables-editor",
+      "title": "Variables editor - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Naming rules"
+        },
+        {
+          "ref": "s3",
+          "loc": "POU Naming Rules"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Naming rules"
+        },
+        {
+          "ref": "s3",
+          "loc": "POU Naming Rules"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Columns"
+        },
+        {
+          "ref": "s3",
+          "loc": "POU Naming Rules"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Naming rules"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Names may use only ASCII letters, digits and underscores.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Naming rules"
+        },
+        {
+          "ref": "s4",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "common.identifier.invalid_forms_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Naming rules"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A comment in /* */ is a syntax error.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A comment in /* */ is a syntax error.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "common.comment.in_string_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "common.keyword.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "common.identifier.double_underscore_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "common.identifier.trailing_underscore_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    }
+  }
+}

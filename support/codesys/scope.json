@@ -1,0 +1,26 @@
+{
+  "product": "codesys",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_vartypes_var_external.html",
+      "title": "Variable: VAR_EXTERNAL - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A POU can use a global variable by its name without declaring it in var_external.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_EXTERNAL"
+        }
+      ]
+    }
+  }
+}

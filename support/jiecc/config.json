@@ -1,0 +1,832 @@
+{
+  "product": "jiecc",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item with a configuration, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute; programs print with puts, and the order and count of the lines show which task ran when. Restrictions judged from the errors."
+    },
+    "s2": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A value was judged from the printed output; a restriction from the error of --run (the semantic checks run there)."
+    }
+  },
+  "statements": {
+    "config.configuration.configuration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A configuration with a resource, tasks and programs runs; a var_global written directly in the configuration is converted with -c but rejected by --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_resource_task_program.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "configuration_global.st"
+        }
+      ]
+    },
+    "config.configuration.configuration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_resource_task_program.st"
+        }
+      ]
+    },
+    "config.configuration.configuration_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A var_global written directly in the configuration is converted with -c but rejected by --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_global.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "var_global_in_configuration.st"
+        }
+      ]
+    },
+    "config.resource.resource_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_resource_task_program.st"
+        }
+      ]
+    },
+    "config.resource.resource": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_resource_task_program.st"
+        }
+      ]
+    },
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "periodic_task_interval.st"
+        }
+      ]
+    },
+    "config.task.periodic_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "periodic_task_interval.st"
+        }
+      ]
+    },
+    "config.task.task_priority": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "periodic_task_interval.st"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "task ev(single := trig, priority := 2); is accepted, but its program runs every base tick whatever trig is.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "event_task_single.st"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_resource_task_program.st"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "configuration_resource_task_program.st"
+        }
+      ]
+    },
+    "config.program_instance.input_from_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_input_output_global.st"
+        }
+      ]
+    },
+    "config.program_instance.program_input_from_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_input_output_global.st"
+        }
+      ]
+    },
+    "config.program_instance.output_to_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_input_output_global.st"
+        }
+      ]
+    },
+    "config.program_instance.program_output_to_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_input_output_global.st"
+        }
+      ]
+    },
+    "config.task.priority_zero_highest": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The priority-3 task declared first runs first; priority is not used for the order.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "priority_zero_highest.st"
+        }
+      ]
+    },
+    "config.program_instance.program_without_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_without_task.st"
+        }
+      ]
+    },
+    "config.program_instance.program_without_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_without_task.st"
+        }
+      ]
+    },
+    "config.task.non_preemptive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Programs run one after another in one loop; a task never interrupts a running program.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "non_preemptive.st"
+        }
+      ]
+    },
+    "config.task.preemptive": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The 1 ms priority-1 task did not run while the priority-5 program was running.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "non_preemptive.st"
+        }
+      ]
+    },
+    "config.program_instance.empty_parentheses_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the program runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "empty_parentheses.st"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "same_task_order.st"
+        }
+      ]
+    },
+    "config.program_instance.retain_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "program retain p1 with fast: Main; is a syntax error (INVALID_SYNTAX 'retain') with -c and --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_instance_retain.st"
+        }
+      ]
+    },
+    "config.program_instance.retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "program retain p1 with fast: Main; is a syntax error (INVALID_SYNTAX 'retain') with -c and --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_instance_retain.st"
+        }
+      ]
+    },
+    "config.program_instance.non_retain_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "program non_retain p1 with fast: Main; is a syntax error (INVALID_SYNTAX 'non_retain') with -c and --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_instance_non_retain.st"
+        }
+      ]
+    },
+    "config.program_instance.non_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "program non_retain p1 with fast: Main; is a syntax error (INVALID_SYNTAX 'non_retain') with -c and --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "program_instance_non_retain.st"
+        }
+      ]
+    },
+    "config.configuration.no_resource_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected: a task must be declared inside a resource (INVALID_CONFIGURATION).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "no_resource.st"
+        }
+      ]
+    },
+    "config.configuration.no_resource": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected: a task must be declared inside a resource (INVALID_CONFIGURATION).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "no_resource.st"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "main_task_sequential",
+      "notes": "All programs of the resource run in one loop in declaration order; the interval sets how often a program runs; priority is not used.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "first_program.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "priority_zero_highest.st"
+        }
+      ]
+    },
+    "config.task.first_program": {
+      "variants": [
+        "default"
+      ],
+      "value": "declaration_order",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "first_program.st"
+        }
+      ]
+    },
+    "config.task.interval_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "finer_than_1ms",
+      "notes": "Tasks of t#500us and t#1500us ran 6 and 2 times in 6 ticks; the base tick is the greatest common divisor of the intervals, and the host sleep decides the real timing.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "interval_resolution.st"
+        }
+      ]
+    },
+    "config.task.deadline_overrun": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error: the task only runs late. A program that takes longer than its 15 ms interval runs again without any message.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "deadline_overrun.st"
+        }
+      ]
+    },
+    "config.task.priority_omitted_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the program runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "priority_omitted.st"
+        }
+      ]
+    },
+    "config.task.single_with_interval_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted, but the program runs every tick also while hold is true.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "single_with_interval.st"
+        }
+      ]
+    },
+    "config.task.single_with_interval": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted, but the program runs every tick also while hold is true.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "single_with_interval.st"
+        }
+      ]
+    },
+    "config.var_access.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A var_access in a configuration is converted with -c, but --run stops with an undefined symbol at the access path name.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "var_access_declaration.st"
+        }
+      ]
+    },
+    "config.var_access.in_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "var_access inside a program is a syntax error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "var_access_in_program.st"
+        }
+      ]
+    },
+    "config.var_config.var_config_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c. --run rejects an entry with an address (`at` is not supported) and stops at a path entry with INVALID_FIELD_ACCESS (GET_DOT rsc p).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_with_address.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "var_config_initial_value_only.st"
+        }
+      ]
+    },
+    "config.var_config.var_config": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects an entry with an address (`at` is not supported).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_with_address.st"
+        }
+      ]
+    },
+    "config.var_config.initial_value_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run stops at the var_config path with INVALID_FIELD_ACCESS (GET_DOT rsc p), so the value is not applied.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_initial_value_only.st"
+        }
+      ]
+    },
+    "config.var_config.initial_value_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run stops at the var_config path with INVALID_FIELD_ACCESS (GET_DOT rsc p), so the value is not applied.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_initial_value_only.st"
+        }
+      ]
+    },
+    "config.var_config.partly_specified_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified_any_form"
+    },
+    "config.var_config.partly_specified_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified_any_form"
+    },
+    "config.var_config.partly_specified_memory_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified_any_form"
+    },
+    "config.var_config.partly_specified_prog_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified_any_form"
+    },
+    "config.var_config.partly_specified_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.partly_specified_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.partly_specified_memory": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.partly_specified_prog": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_partly_specified.st"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.percent_star_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_percent_star.st"
+        }
+      ]
+    },
+    "config.var_config.percent_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_percent_star.st"
+        }
+      ]
+    },
+    "config.var_config.struct_member_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run stops at the var_config path with INVALID_FIELD_ACCESS (GET_DOT rsc p), so the value is not applied.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_struct_member.st"
+        }
+      ]
+    },
+    "config.var_config.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run stops at the var_config path with INVALID_FIELD_ACCESS (GET_DOT rsc p), so the value is not applied.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_struct_member.st"
+        }
+      ]
+    },
+    "config.var_config.fb_instance_init_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run stops at the var_config path with INVALID_FIELD_ACCESS (GET_DOT rsc p), so the value is not applied.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_fb_instance_initial_value.st"
+        }
+      ]
+    },
+    "config.var_config.fb_instance_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run stops at the var_config path with INVALID_FIELD_ACCESS (GET_DOT rsc p), so the value is not applied.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_config_fb_instance_initial_value.st"
+        }
+      ]
+    },
+    "config.configuration.configuration_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects a var_global written directly in the configuration (only a resource-level var_global is supported).",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "var_global_in_configuration.st"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mutex` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "synchronization_mutex.st"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mutex` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "synchronization_mutex_methods.st"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sema` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "synchronization_semaphore.st"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sema` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "synchronization_semaphore.st"
+        }
+      ]
+    },
+    "config.resource.resource_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "var_external_declaration.st"
+        }
+      ]
+    },
+    "config.resource.resource_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "var_external_declaration.st"
+        }
+      ]
+    }
+  }
+}

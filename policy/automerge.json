@@ -1,0 +1,51 @@
+{
+  "$comment": "Rules 1 to 12 of the contributing guide as data. enabled false: submissions that pass the cheap checks of rule 1 are held (halted-switch, rule 3), nothing merges (chapter 4 of the operations document). classes: what each path class does after the checks (protected is always owner-review). product_changes, unfavourable_weaker_source: the switches of chapter 6 of the operations document (auto: merge, listed for review; hold: wait for owner). Day boundary: UTC.",
+  "enabled": false,
+  "repository": {
+    "full_name": "yunos0987/iec61131-3-comp",
+    "default_branch": "main",
+    "dist_branch": "dist",
+    "bot_logins": ["github-actions[bot]"],
+    "automation_login": "github-actions[bot]",
+    "issue_branch_prefix": "compat/issue-",
+    "result_page": "https://www.graviness.com/iec_61131-3/compat.html"
+  },
+  "limits": {
+    "min_account_age_days": 7,
+    "max_open_per_author": 1,
+    "max_merges_per_author_per_day": 3,
+    "unlimited_account_types": ["User"],
+    "max_statements_per_submission": 2500,
+    "max_changed_files": 40,
+    "max_unfavourable_per_product_per_day": 20,
+    "max_new_products_per_day": 1,
+    "max_deleted_statements": 5
+  },
+  "paths": [
+    {"class": "support", "pattern": "^support/[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}/[a-z][a-z0-9_]{0,31}\\.json$"},
+    {"class": "product", "pattern": "^products/[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}\\.json$"},
+    {"class": "items", "pattern": "^items/[a-z][a-z0-9_]{0,31}\\.json$"},
+    {"class": "spec", "pattern": "^spec/(rows|mapping-exceptions|pages|renames|headings-without-items)\\.json$"},
+    {"class": "protected", "pattern": "^(policy|schema|tools|tests|docs|\\.github)/[A-Za-z0-9._/-]{1,200}$"},
+    {"class": "protected", "pattern": "^(README\\.md|README\\.ja\\.md|CONTRIBUTING\\.md|SECURITY\\.md|LICENSE|compat\\.py|\\.gitignore|\\.gitattributes)$"}
+  ],
+  "classes": {
+    "support": "auto",
+    "product": "auto",
+    "items": "owner-review",
+    "spec": "owner-review",
+    "protected": "owner-review"
+  },
+  "product_changes": {
+    "new_product": "auto",
+    "display_names": "auto",
+    "aliases": "auto",
+    "versions_added": "auto",
+    "statements_deleted": "auto",
+    "file_deleted": "auto",
+    "version_removed": "auto",
+    "url_changed": "auto",
+    "variants_changed": "auto"
+  },
+  "unfavourable_weaker_source": "auto"
+}

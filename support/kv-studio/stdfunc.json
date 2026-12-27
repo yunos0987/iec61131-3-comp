@@ -1,0 +1,4710 @@
+{
+  "product": "kv-studio",
+  "area": "stdfunc",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "KV-8000シリーズ ST言語プログラミングマニュアル (084699, 3訂1版)"
+    }
+  },
+  "statements": {
+    "stdfunc.numeric.common.error_signal": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "other",
+      "notes": "The instruction is not run, `_ProgramError` is set and the program goes on.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "概要 演算エラー"
+        }
+      ]
+    },
+    "stdfunc.sqrt.negative_input": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 SQRT"
+        },
+        {
+          "ref": "s1",
+          "loc": "概要 演算エラー"
+        }
+      ]
+    },
+    "stdfunc.log.log": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 LN / LOG"
+        }
+      ]
+    },
+    "stdfunc.exp.exp": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 EXP"
+        }
+      ]
+    },
+    "stdfunc.sin.sin": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 SIN / COS / TAN"
+        }
+      ]
+    },
+    "stdfunc.cos.cos": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 SIN / COS / TAN"
+        }
+      ]
+    },
+    "stdfunc.tan.tan": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 SIN / COS / TAN"
+        }
+      ]
+    },
+    "stdfunc.sel.sel": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 SEL"
+        }
+      ]
+    },
+    "stdfunc.max.max": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "2 to 10 inputs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 MAX / MIN"
+        }
+      ]
+    },
+    "stdfunc.min.min": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "2 to 10 inputs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 MAX / MIN"
+        }
+      ]
+    },
+    "stdfunc.limit.limit": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 LIMIT"
+        }
+      ]
+    },
+    "stdfunc.limit.mn_greater_than_mx": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "A run-time error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 LIMIT"
+        },
+        {
+          "ref": "s1",
+          "loc": "概要 演算エラー"
+        }
+      ]
+    },
+    "stdfunc.mux.mux": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "2 to 10 value inputs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 MUX"
+        }
+      ]
+    },
+    "stdfunc.mux.k_too_large": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "k is `uint`; k above the last input is a run-time error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 MUX"
+        },
+        {
+          "ref": "s1",
+          "loc": "概要 演算エラー"
+        }
+      ]
+    },
+    "stdfunc.string.common.one_based_position": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 MID"
+        }
+      ]
+    },
+    "stdfunc.string.common.left_zero_length": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 LEFT / RIGHT"
+        }
+      ]
+    },
+    "stdfunc.string.common.right_zero_length": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 LEFT / RIGHT"
+        }
+      ]
+    },
+    "stdfunc.string.common.mid_zero_length": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 MID"
+        }
+      ]
+    },
+    "stdfunc.len.len": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Lengths and positions count bytes; a double-byte character counts as 2.",
+      "interface": "len(in: string[65534]): uint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 LEN"
+        }
+      ]
+    },
+    "stdfunc.len.return_type": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "uint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 LEN"
+        }
+      ]
+    },
+    "stdfunc.left.left": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "left(in: string[65534], l: uint): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 LEFT / RIGHT"
+        }
+      ]
+    },
+    "stdfunc.right.right": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "right(in: string[65534], l: uint): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 LEFT / RIGHT"
+        }
+      ]
+    },
+    "stdfunc.mid.mid": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Lengths and positions count bytes; a double-byte character counts as 2.",
+      "interface": "mid(in: string[65534], l: uint, p: uint): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 MID"
+        }
+      ]
+    },
+    "stdfunc.concat.concat": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "concat(in1: string[65534], in2: string[65534], ..., in10: string[65534]): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 CONCAT"
+        }
+      ]
+    },
+    "stdfunc.concat.three_or_more": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "2 to 10 inputs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 CONCAT"
+        }
+      ]
+    },
+    "stdfunc.insert.insert": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Lengths and positions count bytes; a double-byte character counts as 2.",
+      "interface": "insert(in1: string[65534], in2: string[65534], p: uint): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 INSERT"
+        }
+      ]
+    },
+    "stdfunc.delete.delete": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Lengths and positions count bytes; a double-byte character counts as 2.",
+      "interface": "delete(in: string[65534], l: uint, p: uint): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 DELETE"
+        }
+      ]
+    },
+    "stdfunc.replace.replace": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Lengths and positions count bytes; a double-byte character counts as 2.",
+      "interface": "replace(in1: string[65534], in2: string[65534], l: uint, p: uint): string[65534]",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 REPLACE"
+        }
+      ]
+    },
+    "stdfunc.find.find": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Lengths and positions count bytes; a double-byte character counts as 2.",
+      "interface": "find(in1: string[65534], in2: string[65534]): uint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 FIND"
+        }
+      ]
+    },
+    "stdfunc.find.return_type": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "uint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 FIND"
+        }
+      ]
+    },
+    "stdfunc.find.empty_pattern": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "zero",
+      "notes": "When both strings are empty the result is 1.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 FIND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.lower_bound": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "lower_bound(arr, dim: uint): udint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.upper_bound": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "upper_bound(arr, dim: uint): udint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.dimension_argument": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.dimension_argument_upper": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.lower_bound_return_type": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "udint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.upper_bound_return_type": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "udint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        }
+      ]
+    },
+    "stdfunc.lower_upper_bound.dim_out_of_range": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB サイズ取得 LOWER_BOUND / UPPER_BOUND"
+        },
+        {
+          "ref": "s1",
+          "loc": "概要 演算エラー"
+        }
+      ]
+    },
+    "stdfunc.abs.abs": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 ABS"
+        }
+      ]
+    },
+    "stdfunc.abs.most_negative_integer": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The help names only -2147483648, the smallest `dint`, as an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 ABS"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 SQRT"
+        }
+      ]
+    },
+    "stdfunc.ln.ln": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 LN / LOG"
+        }
+      ]
+    },
+    "stdfunc.asin.asin": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 ASIN / ACOS / ATAN"
+        }
+      ]
+    },
+    "stdfunc.acos.acos": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 ASIN / ACOS / ATAN"
+        }
+      ]
+    },
+    "stdfunc.atan.atan": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 ASIN / ACOS / ATAN"
+        }
+      ]
+    },
+    "stdfunc.atan2.atan2": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 ATAN2"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 EXPT"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_integer_exponent": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 算術演算 EXPT"
+        }
+      ]
+    },
+    "stdfunc.shl.shl": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "For `uint`, `int`, `udint` and `dint`; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト SHL / SHR"
+        }
+      ]
+    },
+    "stdfunc.shr.shr": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "For `uint`, `int`, `udint` and `dint`; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト SHL / SHR"
+        }
+      ]
+    },
+    "stdfunc.shl.count_exceeds_width": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "For `uint`, `int`, `udint` and `dint`; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト SHL / SHR"
+        }
+      ]
+    },
+    "stdfunc.shr.count_exceeds_width": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "For `uint`, `int`, `udint` and `dint`; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト SHL / SHR"
+        }
+      ]
+    },
+    "stdfunc.rol.rol": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "On integer types; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト ROL / ROR"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.ror.ror": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "On integer types; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト ROL / ROR"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.rol.count_exceeds_width": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "On integer types; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト ROL / ROR"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.ror.count_exceeds_width": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "On integer types; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB シフト ROL / ROR"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.mux.k_out_of_range": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "k is `uint`, so it cannot be below 0; k above the last input is an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 選択 MUX"
+        }
+      ]
+    },
+    "stdfunc.string.common.too_long_error": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "A run-time error when the result is longer than 1999 bytes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 CONCAT"
+        }
+      ]
+    },
+    "stdfunc.string.common.missing_position_error": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "`delete` and `replace` report it. `mid` reports a p of 0 or behind the last character, but not a length that reaches past the end.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 MID"
+        },
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 DELETE"
+        },
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 REPLACE"
+        }
+      ]
+    },
+    "stdfunc.insert.position_zero": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 文字列処理 INSERT"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 ADD_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time_out_of_range": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "An overflow is not an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 ADD_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 SUB_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time_out_of_range": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "An overflow is not an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 SUB_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 MUL_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time_out_of_range": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "An overflow is not an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 MUL_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 DIV_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_number_zero_divisor": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB 時間/日付時刻処理 DIV_TIME"
+        }
+      ]
+    },
+    "stdfunc.trunc.typed": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The names carry the result type only, such as `trunc_int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TRUNC_**"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TRUNC_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.typed_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.overloaded_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The bcd value is held in an integer variable; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 BCD_TO_**"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The bcd value is held in an integer variable; there are no bit string types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 BCD_TO_**"
+        },
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_overloaded": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The bcd value is returned as `uint`, `int`, `udint` or `dint`; there are no bit string types.",
+      "alt_name": "to_bcd_uint",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TO_BCD_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_invalid_digit": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 BCD_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_too_many_digits": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TO_BCD_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.round_half_even": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "To `int` and `dint`; there are no `sint` and `lint` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.round_half_even_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "To `int` and `dint`; there are no `sint` and `lint` types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.out_of_range": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A real value outside the range gives an undefined result; of a `dint` value only the low 16 bits go into an `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_bool": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_bool": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_bool": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_bool": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_char": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `char` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_wchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_uchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lreal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_real": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lword` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dword` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `word` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `lint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `sint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `ulint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_sint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ulint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FUN/FB データ型変換 *_TO_**"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lreal_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.real_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `lint` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ulint` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `lword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `dword` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `word` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_lword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `lword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_dword": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `dword` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_word": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `word` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_byte": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `byte` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltime_to_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.time_to_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_dt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `dt` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_date": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `date` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ldate": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ldate` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ltod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ltod` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_tod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `tod` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldt": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dt` and `ldt` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_date": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dt` and `date` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldate": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dt` and `ldate` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ltod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dt` and `ltod` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_tod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `dt` and `tod` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltod_to_tod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ltod` and `tod` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.tod_to_ltod": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `tod` and `ltod` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldate_to_date": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ldate` and `date` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.date_to_ldate": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `date` and `ldate` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_wstring": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_ustring": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_ustring": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_char": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_wchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_uchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `ustring` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_string": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_wstring": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_ustring": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `ustring` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_char": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `char` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_char": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `char` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_wchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_wchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_uchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_usint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `usint` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.usint_to_char": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `char` types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uint_to_wchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.udint_to_uchar": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_array_of_byte": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_ustring": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_char": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.selection.max_wchar": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.selection.min_char": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wchar": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_char": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wchar": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_left": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_right": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_mid": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_concat": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_insert": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_delete": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_replace": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_find": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.len.len_ustring": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.concat.char_inputs": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.concat.wchar_inputs": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.insert.char_input": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.insert.wchar_input": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.replace.char_input": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.replace.wchar_input": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.find.char_input": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.find.wchar_input": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.endian.wchar_values": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    },
+    "stdfunc.endian.uchar_values": {
+      "variants": [
+        "kv-x",
+        "kv-8000"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s3",
+          "loc": "2 変数プログラミング（データ型, 2-16）"
+        }
+      ]
+    }
+  }
+}

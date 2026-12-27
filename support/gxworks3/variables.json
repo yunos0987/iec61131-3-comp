@@ -1,0 +1,570 @@
+{
+  "product": "gxworks3",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（プログラム設計編） (SH-081225, S)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "GX Works3 オペレーティングマニュアル (SH-081214, AO)"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081265eng/sh081265engq.pdf",
+      "title": "MELSEC iQ-R Programming Manual (Program Design) (SH-081265ENG, Q)"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "25.1 デバイス/ラベル初期値の設定"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.6 構造体"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "3.3 ファンクションブロック(FB)"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.retain.function_var_rejected": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "A function has only the label classes var, var_constant, var_input and var_output.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "3.2 Functions"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付1 ST言語仕様 EN/ENOの考え方"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付1 ST言語仕様 EN/ENOの考え方"
+        }
+      ]
+    },
+    "variables.en_eno.user_write_eno": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付1 ST言語仕様 EN/ENOの考え方"
+        }
+      ]
+    },
+    "variables.en_eno.formal_only": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "partial",
+      "notes": "Named calls work; in a call without names `en` and `eno` are the first two arguments.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（引数）"
+        }
+      ]
+    },
+    "variables.en_eno.declared_by": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "value": "implicit",
+      "notes": "With the setting \"use EN/ENO\", `en` and `eno` work without being registered as labels.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "10.1 ファンクションブロックの作成"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "付1 ST言語仕様 ファンクションとファンクションブロック（戻り値）"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for external labels; a global label is used directly.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.1 グローバルラベル"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no class for temporary labels.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.retain.retain_input_program_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.retain.retain_output_program_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "A program block has the classes `var`, `var_constant` and `var_retain` only.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There is no input class that keeps its value; `var_retain`, `var_output_retain` and `var_public_retain` do.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s1",
+          "loc": "ラッチ可能なラベル"
+        }
+      ]
+    },
+    "variables.retain.unqualified_warm_restart": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "initialized",
+      "notes": "At power on and at a reset.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "24.1 バッテリによるラッチ"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ステップ数(サブルーチン型ファンクションブロック)"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ステップ数(サブルーチン型ファンクションブロック)"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ステップ数(サブルーチン型ファンクションブロック)"
+        },
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        },
+        {
+          "ref": "s1",
+          "loc": "定義可能なデータ型と初期値"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s6",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s6",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "No such label class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "No such label class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "No such label class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "No such label class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "23.3 クラス"
+        }
+      ]
+    }
+  }
+}

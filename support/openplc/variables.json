@@ -1,0 +1,1246 @@
+{
+  "product": "openplc",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/variables-editor",
+      "title": "Variables editor - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/local-variables",
+      "title": "Variable classes inside a POU - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/using-custom-types",
+      "title": "Using custom types in code - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/structure-datatypes",
+      "title": "Structure data types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/global-variables",
+      "title": "Global variables - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/variables-datatypes",
+      "title": "Variables & Data Types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/building-deploying/persistent-storage",
+      "title": "Persistent storage for retained variables - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/global-variable-lists",
+      "title": "Global Variable Lists - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/ladder-diagram/function-blocks-ld",
+      "title": "Function blocks and functions in Ladder Diagram - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-languages/python-blocks/python-restrictions",
+      "title": "Python Restrictions and Sandbox - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/pous",
+      "title": "Program Organization Units (POUs) - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/library-manager/creating-a-library",
+      "title": "Creating a Library - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s13": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Columns"
+        }
+      ]
+    },
+    "variables.initial_value.elementary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Local, VAR"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Class"
+        }
+      ]
+    },
+    "variables.var.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Local, VAR"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "In the variables editor"
+        }
+      ]
+    },
+    "variables.var.user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Class"
+        }
+      ]
+    },
+    "variables.var_temp.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Temp, VAR_TEMP"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Class"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Input, VAR_INPUT"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Class"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Output, VAR_OUTPUT"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Class"
+        }
+      ]
+    },
+    "variables.var_in_out.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "In Out, VAR_IN_OUT"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "In Out, VAR_IN_OUT"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Using a structure in your code"
+        }
+      ]
+    },
+    "variables.var_in_out.array_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.bit_access_argument": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops; `w.0` cannot be an in-out argument.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_in_out.constant_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_external.missing_global_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Caution before deleting"
+        }
+      ]
+    },
+    "variables.var_external.type_mismatch_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Name / type rules"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Class"
+        }
+      ]
+    },
+    "variables.var_external.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Reading a global from a POU, External"
+        }
+      ]
+    },
+    "variables.var_external.shared_between_programs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Reading a global from a POU, External"
+        }
+      ]
+    },
+    "variables.at.located_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Physical I/O"
+        }
+      ]
+    },
+    "variables.at.located": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Mixed"
+        },
+        {
+          "ref": "s5",
+          "loc": "Reading a global from a POU, External"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.constant.var_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.constant.struct_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.constant.struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.constant.array_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.constant.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.constant.without_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler asks for an initial value.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Location, physical I/O mapping"
+        }
+      ]
+    },
+    "variables.at.at": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Mixed"
+        }
+      ]
+    },
+    "variables.at.location_i": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.location_q": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.size_x": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.size_b": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.size_w": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.size_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.size_l": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.single_level": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "I/O Addressing"
+        }
+      ]
+    },
+    "variables.at.hierarchical": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.at.address_numbering": {
+      "variants": [
+        "default"
+      ],
+      "value": "hierarchical",
+      "notes": "A bit address gives the byte and the bit, joined by a period, as in `%IX0.7`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Address format"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Retention needs the Persistent Storage setting (off by default); Runtime v3, the Simulator and Arduino boards have no store.",
+      "conditions": [
+        {
+          "type": "setting",
+          "value": "Persistent Storage: Keep retained variables on the device"
+        },
+        {
+          "type": "target",
+          "value": "OpenPLC Runtime v4"
+        }
+      ],
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        },
+        {
+          "ref": "s7",
+          "loc": "Step 1: mark the variable as retained"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Retention needs the Persistent Storage setting (off by default); Runtime v3, the Simulator and Arduino boards have no store.",
+      "conditions": [
+        {
+          "type": "setting",
+          "value": "Persistent Storage: Keep retained variables on the device"
+        },
+        {
+          "type": "target",
+          "value": "OpenPLC Runtime v4"
+        }
+      ],
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Retention summary"
+        },
+        {
+          "ref": "s7",
+          "loc": "Why this screen depends on the hardware"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Retention needs the Persistent Storage setting (off by default); Runtime v3, the Simulator and Arduino boards have no store.",
+      "conditions": [
+        {
+          "type": "setting",
+          "value": "Persistent Storage: Keep retained variables on the device"
+        },
+        {
+          "type": "target",
+          "value": "OpenPLC Runtime v4"
+        }
+      ],
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        },
+        {
+          "ref": "s7",
+          "loc": "Step 1: mark the variable as retained"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Retention needs the Persistent Storage setting (off by default); Runtime v3, the Simulator and Arduino boards have no store.",
+      "conditions": [
+        {
+          "type": "setting",
+          "value": "Persistent Storage: Keep retained variables on the device"
+        },
+        {
+          "type": "target",
+          "value": "OpenPLC Runtime v4"
+        }
+      ],
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Retention summary"
+        },
+        {
+          "ref": "s7",
+          "loc": "Why this screen depends on the hardware"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Retention needs the Persistent Storage setting (off by default); Runtime v3, the Simulator and Arduino boards have no store.",
+      "conditions": [
+        {
+          "type": "setting",
+          "value": "Persistent Storage: Keep retained variables on the device"
+        },
+        {
+          "type": "target",
+          "value": "OpenPLC Runtime v4"
+        }
+      ],
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "GVL or Resource globals?"
+        },
+        {
+          "ref": "s7",
+          "loc": "Related"
+        }
+      ]
+    },
+    "variables.retain.persistent": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A global variable list keeps the word persistent as text, but the build ignores it.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Two things a list does not do"
+        }
+      ]
+    },
+    "variables.en_eno.without": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.en_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.eno_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.en_and_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "What EN and ENO do"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "What EN and ENO do"
+        }
+      ]
+    },
+    "variables.en_eno.error_sets_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A division by zero stops the program (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.declared_by": {
+      "variants": [
+        "default"
+      ],
+      "value": "implicit",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Execution control (EN / ENO)"
+        },
+        {
+          "ref": "s10",
+          "loc": "Controlling whether your block runs at all"
+        }
+      ]
+    },
+    "variables.en_eno.args_when_en_false": {
+      "variants": [
+        "default"
+      ],
+      "value": "not_evaluated",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.error_definition": {
+      "variants": [
+        "default"
+      ],
+      "value": "stops",
+      "notes": "Tested on an x86-64 PC.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.en_eno.outputs_when_en_false": {
+      "variants": [
+        "default"
+      ],
+      "value": "unchanged",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Function"
+        },
+        {
+          "ref": "s12",
+          "loc": "Example: the AnalogScale function"
+        }
+      ]
+    },
+    "variables.var_in_out.fb_in_out_called": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.var_temp.fb_member_hidden": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s13"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.r_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.f_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The flags of a variable are blank, `Constant` and `Retain`; there is none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Flags"
+        }
+      ]
+    }
+  }
+}

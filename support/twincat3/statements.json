@@ -1,0 +1,609 @@
+{
+  "product": "twincat3",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528264843.html",
+      "title": "ExST assignment as expression - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528275595.html",
+      "title": "ST instruction IF - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528286347.html",
+      "title": "ST instruction CASE - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21170819595.html",
+      "title": "Compiler Error C0217 - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21170822795.html",
+      "title": "Compiler Error C0218 - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528280971.html",
+      "title": "ST instruction FOR - Beckhoff Information System"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528291723.html",
+      "title": "ST instruction WHILE - Beckhoff Information System"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528297099.html",
+      "title": "ST instruction REPEAT - Beckhoff Information System"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528318603.html",
+      "title": "ExST instruction CONTINUE - Beckhoff Information System"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528313227.html",
+      "title": "ST instruction EXIT - Beckhoff Information System"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528302475.html",
+      "title": "ST instruction RETURN - Beckhoff Information System"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528307851.html",
+      "title": "ST instruction JMP - Beckhoff Information System"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529187211.html",
+      "title": "__TRY, __CATCH, __FINALLY, __ENDTRY - Beckhoff Information System"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529399691.html",
+      "title": "Integer Data Types - Beckhoff Information System"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529388939.html",
+      "title": "Data types - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example assigns an int variable to real variables without a conversion.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ExST assignment as expression"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST instruction IF"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST instruction IF"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST instruction IF"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.max_selections": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_fixed_limit",
+      "notes": "The help allows any number of labels, at least two.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.duplicate_labels_first_clause": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says all labels must have different values; a label inside the range of another label is compiler error C0217.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        },
+        {
+          "ref": "s4",
+          "loc": "Compiler Error C0217"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition is an integer variable, and a label must be a literal or symbolic integer constant (compiler error C0218).",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. A case label must be a literal or symbolic integer constant (compiler error C0218).",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. A case label must be a literal or symbolic integer constant (compiler error C0218).",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.non_constant_label_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "ST instruction FOR"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "ST instruction FOR"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "ST instruction FOR"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST instruction WHILE"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says a loop whose condition never becomes false ends in a run-time error.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST instruction WHILE"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "ST instruction REPEAT"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "ExST instruction CONTINUE"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "ExST instruction CONTINUE"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST instruction EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST instruction EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST instruction EXIT"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "ST instruction RETURN"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Keyword `jmp`; the label is written before the statement.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "ST instruction JMP"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Keywords `__try`, `__catch`, `__finally` and `__endtry`; the help's example catches an integer division by zero. From TwinCAT 3.1 Build 4024 (32-bit) and 4026 (64-bit).",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "__TRY, __CATCH, __FINALLY, __ENDTRY"
+        }
+      ]
+    },
+    "statements.exception.finally": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Keyword `__finally`; from TwinCAT 3.1 Build 4024 (32-bit) and 4026 (64-bit).",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "__TRY, __CATCH, __FINALLY, __ENDTRY"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Integer Data Types"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST instruction CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Integer Data Types"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data types"
+        }
+      ]
+    }
+  }
+}

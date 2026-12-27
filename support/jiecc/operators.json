@@ -1,0 +1,2924 @@
+{
+  "product": "jiecc",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item or small group, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles 1 to execute and print values with puts. Values were judged from the printed output; a rejection from the error of --run."
+    },
+    "s2": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "Each item was written as an ST program and run with `jiecc --run`; the program prints the values with puts. Also converted with `jiecc -c`. yes: the run printed the expected values; an error message is quoted in notes."
+    }
+  },
+  "statements": {
+    "operators.precedence.parentheses": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence.st"
+        }
+      ]
+    },
+    "operators.precedence.levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence.st"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence.st"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence.st"
+        }
+      ]
+    },
+    "operators.precedence.left_operand_first": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence_left_operand_first.st"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence_ampersand.st"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence_ampersand.st"
+        }
+      ]
+    },
+    "operators.precedence.non_operator_tokens": {
+      "variants": [
+        "default"
+      ],
+      "value": "postfix_first",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence_non_operator_tokens.st"
+        }
+      ]
+    },
+    "operators.precedence.max_expression_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "Bound by the recursion limit of the tool, which --recursion-limit sets: 100 nested parentheses run; 1000 nested parentheses or a sum of 5000 terms stop with \"nested too deeply for the recursion limit 5000\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "precedence_max_expression_depth_1000.st"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_function2.st"
+        }
+      ]
+    },
+    "operators.call.method_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: `method` is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_method.st"
+        }
+      ]
+    },
+    "operators.call.function_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_function2.st"
+        }
+      ]
+    },
+    "operators.call.function_statement_informal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_function2.st"
+        }
+      ]
+    },
+    "operators.call.discarded_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_discarded_result.st"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_function2.st"
+        }
+      ]
+    },
+    "operators.call.method_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: `method` is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_method.st"
+        }
+      ]
+    },
+    "operators.call.method_formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: `method` is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_method.st"
+        }
+      ]
+    },
+    "operators.call.method_formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: `method` is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_method.st"
+        }
+      ]
+    },
+    "operators.call.method_non_formal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: `method` is not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_method.st"
+        }
+      ]
+    },
+    "operators.call.argument_evaluation_order": {
+      "variants": [
+        "default"
+      ],
+      "value": "left_to_right",
+      "notes": "d = -1.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "call_argument_evaluation_order.st"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_access.st"
+        }
+      ]
+    },
+    "operators.member_access.chained": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_access.st"
+        }
+      ]
+    },
+    "operators.member_access.fb_output_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_access_fb_output_write_rejected.st"
+        }
+      ]
+    },
+    "operators.member_access.fb_in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_access_fb_in_out_rejected.st"
+        }
+      ]
+    },
+    "operators.member_access.via_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: reference types are not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "member_access_via_reference.st"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access.st"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access.st"
+        }
+      ]
+    },
+    "operators.array_access.expression_subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access.st"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access.st"
+        }
+      ]
+    },
+    "operators.array_access.constant_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Not rejected when compiling; the run stops with \"array index 5 out of bounds\" when the statement runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access_constant_out_of_range_rejected.st"
+        }
+      ]
+    },
+    "operators.array_access.array_of_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access_array_of_array.st"
+        }
+      ]
+    },
+    "operators.array_access.runtime_subscript_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with \"array index 5 out of bounds\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access_runtime_subscript_out_of_range.st"
+        }
+      ]
+    },
+    "operators.ref.assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ref= is a syntax error, also for `jiecc -c`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ref_assign.st"
+        }
+      ]
+    },
+    "operators.ref.targets": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ref= is a syntax error, also for `jiecc -c`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ref_targets.st"
+        }
+      ]
+    },
+    "operators.ref.target_struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ref= is a syntax error, also for `jiecc -c`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ref_targets.st"
+        }
+      ]
+    },
+    "operators.ref.target_fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ref= is a syntax error, also for `jiecc -c`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ref_targets.st"
+        }
+      ]
+    },
+    "operators.ref.null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ref= is a syntax error; r := null with a ref_to variable is converted by `jiecc -c`, but --run refuses it: reference types are not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ref_null_assign.st"
+        }
+      ]
+    },
+    "operators.ref.distinct_from_assignment": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "ref= is a syntax error, also for `jiecc -c`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ref_assign.st"
+        }
+      ]
+    },
+    "operators.dereference.read_write": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: reference types are not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "dereference_read_write.st"
+        }
+      ]
+    },
+    "operators.dereference.isvalidref": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: reference types are not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "dereference_isvalidref_ref.st"
+        }
+      ]
+    },
+    "operators.dereference.multiple": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run does not support it: reference types are not supported by jier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "dereference_multiple_ref.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_minus.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_minus.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_minus.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_minus.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_minus.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.min_negation": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (-128) without an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_min_negation.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around without an error. r gets 251.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_minus_unsigned.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_duration.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_duration.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. `jiecc -c` converts it to XML; --run refuses it before running: operator neg has no signature for (word).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_minus_bit_string.st"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. `jiecc -c` converts it to XML; --run refuses it before running: operator pos has no signature for (word).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "unary_plus_bit_string.st"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_numbers.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_numbers.st"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_numbers.st"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_numbers.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_duration.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_tod_time.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_ltod_ltime.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_dt_time.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_ldt_ltime.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_duration.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_date_date.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ldate_ldate.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_tod_time.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ltod_ltime.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_tod_tod.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ltod_ltod.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_dt_time.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ldt_ltime.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_dt_dt.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ldt_ldt.st"
+        }
+      ]
+    },
+    "operators.add_sub.mixed_int_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "int 3 + real 1.5 gives 4.5.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_mixed_int_real.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives t#142335d23h43m2s473.03441ms, beyond 2^63-1 ns. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_duration_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps past midnight without an error. Gives tod#01:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_tod_time_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps back past midnight without an error. Gives tod#23:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_tod_time_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error: d#2500-01-01 - d#1900-01-01 gives t#219146d. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_date_date_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error: 600 years apart gives t#219146d. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_dt_dt_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives lt#142335d23h43m2s473.03441ms, beyond 2^63-1 ns. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_duration_ltime_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps past midnight without an error. Gives ltod#01:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_ltod_ltime_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "dt#9999-12-31-23:00:00 + t#2h stops the run. dt and ldt hold the years 1 to 9999; past them the run stops with \"date and time out of range\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_dt_time_out_of_range_9999.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "ldt#2262-04-11-23:00:00 + lt#1h gives 2262-04-12-00:00:00; ldt#9999-12-31-23:30:00 + lt#1h stops the run. dt and ldt hold the years 1 to 9999; past them the run stops with \"date and time out of range\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_add_ldt_ltime_out_of_range_9999.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives t#-142335d23h43m2s473.03441ms. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_duration_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives lt#-142335d23h43m2s473.03441ms. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_duration_ltime_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error: gives lt#182621d. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ldate_ldate_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps back past midnight without an error. Gives ltod#23:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ltod_ltime_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "time is signed: gives t#-22h.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_tod_tod_out_of_range.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "dt#0001-01-01-01:00:00 - t#2h stops the run. dt and ldt hold the years 1 to 9999; past them the run stops with \"date and time out of range\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_dt_time_out_of_range_0001.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "ldt#1677-09-21-00:30:00 - lt#1h gives 1677-09-20-23:30:00; ldt#0001-01-01-00:30:00 - lt#1h stops the run. dt and ldt hold the years 1 to 9999; past them the run stops with \"date and time out of range\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ldt_ltime_out_of_range_0001.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ldt_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error: gives lt#182621d. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "add_sub_sub_ldt_ldt_out_of_range.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_truncation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_sign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_numbers.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_multiply_duration.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_multiply_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_number": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_divide_duration_number.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_number_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_divide_duration_number_ltime.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator div has no signature for (time, time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_divide_duration_duration.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator div has no signature for (ltime, ltime).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_divide_duration_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_integer_division_by_zero.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_modulo_by_zero.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_literal_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "No error when compiling; the run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_integer_division_literal_zero.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_literal_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "No error when compiling; the run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_modulo_literal_zero.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives t#142335d23h43m2s473.034408ms. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_multiply_duration_out_of_range.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_duration_number_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives t#142335d23h43m2s473.03441ms, beyond 2^63-1 ns. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_div_duration_number_out_of_range.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_duration_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives lt#1000000d. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_mul_duration_ltime_out_of_range.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_duration_ltime_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error and no wrap: gives lt#142335d23h43m2s473.03441ms, beyond 2^63-1 ns. Durations are not limited to 64 bits here (see the largest value of time).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "mul_div_mod_div_duration_ltime_out_of_range.st"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "expt.st"
+        }
+      ]
+    },
+    "operators.expt.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "expt.st"
+        }
+      ]
+    },
+    "operators.expt.integer_base": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "expt_integer_base.st"
+        }
+      ]
+    },
+    "operators.expt.negative_base_fraction": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `POW_DOMAIN_ERROR`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "expt_negative_base_fraction.st"
+        }
+      ]
+    },
+    "operators.expt.zero_to_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives 1.0 without an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "expt_zero_to_zero.st"
+        }
+      ]
+    },
+    "operators.expt.zero_negative_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `POW_DOMAIN_ERROR`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "expt_zero_negative_exponent.st"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_integer.st"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_real.st"
+        }
+      ]
+    },
+    "operators.comparison.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator lt has no signature for (bool, bool).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_bool.st"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_duration_time.st"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.comparison.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_string.st"
+        }
+      ]
+    },
+    "operators.comparison.string_unequal_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_string_unequal_length.st"
+        }
+      ]
+    },
+    "operators.comparison.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_wstring.st"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal char#'a' is not supported (a char value cannot be made).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_char.st"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal wchar#\"a\" is not supported (a wchar value cannot be made).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_wchar.st"
+        }
+      ]
+    },
+    "operators.comparison.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted when compiling, but the run stops at the comparison with `TYPE_ERROR` and an empty message (also with word variables).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_bit_string.st"
+        }
+      ]
+    },
+    "operators.comparison.bit_string_mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted when compiling, but the run stops at the comparison with `TYPE_ERROR` and an empty message (also with variables).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_bit_string_mixed_width.st"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_date_time.st"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_date_time.st"
+        }
+      ]
+    },
+    "operators.comparison.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_date_time.st"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_long_date_time.st"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_long_date_time.st"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_long_date_time.st"
+        }
+      ]
+    },
+    "operators.comparison.real_rounding": {
+      "variants": [
+        "default"
+      ],
+      "value": "not_equal",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_real_rounding.st"
+        }
+      ]
+    },
+    "operators.comparison.enum_ordering": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator lt has no signature for (Color, Color).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "comparison_enum_ordering.st"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_integer.st"
+        }
+      ]
+    },
+    "operators.equality.eq_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_integer.st"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_integer.st"
+        }
+      ]
+    },
+    "operators.equality.ne_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_integer.st"
+        }
+      ]
+    },
+    "operators.equality.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_real.st"
+        }
+      ]
+    },
+    "operators.equality.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_bool.st"
+        }
+      ]
+    },
+    "operators.equality.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_bit_string.st"
+        }
+      ]
+    },
+    "operators.equality.bit_string_mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted when compiling, but the run stops at byte = word with `TYPE_ERROR` and an empty message (also with variables).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_bit_string_mixed_width.st"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_duration_time.st"
+        }
+      ]
+    },
+    "operators.equality.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_duration_ltime.st"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_date_time.st"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_date_time.st"
+        }
+      ]
+    },
+    "operators.equality.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_date_time.st"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_long_date_time.st"
+        }
+      ]
+    },
+    "operators.equality.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_long_date_time.st"
+        }
+      ]
+    },
+    "operators.equality.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_long_date_time.st"
+        }
+      ]
+    },
+    "operators.equality.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_string.st"
+        }
+      ]
+    },
+    "operators.equality.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_wstring.st"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal char#'a' is not supported (a char value cannot be made).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_char.st"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: the typed literal wchar#\"a\" is not supported (a wchar value cannot be made).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_wchar_ne.st"
+        }
+      ]
+    },
+    "operators.equality.enum_eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_enum.st"
+        }
+      ]
+    },
+    "operators.equality.enum_ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_enum.st"
+        }
+      ]
+    },
+    "operators.equality.multi_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator eq has no signature for two structures.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_multi_element.st"
+        }
+      ]
+    },
+    "operators.equality.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator eq has no signature for two arrays.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_array.st"
+        }
+      ]
+    },
+    "operators.equality.fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "value": "rejected",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: operator eq has no signature for two function block instances.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "equality_fb_instance.st"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_not_bool.st"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_and_or_xor.st"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_and_or_xor.st"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_and_or_xor.st"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and_then": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The plain `and` short-circuits: `false and f()` does not call f; `true and f()` calls it. `and_then` is a syntax error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_evaluation.st"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or_else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The plain `or` short-circuits: `true or f()` does not call f; `false or f()` calls it. `or_else` is a syntax error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_evaluation.st"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.evaluation": {
+      "variants": [
+        "default"
+      ],
+      "value": "short_circuit",
+      "notes": "and and or skip the right operand when the left one decides the result.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "logical_evaluation.st"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bitwise.st"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bitwise.st"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bitwise.st"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bitwise.st"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "byte#16#0F or word#16#FFF0 gives word 16#FFFF.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "bitwise_mixed_width.st"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_byte_bit.st"
+        }
+      ]
+    },
+    "operators.partial_access.word_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_word_bit.st"
+        }
+      ]
+    },
+    "operators.partial_access.dword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_dword_bit.st"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_lword_bit.st"
+        }
+      ]
+    },
+    "operators.partial_access.word_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_word_byte.st"
+        }
+      ]
+    },
+    "operators.partial_access.dword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_dword_byte.st"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_lword_byte.st"
+        }
+      ]
+    },
+    "operators.partial_access.dword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_dword_word.st"
+        }
+      ]
+    },
+    "operators.partial_access.lword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_lword_word.st"
+        }
+      ]
+    },
+    "operators.partial_access.lword_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_lword_dword.st"
+        }
+      ]
+    },
+    "operators.partial_access.bit_shorthand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_bit_shorthand.st"
+        }
+      ]
+    },
+    "operators.partial_access.position_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Not rejected when compiling; the run stops when the access runs: \"bit index 16 out of bounds\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_position_out_of_range_x16.st"
+        }
+      ]
+    },
+    "operators.partial_access.byte_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Not rejected when compiling; the run stops when the access runs: \"partial access range [16, 24) out of bounds for a 16-bit value\".",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_position_out_of_range_x16.st"
+        }
+      ]
+    },
+    "operators.partial_access.write_target": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "v.%X0 := true works; writing through %B, %W, %D or %L stops the run (\"not supported\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_write_target.st"
+        }
+      ]
+    },
+    "operators.partial_access.on_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. --run refuses it: a bit access needs a variable as its base.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_on_literal_untyped.st"
+        }
+      ]
+    },
+    "operators.partial_access.on_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. --run refuses it for an expression and for a function result: a bit access needs a variable as its base.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_on_expression.st"
+        }
+      ]
+    },
+    "operators.partial_access.same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "v.%W0 on a word and v.%L0 on an lword give the whole value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_same_width.st"
+        }
+      ]
+    },
+    "operators.partial_access.same_width_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "v.%W0 on a word and v.%L0 on an lword give the whole value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "partial_access_same_width.st"
+        }
+      ]
+    },
+    "operators.sizeof.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "sizeof is an undefined symbol for --run.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "sizeof_variable.st"
+        }
+      ]
+    },
+    "operators.assignment.chained": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A syntax error at the second :=, also for `jiecc -c`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "assignment_chained.st"
+        }
+      ]
+    },
+    "operators.array_access.max_elements": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 16777216,
+      "notes": "An array of 16777217 elements is refused; 16777216 runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access_max_elements_over.st"
+        }
+      ]
+    },
+    "operators.array_access.max_index_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "Elements are reachable from -2147483648 to 4294967295: a subscript must be a dint or udint (or smaller); an lint subscript is a type mismatch.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access_max_index_range_a.st"
+        }
+      ]
+    },
+    "operators.array_access.constant_bounds": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML; --run refuses it: an array bound must be a literal, not a constant variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "array_access_constant_bounds.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (-128) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (127) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_add_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (0) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_sub_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (255) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.add_sub.constant_expression_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around to -128 without an error; a warning when compiling says the constant 128 is beyond the range of sint.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_constant_expression_overflow.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (-56) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_mul_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (44) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Wraps around (-128) without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "integer_overflow.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_add_overflow_real.st"
+        }
+      ]
+    },
+    "operators.add_sub.add_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_add_overflow_lreal.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_sub_overflow_real.st"
+        }
+      ]
+    },
+    "operators.add_sub.sub_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_sub_overflow_lreal.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_mul_overflow_real.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_mul_overflow_lreal.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_div_overflow_real.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_div_overflow_lreal.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.nonzero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_nonzero_by_zero_real.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.nonzero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_nonzero_by_zero_lreal.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.zero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_zero_by_zero_real.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.zero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops with `DIVISION_BY_ZERO`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_zero_by_zero_lreal.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.denormal": {
+      "variants": [
+        "default"
+      ],
+      "value": "gradual_underflow",
+      "notes": "Gives 1.0e-310.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_denormal.st"
+        }
+      ]
+    },
+    "operators.expt.expt_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Gives infinity without an error.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_expt_overflow_real.st"
+        }
+      ]
+    },
+    "operators.expt.expt_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The run stops: the power has no real result. With real operands the same overflow gives infinity.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "real_expt_overflow_lreal.st"
+        }
+      ]
+    },
+    "operators.mul_div_mod.number_times_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. No operator `*` for (dint, time).",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "duration_number_times_duration.st"
+        }
+      ]
+    },
+    "operators.equality.reference_null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jiecc -c` converts it to XML, but --run refuses it: reference types are not supported.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "reference_basic.st"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1013 @@
+{
+  "product": "gxworks3",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（プログラム設計編） (SH-081225, S)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（代入文）"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（データ型の自動変換）"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no byte type (word and dword only).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（代入文）"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bit_string_value_lword": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no lword type (word and dword only).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（代入文）"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ],
+      "split_from": "statements.assignment.bit_string_value"
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（代入文）"
+        },
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "4.4 時間"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no ltime type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "4.4 時間"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date, time of day or date and time types. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date, time of day or date and time types. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date, time of day or date and time types. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date, time of day or date and time types. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date, time of day or date and time types. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date, time of day or date and time types. Not among the elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "There are no char and wchar types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 定数の表記方法"
+        },
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        }
+      ]
+    },
+    "statements.assignment.struct_copy": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（代入文）"
+        },
+        {
+          "ref": "s4",
+          "loc": "4.5 配列と構造体"
+        }
+      ]
+    },
+    "statements.assignment.array_copy": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（代入文）"
+        },
+        {
+          "ref": "s4",
+          "loc": "4.5 配列と構造体"
+        }
+      ]
+    },
+    "statements.assignment.fb_instance": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "An FB instance cannot be the left side of an assignment; only its inputs, outputs and external variables can.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 注意事項（代入文使用時）"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.case.empty_statement": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an integer (int or dint) expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an integer (int or dint) expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐"
+        }
+      ]
+    },
+    "statements.for.zero_step": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "other",
+      "notes": "With an increment of 0 the body may not run, or the loop may not end.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 注意事項（FOR...DO文使用時）"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.3 繰り返し処理"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "3.3 繰り返し処理"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（繰り返し文）"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（繰り返し文）"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（繰り返し文）"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（RETURN文）"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（RETURN文）"
+        }
+      ]
+    },
+    "statements.return.in_program": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 構文（RETURN文）"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The jump instructions (`CJ`, `SCJ`, `JMP`) cannot be used in ST.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付2 STで使用できない命令"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "statements.case.enum_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "定義可能なデータ型と初期値"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型 定義可能なデータ型"
+        }
+      ]
+    },
+    "statements.assignment.int_bit_same_width": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Types of the same size with and without sign need a conversion function, such as `int_to_word`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an `int` or `dint` expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐 整数値による条件分岐(CASE)"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an `int` or `dint` expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐 整数値による条件分岐(CASE)"
+        }
+      ]
+    },
+    "statements.case.bool_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an `int` or `dint` expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐 整数値による条件分岐(CASE)"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an `int` or `dint` expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐 整数値による条件分岐(CASE)"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The selector must be an `int` or `dint` expression.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.2 条件分岐 整数値による条件分岐(CASE)"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.3 繰り返し処理 変数が設定値になるまで繰り返す(FOR)"
+        }
+      ]
+    },
+    "statements.for.expression_bounds": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "3.3 繰り返し処理 変数が設定値になるまで繰り返す(FOR)"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6.1 構成 繰り返し文"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "notes": "The watchdog timer of the CPU module: 200 ms by default, 2000 ms in the first scan.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "スキャンタイム監視時間設定"
+        },
+        {
+          "ref": "s2",
+          "loc": "ウォッチドッグタイマのリセット"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not in the list of statements; `exit` is.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not in the list of statements; `exit` is.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.continue.in_repeat": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not in the list of statements; `exit` is.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.continue.innermost_only": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not in the list of statements; `exit` is.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not in the list of statements.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.exception.finally": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Not in the list of statements.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        }
+      ]
+    },
+    "statements.return.with_value": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "The result is assigned to the name of the function.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "付1 ST言語仕様 文"
+        },
+        {
+          "ref": "s4",
+          "loc": "戻り値に値を設定する"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "23.4 データ型"
+        },
+        {
+          "ref": "s3",
+          "loc": "4.3 データ型"
+        }
+      ]
+    }
+  }
+}

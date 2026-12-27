@@ -1,0 +1,3223 @@
+{
+  "product": "plcnext-engineer",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/elementarydatatypes.htm",
+      "title": "Elementary Data Types according to IEC 61131-3 - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Literals.htm",
+      "title": "Literals according to IEC 61131-3 - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ST_LanguageElements.htm",
+      "title": "ST Code Objects - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/stringdatatype.htm",
+      "title": "Strings - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/enumDataTypes.htm",
+      "title": "Enumerations (enums) - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1077.htm",
+      "title": "Semantic Error (SEM1077) - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/structureddatatype.htm",
+      "title": "Structures - PLCnext Engineer online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/UserDefinedTypes_Combis.htm",
+      "title": "Combinations of user-defined Data Types - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LEX0002InvalidDirectVariable.htm",
+      "title": "Lexical Error (LEX0002) - PLCnext Engineer online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/arraydatatype.htm",
+      "title": "Arrays - PLCnext Engineer online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LOWER_BOUND.htm",
+      "title": "LOWER_BOUND - PLCnext Engineer online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1001.htm",
+      "title": "Semantic Error (SEM1001) - PLCnext Engineer online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemWarn_2014.htm",
+      "title": "Semantic Warning (SEM2014) - PLCnext Engineer online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1205.htm",
+      "title": "Semantic Error (SEM1205) - PLCnext Engineer online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TO_STRING.htm",
+      "title": "TO_STRING - PLCnext Engineer online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TO_BOOL.htm",
+      "title": "TO_BOOL - PLCnext Engineer online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TO_LTIME.htm",
+      "title": "TO_LTIME - PLCnext Engineer online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TO_TIME.htm",
+      "title": "TO_TIME - PLCnext Engineer online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/TO_DINT.htm",
+      "title": "TO_DINT - PLCnext Engineer online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1066.htm",
+      "title": "Semantic Error (SEM1066) - PLCnext Engineer online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SIZEOF.htm",
+      "title": "SIZEOF - PLCnext Engineer online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1100.htm",
+      "title": "Semantic Error (SEM1100) - PLCnext Engineer online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/userdefineddatatypes.htm",
+      "title": "User-defined Data Types - PLCnext Engineer online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1195.htm",
+      "title": "Semantic Error (SEM1195) - PLCnext Engineer online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1196.htm",
+      "title": "Semantic Error (SEM1196) - PLCnext Engineer online help"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1089.htm",
+      "title": "Semantic Error (SEM1089) - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "types.integer.sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.lint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.ulint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.integer.literal_decimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal_lower": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Examples include sint#16#ff and 16#ff.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Shown as int#2#1111_1111; integer literals may omit the type prefix.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Shown as int#8#377; integer literals may omit the type prefix.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.real.lreal_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.real.literal_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Examples include -1.34E-12 and 1.0E+6.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bit_string.lword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: false.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.duration.time_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: t#0s.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.duration.ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.duration.ltime_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: ltime#0ns.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.prefix_short_lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.underscore_short_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.underscore_long_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Example: t#26h = t#1d2h is true.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Operands and operators"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "smaller_than_ltime",
+      "notes": "time is 32-bit, up to 24d20h31m23s647ms.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: ldate#1970-01-01.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: ltod#00:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Default initial value column: ldt#1970-01-01-00:00:00.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time of day literals"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time of day literals"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time of day literals"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time of day literals"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time of day literals"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time of day literals"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Character string literals"
+        }
+      ]
+    },
+    "types.string.literal_double_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Character string literals"
+        }
+      ]
+    },
+    "types.string.literal_empty_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Character string literals"
+        }
+      ]
+    },
+    "types.string.literal_empty_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Character string literals"
+        }
+      ]
+    },
+    "types.string.wstring_charset": {
+      "variants": [
+        "default"
+      ],
+      "value": "utf16",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.string.default_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_capacity",
+      "notes": "A default string holds 80 characters.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Strings"
+        }
+      ]
+    },
+    "types.string.storage_size": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "A 4-byte header (capacity, length), one byte per character and a trailing zero.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Defined in a data type worksheet.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Type definition"
+        }
+      ]
+    },
+    "types.enum.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Enumerated data types vs data types with named values"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Initialization"
+        }
+      ]
+    },
+    "types.enum.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Initialization"
+        }
+      ]
+    },
+    "types.enum.default_first_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Initialization"
+        }
+      ]
+    },
+    "types.enum.unqualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Semantic Error (SEM1077)"
+        }
+      ]
+    },
+    "types.enum.same_name_in_two_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Type definition"
+        },
+        {
+          "ref": "s6",
+          "loc": "Semantic Error (SEM1077)"
+        }
+      ]
+    },
+    "types.enum.ambiguous_literal_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Semantic Error (SEM1077)"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The base type is written after the list with `of`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Enumerations with explicit base data types"
+        }
+      ]
+    },
+    "types.named_value.without_base_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Enumerated data types vs data types with named values"
+        }
+      ]
+    },
+    "types.named_value.without_base_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Enumerated data types vs data types with named values"
+        }
+      ]
+    },
+    "types.named_value.default_first_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Initialization"
+        }
+      ]
+    },
+    "types.named_value.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The base type must be an integer type.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Semantic Error (SEM1066)"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Defined in a data type worksheet.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Structures"
+        }
+      ]
+    },
+    "types.struct_init.initializer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Initializing combinations of arrays and structures"
+        }
+      ]
+    },
+    "types.struct_absolute_location.full_address": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "types.struct_absolute_location.partly_specified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Also as ARRAY_0_9_OF_INT in a variables table.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Overview"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "LOWER_BOUND"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "LOWER_BOUND"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Overview"
+        }
+      ]
+    },
+    "types.array.named_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "LOWER_BOUND"
+        }
+      ]
+    },
+    "types.array.fb_element_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Arrays of function blocks must start at index 0.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Arrays of function blocks"
+        }
+      ]
+    },
+    "types.array.fb_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Arrays of function blocks must start at index 0.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Arrays of function blocks"
+        }
+      ]
+    },
+    "types.array.empty_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Semantic Error (SEM1001)"
+        }
+      ]
+    },
+    "types.array_init.initializer_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Initializing arrays"
+        }
+      ]
+    },
+    "types.array_init.repetition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Initializing combinations of arrays and structures"
+        }
+      ]
+    },
+    "types.array_init.repetition_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Initializing combinations of arrays and structures"
+        }
+      ]
+    },
+    "types.array_init.fewer_values_filled": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Semantic Warning (SEM2014)"
+        }
+      ]
+    },
+    "types.array_init.fewer_values_warning": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Semantic Warning (SEM2014)"
+        }
+      ]
+    },
+    "types.array_init.excess_values_ignored": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Too many initial values is a compile error.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Semantic Error (SEM1205)"
+        }
+      ]
+    },
+    "types.array_init.excess_values_warning": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Too many initial values is a compile error.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Semantic Error (SEM1205)"
+        }
+      ]
+    },
+    "types.array_init.list_repetition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Semantic Error (SEM1205)"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Numeric literals"
+        },
+        {
+          "ref": "s15",
+          "loc": "TO_STRING"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "TO_STRING"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "variants": [
+        "default"
+      ],
+      "value": "nonzero_is_true",
+      "notes": "With `to_bool`; there is no `int_to_bool`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "TO_BOOL"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_h": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_s": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_ms": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Date and time literals"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "TO_LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "TO_LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_ns_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.duration.unit_ns": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        },
+        {
+          "ref": "s18",
+          "loc": "TO_TIME"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "coarser_than_ltime",
+      "notes": "time counts milliseconds.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no date type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no tod type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no dt type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.character.char_literal_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Character string literals"
+        }
+      ]
+    },
+    "types.character.wchar_literal_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Character string literals"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A character outside the basic plane takes four bytes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "STRING_24 in the variables table.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Strings"
+        }
+      ]
+    },
+    "types.string.string_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 32766,
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Strings"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash: `\\'`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_double_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash: `\\\"`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash, as in `\\t` and `\\n`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.literal_pairs_double": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash, as in `\\t` and `\\n`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.literal_hex4": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character, and the backslash sequences have none for this.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash: `\\n`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash: `\\N`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash: `\\t`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The escape character is the backslash: `\\T`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.string.invalid_numeric_conversion": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With `to_dint`; there is no `string_to_dint`. Gives 0 and logs 'Format string failure'.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "TO_DINT"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Type definition"
+        }
+      ]
+    },
+    "types.named_value.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The base type follows the list: `(eLow := 1, eMedium, eHigh) of dint`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Initialization"
+        },
+        {
+          "ref": "s5",
+          "loc": "Enumerations with explicit base data types"
+        }
+      ]
+    },
+    "types.named_value.implicit_successor_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The base type follows the list: `(eLow := 1, eMedium, eHigh) of dint`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Initialization"
+        },
+        {
+          "ref": "s5",
+          "loc": "Enumerations with explicit base data types"
+        }
+      ]
+    },
+    "types.named_value.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The base type must be an integer type.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Semantic Error (SEM1066)"
+        }
+      ]
+    },
+    "types.struct.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "SIZEOF"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Combinations of user-defined Data Types"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Structures with arrays, enums or strings"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Structures with arrays, enums or strings"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Initializing structures"
+        }
+      ]
+    },
+    "types.struct.member_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Initializing structures"
+        }
+      ]
+    },
+    "types.struct.different_type_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Semantic Error (SEM1100)"
+        }
+      ]
+    },
+    "types.struct_init.nested": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Initializing combinations of arrays and structures"
+        }
+      ]
+    },
+    "types.struct_absolute_location.full_address_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.subrange.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.ref_to": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.pointer.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Written as an array of an array type and used as a2[3][2].",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Examples for the declaration and accessing"
+        },
+        {
+          "ref": "s24",
+          "loc": "Semantic Error (SEM1195)"
+        }
+      ]
+    },
+    "types.array.multidimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Write an array of an array type instead.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Semantic Error (SEM1195)"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "ARRAY_1_2_OF_ARRAY_1_3_OF_INT in the variables table.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Overview"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Semantic Error (SEM1196)"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Semantic Error (SEM1196)"
+        }
+      ]
+    },
+    "types.array.element_struct_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Arrays of structures"
+        },
+        {
+          "ref": "s3",
+          "loc": "Statements"
+        }
+      ]
+    },
+    "types.array.index_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The index must be of an integer type.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Semantic Error (SEM1089)"
+        }
+      ]
+    },
+    "types.array.type_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Initializing arrays"
+        }
+      ]
+    },
+    "types.array.type_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Initializing arrays"
+        }
+      ]
+    },
+    "types.array.fb_element_init_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The lower bound must be 0, and only inputs can be initialized.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Arrays of function blocks"
+        }
+      ]
+    },
+    "types.array.fb_element_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The lower bound must be 0, and only inputs can be initialized.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Arrays of function blocks"
+        }
+      ]
+    },
+    "types.subrange.base_type_compatibility": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.subrange.to_base_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.subrange.typed_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.subrange.default_lower_limit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.subrange.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.variable_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.null_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.ref_of_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.ref_of_array_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.ref_of_struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.deref_array_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.ref_of_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.assignment_null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.as_argument": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.reference.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.array.element_reference_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.array.element_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.pointer.address_operator": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no pointer types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.pointer.dynamic_allocate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no pointer types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.pointer.dynamic_release": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no pointer types; the type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.typed_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.directly_derived.implicit_conversion": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The type definitions are arrays, structures, enumerations and strings.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    },
+    "types.string.wchar_access": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "types.string.literal_code_point": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`$` is no escape character.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Escape sequences"
+        }
+      ]
+    },
+    "types.reference.type_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "General information on user-defined data types"
+        }
+      ]
+    }
+  }
+}

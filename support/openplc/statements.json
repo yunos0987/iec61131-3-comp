@@ -1,0 +1,1060 @@
+{
+  "product": "openplc",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-basics",
+      "title": "ST Language Basics - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/using-custom-types",
+      "title": "Using custom types in code - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-examples",
+      "title": "ST Programming Examples - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/pous",
+      "title": "Program Organization Units (POUs) - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/structure-datatypes",
+      "title": "Structure data types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s6": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "statements.assignment.numeric_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Assignment Statements"
+        }
+      ]
+    },
+    "statements.assignment.bool_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Assignment Statements"
+        }
+      ]
+    },
+    "statements.assignment.struct_copy": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Structures, dot-notation field access"
+        }
+      ]
+    },
+    "statements.assignment.array_copy": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Arrays, indexed access"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "IF/THEN/ELSE Statement"
+        }
+      ]
+    },
+    "statements.if.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "IF/THEN/ELSE Statement"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "IF/THEN/ELSE Statement"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CASE Statement"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CASE Statement"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CASE Statement"
+        }
+      ]
+    },
+    "statements.case.enum_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "State machine using an enum"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FOR Loop"
+        },
+        {
+          "ref": "s3",
+          "loc": "Example 2: FOR Loop: Counting a Sum"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "FOR Loop"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "WHILE Loop"
+        },
+        {
+          "ref": "s3",
+          "loc": "Example 3: WHILE Loop with Condition"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "REPEAT/UNTIL Loop"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "EXIT Statement"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "EXIT Statement"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "EXIT Statement"
+        }
+      ]
+    },
+    "statements.exit.innermost_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "EXIT Statement"
+        }
+      ]
+    },
+    "statements.return.in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "RETURN Statement"
+        },
+        {
+          "ref": "s4",
+          "loc": "Function"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "RETURN Statement"
+        },
+        {
+          "ref": "s4",
+          "loc": "Function Block"
+        }
+      ]
+    },
+    "statements.assignment.duration_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Time Literals"
+        }
+      ]
+    },
+    "statements.assignment.dt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Structures, dot-notation field access"
+        },
+        {
+          "ref": "s5",
+          "loc": "The structure editor"
+        }
+      ]
+    },
+    "statements.assignment.string_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "String Operations"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.bit_string_value_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.duration_value_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.date_time_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.tod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.ldate_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.ltod_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.ldt_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.wstring_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.enum_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.function_input_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.int_bit_same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ],
+      "notes": "Accepted without a message."
+    },
+    "statements.assignment.int_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.assignment.fb_instance_semantics": {
+      "variants": [
+        "default"
+      ],
+      "value": "copies_all",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.if.nested_elsif_else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.if.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Bit strings are accepted as a condition.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.label_mixed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.empty_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.reversed_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "never_matches",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.duplicate_labels_first_clause": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops at the second label.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.bool_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A label has to be an integer or an enumeration value.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.case.non_constant_label_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.expression_bounds": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.non_integer_control_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.mixed_integer_types_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.final_value_modified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the final value is read again before every pass.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.value_after_loop": {
+      "variants": [
+        "default"
+      ],
+      "value": "final_plus_step",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.zero_step": {
+      "variants": [
+        "default"
+      ],
+      "value": "endless_loop",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.for.control_variable_modified": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the body runs 5 times.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.while.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Bit strings are accepted as a condition.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.repeat.non_bool_condition_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Bit strings are accepted as a condition.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.continue.in_repeat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.continue.innermost_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.return.in_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.return.with_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A syntax error.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.return.no_result_assigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.return.in_loop": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jmp` and `goto` are syntax errors.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.jump.into_block": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`jmp` and `goto` are syntax errors.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`__try` is a syntax error.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    },
+    "statements.exception.finally": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`__try` is a syntax error.",
+      "src": [
+        {
+          "ref": "s6"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+tests/.tmp/
+/out/
+# leftovers of rename-item / split-item when the process is killed (also the check copies of the lines of the
+# form "several answers at once" and of from-tsv, .compat-edit-lines-*)
+.compat-edit-*/
+*.compat-new-*

@@ -1,0 +1,32 @@
+{
+  "edition": "4",
+  "rows": [
+    {"id": "demo.lit.form_one", "category": "literals", "state": "active",
+     "label_en": "demo literal form one", "label_ja": "デモのリテラル形式 1",
+     "mirror_of": null, "ed4_element": false},
+    {"id": "alpha.lit.two", "category": "literals", "state": "active",
+     "label_en": "demo literal form two", "label_ja": "デモのリテラル形式 2",
+     "mirror_of": null, "ed4_element": false},
+    {"id": "demo.lit.function_two_forms", "category": "std_functions", "state": "active",
+     "label_en": "demo function with two forms", "label_ja": "2 つの形を持つデモ関数",
+     "aspects": ["n", "s"], "mirror_of": null, "ed4_element": false},
+    {"id": "demo.lit.old_form", "category": "literals", "state": "deprecated",
+     "label_en": "demo old literal form", "label_ja": "デモの古いリテラル形式",
+     "mirror_of": null, "ed4_element": false},
+    {"id": "demo.mirror.form_one", "category": "literals", "state": "active",
+     "label_en": "demo literal form one, repeated", "label_ja": "デモのリテラル形式 1 の再掲",
+     "mirror_of": {"row": "demo.lit.form_one"}, "ed4_element": false},
+    {"id": "demo.mirror.symbol", "category": "st_language", "state": "active",
+     "label_en": "demo operator symbol", "label_ja": "デモの演算子記号",
+     "mirror_of": {"row": "demo.lit.function_two_forms", "aspect": "s"}, "ed4_element": false},
+    {"id": "demo.sfc.step", "category": "sfc", "state": "active",
+     "label_en": "demo chart step", "label_ja": "デモのチャートのステップ",
+     "mirror_of": null, "ed4_element": false},
+    {"id": "demo.sfc.step_removed", "category": "sfc", "state": "deleted",
+     "label_en": "demo removed chart element", "label_ja": "削除されたデモ要素",
+     "mirror_of": null, "ed4_element": false},
+    {"id": "demo.type.without_item", "category": "data_types", "state": "active",
+     "label_en": "demo type without item", "label_ja": "項目のないデモ型",
+     "mirror_of": null, "ed4_element": false}
+  ]
+}

@@ -1,0 +1,955 @@
+{
+  "product": "fpwin-pro7",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014715.html",
+      "title": "Variables classes - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014695.html",
+      "title": "Local variables list - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014841.html",
+      "title": "Using DUTs in a POU header - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014855.html",
+      "title": "Addresses - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014684.html",
+      "title": "GVLs (global variable lists) - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014704.html",
+      "title": "Function block instances in holding areas - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014701.html",
+      "title": "EN/ENO - enable input and enable output - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "variables.var_external.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_EXTERNAL, external variables"
+        }
+      ]
+    },
+    "variables.var_external.declared_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_EXTERNAL_CONSTANT, external constant variables"
+        }
+      ]
+    },
+    "variables.var_external.declared_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_EXTERNAL_RETAIN, external hold-type variables"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_CONSTANT, constant variables"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_RETAIN, hold-type variables"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_RETAIN, hold-type variables"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_GLOBAL_RETAIN, hold-type global variables"
+        }
+      ]
+    },
+    "variables.retain.function_var_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The class var_retain is for programs and function blocks only.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Local variables list"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR, non-hold variables"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Using DUTs in a POU header"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.constant.temp_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.temp_with_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_INPUT, input variables"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_OUTPUT, output variables"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_INPUT, input variables"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_IN_OUT, input/output variables"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_CONSTANT, constant variables"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        },
+        {
+          "ref": "s6",
+          "loc": "GVLs (global variable lists)"
+        }
+      ]
+    },
+    "variables.at.location_i": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.location_q": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.size_x": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.size_w": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.size_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For global variables only.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.size_b": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The size letters are x, w and d.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.size_l": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The size letters are x, w and d.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.single_level": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.hierarchical": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.at.address_numbering": {
+      "variants": [
+        "default"
+      ],
+      "value": "hierarchical",
+      "notes": "The product's own form is written without the period, such as `X0`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "IEC 61131-3 address"
+        }
+      ]
+    },
+    "variables.retain.cold_start_reset": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A cold start is a download, or the initialize switch in prog mode.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_EXTERNAL_CONSTANT, external constant variables"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_OUTPUT_RETAIN, hold-type output variables"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such attribute; the classes without `retain` are the non-hold ones.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such attribute; the classes without `retain` are the non-hold ones.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such attribute; the classes without `retain` are the non-hold ones.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such attribute; the classes without `retain` are the non-hold ones.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.retain_input_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.retain_output_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_prog_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_prog_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program cannot use this variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.retain.non_retain_instance_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such attribute. For an instance in the class `var`, the declarations inside the block decide what is kept.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function block instances in holding areas"
+        }
+      ]
+    },
+    "variables.retain.non_retain_inst_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such attribute. For an instance in the class `var`, the declarations inside the block decide what is kept.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function block instances in holding areas"
+        }
+      ]
+    },
+    "variables.retain.retain_instance_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function block instances in holding areas"
+        }
+      ]
+    },
+    "variables.retain.retain_instance_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function block instances in holding areas"
+        }
+      ]
+    },
+    "variables.retain.unqualified_warm_restart": {
+      "variants": [
+        "default"
+      ],
+      "value": "initialized",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR, non-hold variables"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In ld, fbd and il; the help says st has no en and eno.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "If the EN input is FALSE"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In ld, fbd and il; the help says st has no en and eno.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "If the EN input is FALSE"
+        }
+      ]
+    },
+    "variables.var_temp.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_IN_OUT, input/output variables"
+        }
+      ]
+    },
+    "variables.constant.on_var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The constant classes are `var_constant`, `var_global_constant` and `var_external_constant`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.constant.on_var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The constant classes are `var_constant`, `var_global_constant` and `var_external_constant`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.constant.on_var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The constant classes are `var_constant`, `var_global_constant` and `var_external_constant`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "VAR_OUTPUT, output variables"
+        }
+      ]
+    },
+    "variables.en_eno.user_write_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In ld, fbd and il; the help says st has no en and eno.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Value of ENO output"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class, and the variable list has no field for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        },
+        {
+          "ref": "s2",
+          "loc": "Local variables list"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class, and the variable list has no field for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        },
+        {
+          "ref": "s2",
+          "loc": "Local variables list"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class, and the variable list has no field for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        },
+        {
+          "ref": "s2",
+          "loc": "Local variables list"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No such variable class, and the variable list has no field for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table of the classes"
+        },
+        {
+          "ref": "s2",
+          "loc": "Local variables list"
+        }
+      ]
+    }
+  }
+}

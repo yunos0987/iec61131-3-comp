@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pages.schema.json",
+  "title": "Article pages that hold section keys (spec/pages.json, optional): the list of known page ids",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["pages"],
+  "properties": {
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "file"],
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/page_id"},
+          "file": {"type": "string", "pattern": "^iec_61131-3/[a-z][a-z0-9_-]{0,63}(\\.src)?\\.html$",
+                   "$comment": "the file of the site that defines the keys of this data page (on the split site the manuscript the owner edits, <name>.src.html; not the address readers open); its body carries data-compat-page=<id>"}
+        }
+      }
+    }
+  }
+}

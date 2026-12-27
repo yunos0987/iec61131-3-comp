@@ -1,0 +1,1374 @@
+{
+  "area": "statements",
+  "title": "制御文",
+  "title_en": "Statements",
+  "items": [
+    {
+      "id": "statements.assignment.numeric_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "数値型（整数・実数）の変数への同じ型の値の代入",
+      "title_en": "Assignment of a value of the same type to a numeric (integer or real) variable",
+      "criterion": "int の変数 x への x := 5; や x := x + 3;、lreal の変数 r への r := 1.5; で、右辺の値がそのまま左辺の変数に入る（ほかの型のまとまりは別の項目）",
+      "criterion_en": "x := 5; and x := x + 3; to an int variable x, and r := 1.5; to an lreal variable r, store the value unchanged in the variable on the left (other type categories are separate items)",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.assignment.elementary"
+        }
+      ]
+    },
+    {
+      "id": "statements.assignment.int_to_real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "int から real への暗黙の型変換を伴う代入",
+      "title_en": "Assignment with implicit conversion from int to real",
+      "criterion": "int の変数 i が 3 のとき、real の変数 r への r := i; が変換ファンクションなしで受け付けられ、r が 3.0 になる",
+      "criterion_en": "With an int variable i holding 3, r := i; to a real variable r is accepted without a conversion function and r becomes 3.0",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.assignment.implicit_conversion"
+        }
+      ]
+    },
+    {
+      "id": "statements.assignment.bit_string_value_byte",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "byte の変数への byte の値の代入",
+      "title_en": "Assignment of a byte value to a byte variable",
+      "criterion": "byte の変数 b に b := 16#0F; と代入すると、その値がそのまま b に入る",
+      "criterion_en": "b := 16#0F; to a byte variable b stores the value unchanged in b",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.bit_string_value_word",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "word の変数への word の値の代入",
+      "title_en": "Assignment of a word value to a word variable",
+      "criterion": "word の変数 w に w := 16#00FF; と代入すると、その値がそのまま w に入る",
+      "criterion_en": "w := 16#00FF; to a word variable w stores the value unchanged in w",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.bit_string_value_dword",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dword の変数への dword の値の代入",
+      "title_en": "Assignment of a dword value to a dword variable",
+      "criterion": "dword の変数 d に d := 16#0000FFFF; と代入すると、その値がそのまま d に入る",
+      "criterion_en": "d := 16#0000FFFF; to a dword variable d stores the value unchanged in d",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.bit_string_value_lword",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "lword の変数への lword の値の代入",
+      "title_en": "Assignment of an lword value to an lword variable",
+      "criterion": "lword の変数 lw に lw := 16#00000000FFFFFFFF; と代入すると、その値がそのまま lw に入る",
+      "criterion_en": "lw := 16#00000000FFFFFFFF; to an lword variable lw stores the value unchanged in lw",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.bool_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool の変数への値の代入",
+      "title_en": "Assignment of a value to a bool variable",
+      "criterion": "bool の変数 b への b := true; と、bool の変数 b、c の間の c := b; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "b := true; to a bool variable b, and c := b; between bool variables b and c, store the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.duration_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "time の変数への同じ型の値の代入",
+      "title_en": "Assignment of a time value to a time variable",
+      "criterion": "time の変数 t への t := t#1s500ms; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "t := t#1s500ms; to a time variable t stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.duration_value_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltime の変数への同じ型の値の代入",
+      "title_en": "Assignment of an ltime value to an ltime variable",
+      "criterion": "ltime の変数 u への u := lt#2s; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "u := lt#2s; to an ltime variable u stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.date_time_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "date の変数への同じ型の値の代入",
+      "title_en": "Assignment of a date value to a date variable",
+      "criterion": "date の変数 d への d := d#2020-01-01; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "d := d#2020-01-01; to a date variable d stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.tod_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tod の変数への同じ型の値の代入",
+      "title_en": "Assignment of a tod value to a tod variable",
+      "criterion": "tod の変数 t への t := tod#10:00:00; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "t := tod#10:00:00; to a tod variable t stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.dt_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dt の変数への同じ型の値の代入",
+      "title_en": "Assignment of a dt value to a dt variable",
+      "criterion": "dt の変数 x への x := dt#2020-01-01-10:00:00; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "x := dt#2020-01-01-10:00:00; to a dt variable x stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.ldate_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ldate の変数への同じ型の値の代入",
+      "title_en": "Assignment of an ldate value to an ldate variable",
+      "criterion": "ldate の変数 d への d := ld#2020-01-01; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "d := ld#2020-01-01; to an ldate variable d stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.ltod_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltod の変数への同じ型の値の代入",
+      "title_en": "Assignment of an ltod value to an ltod variable",
+      "criterion": "ltod の変数 t への t := ltod#10:00:00; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "t := ltod#10:00:00; to an ltod variable t stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.ldt_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ldt の変数への同じ型の値の代入",
+      "title_en": "Assignment of an ldt value to an ldt variable",
+      "criterion": "ldt の変数 x への x := ldt#2020-01-01-10:00:00; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "x := ldt#2020-01-01-10:00:00; to an ldt variable x stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.string_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "string の変数への同じ型の値の代入",
+      "title_en": "Assignment of a string value to a string variable",
+      "criterion": "string の変数 s への s := 'abc'; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "s := 'abc'; to a string variable s stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.wstring_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "wstring の変数への同じ型の値の代入",
+      "title_en": "Assignment of a wstring value to a wstring variable",
+      "criterion": "wstring の変数 w への w := \"abc\"; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "w := \"abc\"; to a wstring variable w stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.char_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "char の変数への同じ型の値の代入",
+      "title_en": "Assignment of a char value to a char variable",
+      "criterion": "char の変数 c への c := char#'A'; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "c := char#'A'; to a char variable c stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.wchar_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "wchar の変数への同じ型の値の代入",
+      "title_en": "Assignment of a wchar value to a wchar variable",
+      "criterion": "wchar の変数 h への h := wchar#\"A\"; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "h := wchar#\"A\"; to a wchar variable h stores the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.enum_value",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "列挙型の変数への同じ列挙型の値の代入",
+      "title_en": "Assignment of a value of the same enumerated type to an enumerated variable",
+      "criterion": "type Color: (eRed, eGreen, eBlue); end_type の変数 c への c := Color#eGreen; と、Color の変数 c、d の間の d := c; で、右辺の値がそのまま左辺の変数に入る",
+      "criterion_en": "With type Color: (eRed, eGreen, eBlue); end_type, c := Color#eGreen; to a Color variable c, and d := c; between Color variables c and d, store the value unchanged in the variable on the left",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.struct_copy",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "構造体の一括代入",
+      "title_en": "Assignment of a whole structure",
+      "criterion": "同じ構造体型の変数 p1、p2 について p2 := p1; で全メンバの値が写る",
+      "criterion_en": "For two variables p1 and p2 of one structure type, p2 := p1; copies every member",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.assignment.user_type_values"
+        }
+      ]
+    },
+    {
+      "id": "statements.assignment.array_copy",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "配列の一括代入",
+      "title_en": "Assignment of a whole array",
+      "criterion": "同じ型の配列変数どうしで arr2 := arr1; と書くと全要素の値が写る",
+      "criterion_en": "For two array variables of the same type, arr2 := arr1; copies every element",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.assignment.user_type_values"
+        }
+      ]
+    },
+    {
+      "id": "statements.assignment.fb_instance",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB インスタンスどうしの代入",
+      "title_en": "Assignment between function_block instances",
+      "criterion": "同じ FB 型のインスタンスどうしで inst2 := inst1; を書け、コンパイルエラーにならない",
+      "criterion_en": "inst2 := inst1; between two instances of the same function_block type is accepted",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.assignment.fb_instance"
+        }
+      ]
+    },
+    {
+      "id": "statements.assignment.function_input_write_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの入力変数への代入のエラー",
+      "title_en": "Assignment to function inputs is an error",
+      "criterion": "ファンクション内の var_input への代入がコンパイルエラーになる",
+      "criterion_en": "Assigning to a var_input inside a function is rejected at compile time",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.int_bit_same_width",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "同じビット幅の整数型からビット列型への、変換ファンクションなしの代入のエラー（int から word）",
+      "title_en": "Error for assigning an integer to a bit string of the same width without a conversion function (int to word)",
+      "criterion": "i : int := 1; w : word; のとき、w := i; と書くと拒否される",
+      "criterion_en": "With i : int := 1; w : word;, the statement w := i; is rejected",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": [],
+      "restriction": true
+    },
+    {
+      "id": "statements.assignment.int_date_time",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数型と時間・日付時刻型の間の代入（lint から ltime など）",
+      "title_en": "Assignment between an integer type and a time or date type (lint to ltime)",
+      "criterion": "n : lint := 1000; t : ltime; で t := n; を書ける",
+      "criterion_en": "With n : lint := 1000; t : ltime;, t := n; is accepted",
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.assignment.fb_instance_semantics",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "FB インスタンスどうしの代入で写る内部状態の範囲",
+      "title_en": "How much internal state an assignment between function_block instances copies",
+      "criterion": "ローカル変数 n を持つ FB（n := n + 1; out := n;）のインスタンス a を 5 回呼んだ後、b := a; b(); で `b.out` が 6 なら copies_all、1 なら copies_interface、それ以外は other（b := a を受け付けない製品は fb_instance に no と答え、この項目は空のままにする）",
+      "criterion_en": "An FB with a local n (n := n + 1; out := n;): after 5 calls of instance a, b := a; b(); gives `b.out` = 6: copies_all; 1: copies_interface; else other (b := a refused: fb_instance no, this item empty)",
+      "choices": [
+        "copies_all",
+        "copies_interface",
+        "other"
+      ],
+      "choice_labels": {
+        "copies_all": "中の値もすべて写す（6）",
+        "copies_interface": "入出力だけ写す（1）"
+      },
+      "choice_labels_en": {
+        "copies_all": "copies all state (6)",
+        "copies_interface": "copies inputs and outputs only (1)"
+      },
+      "page": "index",
+      "section": "statements.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.if.if",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "if 文（if 〜 then 〜 end_if）",
+      "title_en": "if statement (if ... then ... end_if)",
+      "criterion": "条件が true のときだけ then の後の文が実行され、false なら何も実行されない",
+      "criterion_en": "The statements after then run only when the condition is true; when it is false nothing runs",
+      "page": "index",
+      "section": "statements.if",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.if.if_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.if.else",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "if 文の else 節",
+      "title_en": "else clause of an if statement",
+      "criterion": "どの条件も false のとき else の後の文が実行される",
+      "criterion_en": "When no condition is true, the statements after else run",
+      "page": "index",
+      "section": "statements.if",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.if.if_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.if.elsif",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "if 文の elsif 節",
+      "title_en": "elsif clause of an if statement",
+      "criterion": "elsif を 1 個以上書け、上から最初に true になった節の文だけが実行される",
+      "criterion_en": "One or more elsif clauses can be written; only the first clause whose condition is true runs",
+      "page": "index",
+      "section": "statements.if",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.if.if_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.if.nested_elsif_else",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入れ子の if 文での elsif・else の対応",
+      "title_en": "elsif and else in nested if statements",
+      "criterion": "if a then if b then x := 1; else x := 2; end_if; elsif c then x := 3; else x := 4; end_if; で、内側の else は内側の if に、elsif と外側の else は外側の if に対応する",
+      "criterion_en": "In if a then if b then x := 1; else x := 2; end_if; elsif c then x := 3; else x := 4; end_if;, the inner else belongs to the inner if, and elsif and the outer else to the outer if",
+      "page": "index",
+      "section": "statements.if",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.if.non_bool_condition_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool でない条件式のエラー",
+      "title_en": "Error for a condition that is not bool",
+      "criterion": "int 型の変数 n について if n then 〜 end_if; が拒否される",
+      "criterion_en": "For an int variable n, if n then ... end_if; is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.if",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.case",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "case 文（case 〜 of 〜 end_case）",
+      "title_en": "case statement (case ... of ... end_case)",
+      "criterion": "符号付き整数型の選択式の値に一致するラベルの文だけが実行され、次の節には流れ込まない",
+      "criterion_en": "Only the statements of the label that matches the signed integer selector run; control does not fall into the next clause",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.case_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.label_list",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "case 文のカンマ区切りの複数ラベル",
+      "title_en": "Several labels separated by commas in a case clause",
+      "criterion": "1, 7: のように 1 つの節に複数の値を書け、どれかに一致すればその節が実行される",
+      "criterion_en": "A clause can list several values, as in 1, 7: and runs when the selector equals any of them",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.case_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.label_range",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "case 文の範囲ラベル a..b",
+      "title_en": "Range label a..b in a case clause",
+      "criterion": "5..7: と書いた節が、選択式が 5、6、7 のときに実行される",
+      "criterion_en": "A clause labelled 5..7: runs when the selector is 5, 6 or 7",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.case_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.label_mixed",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "case 文の 1 つの節での値と範囲のラベルの混在",
+      "title_en": "Values and ranges mixed in one case clause",
+      "criterion": "1, 3..5, 9: のように 1 つの節にカンマ区切りで値と範囲を混ぜて書け、選択式が 1、3、4、5、9 のときにその節が実行される",
+      "criterion_en": "A clause can mix values and ranges separated by commas, as in 1, 3..5, 9:, and runs when the selector is 1, 3, 4, 5 or 9",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.else",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "case 文の else 節",
+      "title_en": "else clause of a case statement",
+      "criterion": "どのラベルにも一致しないとき else の後の文が実行され、else がなければ何も実行されない",
+      "criterion_en": "When no label matches, the statements after else run; without else nothing runs",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.case_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.enum_selector",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "列挙型の選択式と列挙子のラベル",
+      "title_en": "Enumerated selector with enumerated value labels",
+      "criterion": "列挙型の変数を選択式にし、ErrorCode#eNone: のように列挙子をラベルに書ける",
+      "criterion_en": "A variable of an enumerated type can be the selector, with enumerated values such as ErrorCode#eNone: as labels",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.case_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.empty_statement",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "空文 ;",
+      "title_en": "Empty statement ;",
+      "criterion": "case 文の節などに ; だけを書け、何もしない文として受け付けられる",
+      "criterion_en": "A lone ; can be written, for example as the body of a case clause, and is accepted as a statement that does nothing",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.empty_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.max_selections",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "case 文に書ける選択肢の最大数",
+      "title_en": "Maximum number of selections in a case statement",
+      "criterion": "1 つの case 文の選択肢（case ラベル）の数に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Selections (case labels) in one case statement: a fixed number (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.reversed_range",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "範囲ラベル a..b で a > b のときの扱い",
+      "title_en": "Handling of a range label a..b with a greater than b",
+      "criterion": "int の n が 6 のとき case n of 7..5: x := 1; else x := 2; end_case をビルドして実行する。ラベル 7..5 がエラーなら error、x が 2（どの値にも合わない）なら never_matches、それ以外（x が 1 など）は other",
+      "criterion_en": "With an int n = 6, build and run case n of 7..5: x := 1; else x := 2; end_case. The label 7..5 is an error: error; x = 2 (matches nothing): never_matches; else (x = 1 and so on) other",
+      "choices": [
+        "error",
+        "never_matches",
+        "other"
+      ],
+      "choice_labels": {
+        "error": "エラーになる",
+        "never_matches": "どの値にも合わない"
+      },
+      "choice_labels_en": {
+        "error": "rejected",
+        "never_matches": "never matches"
+      },
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.duplicate_labels_first_clause",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "同じ値が複数の節のラベルにあるとき最初の節を実行",
+      "title_en": "First clause runs for a value in the labels of several clauses",
+      "criterion": "同じ値を 2 つの節のラベルに書いた case 文で、選択式がその値のとき、上の節だけが実行される",
+      "criterion_en": "In a case statement with one value in the labels of two clauses, only the upper clause runs when the selector has that value",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.duration_selector",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "持続時間型の選択式",
+      "title_en": "Selector of a duration type",
+      "criterion": "time 型の変数 t を選択式にした case t of t#1s: 〜 t#2s..t#5s: 〜 end_case; で、t が t#3s のとき 2 番目の節が実行される",
+      "criterion_en": "In case t of t#1s: ... t#2s..t#5s: ... end_case; with a time variable t, the second clause runs when t is t#3s",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.case.case_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.case.unsigned_selector",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号なし整数型の選択式",
+      "title_en": "Selector of an unsigned integer type",
+      "criterion": "符号なし整数型（uint）の変数 u を選択式にした case u of 40000: 〜 50000..60000: 〜 end_case; で、u が 55000 のとき 2 番目の節が実行される",
+      "criterion_en": "In case u of 40000: ... 50000..60000: ... end_case; with an unsigned integer (uint) variable u, the second clause runs when u is 55000",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.real_selector",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実数型の選択式",
+      "title_en": "Selector of a real type",
+      "criterion": "実数型（real）の変数 x を選択式にした case x of 1.5: 〜 2.5: 〜 end_case; で、x が 2.5 のとき 2 番目の節が実行される",
+      "criterion_en": "In case x of 1.5: ... 2.5: ... end_case; with a real variable x, the second clause runs when x is 2.5",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.bit_string_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ビット列型の選択式",
+      "title_en": "Selector of a bit string type",
+      "criterion": "ビット列型（word）の変数 w を選択式にした case w of 16#00FF: 〜 16#FF00: 〜 end_case; で、w が 16#FF00 のとき 2 番目の節が実行される",
+      "criterion_en": "case w of 16#00FF: ... 16#FF00: ... end_case; with a bit string (word) variable w: the second clause runs when w is 16#FF00",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.bool_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "bool の選択式",
+      "title_en": "bool selector",
+      "criterion": "bool の変数 b を選択式にした case b of false: 〜 true: 〜 end_case; で、b が true のとき 2 番目の節が実行される",
+      "criterion_en": "case b of false: ... true: ... end_case; with a bool variable b: the second clause runs when b is true",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.string_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "string の選択式",
+      "title_en": "string selector",
+      "criterion": "s: string[10]; を選択式にした case s of 'pq': 〜 'rs': 〜 end_case; で、s が 'rs' のとき 2 番目の節が実行される",
+      "criterion_en": "case s of 'pq': ... 'rs': ... end_case; with s: string[10]: the second clause runs when s is 'rs'",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.wstring_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "wstring の選択式",
+      "title_en": "wstring selector",
+      "criterion": "ws: wstring[10]; を選択式にした case ws of \"pq\": 〜 \"rs\": 〜 end_case; で、ws が \"rs\" のとき 2 番目の節が実行される",
+      "criterion_en": "case ws of \"pq\": ... \"rs\": ... end_case; with ws: wstring[10]: the second clause runs when ws is \"rs\"",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.char_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "char の選択式",
+      "title_en": "char selector",
+      "criterion": "c: char; を選択式にした case c of 'p': 〜 'q': 〜 end_case; で、c が 'q' のとき 2 番目の節が実行される",
+      "criterion_en": "case c of 'p': ... 'q': ... end_case; with c: char: the second clause runs when c is 'q'",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.wchar_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "wchar の選択式",
+      "title_en": "wchar selector",
+      "criterion": "wc: wchar; を選択式にした case wc of \"p\": 〜 \"q\": 〜 end_case; で、wc が \"q\" のとき 2 番目の節が実行される",
+      "criterion_en": "case wc of \"p\": ... \"q\": ... end_case; with wc: wchar: the second clause runs when wc is \"q\"",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.date_time_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "date の選択式",
+      "title_en": "date selector",
+      "criterion": "d: date; を選択式にした case d of d#2020-01-01: 〜 d#2020-01-02: 〜 end_case; で、d が d#2020-01-02 のとき 2 番目の節が実行される",
+      "criterion_en": "case d of d#2020-01-01: ... d#2020-01-02: ... end_case; with d: date: the second clause runs when d is d#2020-01-02",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.tod_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "tod の選択式",
+      "title_en": "tod selector",
+      "criterion": "t: tod; を選択式にした case t of tod#10:00:00: 〜 tod#11:00:00: 〜 end_case; で、t が tod#11:00:00 のとき 2 番目の節が実行される",
+      "criterion_en": "case t of tod#10:00:00: ... tod#11:00:00: ... end_case; with t: tod: the second clause runs when t is tod#11:00:00",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.dt_selector",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "dt の選択式",
+      "title_en": "dt selector",
+      "criterion": "x: dt; を選択式にした case x of dt#2020-01-01-00:00:00: 〜 dt#2020-01-02-00:00:00: 〜 end_case; で、x が dt#2020-01-02-00:00:00 のとき 2 番目の節が実行される",
+      "criterion_en": "case x of dt#2020-01-01-00:00:00: ... dt#2020-01-02-00:00:00: ... end_case; with x: dt: the second clause runs when x is dt#2020-01-02-00:00:00",
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.case.non_constant_label_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "定数でない case のラベルのエラー",
+      "title_en": "Error for a case label that is not a constant",
+      "criterion": "int の変数 n をラベルにした case x of n: y := 1; end_case; が拒否される（ラベルに書けるのは定数式だけ）",
+      "criterion_en": "case x of n: y := 1; end_case; with the int variable n as a label is rejected (a label must be a constant expression)",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.case",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.for",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "for 文（for 〜 to 〜 do 〜 end_for）",
+      "title_en": "for statement (for ... to ... do ... end_for)",
+      "criterion": "for n := 6 to 9 do で本体が n = 6〜9 の 4 回実行される。初期値が終了値より大きければ 0 回",
+      "criterion_en": "for n := 6 to 9 do runs the body 4 times for n = 6 to 9; when the initial value is above the final value it runs 0 times",
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.for.for_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.for.by",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "for 文の by 節（ステップ）",
+      "title_en": "by clause (increment) of a for statement",
+      "criterion": "for n := 2 to 14 by 3 do で本体が n = 2、5、8、11、14 で実行される",
+      "criterion_en": "for n := 2 to 14 by 3 do runs the body for n = 2, 5, 8, 11 and 14",
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.for.for_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.for.expression_bounds",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "for 文の初期値・終了値・増分に書いた式",
+      "title_en": "Expressions as the initial value, final value and increment of a for statement",
+      "criterion": "k = 1、n = 4 のとき、for i := k + 1 to n * 2 by k + 1 do と書くと、本体が i = 2、4、6、8 で実行される",
+      "criterion_en": "With k = 1 and n = 4, for i := k + 1 to n * 2 by k + 1 do runs the body for i = 2, 4, 6 and 8",
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.negative_step",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "for 文の負のステップ（カウントダウン）",
+      "title_en": "Negative increment in a for statement (counting down)",
+      "criterion": "for n := 9 to 3 by -2 do で本体が n = 9、7、5、3 の順に実行される",
+      "criterion_en": "for n := 9 to 3 by -2 do runs the body for n = 9, 7, 5 and 3 in that order",
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.for.for_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.for.non_integer_control_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "整数型でない制御変数のエラー",
+      "title_en": "Error for a control variable that is not an integer",
+      "criterion": "real 型の変数 x を制御変数にした for x := 1.0 to 2.0 do 〜 end_for; が拒否される",
+      "criterion_en": "for x := 1.0 to 2.0 do ... end_for; with a real variable x as the control variable is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.mixed_integer_types_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "制御変数と初期値・終了値の整数型が違うときのエラー",
+      "title_en": "Error when the control variable and the bounds have different integer types",
+      "criterion": "int 型の制御変数 i と dint 型の変数 n で書いた for i := 5 to n do 〜 end_for; が拒否される",
+      "criterion_en": "for i := 5 to n do ... end_for; with an int control variable i and a dint variable n is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.final_value_modified",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "本体の中で終了値の式の変数を変えたときのエラー",
+      "title_en": "Error for a change of a variable of the final value inside the body",
+      "criterion": "for i := 5 to n do の本体で n を変える（IEC 61131-3 では許されない）とエラーになる",
+      "criterion_en": "Changing n inside for i := 5 to n do (not allowed in IEC 61131-3) is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.value_after_loop",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "for 文の終了後の制御変数の値",
+      "title_en": "Control variable value once the for loop has finished",
+      "criterion": "for i := 4 to 12 do 〜 end_for; を exit なしで最後まで回した後の i が 13 なら final_plus_step、12 なら final、ほかの値なら other（値を notes に書く）",
+      "criterion_en": "The value of i after for i := 4 to 12 do ... end_for; has run to its end (no exit): 13: final_plus_step; 12: final; another value: other (give it in notes)",
+      "choices": [
+        "final_plus_step",
+        "final",
+        "other"
+      ],
+      "choice_labels": {
+        "final_plus_step": "終了値＋増分（13）",
+        "final": "終了値（12）"
+      },
+      "choice_labels_en": {
+        "final_plus_step": "final value plus step (13)",
+        "final": "final value (12)"
+      },
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.zero_step",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "ステップが 0 のときの挙動",
+      "title_en": "Behaviour when the increment is 0",
+      "criterion": "本体が cnt := cnt + 1; if cnt > 100 then exit; end_if の for k := 1 to 3 by 0 do 〜 end_for を cnt = 0 から実行する。cnt が 101 なら endless_loop、実行時にエラーなら runtime_error、cnt が 0 なら no_iteration、それ以外は other",
+      "criterion_en": "From cnt = 0 run for k := 1 to 3 by 0 do ... end_for, body cnt := cnt + 1; if cnt > 100 then exit; end_if. cnt = 101: endless_loop; a run-time error: runtime_error; cnt = 0: no_iteration; else other",
+      "choices": [
+        "endless_loop",
+        "runtime_error",
+        "no_iteration",
+        "other"
+      ],
+      "choice_labels": {
+        "endless_loop": "終わらないループ",
+        "runtime_error": "実行時にエラー",
+        "no_iteration": "1 回も回らない"
+      },
+      "choice_labels_en": {
+        "endless_loop": "endless loop",
+        "runtime_error": "run-time error",
+        "no_iteration": "no iteration"
+      },
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.for.control_variable_modified",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "本体の中で制御変数に代入したときのエラー",
+      "title_en": "Error for an assignment to the control variable inside the body",
+      "criterion": "for k := 1 to 10 do k := k + 1; end_for と書く（IEC 61131-3 では許されない）とエラーになる",
+      "criterion_en": "for k := 1 to 10 do k := k + 1; end_for (not allowed in IEC 61131-3) is an error",
+      "page": "index",
+      "section": "statements.for",
+      "group": null,
+      "rows": [],
+      "restriction": true
+    },
+    {
+      "id": "statements.while.while",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "while 文（while 〜 do 〜 end_while）",
+      "title_en": "while statement (while ... do ... end_while)",
+      "criterion": "各回の前に条件を評価し、true の間だけ本体を繰り返す。最初から false なら 0 回",
+      "criterion_en": "The condition is evaluated before each pass and the body repeats while it is true; when it is false at the start the body runs 0 times",
+      "page": "index",
+      "section": "statements.while",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.while.while"
+        }
+      ]
+    },
+    {
+      "id": "statements.while.non_bool_condition_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "while 文の bool でない条件式のエラー",
+      "title_en": "Error for a while condition that is not bool",
+      "criterion": "bool でない int 型の変数 n を条件にした while n do 〜 end_while; が拒否される",
+      "criterion_en": "while n do ... end_while; with an int variable n (not bool) as the condition is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.while",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.while.no_termination_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "終わる保証のない while 文のエラー",
+      "title_en": "Error for a while statement that cannot be guaranteed to end",
+      "criterion": "while true do n := n + 1; end_while;（exit なし）がエラーになる（コンパイル時でも実行時でもよい。ウォッチドッグなど）",
+      "criterion_en": "while true do n := n + 1; end_while; (no exit) is an error (when compiling or at run time, such as a watchdog)",
+      "page": "index",
+      "section": "statements.while",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.repeat.repeat",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "repeat 文（repeat 〜 until 〜 end_repeat）",
+      "title_en": "repeat statement (repeat ... until ... end_repeat)",
+      "criterion": "本体を実行してから until の条件を評価し、true になるまで繰り返す。本体は最低 1 回実行される",
+      "criterion_en": "The body runs and then the until condition is evaluated; the loop repeats until it is true, so the body runs at least once",
+      "page": "index",
+      "section": "statements.repeat",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.repeat.repeat"
+        }
+      ]
+    },
+    {
+      "id": "statements.repeat.non_bool_condition_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "repeat 文の bool でない条件式のエラー",
+      "title_en": "Error for a repeat condition that is not bool",
+      "criterion": "bool でない int 型の変数 n を条件にした repeat 〜 until n end_repeat; が拒否される",
+      "criterion_en": "repeat ... until n end_repeat; with an int variable n (not bool) as the condition is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "statements.repeat",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.continue.in_for",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "for 文の中の continue",
+      "title_en": "continue in a for statement",
+      "criterion": "continue の後の本体の残りを飛ばし、制御変数をステップだけ進めて次の回に移る",
+      "criterion_en": "continue skips the rest of the body; the control variable advances by the increment and the next pass starts",
+      "page": "index",
+      "section": "statements.continue",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.continue.continue_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.continue.in_while",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "while 文の中の continue",
+      "title_en": "continue in a while statement",
+      "criterion": "continue の後の本体の残りを飛ばし、while の条件の評価に戻る",
+      "criterion_en": "continue skips the rest of the body and control returns to the evaluation of the while condition",
+      "page": "index",
+      "section": "statements.continue",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.continue.continue_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.continue.in_repeat",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "repeat 文の中の continue",
+      "title_en": "continue in a repeat statement",
+      "criterion": "continue の後の本体の残りを飛ばし、until の条件を評価する（本体の先頭には戻らない）",
+      "criterion_en": "continue skips the rest of the body and the until condition is evaluated next (control does not go back to the top of the body)",
+      "page": "index",
+      "section": "statements.continue",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.continue.continue_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.continue.innermost_only",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入れ子のループでは continue が直接囲むループだけを次の回に進める",
+      "title_en": "In nested loops continue moves on only the loop that directly contains it",
+      "criterion": "内側の for 文の中の continue は内側のループの残りだけを飛ばし、外側の for 文の本体の、内側のループの後の文は実行される",
+      "criterion_en": "continue inside an inner for statement skips only the rest of the inner loop; the statements of the outer for body after the inner loop still run",
+      "page": "index",
+      "section": "statements.continue",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.continue.continue_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.exit.in_for",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "for 文の中の exit",
+      "title_en": "exit in a for statement",
+      "criterion": "exit で for 文がすぐに終わり、end_for の次の文に進む",
+      "criterion_en": "exit ends the for statement at once and execution goes on after end_for",
+      "page": "index",
+      "section": "statements.exit",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.exit.exit_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.exit.in_while",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "while 文の中の exit",
+      "title_en": "exit in a while statement",
+      "criterion": "exit で while 文がすぐに終わり、while true do の無限ループからも抜けられる",
+      "criterion_en": "exit ends the while statement at once; it also leaves a while true do loop",
+      "page": "index",
+      "section": "statements.exit",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.exit.exit_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.exit.in_repeat",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "repeat 文の中の exit",
+      "title_en": "exit in a repeat statement",
+      "criterion": "exit で repeat 文がすぐに終わり、end_repeat の次の文に進む",
+      "criterion_en": "exit ends the repeat statement at once and execution goes on after end_repeat",
+      "page": "index",
+      "section": "statements.exit",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.exit.exit_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.exit.innermost_only",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入れ子のループでは exit が直接囲むループだけを終える",
+      "title_en": "In nested loops exit ends only the innermost enclosing loop",
+      "criterion": "内側の for 文の中の exit の後も、外側の for 文の繰り返しが続く",
+      "criterion_en": "After exit inside an inner for statement, the outer for statement keeps iterating",
+      "page": "index",
+      "section": "statements.exit",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.exit.exit_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.return.in_function",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの中の return",
+      "title_en": "return in a function",
+      "criterion": "return でファンクションの処理が終わり、それまでにファンクション名へ代入した値が戻り値になる",
+      "criterion_en": "return ends the function, and the value last assigned to the function name is its result",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.return.return_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.return.in_function_block",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB 本体の中の return",
+      "title_en": "return in a function_block body",
+      "criterion": "return で FB 本体の処理が終わり、内部変数の値は次の呼び出しまで保たれる",
+      "criterion_en": "return ends the function_block body; its internal variables keep their values for the next call",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.return.return_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.return.in_method",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの中の return",
+      "title_en": "return in a method",
+      "criterion": "return でメソッドの処理が終わり、それまでにメソッド名へ代入した値が戻り値になる",
+      "criterion_en": "return ends the method, and the value last assigned to the method name is its result",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.return.return_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.return.in_program",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プログラムの中の return",
+      "title_en": "return in a program",
+      "criterion": "return でプログラムのその回の実行が終わり、次の実行は先頭から始まる",
+      "criterion_en": "return ends the current run of the program; the next run starts from the top",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.return.return_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.return.with_value",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "値付きの return（return 99; など）",
+      "title_en": "return with a value, such as return 99;",
+      "criterion": "return の後に式を書け、その値が戻り値になる（IEC 61131-3 の文法にはない書き方）",
+      "criterion_en": "An expression can follow return and becomes the result (not in the IEC 61131-3 syntax)",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.return.no_result_assigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "結果を代入せずにファンクションから戻ったときのエラー",
+      "title_en": "Error when a function returns without assigning its result",
+      "criterion": "function f: int で、f に代入せずに return; に達する分岐があるとエラーになる（コンパイル時でも実行時でもよい）",
+      "criterion_en": "function f: int with a branch that reaches return; without assigning f is an error (when compiling or at run time)",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.return.in_loop",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ループの中の return は POU の実行を終える",
+      "title_en": "return inside a loop ends the POU",
+      "criterion": "ファンクションの for 文の中で return を実行すると、ループの後の文も実行されずにファンクションが終わる",
+      "criterion_en": "return executed inside a for statement of a function ends the function; the statements after the loop do not run either",
+      "page": "index",
+      "section": "statements.return",
+      "group": null,
+      "rows": [
+        {
+          "row": "statements.return.return_statement"
+        }
+      ]
+    },
+    {
+      "id": "statements.jump.label_jump",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ラベルとジャンプ文（jmp・goto など）",
+      "title_en": "Label and jump statement (jmp, goto and the like)",
+      "criterion": "製品の書き方で、ラベルを付けた文の前にそのラベルへのジャンプを書き、その間の代入が実行されずにラベルの文から続けば yes（例: jmp L1; と L1:）。使った語を備考に書く",
+      "criterion_en": "In the product's syntax, a jump written before a labelled statement skips the assignment in between and execution goes on at the label: yes (example: jmp L1; and L1:). Note the keyword",
+      "page": "index",
+      "section": "statements.jump",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.jump.into_block",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ループの中のラベルへの外からのジャンプ",
+      "title_en": "Jump from outside into a label inside a loop",
+      "criterion": "for 文の中の文に付けたラベルへ、for 文の外から jmp（または goto）するプログラムがビルドでき、そのラベルから実行が続く",
+      "criterion_en": "A program that jumps (jmp or goto) from outside a for loop to a label on a statement inside it builds and runs on from that label",
+      "page": "index",
+      "section": "statements.jump",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.exception.try_catch",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "例外処理（__try 〜 __catch など）",
+      "title_en": "Exception handling (__try ... __catch and the like)",
+      "criterion": "製品の書き方で例外処理を書き、その中で整数の 0 除算を実行して、例外を受ける文が実行されてプログラムが止まらずに続けば yes（例: __try 〜 __catch）",
+      "criterion_en": "In the product's syntax, an integer division by zero inside exception handling runs the handler statements and the program continues: yes (example: __try ... __catch)",
+      "page": "index",
+      "section": "statements.exception",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "statements.exception.finally",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "例外の有無によらず実行する文（__finally など）",
+      "title_en": "Statements run whether or not an exception occurs (__finally and the like)",
+      "criterion": "製品の書き方で例外処理を書き、エラーが起きた場合と起きない場合の両方で後始末の文が実行されれば yes（例: __finally）",
+      "criterion_en": "In the product's syntax, the clean-up statements of exception handling run both when an error occurs and when none occurs: yes (example: __finally)",
+      "page": "index",
+      "section": "statements.exception",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

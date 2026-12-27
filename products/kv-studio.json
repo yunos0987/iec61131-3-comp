@@ -1,0 +1,16 @@
+{
+  "id": "kv-studio",
+  "vendor": "KEYENCE CORPORATION",
+  "name": "KV STUDIO",
+  "short_name": "KV STUDIO",
+  "aliases": ["KV-STUDIO", "KV Studio"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://www.keyence.com/products/controls/plc-building-block-type/kv-x/models/kv-h1g-dl/",
+  "variants": [
+    {"id": "kv-x", "name": "KV-X"},
+    {"id": "kv-8000", "name": "KV-8000"}
+  ],
+  "default_variant": "kv-x",
+  "versions": [{"id": "Ver.13.00", "date": "2026-11"}]
+}

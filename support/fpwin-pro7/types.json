@@ -1,0 +1,2956 @@
+{
+  "product": "fpwin-pro7",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000035411.html",
+      "title": "LREAL - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014732.html",
+      "title": "INT - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014950.html",
+      "title": "Particularities of ST editor - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014737.html",
+      "title": "WORD - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014736.html",
+      "title": "REAL - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018039.html",
+      "title": "INT_TO_BOOL - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014739.html",
+      "title": "TIME - Control FPWIN Pro7 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018181.html",
+      "title": "TOD_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014854.html",
+      "title": "Generic data types - Control FPWIN Pro7 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014741.html",
+      "title": "DATE - Control FPWIN Pro7 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014742.html",
+      "title": "TIME_OF_DAY - Control FPWIN Pro7 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014740.html",
+      "title": "DATE_AND_TIME - Control FPWIN Pro7 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014743.html",
+      "title": "STRING - Control FPWIN Pro7 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014544.html",
+      "title": "Code generation - Control FPWIN Pro7 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014683.html",
+      "title": "Data Unit Types (DUTs) - Control FPWIN Pro7 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014760.html",
+      "title": "DUTs with non-overlapping elements - Control FPWIN Pro7 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014761.html",
+      "title": "DUTs with overlapping elements - Control FPWIN Pro7 online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014745.html",
+      "title": "Array - Control FPWIN Pro7 online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014748.html",
+      "title": "Use 1-dim array elements in the program - Control FPWIN Pro7 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014752.html",
+      "title": "Use 2-dim array elements in the program - Control FPWIN Pro7 online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014747.html",
+      "title": "Initialize 1-dim arrays with values - Control FPWIN Pro7 online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014751.html",
+      "title": "Initialize 2-dim arrays with values - Control FPWIN Pro7 online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014753.html",
+      "title": "Addresses of 2-dim array elements - Control FPWIN Pro7 online help"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014896.html",
+      "title": "Declaring local variables - Control FPWIN Pro7 online help"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000005072.html",
+      "title": "DUT pool - Control FPWIN Pro7 online help"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014839.html",
+      "title": "Creating DUTs - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "types.integer.int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.real.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Only on 32-bit PLCs such as FP7.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        },
+        {
+          "ref": "s2",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.integer.sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.real.lreal_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.time_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.string_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.literal_decimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Table of the number formats"
+        }
+      ]
+    },
+    "types.integer.literal_hexadecimal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Table of the number formats"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help writes binary numbers without underscores.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Table of the number formats"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Type prefixes of literals"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Type prefixes of literals"
+        }
+      ]
+    },
+    "types.bit_string.unsigned_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Table of the number formats"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Format of REAL values"
+        }
+      ]
+    },
+    "types.real.literal_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Format of REAL values"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Format of REAL values"
+        }
+      ]
+    },
+    "types.real.integer_literal_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Boolean constants"
+        }
+      ]
+    },
+    "types.bool.literal_zero_one": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Boolean constants"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "variants": [
+        "default"
+      ],
+      "value": "nonzero_is_true",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "types.duration.unit_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_h": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_s": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_ms": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.unit_d_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.unit_h_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.unit_m_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.unit_s_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.unit_ms_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.underscore_short_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.underscore_long_prefix": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In `time` literals; there is no `ltime`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the literals"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "smaller_than_ltime",
+      "notes": "`t#21474836.47s`; `t#327.67s` on the old models with a 16-bit `time`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the ranges"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "coarser_than_ltime",
+      "notes": "10 ms.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Table of the ranges"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Example"
+        }
+      ]
+    },
+    "types.date_and_time.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Hierarchy of generic data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Table of the prefixes"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Table of the prefixes"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Table of the prefixes"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Table of the prefixes"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The range starts at `dt#2001-01-01-00:00:00`.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Table of the prefixes"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The range starts at `dt#2001-01-01-00:00:00`.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Table of the prefixes"
+        }
+      ]
+    },
+    "types.date_and_time.date_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "smaller_than_ldate",
+      "notes": "`d#2099-12-31`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Range"
+        }
+      ]
+    },
+    "types.date_and_time.dt_largest_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "smaller_than_ldt",
+      "notes": "`dt#2099-12-31-23:59:59`.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Range"
+        }
+      ]
+    },
+    "types.date_and_time.tod_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "coarser_than_ltod",
+      "notes": "1 s.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Internal representation"
+        }
+      ]
+    },
+    "types.date_and_time.dt_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "coarser_than_ldt",
+      "notes": "1 s.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Internal representation"
+        }
+      ]
+    },
+    "types.date_and_time.date_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "`d#2001-01-01`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.representation": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "From `dt#2001-01-01-00:00:00` to `dt#2099-12-31-23:59:59`.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Range"
+        }
+      ]
+    },
+    "types.string.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "String declaration"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "String declaration"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "String literals"
+        }
+      ]
+    },
+    "types.string.literal_empty_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "String literals"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "variants": [
+        "default"
+      ],
+      "value": "crlf",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Escape-character sequences"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "variants": [
+        "default"
+      ],
+      "value": "latin1",
+      "notes": "A literal with the prefix `utf8#` is stored as utf-8.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "String literals"
+        }
+      ]
+    },
+    "types.string.default_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_capacity",
+      "notes": "32 characters in projects made with version 7.5.2 or later; a project setting in older ones.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Default string length"
+        }
+      ]
+    },
+    "types.string.string_max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "Depends also on the memory of the PLC.",
+      "limit": 32767,
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "STRING"
+        }
+      ]
+    },
+    "types.string.storage_size": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "Two words of header (maximum and current length) and one word for every two characters.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Internal memory structure of strings on the PLC"
+        }
+      ]
+    },
+    "types.string.assign_too_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The example of the help shows the text cut to the length of the variable.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "How to use UTF-8 character encoding"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Called a data unit type (DUT).",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Data Unit Types (DUTs)"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "DUTs with non-overlapping elements"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "DUTs with non-overlapping elements"
+        }
+      ]
+    },
+    "types.struct_relative_location.overlap_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A DUT with overlapping elements: all members start at the same place.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Occupying memory"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Declaration"
+        },
+        {
+          "ref": "s21",
+          "loc": "Use 1-dim array elements in the program"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Up to three dimensions.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Declaration"
+        },
+        {
+          "ref": "s22",
+          "loc": "Use 2-dim array elements in the program"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Use 2-dim array elements in the program"
+        }
+      ]
+    },
+    "types.array.negative_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Declaration"
+        }
+      ]
+    },
+    "types.array.element_string_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Data types valid for arrays"
+        }
+      ]
+    },
+    "types.array.fb_element_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function blocks are not in the list of element types.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Data types valid for arrays"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says an array cannot be an element of another array.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Note"
+        }
+      ]
+    },
+    "types.array.empty_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The first index must be smaller than the last.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Declaration"
+        }
+      ]
+    },
+    "types.array_init.repetition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Initialize 1-dim arrays with values"
+        }
+      ]
+    },
+    "types.array_init.multidimensional_flat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Initialize 2-dim arrays with values"
+        },
+        {
+          "ref": "s25",
+          "loc": "Addresses of 2-dim array elements"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.default_first_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.unqualified_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.enum.same_name_in_two_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.without_base_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.without_base_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.default_first_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.named_value.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.element_enum_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.element_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.subrange.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.subrange.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.subrange.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no subrange types; the only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.directly_derived.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.named_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.type_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The only types you define yourself are data unit types (DUT).",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.ref_to": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.variable_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.null_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.ref_of_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.reference.initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.element_reference_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.element_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "types.array.fb_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function blocks are not in the list of element types.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Array"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no union type. The elements of a DUT can overlap in memory instead.",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Creating DUTs"
+        },
+        {
+          "ref": "s19",
+          "loc": "DUTs with overlapping elements"
+        }
+      ]
+    },
+    "types.bool.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Particularities of ST editor"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "For `word` and `dword`; there is no `byte` type.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Particularities of ST editor"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Integers are written in decimal, hexadecimal or binary form.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "INT"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.ltime_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.fraction_last_unit_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.wstring_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.wstring_length_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.wchar_access": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.string.literal_typed_wstring_single": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "types.reference.type_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s27",
+          "loc": "DUT pool"
+        }
+      ]
+    }
+  }
+}

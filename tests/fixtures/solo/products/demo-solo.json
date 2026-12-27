@@ -1,0 +1,9 @@
+{
+  "id": "demo-solo",
+  "vendor": "Demo Vendor S",
+  "name": "Demo Solo",
+  "short_name": "Solo",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": [{"id": "1.0", "date": "2024-01"}]
+}

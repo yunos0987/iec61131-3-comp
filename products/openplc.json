@@ -1,0 +1,13 @@
+{
+  "id": "openplc",
+  "vendor": "Autonomy Logic",
+  "name": "OpenPLC",
+  "short_name": "OpenPLC",
+  "aliases": ["OpenPLC Editor", "OpenPLC Runtime"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://autonomylogic.com/products/openplc",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": []
+}

@@ -1,0 +1,281 @@
+{
+  "product": "twincat3",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528329355.html",
+      "title": "ST comments - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529971595.html",
+      "title": "Keywords - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529913227.html",
+      "title": "Identifier - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528307851.html",
+      "title": "ST instruction JMP - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2526889867.html",
+      "title": "Using pragmas - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529795979.html",
+      "title": "Conditional pragmas - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST comments"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST comments"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST comments"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Keywords"
+        },
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Keywords"
+        },
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example names a jump label `_label1`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "ST instruction JMP"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help allows only 0-9, A-Z and a-z in identifiers and names ß as a character that is not allowed.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_fixed_limit",
+      "notes": "The help says there is no limit to the length of an identifier.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for identifier allocation"
+        }
+      ]
+    },
+    "common.pragma.braces": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Pragmas in TwinCAT"
+        }
+      ]
+    },
+    "common.pragma.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "attribute",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Pragmas in TwinCAT"
+        }
+      ]
+    },
+    "common.conditional_compilation.defined_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator defined (<identifier>)"
+        }
+      ]
+    },
+    "common.conditional_compilation.value_condition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator hasvalue (<define-ident>, '<char-string>')"
+        }
+      ]
+    },
+    "common.conditional_compilation.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "pragma_if",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Conditional pragmas"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Comments are written as `(* *)` or `//`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST comments"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Comments are written as `(* *)` or `//`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST comments"
+        }
+      ]
+    }
+  }
+}

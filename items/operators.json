@@ -1,0 +1,3784 @@
+{
+  "area": "operators",
+  "title": "演算子",
+  "title_en": "Operators",
+  "items": [
+    {
+      "id": "operators.precedence.parentheses",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "括弧 ( ) による部分式のグループ化",
+      "title_en": "Grouping with parentheses ( )",
+      "criterion": "括弧で囲んだ部分式が先に計算され、(1 + 2) * 3 の結果が 9 になる",
+      "criterion_en": "A parenthesized subexpression is computed first: (1 + 2) * 3 gives 9",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.precedence.parentheses"
+        }
+      ]
+    },
+    {
+      "id": "operators.precedence.levels",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "演算子の優先順位",
+      "title_en": "Operator precedence levels",
+      "criterion": "IEC 61131-3 の演算子の優先順位どおりに計算され、1 + 2 * 3 が 7、-2.0 ** 2 が 4.0 になる",
+      "criterion_en": "Mixed operators follow the IEC 61131-3 precedence: 1 + 2 * 3 gives 7 and -2.0 ** 2 gives 4.0",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.precedence.boolean_levels",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "論理演算子どうしの優先順位",
+      "title_en": "Precedence among the Boolean operators",
+      "criterion": "true or true and false が true、true xor true and false が true、not true and false が false になる（and は xor・or より、not は and より先）",
+      "criterion_en": "true or true and false gives true, true xor true and false gives true, not true and false gives false (and before xor and or; not before and)",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.precedence.left_associative",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "同じ優先順位の二項演算子の左結合",
+      "title_en": "Left associativity of binary operators of equal precedence",
+      "criterion": "同じ優先順位の演算子が左から順にまとめられ、10 - 3 - 2 が 5 になる",
+      "criterion_en": "Operators of the same precedence group from the left: 10 - 3 - 2 gives 5",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.precedence.left_operand_first",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "二項演算子のオペランドの評価順（左が先）",
+      "title_en": "Evaluation order of the operands of a binary operator (left first)",
+      "criterion": "f() * g() で f が g より先に呼ばれる（呼び出しの順序を観察して確かめる）",
+      "criterion_en": "In f() * g() the call of f happens before the call of g (observed through the order of side effects)",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.precedence.ampersand",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "and と同じ意味の演算子 &（bool）",
+      "title_en": "Operator & as a synonym of and (bool)",
+      "criterion": "bool の値どうしの a & b が a and b と同じ結果になる",
+      "criterion_en": "On bool operands a & b gives the same result as a and b",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.precedence.operator_ampersand"
+        },
+        {
+          "row": "stdfunc.and.bitwise",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.precedence.ampersand_bit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "and と同じ意味の演算子 &（ビット列型）",
+      "title_en": "Operator & as a synonym of and (bit strings)",
+      "criterion": "ビット列型の値どうしの a & b が a and b と同じ結果になる",
+      "criterion_en": "On bit string operands a & b gives the same result as a and b",
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.precedence.operator_ampersand"
+        },
+        {
+          "row": "stdfunc.and.bitwise",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.precedence.non_operator_tokens",
+      "kind": "behavior",
+      "basis": "page_interpretation",
+      "title": "演算子以外の記号（呼び出し・.・[ ]・#・ref・:= など）の優先順位と結合の向き",
+      "title_en": "Precedence and associativity of tokens other than operators (call, dot, brackets, #, ref, :=)",
+      "criterion": "-a[1]、not s.b、-f(x) を -(a[1])、not (s.b)、-(f(x)) と読む（添字・メンバ・呼び出しがどの演算子より先）なら postfix_first、どれかを別に読むなら other（どれかを notes に書く）",
+      "criterion_en": "-a[1], not s.b and -f(x) read as -(a[1]), not (s.b) and -(f(x)) (subscript, member and call before any operator): postfix_first; another reading of one of them: other (say which in notes)",
+      "choices": [
+        "postfix_first",
+        "other"
+      ],
+      "choice_labels": {
+        "postfix_first": "添字・メンバ・呼び出しが先"
+      },
+      "choice_labels_en": {
+        "postfix_first": "subscript, member and call first"
+      },
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.precedence.max_expression_length",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "式の長さの上限",
+      "title_en": "Maximum length of an expression",
+      "criterion": "1 つの式の長さ（文字数、被演算子の数、入れ子の深さのどれか）に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Expression length (characters, operands, depth): a fixed number (manual, test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "operators.precedence",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.call.function_in_expression",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "戻り値のあるファンクションの呼び出しを式の中で使う",
+      "title_en": "Function call with a result used inside an expression",
+      "criterion": "y := f(x) + 1; のように、ファンクション呼び出しを式のオペランドとして書ける",
+      "criterion_en": "A function call can be written as an operand of an expression, for example y := f(x) + 1;",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.function_call_in_expression"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.nested_call",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "呼び出しの実引数に書いた別の呼び出し",
+      "title_en": "Another call written as an argument of a call",
+      "criterion": "y := f(g(x), h(z)); のように、ファンクション呼び出しの実引数にファンクション呼び出しを書け、g(x) と h(z) の戻り値が f に渡る",
+      "criterion_en": "A function call can be written as an argument of a function call, as in y := f(g(x), h(z));, and the results of g(x) and h(z) are passed to f",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.call.method_in_expression",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "戻り値のあるメソッドの呼び出しを式の中で使う",
+      "title_en": "Method call with a result used inside an expression",
+      "criterion": "インスタンスに対する戻り値のあるメソッドの呼び出しを、式のオペランドとして書ける（例: 戻り値に 2 を掛けて代入する）",
+      "criterion_en": "A call of a method with a result on an instance can be written as an operand of an expression (for example, multiplied by 2 and assigned)",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.function_call_in_expression"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.function_statement",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション呼び出し文（フォーマル）",
+      "title_en": "Function call statement (formal)",
+      "criterion": "ファンクションを呼び出す文を単独で書け、フォーマルの形で実行される",
+      "criterion_en": "A function can be called as a statement on its own with named arguments",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.function_call_statement"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.function_statement_informal",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション呼び出し文（インフォーマル）",
+      "title_en": "Function call statement (informal)",
+      "criterion": "ファンクションを呼び出す文を単独で書け、インフォーマルの形で実行される",
+      "criterion_en": "A function can be called as a statement on its own with positional arguments",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.function_call_statement"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.discarded_result",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "戻り値のある呼び出しを文として書いたときの戻り値の破棄",
+      "title_en": "Result discarded when a call with a result is written as a statement",
+      "criterion": "戻り値のあるファンクションを文として呼び出せ、エラーにならず戻り値が捨てられる",
+      "criterion_en": "A function that returns a result can be called as a statement; this is accepted and its return value is dropped",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.function_call_statement"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.fb_instance_statement",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB インスタンスの呼び出し文と出力の参照",
+      "title_en": "Call statement of a function_block instance and use of its outputs",
+      "criterion": "inst(in1 := 2, out => v); のように FB インスタンスを呼び出せ、呼び出し後に出力を読める",
+      "criterion_en": "An instance of a function_block is callable as in inst(in1 := 2, out => v); and its outputs are readable after the call",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.fb_instance_statement"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.method_statement",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッド呼び出し文",
+      "title_en": "Method call statement",
+      "criterion": "インスタンス名、ドット、メソッド名、引数リストの順に書いた文でメソッドが実行される",
+      "criterion_en": "A statement made of the instance name, a dot, the method name and an argument list runs the method",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.method_statement"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.method_formal_complete",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドのフォーマル呼び出し（全引数を指定）",
+      "title_en": "Formal method call naming every parameter",
+      "criterion": "メソッドのすべての入力と出力を名前付きで指定して呼び出せる",
+      "criterion_en": "A method can be called with every input and output given by name",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.method_formal_complete"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.method_formal_partial",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドのフォーマル呼び出し（一部の引数を省略）",
+      "title_en": "Formal method call with some parameters left out",
+      "criterion": "メソッドの一部の入力を名前付きで指定し、残りを省略して呼び出せ、省略した入力は初期値になる",
+      "criterion_en": "A method can be called naming only some inputs; the inputs left out take their initial values",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.method_formal_partial"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.method_non_formal",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドのインフォーマル呼び出し",
+      "title_en": "Non-formal method call",
+      "criterion": "メソッドの引数を宣言順に名前なしで全部並べて呼び出せる",
+      "criterion_en": "A method can be called with all arguments listed in declaration order without parameter names",
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.call.method_non_formal"
+        }
+      ]
+    },
+    {
+      "id": "operators.call.argument_evaluation_order",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "1 回の呼び出しで実引数を評価する順番",
+      "title_en": "Order in which the arguments of one call are evaluated",
+      "criterion": "外部変数 g_id に 1 を足してその値を返すファンクション next_id で、g_id = 0 から d := sub(next_id(), next_id()); を実行し、d が -1 なら left_to_right、1 なら right_to_left、それ以外は other",
+      "criterion_en": "next_id adds 1 to the external g_id and returns it. From g_id = 0, d := sub(next_id(), next_id()); gives d = -1: left_to_right; d = 1: right_to_left; else other",
+      "choices": [
+        "left_to_right",
+        "right_to_left",
+        "other"
+      ],
+      "choice_labels": {
+        "left_to_right": "左の実引数から評価する",
+        "right_to_left": "右の実引数から評価する"
+      },
+      "choice_labels_en": {
+        "left_to_right": "left argument first",
+        "right_to_left": "right argument first"
+      },
+      "page": "index",
+      "section": "operators.call",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.member_access.struct_member",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "構造体変数のメンバアクセス",
+      "title_en": "Member access on a structured variable",
+      "criterion": "構造体型の変数のメンバを、変数名、ドット、メンバ名の順に書いて読み書きできる",
+      "criterion_en": "A member of a structured variable can be read and written by writing the variable name, a dot and the member name",
+      "page": "index",
+      "section": "operators.member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.member_access.chained",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メンバアクセスの連鎖",
+      "title_en": "Chained member access",
+      "criterion": "入れ子の構造体のメンバを、ドットを続けて書いて読み書きできる",
+      "criterion_en": "A member of a nested structure can be read and written by writing several dots in a row",
+      "page": "index",
+      "section": "operators.member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.member_access.call_result",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ファンクションが返した構造体のメンバアクセス",
+      "title_en": "Member access on a structure returned by a function",
+      "criterion": "構造体型 Point を返すファンクション f について、y := f().x; と書いて戻り値のメンバ x を読める",
+      "criterion_en": "For a function f that returns the structured type Point, y := f().x; reads member x of the result",
+      "page": "index",
+      "section": "operators.member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.member_access.fb_output_write_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB インスタンスの出力変数への外部からの書き込みのエラー",
+      "title_en": "Writing a var_output of a function_block instance from outside is an error",
+      "criterion": "FB インスタンスの var_output に外から代入する文（inst.out1 := 5;）が拒否される",
+      "criterion_en": "An assignment from outside to a var_output of a function_block instance (inst.out1 := 5;) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.member_access.fb_in_out_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB インスタンスの入出力変数への外部からのアクセスのエラー",
+      "title_en": "Outside access to a var_in_out of a function_block instance is an error",
+      "criterion": "FB インスタンスの var_in_out を外から読み書きする式（x := inst.io1;）が拒否される",
+      "criterion_en": "Reading or writing a var_in_out of a function_block instance from outside (x := inst.io1;) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.member_access.via_reference",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "デリファレンスに続くメンバアクセス",
+      "title_en": "Member access after a dereference",
+      "criterion": "ref_to 型の変数 r について r^ の後にドットとメンバ名を書いて、参照先のメンバを読み書きできる",
+      "criterion_en": "For a ref_to variable r, writing r^ followed by a dot and a member name reads and writes the member of the referenced instance",
+      "page": "index",
+      "section": "operators.member_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.subscript",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "角括弧による配列要素のアクセス",
+      "title_en": "Array element access with brackets",
+      "criterion": "a[0] := 10; のように、角括弧で添字を書いて配列要素を読み書きできる",
+      "criterion_en": "An array element can be read and written by writing its subscript in brackets, as in a[0] := 10;",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.multi_dimensional",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "多次元配列の添字（カンマ区切り）",
+      "title_en": "Subscripts of a multi-dimensional array separated by commas",
+      "criterion": "m[1, 2] のように、次元ごとの添字をカンマで区切って要素を読み書きできる",
+      "criterion_en": "An element of a multi-dimensional array can be read and written with one subscript per dimension separated by commas, as in m[1, 2]",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.expression_subscript",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "変数や式による添字",
+      "title_en": "Subscript given by a variable or expression",
+      "criterion": "a[i] や a[i + 1] のように、any_int の値を返す式を添字に書ける",
+      "criterion_en": "A subscript can be any expression of an any_int type, such as a[i] or a[i + 1]",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.element_member",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "配列要素の構造体メンバのアクセス",
+      "title_en": "Member access on a structured array element",
+      "criterion": "構造体の配列の要素について、添字の後にドットとメンバ名を書いて読み書きできる",
+      "criterion_en": "For an array of structures, a member of one element can be read and written by writing a dot and the member name after the subscript",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.constant_out_of_range_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "定数の添字が宣言の範囲外ならエラー",
+      "title_en": "Constant subscript outside the declared range is an error",
+      "criterion": "array[0..4] of int の変数に a[5] と書くとコンパイルエラーになる",
+      "criterion_en": "Writing a[5] for a variable of type array[0..4] of int is rejected at compile time",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.array_of_array",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "配列の配列の要素へのアクセス",
+      "title_en": "Access to an element of an array of arrays",
+      "criterion": "型 Row: array[0..2] of int と変数 m: array[0..1] of Row について m[0][1] := 7; と書け、その要素だけが 7 になる",
+      "criterion_en": "With type Row: array[0..2] of int and m: array[0..1] of Row, m[0][1] := 7; is accepted and sets only that element to 7",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.runtime_subscript_out_of_range",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "コンパイル時には値の分からない添字が宣言の範囲外になったときのエラー（a[i] で i が実行時に 5）",
+      "title_en": "Error when a subscript not known at compile time is outside the declared range (a[i], i = 5 at run time)",
+      "criterion": "array[0..4] of int の変数 a への FB の入力 i を使う a[i] で、呼び出し側が i に 5 を渡すとエラーになる（コンパイル時でも実行時でもよい）",
+      "criterion_en": "a[i] (a: array[0..4] of int, i an FB input the caller sets to 5) is an error (when compiling or at run time)",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.ref.assign",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ref= による参照の設定",
+      "title_en": "Setting a reference with ref=",
+      "criterion": "int の変数を指す参照の変数 r を製品の書き方で宣言し（ref_to int、reference to int など）、r ref= x; と書くと、以後 r を通して x を読み書きできる（r^ と書く製品でも、r と書く製品でもよい）",
+      "criterion_en": "With a reference r to int declared in the product's syntax (ref_to int, reference to int, ...), r ref= x; makes r read and write x from then on (written r^ or r, as the product has it)",
+      "page": "index",
+      "section": "operators.ref",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.ref.targets",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ref= の右辺の配列要素",
+      "title_en": "Array element on the right of ref=",
+      "criterion": "ref= の右辺に配列要素を書ける",
+      "criterion_en": "An array element can be written on the right of ref=",
+      "page": "index",
+      "section": "operators.ref",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.ref.target_struct_member",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ref= の右辺の構造体のメンバ",
+      "title_en": "Structure member on the right of ref=",
+      "criterion": "ref= の右辺に構造体のメンバを書ける",
+      "criterion_en": "A member of a structure can be written on the right of ref=",
+      "page": "index",
+      "section": "operators.ref",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.ref.target_fb_instance",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ref= の右辺の FB インスタンス",
+      "title_en": "function_block instance on the right of ref=",
+      "criterion": "ref= の右辺に FB インスタンスを書ける",
+      "criterion_en": "A function_block instance can be written on the right of ref=",
+      "page": "index",
+      "section": "operators.ref",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.ref.null",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "ref= で宣言した参照の解除",
+      "title_en": "Clearing a reference declared with ref=",
+      "criterion": "製品の書き方で、ref= で宣言した参照の変数 r を何も指さない状態（null や 0）にでき、その後 r が何も指していないことを確かめられる（例: r ref= null; や r ref= 0;）",
+      "criterion_en": "In the product's syntax, a reference variable r declared with ref= can be set to point at nothing (null or 0), and r can then be checked to point at nothing (for example r ref= null; or r ref= 0;)",
+      "page": "index",
+      "section": "operators.ref",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.ref.distinct_from_assignment",
+      "kind": "feature",
+      "basis": "extension",
+      "title": ":= と ref= の区別",
+      "title_en": "Difference between := and ref=",
+      "criterion": "r ref= x; の後の r ref= y; は x の値を変えずに参照先を y に変え、参照先への代入（r^ := 5; または r := 5;、製品の書き方で）は y の値だけを書き換える",
+      "criterion_en": "After r ref= x; the statement r ref= y; leaves x unchanged and makes y the target, and an assignment to the target (r^ := 5; or r := 5;, in the product's syntax) changes only y",
+      "page": "index",
+      "section": "operators.ref",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.dereference.read_write",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "^ による参照先の読み書き",
+      "title_en": "Reading and writing the referenced variable with ^",
+      "criterion": "r^ := 42; で参照先に書き込み、y := r^ + 1; で参照先の値を読める",
+      "criterion_en": "r^ := 42; writes to the referenced variable and y := r^ + 1; reads its value",
+      "page": "index",
+      "section": "operators.dereference",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.dereference.caret_in_expression"
+        },
+        {
+          "row": "operators.dereference.reading_through_reference"
+        }
+      ]
+    },
+    {
+      "id": "operators.dereference.null_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "null のデリファレンスのエラー",
+      "title_en": "Error for dereferencing null",
+      "criterion": "null を持つ参照に ^ を使うと、コンパイル時または実行時にエラーとして検出され、不定な値で処理が続かない",
+      "criterion_en": "Using ^ on a reference that holds null is reported as an error at compile time or run time instead of going on with an undefined value",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.dereference",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.dereference.isvalidref",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "参照の有効性を調べる演算子（__isvalidref など）",
+      "title_en": "Operator that checks a reference (__isvalidref and the like)",
+      "criterion": "製品の書き方で、null との比較ではない専用の演算子かファンクションが、参照 r が変数を指すとき true、何も指していないとき false を返す（例: __isvalidref(r)）",
+      "criterion_en": "In the product's syntax, a dedicated operator or function (not a comparison with null) gives true while a reference r refers to a variable and false while it is unset (example: __isvalidref(r))",
+      "page": "index",
+      "section": "operators.dereference",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.dereference.multiple",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照の参照の二重デリファレンス",
+      "title_en": "Double dereference of a reference to a reference",
+      "criterion": "rr: ref_to ref_to int が r を、r が x を指すとき、rr^^ := 5; で x が 5 になる",
+      "criterion_en": "When rr: ref_to ref_to int refers to r and r refers to x, rr^^ := 5; sets x to 5",
+      "page": "index",
+      "section": "operators.dereference",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.minus",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "単項マイナス -",
+      "title_en": "Unary minus -",
+      "criterion": "符号付き整数型の式に - を前置すると符号が反転し、-(-3) が 3 になる（実数型・符号なし整数型・ビット列型・time・ltime は別の項目）",
+      "criterion_en": "A leading - negates a signed integer expression: -(-3) gives 3 (reals, unsigned integers, bit strings, time and ltime are separate items)",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.unary_plus_minus.minus"
+        }
+      ]
+    },
+    {
+      "id": "operators.unary_plus_minus.minus_real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実数型の単項マイナス -",
+      "title_en": "Unary minus - on real types",
+      "criterion": "実数型の式に - を前置すると符号が反転し、-(1.5 + 2.5) が -4.0 になる",
+      "criterion_en": "A leading - negates a real expression: -(1.5 + 2.5) gives -4.0",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.plus",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "単項プラス +（符号付き整数）",
+      "title_en": "Unary plus + (signed integers)",
+      "criterion": "符号付き整数型の式に + を前置でき、値は変わらない（実数型・符号なし整数型・ビット列型・time・ltime は別の項目）",
+      "criterion_en": "A leading + can be written before a signed integer expression and leaves the value unchanged (reals, unsigned integers, bit strings, time and ltime are separate items)",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.unary_plus_minus.plus"
+        }
+      ]
+    },
+    {
+      "id": "operators.unary_plus_minus.plus_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "単項プラス +（符号なし整数）",
+      "title_en": "Unary plus + (unsigned integers)",
+      "criterion": "符号なし整数型の式に + を前置でき、値は変わらない",
+      "criterion_en": "A leading + can be written before an unsigned integer expression and leaves the value unchanged",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.unary_plus_minus.plus"
+        }
+      ]
+    },
+    {
+      "id": "operators.unary_plus_minus.plus_real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "単項プラス +（実数）",
+      "title_en": "Unary plus + (reals)",
+      "criterion": "実数型の式に + を前置でき、値は変わらない",
+      "criterion_en": "A leading + can be written before a real expression and leaves the value unchanged",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.unary_plus_minus.plus"
+        }
+      ]
+    },
+    {
+      "id": "operators.unary_plus_minus.min_negation",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "符号付き整数の最小値に単項マイナスを使ったときのエラー",
+      "title_en": "Error for unary minus on the smallest value of a signed integer type",
+      "criterion": "sint の FB の入力 a に呼び出し側が -128 を渡したとき、-a がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With -128 given by the caller to the sint input a of an FB, -a is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.minus_unsigned",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "符号なし整数に単項マイナスを使ったときのエラー（-a）",
+      "title_en": "Error for unary minus on an unsigned integer (-a)",
+      "criterion": "usint の FB の入力 a に呼び出し側が 5 を渡したとき、dint の変数 r への r := -a; がエラーになる（コンパイル時でも実行時でもよい）",
+      "criterion_en": "With 5 given by the caller to the usint input a of an FB and a dint r, r := -a; is an error (when compiling or at run time)",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.minus_duration",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "time 型の値に対する単項マイナス -（-t）",
+      "title_en": "Unary minus - on a time value (-t)",
+      "criterion": "time の変数 t が t#1s500ms のとき、-t を書け、time 型の t#-1s500ms になる",
+      "criterion_en": "With a time variable t = t#1s500ms, -t is accepted and gives the time value t#-1s500ms",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.plus_duration",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "time 型の値に対する単項プラス +（+t）",
+      "title_en": "Unary plus + on a time value (+t)",
+      "criterion": "time の変数 t が t#1s500ms のとき、+t を書け、同じ t#1s500ms になる",
+      "criterion_en": "With a time variable t = t#1s500ms, +t is accepted and gives the same t#1s500ms",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.minus_duration_ltime",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltime 型の値に対する単項マイナス -（-t）",
+      "title_en": "Unary minus - on an ltime value (-t)",
+      "criterion": "ltime の変数 t が lt#1s500ms のとき、-t を書け、ltime 型の lt#-1s500ms になる",
+      "criterion_en": "With an ltime variable t = lt#1s500ms, -t is accepted and gives the ltime value lt#-1s500ms",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.plus_duration_ltime",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltime 型の値に対する単項プラス +（+t）",
+      "title_en": "Unary plus + on an ltime value (+t)",
+      "criterion": "ltime の変数 t が lt#1s500ms のとき、+t を書け、同じ lt#1s500ms になる",
+      "criterion_en": "With an ltime variable t = lt#1s500ms, +t is accepted and gives the same lt#1s500ms",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.minus_bit_string",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ビット列型の値に対する単項マイナス -（-w）",
+      "title_en": "Unary minus - on a bit string value (-w)",
+      "criterion": "word の変数 w が 16#0001、r が word のとき、r := -w; を書け、r が 16#FFFF（2 の補数）になる（dwordv := -1; のリテラルは別の項目）",
+      "criterion_en": "With word w = 16#0001 and r, r := -w; is accepted and r becomes 16#FFFF (two's complement). dwordv := -1; is another item",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.unary_plus_minus.plus_bit_string",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ビット列型の値に対する単項プラス +（+w）",
+      "title_en": "Unary plus + on a bit string value (+w)",
+      "criterion": "word の変数 w が 16#0001 のとき、+w を書け、同じ 16#0001 になる",
+      "criterion_en": "With a word variable w = 16#0001, +w is accepted and gives the same 16#0001",
+      "page": "index",
+      "section": "operators.unary_plus_minus",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号付き整数型の加算演算子 +",
+      "title_en": "Addition operator + on signed integers",
+      "criterion": "符号付き整数型どうしを + で足せ、3 + 5 が 8、-3 + 5 が 2 になる",
+      "criterion_en": "Two signed integers can be added with +: 3 + 5 gives 8 and -3 + 5 gives 2",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.add_sub.operator_sum"
+        },
+        {
+          "row": "stdfunc.arithmetic.extensible.addition",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号付き整数型の減算演算子 -",
+      "title_en": "Subtraction operator - on signed integers",
+      "criterion": "符号付き整数型どうしを - で引け、10 - 3 が 7、3 - 10 が -7 になる",
+      "criterion_en": "Two signed integers can be subtracted with -: 10 - 3 gives 7 and 3 - 10 gives -7",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.add_sub.operator_difference"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.subtraction",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.unsigned_integer",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号なし整数型の + ・ - による加減算",
+      "title_en": "Addition and subtraction of unsigned integers with + and -",
+      "criterion": "符号なし整数型どうしを + と - で計算でき、uint#40000 + uint#20000 が uint#60000、uint#60000 - uint#20000 が uint#40000 になる",
+      "criterion_en": "Two unsigned integers can be added and subtracted: uint#40000 + uint#20000 gives uint#60000 and uint#60000 - uint#20000 gives uint#40000",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実数型の + ・ - による加減算",
+      "title_en": "Addition and subtraction of reals with + and -",
+      "criterion": "実数型どうしを + と - で計算でき、1.5 + 2.25 が 3.75、1.5 - 2.25 が -0.75 になる",
+      "criterion_en": "Two reals can be added and subtracted: 1.5 + 2.25 gives 3.75 and 1.5 - 2.25 gives -0.75",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_duration",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "time 型どうしの + による加算（add の記号の形）",
+      "title_en": "Addition of two time values with + (symbol form of add)",
+      "criterion": "t#1s + t#500ms が time 型の t#1s500ms になる",
+      "criterion_en": "t#1s + t#500ms gives the time value t#1s500ms",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.add.add_durations",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.add.add_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.add_duration_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltime 型どうしの + による加算（add の記号の形）",
+      "title_en": "Addition of two ltime values with + (symbol form of add)",
+      "criterion": "lt#1s + lt#500ms が ltime 型の lt#1s500ms になる",
+      "criterion_en": "lt#1s + lt#500ms gives the ltime value lt#1s500ms",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.add.add_durations",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.add.add_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.add_tod_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tod と time の + による加算（add の記号の形）",
+      "title_en": "Addition of a time to a tod with + (symbol form of add)",
+      "criterion": "tod#10:00:00 + t#1h が tod 型の tod#11:00:00 になる",
+      "criterion_en": "tod#10:00:00 + t#1h gives the tod value tod#11:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.add.add_duration_to_tod",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.add.add_tod_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.add_ltod_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltod と ltime の + による加算（add の記号の形）",
+      "title_en": "Addition of an ltime to an ltod with + (symbol form of add)",
+      "criterion": "ltod#10:00:00 + lt#1h が ltod 型の ltod#11:00:00 になる",
+      "criterion_en": "ltod#10:00:00 + lt#1h gives the ltod value ltod#11:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.add.add_duration_to_tod",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.add.add_ltod_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.add_dt_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dt と time の + による加算（add の記号の形）",
+      "title_en": "Addition of a time to a dt with + (symbol form of add)",
+      "criterion": "dt#2020-01-01-23:00:00 + t#2h が dt 型の dt#2020-01-02-01:00:00 になる",
+      "criterion_en": "dt#2020-01-01-23:00:00 + t#2h gives the dt value dt#2020-01-02-01:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.add.add_duration_to_dt",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.add.add_dt_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.add_ldt_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ldt と ltime の + による加算（add の記号の形）",
+      "title_en": "Addition of an ltime to an ldt with + (symbol form of add)",
+      "criterion": "ldt#2020-01-01-23:00:00 + lt#2h が ldt 型の ldt#2020-01-02-01:00:00 になる",
+      "criterion_en": "ldt#2020-01-01-23:00:00 + lt#2h gives the ldt value ldt#2020-01-02-01:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.add.add_duration_to_dt",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.add.add_ldt_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_duration",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "time 型どうしの - による減算（sub の記号の形）",
+      "title_en": "Subtraction of two time values with - (symbol form of sub)",
+      "criterion": "t#2s - t#300ms が time 型の t#1s700ms になる",
+      "criterion_en": "t#2s - t#300ms gives the time value t#1s700ms",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_durations",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_duration_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltime 型どうしの - による減算（sub の記号の形）",
+      "title_en": "Subtraction of two ltime values with - (symbol form of sub)",
+      "criterion": "lt#2s - lt#300ms が ltime 型の lt#1s700ms になる",
+      "criterion_en": "lt#2s - lt#300ms gives the ltime value lt#1s700ms",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_durations",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_date_date",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "date どうしの - による差（sub の記号の形）",
+      "title_en": "Difference of two date values with - (symbol form of sub)",
+      "criterion": "d#2020-01-03 - d#2020-01-01 が time 型の t#2d になる",
+      "criterion_en": "d#2020-01-03 - d#2020-01-01 gives the time value t#2d",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_dates",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_date_date_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_ldate_ldate",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ldate どうしの - による差（sub の記号の形）",
+      "title_en": "Difference of two ldate values with - (symbol form of sub)",
+      "criterion": "ld#2020-01-03 - ld#2020-01-01 が ltime 型の lt#2d になる",
+      "criterion_en": "ld#2020-01-03 - ld#2020-01-01 gives the ltime value lt#2d",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_dates",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_ldate_ldate_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_tod_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tod から time を引く - による減算（sub の記号の形）",
+      "title_en": "Subtraction of a time from a tod with - (symbol form of sub)",
+      "criterion": "tod#11:00:00 - t#1h が tod 型の tod#10:00:00 になる",
+      "criterion_en": "tod#11:00:00 - t#1h gives the tod value tod#10:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_duration_from_tod",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_tod_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_ltod_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltod から ltime を引く - による減算（sub の記号の形）",
+      "title_en": "Subtraction of an ltime from an ltod with - (symbol form of sub)",
+      "criterion": "ltod#11:00:00 - lt#1h が ltod 型の ltod#10:00:00 になる",
+      "criterion_en": "ltod#11:00:00 - lt#1h gives the ltod value ltod#10:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_duration_from_tod",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_ltod_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_tod_tod",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "tod どうしの - による差（sub の記号の形）",
+      "title_en": "Difference of two tod values with - (symbol form of sub)",
+      "criterion": "tod#11:30:00 - tod#10:00:00 が time 型の t#1h30m になる",
+      "criterion_en": "tod#11:30:00 - tod#10:00:00 gives the time value t#1h30m",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_times_of_day",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_tod_tod_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_ltod_ltod",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltod どうしの - による差（sub の記号の形）",
+      "title_en": "Difference of two ltod values with - (symbol form of sub)",
+      "criterion": "ltod#11:30:00 - ltod#10:00:00 が ltime 型の lt#1h30m になる",
+      "criterion_en": "ltod#11:30:00 - ltod#10:00:00 gives the ltime value lt#1h30m",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_times_of_day",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_ltod_ltod_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_dt_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dt から time を引く - による減算（sub の記号の形）",
+      "title_en": "Subtraction of a time from a dt with - (symbol form of sub)",
+      "criterion": "dt#2020-01-02-01:00:00 - t#2h が dt 型の dt#2020-01-01-23:00:00 になる",
+      "criterion_en": "dt#2020-01-02-01:00:00 - t#2h gives the dt value dt#2020-01-01-23:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_duration_from_dt",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_dt_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_ldt_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ldt から ltime を引く - による減算（sub の記号の形）",
+      "title_en": "Subtraction of an ltime from an ldt with - (symbol form of sub)",
+      "criterion": "ldt#2020-01-02-01:00:00 - lt#2h が ldt 型の ldt#2020-01-01-23:00:00 になる",
+      "criterion_en": "ldt#2020-01-02-01:00:00 - lt#2h gives the ldt value ldt#2020-01-01-23:00:00",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_duration_from_dt",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_ldt_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_dt_dt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dt どうしの - による差（sub の記号の形）",
+      "title_en": "Difference of two dt values with - (symbol form of sub)",
+      "criterion": "dt#2020-01-02-00:00:00 - dt#2020-01-01-12:00:00 が time 型の t#12h になる",
+      "criterion_en": "dt#2020-01-02-00:00:00 - dt#2020-01-01-12:00:00 gives the time value t#12h",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_dates_and_times",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_dt_dt_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.sub_ldt_ldt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ldt どうしの - による差（sub の記号の形）",
+      "title_en": "Difference of two ldt values with - (symbol form of sub)",
+      "criterion": "ldt#2020-01-02-00:00:00 - ldt#2020-01-01-12:00:00 が ltime 型の lt#12h になる",
+      "criterion_en": "ldt#2020-01-02-00:00:00 - ldt#2020-01-01-12:00:00 gives the ltime value lt#12h",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.sub.sub_dates_and_times",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.sub.sub_ldt_ldt_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.add_sub.mixed_int_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数と実数を混ぜた加減算（3 + 1.5 など）",
+      "title_en": "Addition or subtraction that mixes an integer and a real (3 + 1.5)",
+      "criterion": "i : int := 3; r : real; で r := i + 1.5; を書け、r が 4.5 になる",
+      "criterion_en": "With i : int := 3; r : real;, r := i + 1.5; is accepted and r becomes 4.5",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_duration_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "time 型どうしの + の結果が time の範囲を超えたときのエラー（a + b）",
+      "title_en": "Error when + on two time values goes beyond the range of time (a + b)",
+      "criterion": "time の FB の入力 a、b がどちらも time の最大値の 3 分の 2 のとき、a + b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With both time inputs a and b of an FB at 2/3 of the largest time, a + b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_tod_time_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "tod に time を + で足して 24 時を超えたときのエラー（t + d）",
+      "title_en": "Error when tod + time passes midnight (t + d)",
+      "criterion": "tod の FB の入力 t、time の d に呼び出し側が tod#23:00:00 と t#2h を渡したとき、t + d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With tod#23:00:00 and t#2h given by the caller to the tod input t and the time input d of an FB, t + d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_tod_time_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "tod から time を - で引いて 0 時より前になったときのエラー（t - d）",
+      "title_en": "Error when tod - time goes before midnight (t - d)",
+      "criterion": "tod の FB の入力 t、time の d に呼び出し側が tod#01:00:00 と t#2h を渡したとき、t - d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With tod#01:00:00 and t#2h given by the caller to the tod input t and the time input d of an FB, t - d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_date_date_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "date どうしの - の差が time の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when the difference of two date values with - goes beyond the range of time (a - b)",
+      "criterion": "date の FB の入力 a、b の差が time の範囲より長いとき、time を返す a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With date inputs a and b of an FB further apart than time can hold, a - b (a time) is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_dt_dt_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "dt どうしの - の差が time の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when the difference of two dt values with - goes beyond the range of time (a - b)",
+      "criterion": "dt の FB の入力 a、b の差が time の範囲より長いとき、time を返す a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With dt inputs a and b of an FB further apart than time can hold, a - b (a time) is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_duration_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltime 型どうしの + の結果が ltime の範囲を超えたときのエラー（a + b）",
+      "title_en": "Error when + on two ltime values goes beyond the range of ltime (a + b)",
+      "criterion": "ltime の FB の入力 a、b がどちらも ltime の最大値の 3 分の 2 のとき、a + b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With both ltime inputs a and b of an FB at 2/3 of the largest ltime, a + b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_ltod_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltod に ltime を + で足して 24 時を超えたときのエラー（t + d）",
+      "title_en": "Error when ltod + ltime passes midnight (t + d)",
+      "criterion": "ltod の FB の入力 t、ltime の d に呼び出し側が ltod#23:00:00 と lt#2h を渡したとき、t + d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With ltod#23:00:00 and lt#2h given by the caller to the ltod input t and the ltime input d of an FB, t + d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_dt_time_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "dt に time を + で足して dt の範囲を超えたときのエラー（t + d）",
+      "title_en": "Error when dt + time goes beyond the range of dt (t + d)",
+      "criterion": "dt の FB の入力 t が dt の最大値の 1 時間前、time の d が t#2h のとき、t + d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With the dt input t of an FB one hour before the largest dt and the time input d = t#2h, t + d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_ldt_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ldt に ltime を + で足して ldt の範囲を超えたときのエラー（t + d）",
+      "title_en": "Error when ldt + ltime goes beyond the range of ldt (t + d)",
+      "criterion": "ldt の FB の入力 t、ltime の d に、和が ldt の最大値を超える値（ldt#2262-04-11-23:00:00 と lt#1h など）を呼び出し側が渡したとき、t + d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With the ldt input t and ltime input d of an FB summing past the largest ldt (such as ldt#2262-04-11-23:00:00, lt#1h), t + d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_duration_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "time 型どうしの - の結果が time の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when - on two time values goes beyond the range of time (a - b)",
+      "criterion": "time の FB の入力 a が time の最小値の 3 分の 2、b が最大値の 3 分の 2 のとき、a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With the time inputs of an FB a at 2/3 of the smallest and b at 2/3 of the largest time, a - b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_duration_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltime 型どうしの - の結果が ltime の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when - on two ltime values goes beyond the range of ltime (a - b)",
+      "criterion": "ltime の FB の入力 a が ltime の最小値の 3 分の 2、b が最大値の 3 分の 2 のとき、a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With the ltime inputs of an FB a at 2/3 of the smallest and b at 2/3 of the largest ltime, a - b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_ldate_ldate_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ldate どうしの - の差が ltime の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when the difference of two ldate values with - goes beyond the range of ltime (a - b)",
+      "criterion": "ldate の FB の入力 a、b に呼び出し側が ld#2200-01-01 と ld#1700-01-01 を渡したとき（差の約 500 年は ltime の上限の約 292 年より長い）、ltime を返す a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With ld#2200-01-01 and ld#1700-01-01 given to the ldate inputs a and b of an FB (500 years; ltime holds 292), a - b (an ltime) is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_ltod_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltod から ltime を - で引いて 0 時より前になったときのエラー（t - d）",
+      "title_en": "Error when ltod - ltime goes before midnight (t - d)",
+      "criterion": "ltod の FB の入力 t、ltime の d に呼び出し側が ltod#01:00:00 と lt#2h を渡したとき、t - d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With ltod#01:00:00 and lt#2h given by the caller to the ltod input t and the ltime input d of an FB, t - d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_tod_tod_out_of_range",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "tod どうしの - の差が time の範囲を超えたときの挙動（a - b）",
+      "title_en": "Behaviour when the difference of two tod values with - goes beyond the range of time (a - b)",
+      "criterion": "結果が型の範囲（製品ごとに違う）を超える。IEC 61131-3 ではエラーで、検出するか、どう動くかも製品ごとに違う。tod の FB の入力 a、b に tod#01:00:00 と tod#23:00:00 を渡したとき、a - b はどうなるか。差の -22 時間は、time が負の値を持たないなら範囲外、持てるなら範囲内（other とし、notes にそう書く）",
+      "criterion_en": "Out of time's range: an IEC 61131-3 error; range and detection vary by product. a - b for FB inputs tod#01:00:00, tod#23:00:00 (-22h: out of unsigned time)? Signed: other, say so in notes",
+      "choices": [
+        "wrap",
+        "saturate",
+        "error",
+        "other"
+      ],
+      "choice_labels": {
+        "wrap": "折り返す（あふれた桁を捨てる）",
+        "saturate": "time の最大・最小値で止まる",
+        "error": "エラーになる"
+      },
+      "choice_labels_en": {
+        "wrap": "wraps around",
+        "saturate": "stops at the time limit",
+        "error": "error"
+      },
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_dt_time_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "dt から time を - で引いて dt の範囲を下回ったときのエラー（t - d）",
+      "title_en": "Error when dt - time goes below the range of dt (t - d)",
+      "criterion": "dt の FB の入力 t が dt の最小値の 1 時間後、time の d が t#2h のとき、t - d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With the dt input t of an FB one hour after the smallest dt and the time input d = t#2h, t - d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_ldt_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ldt から ltime を - で引いて ldt の範囲を下回ったときのエラー（t - d）",
+      "title_en": "Error when ldt - ltime goes below the range of ldt (t - d)",
+      "criterion": "ldt の FB の入力 t、ltime の d に、差が ldt の最小値を下回る値（ldt#1677-09-21-00:30:00 と lt#1h など）を呼び出し側が渡したとき、t - d がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With the ldt input t and ltime input d of an FB, t - d below the smallest ldt (such as ldt#1677-09-21-00:30:00, lt#1h), t - d is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_ldt_ldt_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ldt どうしの - の差が ltime の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when the difference of two ldt values with - goes beyond the range of ltime (a - b)",
+      "criterion": "ldt の FB の入力 a、b に呼び出し側が ldt#2200-01-01-00:00:00 と ldt#1700-01-01-00:00:00 を渡したとき（差の約 500 年は ltime の上限の約 292 年より長い）、ltime を返す a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With ldt#2200-01-01-00:00:00 and ldt#1700-01-01-00:00:00 given to the ldt inputs a and b of an FB (500 years), a - b (an ltime) is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.multiply",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号付き整数型の乗算演算子 *",
+      "title_en": "Multiplication operator * on signed integers",
+      "criterion": "符号付き整数型どうしを * で掛けられ、3 * 4 が 12、-3 * 4 が -12 になる",
+      "criterion_en": "Two signed integers can be multiplied with *: 3 * 4 gives 12 and -3 * 4 gives -12",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.mul_div_mod.operator_product"
+        },
+        {
+          "row": "stdfunc.arithmetic.extensible.multiplication",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.divide",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号付き整数型の除算演算子 /",
+      "title_en": "Division operator / on signed integers",
+      "criterion": "符号付き整数型どうしを / で割れ、10 / 3 が 3、-10 / 2 が -5 になる",
+      "criterion_en": "Two signed integers can be divided with /: 10 / 3 gives 3 and -10 / 2 gives -5",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.mul_div_mod.operator_quotient"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.division",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.modulo",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号付き整数型の剰余演算子 mod",
+      "title_en": "Modulo operator mod on signed integers",
+      "criterion": "符号付き整数型どうしの剰余を mod で求められ、10 mod 3 が 1 になる",
+      "criterion_en": "The remainder of two signed integers can be computed with mod: 10 mod 3 gives 1",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.mul_div_mod.operator_remainder"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.remainder",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.unsigned_integer",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "符号なし整数型の * ・ / ・ mod",
+      "title_en": "*, / and mod on unsigned integers",
+      "criterion": "符号なし整数型どうしで、uint#300 * uint#200 が uint#60000、uint#60000 / uint#7 が uint#8571、uint#60000 mod uint#7 が uint#3 になる",
+      "criterion_en": "On two unsigned integers, uint#300 * uint#200 gives uint#60000, uint#60000 / uint#7 gives uint#8571 and uint#60000 mod uint#7 gives uint#3",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実数型の * ・ / による乗除算",
+      "title_en": "Multiplication and division of reals with * and /",
+      "criterion": "実数型どうしを * と / で計算でき、1.5 * 2.0 が 3.0、7.5 / 2.0 が 3.75 になる",
+      "criterion_en": "Two reals can be multiplied and divided: 1.5 * 2.0 gives 3.0 and 7.5 / 2.0 gives 3.75",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.integer_division_truncation",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "整数の除算のゼロ方向への切り捨て",
+      "title_en": "Integer division rounds toward zero",
+      "criterion": "-9 / 4 が -2、9 / 4 が 2 になる",
+      "criterion_en": "-9 / 4 gives -2 and 9 / 4 gives 2",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.mul_div_mod.operator_quotient"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.division",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.modulo_sign",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "負のオペランドに対する mod の結果",
+      "title_en": "Result of mod with negative operands",
+      "criterion": "-7 mod 2 が -1 になり、a mod b が a - (a / b) * b と一致する",
+      "criterion_en": "-7 mod 2 gives -1, and a mod b equals a - (a / b) * b",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.mul_div_mod.operator_remainder"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.remainder",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.multiply_duration",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "time と数値の * による乗算（mul の記号の形）",
+      "title_en": "Multiplication of a time by a number with * (symbol form of mul)",
+      "criterion": "t#2s * 3 が time 型の t#6s になる",
+      "criterion_en": "t#2s * 3 gives the time value t#6s",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.mul_div.mul_duration_by_number",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.mul_div.mul_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.multiply_duration_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltime と数値の * による乗算（mul の記号の形）",
+      "title_en": "Multiplication of an ltime by a number with * (symbol form of mul)",
+      "criterion": "lt#2s * 3 が ltime 型の lt#6s になる",
+      "criterion_en": "lt#2s * 3 gives the ltime value lt#6s",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.mul_div.mul_duration_by_number",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.mul_div.mul_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.divide_duration_number",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "time を数値で割る / による除算（div の記号の形）",
+      "title_en": "Division of a time by a number with / (symbol form of div)",
+      "criterion": "t#6s / 3 が time 型の t#2s になる",
+      "criterion_en": "t#6s / 3 gives the time value t#2s",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.mul_div.div_duration_by_number",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.mul_div.div_time_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.divide_duration_number_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltime を数値で割る / による除算（div の記号の形）",
+      "title_en": "Division of an ltime by a number with / (symbol form of div)",
+      "criterion": "lt#6s / 3 が ltime 型の lt#2s になる",
+      "criterion_en": "lt#6s / 3 gives the ltime value lt#2s",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.mul_div.div_duration_by_number",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.mul_div.div_ltime_function",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.divide_duration_duration",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "time どうしの / による除算で lint の商を得る（div の記号の形）",
+      "title_en": "Division of two time values with / giving a lint quotient (symbol form of div)",
+      "criterion": "t#8s / t#3s が lint 型の 2 に、t#-8s / t#3s が -2 になる",
+      "criterion_en": "t#8s / t#3s gives the lint value 2 and t#-8s / t#3s gives -2",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.mul_div.div_durations_to_lint",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.mul_div.div_time_lint_result",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.divide_duration_duration_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ltime どうしの / による除算で lint の商を得る（div の記号の形）",
+      "title_en": "Division of two ltime values with / giving a lint quotient (symbol form of div)",
+      "criterion": "lt#8s / lt#3s が lint 型の 2 に、lt#-8s / lt#3s が -2 になる",
+      "criterion_en": "lt#8s / lt#3s gives the lint value 2 and lt#-8s / lt#3s gives -2",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.time.mul_div.div_durations_to_lint",
+          "aspect": "s"
+        },
+        {
+          "row": "stdfunc.time.mul_div.div_ltime_lint_result",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.mul_div_mod.integer_division_by_zero",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数を演算子 / で 0 で割ったときのエラー（a / b で b が 0）",
+      "title_en": "Error when an integer is divided by 0 with the operator / (a / b with b = 0)",
+      "criterion": "int の FB の入力 a、b に呼び出し側が 5 と 0 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 5 and 0 given by the caller to the int inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.modulo_by_zero",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "演算子 mod の右辺が 0 のときのエラー（a mod b で b が 0）",
+      "title_en": "Error for the operator mod with 0 on the right (a mod b with b = 0)",
+      "criterion": "int の FB の入力 a、b に呼び出し側が 5 と 0 を渡したとき、a mod b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 5 and 0 given by the caller to the int inputs a and b of an FB, a mod b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.integer_division_literal_zero",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数を演算子 / で整数リテラルの 0 で割ったときのエラー（iv / 0）",
+      "title_en": "Error when an integer is divided by the literal 0 with / (iv / 0)",
+      "criterion": "int の FB の入力 iv を整数リテラルの 0 で割るとき、iv / 0 がエラーになる（コンパイル時でも実行時でもよい）",
+      "criterion_en": "With the int input iv of an FB divided by the integer literal 0, iv / 0 is an error (when compiling or at run time)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.modulo_literal_zero",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "演算子 mod の右辺が整数リテラルの 0 のときのエラー（iv mod 0）",
+      "title_en": "Error for mod with the literal 0 on the right (iv mod 0)",
+      "criterion": "int の FB の入力 iv に整数リテラルの 0 で mod を使うとき、iv mod 0 がエラーになる（コンパイル時でも実行時でもよい）",
+      "criterion_en": "With the int input iv of an FB and the integer literal 0 on the right of mod, iv mod 0 is an error (when compiling or at run time)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.multiply_duration_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "time と数値の * の結果が time の範囲を超えたときのエラー（t * n）",
+      "title_en": "Error when time * number goes beyond the range of time (t * n)",
+      "criterion": "time の FB の入力 t に time の最大値の 3 分の 2、dint の n に 2 を渡したとき、t * n がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 2/3 of the largest time given to the FB input t (time) and 2 to n (dint), t * n is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.div_duration_number_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "time を数値で割る / の結果が time の範囲を超えたときのエラー（t / n）",
+      "title_en": "Error when time / number goes beyond the range of time (t / n)",
+      "criterion": "time の FB の入力 t、real の n に呼び出し側が time の最大値の 3 分の 2 と 0.5 を渡したとき、t / n がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 2/3 of the largest time and 0.5 given to the time input t and the real input n of an FB, t / n is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.mul_duration_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltime と数値の * の結果が ltime の範囲を超えたときのエラー（t * n）",
+      "title_en": "Error when ltime * number goes beyond the range of ltime (t * n)",
+      "criterion": "ltime の FB の入力 t、dint の n に呼び出し側が lt#1d と 1000000 を渡したとき（約 2700 年で、ltime の上限の約 292 年より長い）、t * n がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With lt#1d and 1000000 given to the ltime input t and the dint input n of an FB (about 2700 years), t * n is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.div_duration_ltime_out_of_range",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ltime を数値で割る / の結果が ltime の範囲を超えたときのエラー（t / n）",
+      "title_en": "Error when ltime / number goes beyond the range of ltime (t / n)",
+      "criterion": "ltime の FB の入力 t、lreal の n に呼び出し側が ltime の最大値の 3 分の 2 と 0.5 を渡したとき、t / n がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 2/3 of the largest ltime and 0.5 given to the ltime input t and the lreal input n of an FB, t / n is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.expt.power",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "べき乗演算子 **",
+      "title_en": "Exponentiation operator **",
+      "criterion": "実数の底に ** を使え、4.0 ** 0.5 が 2.0、2.0 ** (-3) が 0.125 になる",
+      "criterion_en": "** works with a real base: 4.0 ** 0.5 gives 2.0 and 2.0 ** (-3) gives 0.125",
+      "page": "index",
+      "section": "operators.expt",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.expt.operator_power"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.exponentiation",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.expt.left_associative",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "** の左結合",
+      "title_en": "Left associativity of **",
+      "criterion": "2.0 ** 3 ** 2 が (2.0 ** 3) ** 2 として計算され 64.0 になる",
+      "criterion_en": "2.0 ** 3 ** 2 is computed as (2.0 ** 3) ** 2 and gives 64.0",
+      "page": "index",
+      "section": "operators.expt",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.expt.operator_power"
+        },
+        {
+          "row": "stdfunc.arithmetic.non_extensible.exponentiation",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.expt.integer_base",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "整数を底とする **",
+      "title_en": "** with an integer base",
+      "criterion": "2 ** 3 のように整数の底に ** を書け、結果が 8 になる",
+      "criterion_en": "** accepts an integer base, as in 2 ** 3, and the result is 8",
+      "page": "index",
+      "section": "operators.expt",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.expt.negative_base_fraction",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "負の底と小数の指数（-2.0 ** 0.5 など）のエラー",
+      "title_en": "Error for a negative base with a fractional exponent (-2.0 ** 0.5)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が -2.0 と 0.5 を渡し、r := a ** b; を実行するとエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With -2.0 and 0.5 given by the caller to the real inputs a and b of an FB, r := a ** b; is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.expt",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.expt.zero_to_zero",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "0 ** 0 のエラー",
+      "title_en": "Error for 0 ** 0",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 0.0 と 0.0 を渡し、r := a ** b; を実行するとエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 0.0 and 0.0 given by the caller to the real inputs a and b of an FB, r := a ** b; is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.expt",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.expt.zero_negative_exponent",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "演算子 ** で底 0.0 に負の指数を与えたときのエラー",
+      "title_en": "Error for ** with base 0.0 and a negative exponent",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 0.0 と -1.0 を渡したとき、a ** b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 0.0 and -1.0 given by the caller to the real inputs a and b of an FB, a ** b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.expt",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.gt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 >（符号付き整数）",
+      "title_en": "Comparison operator > (signed integers)",
+      "criterion": "符号付き整数型の値どうしで a > b が bool を返し、5 > 5 が false、6 > 5 が true になる",
+      "criterion_en": "a > b on signed integer values returns a bool: 5 > 5 gives false and 6 > 5 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.gt.comparison_greater",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.gt_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 >（符号なし整数）",
+      "title_en": "Comparison operator > (unsigned integers)",
+      "criterion": "符号なし整数型の値どうしで a > b が bool を返し、uint#5 > uint#5 が false、uint#6 > uint#5 が true になる",
+      "criterion_en": "a > b on unsigned integer values returns a bool: uint#5 > uint#5 gives false and uint#6 > uint#5 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.gt.comparison_greater",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.ge",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 >=（符号付き整数）",
+      "title_en": "Comparison operator >= (signed integers)",
+      "criterion": "符号付き整数型の値どうしで a >= b が bool を返し、3 >= 5 が false、5 >= 5 が true になる",
+      "criterion_en": "a >= b on signed integer values returns a bool: 3 >= 5 gives false and 5 >= 5 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.ge.comparison_greater_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.ge_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 >=（符号なし整数）",
+      "title_en": "Comparison operator >= (unsigned integers)",
+      "criterion": "符号なし整数型の値どうしで a >= b が bool を返し、uint#3 >= uint#5 が false、uint#5 >= uint#5 が true になる",
+      "criterion_en": "a >= b on unsigned integer values returns a bool: uint#3 >= uint#5 gives false and uint#5 >= uint#5 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.ge.comparison_greater_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.le",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 <=（符号付き整数）",
+      "title_en": "Comparison operator <= (signed integers)",
+      "criterion": "符号付き整数型の値どうしで a <= b が bool を返し、5 <= 5 が true、6 <= 5 が false になる",
+      "criterion_en": "a <= b on signed integer values returns a bool: 5 <= 5 gives true and 6 <= 5 gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.le.comparison_less_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.le_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 <=（符号なし整数）",
+      "title_en": "Comparison operator <= (unsigned integers)",
+      "criterion": "符号なし整数型の値どうしで a <= b が bool を返し、uint#5 <= uint#5 が true、uint#6 <= uint#5 が false になる",
+      "criterion_en": "a <= b on unsigned integer values returns a bool: uint#5 <= uint#5 gives true and uint#6 <= uint#5 gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.le.comparison_less_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.lt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 <（符号付き整数）",
+      "title_en": "Comparison operator < (signed integers)",
+      "criterion": "符号付き整数型の値どうしで a < b が bool を返し、3 < 5 が true、5 < 5 が false になる",
+      "criterion_en": "a < b on signed integer values returns a bool: 3 < 5 gives true and 5 < 5 gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.lt.comparison_less",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.lt_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "比較演算子 <（符号なし整数）",
+      "title_en": "Comparison operator < (unsigned integers)",
+      "criterion": "符号なし整数型の値どうしで a < b が bool を返し、uint#3 < uint#5 が true、uint#5 < uint#5 が false になる",
+      "criterion_en": "a < b on unsigned integer values returns a bool: uint#3 < uint#5 gives true and uint#5 < uint#5 gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.comparison.operator_ordering"
+        },
+        {
+          "row": "stdfunc.lt.comparison_less",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.comparison.real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実数型の大小比較",
+      "title_en": "Ordering comparison of real values",
+      "criterion": "実数型（real・lreal）の値どうしで 1.5 < 2.5 が true、2.5 <= 1.5 が false になる",
+      "criterion_en": "On real values (real and lreal), 1.5 < 2.5 gives true and 2.5 <= 1.5 gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.bool",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool の大小比較",
+      "title_en": "Ordering comparison of bool values",
+      "criterion": "bool の値どうしで false < true が true、true <= false が false になる",
+      "criterion_en": "On bool values, false < true gives true and true <= false gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.duration_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "持続時間型の大小比較（time）",
+      "title_en": "Ordering comparison of durations (time)",
+      "criterion": "t#1s < t#2s が true、t#2s <= t#1s が false になる",
+      "criterion_en": "t#1s < t#2s gives true and t#2s <= t#1s gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.duration_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "持続時間型の大小比較（ltime）",
+      "title_en": "Ordering comparison of durations (ltime)",
+      "criterion": "lt#1s < lt#2s が true、lt#2s <= lt#1s が false になる",
+      "criterion_en": "lt#1s < lt#2s gives true and lt#2s <= lt#1s gives false",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字列の文字コード順の大小比較",
+      "title_en": "Ordering comparison of strings by character code",
+      "criterion": "文字コードの順に比べ、'pqr' < 'pqs' が true になる",
+      "criterion_en": "Strings are compared by character codes: 'pqr' < 'pqs' gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.string_unequal_length",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長さの違う文字列の比較",
+      "title_en": "Comparison of strings of different lengths",
+      "criterion": "'pqr' < 'pqrs' が true、'Y' > 'XY' が true、'XY' > 'XAB' が true になる",
+      "criterion_en": "'pqr' < 'pqrs' gives true, 'Y' > 'XY' gives true and 'XY' > 'XAB' gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.wstring",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "wstring の文字コード順の大小比較",
+      "title_en": "Ordering comparison of wstring values by character code",
+      "criterion": "wstring の値を文字コードの順に比べ、\"pqr\" < \"pqs\" が true になる",
+      "criterion_en": "wstring values are compared by character codes: \"pqr\" < \"pqs\" gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.char",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字型 char の大小比較",
+      "title_en": "Ordering comparison of char values",
+      "criterion": "文字コードの順に比べ、char#'a' < char#'b' が true になる",
+      "criterion_en": "char values are compared by character codes: char#'a' < char#'b' gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.wchar",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字型 wchar の大小比較",
+      "title_en": "Ordering comparison of wchar values",
+      "criterion": "文字コードの順に比べ、wchar#\"a\" < wchar#\"b\" が true になる",
+      "criterion_en": "wchar values are compared by character codes: wchar#\"a\" < wchar#\"b\" gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.bit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット列型の大小比較",
+      "title_en": "Ordering comparison of bit strings",
+      "criterion": "word#16#8000 > word#16#0001 が true になる（符号なし整数として比べる）",
+      "criterion_en": "word#16#8000 > word#16#0001 gives true (compared as unsigned integers)",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.bit_string_mixed_width",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "幅の違うビット列型の大小比較",
+      "title_en": "Ordering comparison of bit strings of different widths",
+      "criterion": "byte#16#FF < word#16#0100 が true になる（短い方の上位を 0 とみなして比べる）",
+      "criterion_en": "byte#16#FF < word#16#0100 gives true (the shorter bit string compares as if padded with leading zeros)",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.date_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "日付型 date の比較",
+      "title_en": "Comparison of date values",
+      "criterion": "d#2020-01-01 < d#2020-01-02 が true になる",
+      "criterion_en": "d#2020-01-01 < d#2020-01-02 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.tod",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "時刻型 tod の比較",
+      "title_en": "Comparison of tod values",
+      "criterion": "tod#10:00:00 < tod#11:00:00 が true になる",
+      "criterion_en": "tod#10:00:00 < tod#11:00:00 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.dt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "日付時刻型 dt の比較",
+      "title_en": "Comparison of dt values",
+      "criterion": "dt#2020-01-01-00:00:00 < dt#2020-01-01-00:00:01 が true になる",
+      "criterion_en": "dt#2020-01-01-00:00:00 < dt#2020-01-01-00:00:01 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.long_date_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長い日付型 ldate の比較",
+      "title_en": "Comparison of ldate values",
+      "criterion": "ld#2020-01-01 < ld#2020-01-02 が true になる",
+      "criterion_en": "ld#2020-01-01 < ld#2020-01-02 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.ltod",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長い時刻型 ltod の比較",
+      "title_en": "Comparison of ltod values",
+      "criterion": "ltod#10:00:00 < ltod#11:00:00 が true になる",
+      "criterion_en": "ltod#10:00:00 < ltod#11:00:00 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.ldt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長い日付時刻型 ldt の比較",
+      "title_en": "Comparison of ldt values",
+      "criterion": "ldt#2020-01-01-00:00:00 < ldt#2020-01-01-00:00:01 が true になる",
+      "criterion_en": "ldt#2020-01-01-00:00:00 < ldt#2020-01-01-00:00:01 gives true",
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.real_rounding",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "実数の計算誤差が比較結果に与える影響（(1.0 / 41.0 * 41.0) = 1.0 など）",
+      "title_en": "Effect of real rounding on comparison results, for example (1.0 / 41.0 * 41.0) = 1.0",
+      "criterion": "real の FB の入力 a、b に 1.0、41.0 を渡したとき、(a / b * b) = a が true なら equal、false なら not_equal、受け付けないかほかの結果なら other（結果を notes に書く）",
+      "criterion_en": "(a / b * b) = a for real FB inputs a and b set to 1.0 and 41.0: true: equal; false: not_equal; refused or another result: other (say what in notes)",
+      "choices": [
+        "equal",
+        "not_equal",
+        "other"
+      ],
+      "choice_labels": {
+        "equal": "等しい（true）",
+        "not_equal": "等しくない（false）"
+      },
+      "choice_labels_en": {
+        "equal": "equal (true)",
+        "not_equal": "not equal (false)"
+      },
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.comparison.enum_ordering",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "列挙型の値の大小比較（<、> など）のエラー",
+      "title_en": "Error for ordering comparisons (<, > and so on) of enumerated values",
+      "criterion": "列挙型 Color (eRed, eGreen, eBlue) で Color#eRed < Color#eBlue と書くとコンパイルでエラーになる（IEC 61131-3 が列挙型の値に挙げる比較は = と <> だけ）",
+      "criterion_en": "Color#eRed < Color#eBlue with the enumerated type Color (eRed, eGreen, eBlue) is a compile error (IEC 61131-3 lists only = and <> for enumerated values)",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.comparison",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.eq",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "等価演算子 =（符号付き整数）",
+      "title_en": "Equality operator = (signed integers)",
+      "criterion": "符号付き整数型の値どうしを = で比べられ、5 = 5 が true、5 = 6 が false になる",
+      "criterion_en": "Signed integer values can be compared with =: 5 = 5 gives true and 5 = 6 gives false",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.equality.operator_equality"
+        },
+        {
+          "row": "stdfunc.eq.comparison_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.equality.eq_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "等価演算子 =（符号なし整数）",
+      "title_en": "Equality operator = (unsigned integers)",
+      "criterion": "符号なし整数型の値どうしを = で比べられ、uint#5 = uint#5 が true、uint#5 = uint#6 が false になる",
+      "criterion_en": "Unsigned integer values can be compared with =: uint#5 = uint#5 gives true and uint#5 = uint#6 gives false",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.equality.operator_equality"
+        },
+        {
+          "row": "stdfunc.eq.comparison_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.equality.ne",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "不等価演算子 <>（符号付き整数）",
+      "title_en": "Inequality operator <> (signed integers)",
+      "criterion": "符号付き整数型の値どうしを <> で比べられ、5 <> 6 が true、5 <> 5 が false になる",
+      "criterion_en": "Signed integer values can be compared with <>: 5 <> 6 gives true and 5 <> 5 gives false",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.equality.operator_inequality"
+        },
+        {
+          "row": "stdfunc.ne.comparison_not_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.equality.ne_unsigned",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "不等価演算子 <>（符号なし整数）",
+      "title_en": "Inequality operator <> (unsigned integers)",
+      "criterion": "符号なし整数型の値どうしを <> で比べられ、uint#5 <> uint#6 が true、uint#5 <> uint#5 が false になる",
+      "criterion_en": "Unsigned integer values can be compared with <>: uint#5 <> uint#6 gives true and uint#5 <> uint#5 gives false",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.equality.operator_inequality"
+        },
+        {
+          "row": "stdfunc.ne.comparison_not_equal",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.equality.real",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実数型の値の = ・ <> による比較",
+      "title_en": "Comparison of real values with = and <>",
+      "criterion": "実数型（real・lreal）の値どうしで 1.5 = 1.5 が true、1.5 <> 2.5 が true になる",
+      "criterion_en": "On real values (real and lreal), 1.5 = 1.5 gives true and 1.5 <> 2.5 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.bool",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool の値の = ・ <> による比較",
+      "title_en": "Comparison of bool values with = and <>",
+      "criterion": "bool の値どうしで true = true が true、true <> false が true になる",
+      "criterion_en": "On bool values, true = true gives true and true <> false gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.bit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット列型の値の = ・ <> による比較",
+      "title_en": "Comparison of bit strings with = and <>",
+      "criterion": "word#16#00FF = word#16#00FF が true、word#16#00FF <> word#16#0F0F が true になる",
+      "criterion_en": "word#16#00FF = word#16#00FF gives true and word#16#00FF <> word#16#0F0F gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.bit_string_mixed_width",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "幅の違うビット列型の値の = ・ <> による比較",
+      "title_en": "Comparison of bit strings of different widths with = and <>",
+      "criterion": "byte#16#FF = word#16#00FF が true、byte#16#FF <> word#16#01FF が true になる（短い方の上位を 0 とみなして比べる）",
+      "criterion_en": "byte#16#FF = word#16#00FF gives true and byte#16#FF <> word#16#01FF gives true (the shorter bit string compares as if padded with leading zeros)",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.duration_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "持続時間型の値の = ・ <> による比較（time）",
+      "title_en": "Comparison of durations with = and <> (time)",
+      "criterion": "t#1s = t#1000ms が true、t#1s <> t#2s が true になる",
+      "criterion_en": "t#1s = t#1000ms gives true and t#1s <> t#2s gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.duration_ltime",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "持続時間型の値の = ・ <> による比較（ltime）",
+      "title_en": "Comparison of durations with = and <> (ltime)",
+      "criterion": "lt#1s = lt#1000ms が true、lt#1s <> lt#2s が true になる",
+      "criterion_en": "lt#1s = lt#1000ms gives true and lt#1s <> lt#2s gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.date_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "日付型 date の値の = ・ <> による比較",
+      "title_en": "Comparison of date values with = and <>",
+      "criterion": "d#2020-01-01 = d#2020-01-01 が true になる",
+      "criterion_en": "d#2020-01-01 = d#2020-01-01 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.tod",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "時刻型 tod の値の = ・ <> による比較",
+      "title_en": "Comparison of tod values with = and <>",
+      "criterion": "tod#10:00:00 = tod#10:00:00 が true になる",
+      "criterion_en": "tod#10:00:00 = tod#10:00:00 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.dt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "日付時刻型 dt の値の = ・ <> による比較",
+      "title_en": "Comparison of dt values with = and <>",
+      "criterion": "dt#2020-01-01-00:00:00 <> dt#2020-01-01-00:00:01 が true になる",
+      "criterion_en": "dt#2020-01-01-00:00:00 <> dt#2020-01-01-00:00:01 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.long_date_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長い日付型 ldate の値の = ・ <> による比較",
+      "title_en": "Comparison of ldate values with = and <>",
+      "criterion": "ld#2020-01-01 = ld#2020-01-01 が true になる",
+      "criterion_en": "ld#2020-01-01 = ld#2020-01-01 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.ltod",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長い時刻型 ltod の値の = ・ <> による比較",
+      "title_en": "Comparison of ltod values with = and <>",
+      "criterion": "ltod#10:00:00 = ltod#10:00:00 が true になる",
+      "criterion_en": "ltod#10:00:00 = ltod#10:00:00 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.ldt",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "長い日付時刻型 ldt の値の = ・ <> による比較",
+      "title_en": "Comparison of ldt values with = and <>",
+      "criterion": "ldt#2020-01-01-00:00:00 <> ldt#2020-01-01-00:00:01 が true になる",
+      "criterion_en": "ldt#2020-01-01-00:00:00 <> ldt#2020-01-01-00:00:01 gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字列（string）の値の = ・ <> による比較",
+      "title_en": "Comparison of string values with = and <>",
+      "criterion": "'pqr' = 'pqr' が true、'pqr' <> 'pqs' が true になる",
+      "criterion_en": "'pqr' = 'pqr' gives true and 'pqr' <> 'pqs' gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.wstring",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "wstring の値の = ・ <> による比較",
+      "title_en": "Comparison of wstring values with = and <>",
+      "criterion": "\"pqr\" = \"pqr\" が true、\"pqr\" <> \"pqs\" が true になる",
+      "criterion_en": "\"pqr\" = \"pqr\" gives true and \"pqr\" <> \"pqs\" gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.char",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字型 char の値の = ・ <> による比較",
+      "title_en": "Comparison of char values with = and <>",
+      "criterion": "char#'a' = char#'a' が true になる",
+      "criterion_en": "char#'a' = char#'a' gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.wchar",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字型 wchar の値の = ・ <> による比較",
+      "title_en": "Comparison of wchar values with = and <>",
+      "criterion": "wchar#\"a\" <> wchar#\"b\" が true になる",
+      "criterion_en": "wchar#\"a\" <> wchar#\"b\" gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.enum_eq",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "列挙型の値の = による比較",
+      "title_en": "Comparison of enumerated values with =",
+      "criterion": "Color#eRed = Color#eGreen が false、同じ列挙子どうしが true になる",
+      "criterion_en": "Color#eRed = Color#eGreen gives false and two equal enumerated values give true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.enum.eq_enumeration_values",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.equality.enum_ne",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "列挙型の値の <> による比較",
+      "title_en": "Comparison of enumerated values with <>",
+      "criterion": "Color#eRed <> Color#eGreen が true になる",
+      "criterion_en": "Color#eRed <> Color#eGreen gives true",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "stdfunc.enum.ne_enumeration_values",
+          "aspect": "s"
+        }
+      ]
+    },
+    {
+      "id": "operators.equality.multi_element",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "構造体どうしの = による比較",
+      "title_en": "Comparison of structures with =",
+      "criterion": "同じ型の構造体変数どうしを = で比べられ、全メンバの値が等しいときだけ true になる",
+      "criterion_en": "Two structured variables of the same type can be compared with =; the result is true only when every member is equal",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.array",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "配列どうしの = による比較",
+      "title_en": "Comparison of arrays with =",
+      "criterion": "同じ型の配列 a1、a2 で、全要素が等しいとき a1 = a2 が true、1 つでも違うと false になる",
+      "criterion_en": "For two arrays a1 and a2 of the same type, a1 = a2 gives true when all elements are equal and false when one differs",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.equality.fb_instance",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "FB インスタンスどうしの = ・ <> による比較の扱い",
+      "title_en": "Handling of = and <> between function_block instances",
+      "criterion": "同じ FB 型のインスタンス f1、f2（中の値は同じ）で b1 := f1 = f2; と b2 := f1 = f1; をビルドして実行する。エラーなら rejected、b1 が false で b2 が true なら identity、b1 も b2 も true なら state、それ以外は other",
+      "criterion_en": "Instances f1 and f2 of one FB type (same contents): build and run b1 := f1 = f2; and b2 := f1 = f1;. An error: rejected; b1 false and b2 true: identity; both true: state; else other",
+      "choices": [
+        "rejected",
+        "identity",
+        "state",
+        "other"
+      ],
+      "choice_labels": {
+        "rejected": "エラーになる",
+        "identity": "同じインスタンスかを比べる",
+        "state": "中の値を比べる"
+      },
+      "choice_labels_en": {
+        "rejected": "rejected",
+        "identity": "same instance",
+        "state": "compares the contents"
+      },
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.logical_not.bool",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool 値の論理否定 not",
+      "title_en": "Logical negation not on bool",
+      "criterion": "not true が false、not false が true になる",
+      "criterion_en": "not true gives false and not false gives true",
+      "page": "index",
+      "section": "operators.logical_not",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_not.operator_not"
+        }
+      ]
+    },
+    {
+      "id": "operators.logical_and_or_xor.and",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool 値の論理積 and",
+      "title_en": "Logical and on bool",
+      "criterion": "true and true だけが true、ほかの組み合わせが false になる",
+      "criterion_en": "true and true gives true; every other combination gives false",
+      "page": "index",
+      "section": "operators.logical_and_or_xor",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_and_or_xor.operator_and"
+        }
+      ]
+    },
+    {
+      "id": "operators.logical_and_or_xor.or",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool 値の論理和 or",
+      "title_en": "Logical or on bool",
+      "criterion": "false or false だけが false、ほかの組み合わせが true になる",
+      "criterion_en": "false or false gives false; every other combination gives true",
+      "page": "index",
+      "section": "operators.logical_and_or_xor",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_and_or_xor.operator_or"
+        }
+      ]
+    },
+    {
+      "id": "operators.logical_and_or_xor.xor",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool 値の排他的論理和 xor",
+      "title_en": "Logical xor on bool",
+      "criterion": "2 つの値が異なるときに true、同じときに false になる",
+      "criterion_en": "The result is true when the two values differ and false when they are equal",
+      "page": "index",
+      "section": "operators.logical_and_or_xor",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_and_or_xor.operator_xor"
+        }
+      ]
+    },
+    {
+      "id": "operators.logical_and_or_xor.and_then",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "短絡評価の論理積（and_then など）",
+      "title_en": "Short-circuit and (and_then and the like)",
+      "criterion": "製品の書き方で短絡評価の論理積を書くと、副作用のある f() と false との論理積は f を呼ばず、true との論理積は呼ぶ（例: false and_then f()）",
+      "criterion_en": "In the product's syntax, a short-circuit and of false and f() (f has a side effect) does not call f, and one of true and f() calls it (example: false and_then f())",
+      "page": "index",
+      "section": "operators.logical_and_or_xor",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.logical_and_or_xor.or_else",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "短絡評価の論理和（or_else など）",
+      "title_en": "Short-circuit or (or_else and the like)",
+      "criterion": "製品の書き方で短絡評価の論理和を書くと、副作用のある f() と true との論理和は f を呼ばず、false との論理和は呼ぶ（例: true or_else f()）",
+      "criterion_en": "In the product's syntax, a short-circuit or of true and f() (f has a side effect) does not call f, and one of false and f() calls it (example: true or_else f())",
+      "page": "index",
+      "section": "operators.logical_and_or_xor",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.logical_and_or_xor.evaluation",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "論理演算の評価方法（短絡評価か、両オペランドを評価するか）",
+      "title_en": "Evaluation of logical operations (short-circuit or both operands always evaluated)",
+      "criterion": "呼ぶたびに外部変数 cnt に 1 を足して true を返すファンクション f で b := false and f(); と b := true or f(); を実行する。どちらも cnt が増えなければ short_circuit、どちらも増えれば full_evaluation、片方だけ増える、または設定で変わるなら mixed",
+      "criterion_en": "f adds 1 to the external cnt and returns true. Run b := false and f(); and b := true or f();. cnt grows in neither: short_circuit; in both: full_evaluation; in only one, or a setting decides: mixed",
+      "choices": [
+        "short_circuit",
+        "full_evaluation",
+        "mixed"
+      ],
+      "choice_labels": {
+        "short_circuit": "短絡評価する",
+        "full_evaluation": "両方を必ず評価する",
+        "mixed": "両方の方式がある"
+      },
+      "choice_labels_en": {
+        "short_circuit": "short-circuit",
+        "full_evaluation": "both operands always",
+        "mixed": "both ways"
+      },
+      "page": "index",
+      "section": "operators.logical_and_or_xor",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.bitwise_not.bit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット列型のビット反転 not",
+      "title_en": "Bitwise complement not on bit strings",
+      "criterion": "not word#16#FF00 が word#16#00FF、not byte#2#0000_1111 が byte#2#1111_0000 になる",
+      "criterion_en": "not word#16#FF00 gives word#16#00FF and not byte#2#0000_1111 gives byte#2#1111_0000",
+      "page": "index",
+      "section": "operators.bitwise_not",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_not.operator_not"
+        }
+      ]
+    },
+    {
+      "id": "operators.bitwise_and_or_xor.and",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット列型のビット積 and",
+      "title_en": "Bitwise and on bit strings",
+      "criterion": "word#16#FF00 and word#16#F0F0 が word#16#F000 になる",
+      "criterion_en": "word#16#FF00 and word#16#F0F0 gives word#16#F000",
+      "page": "index",
+      "section": "operators.bitwise_and_or_xor",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_and_or_xor.operator_and"
+        }
+      ]
+    },
+    {
+      "id": "operators.bitwise_and_or_xor.or",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット列型のビット和 or",
+      "title_en": "Bitwise or on bit strings",
+      "criterion": "word#16#F0A0 or word#16#0C05 が word#16#FCA5 になる",
+      "criterion_en": "word#16#F0A0 or word#16#0C05 gives word#16#FCA5",
+      "page": "index",
+      "section": "operators.bitwise_and_or_xor",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_and_or_xor.operator_or"
+        }
+      ]
+    },
+    {
+      "id": "operators.bitwise_and_or_xor.xor",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット列型のビット排他的論理和 xor",
+      "title_en": "Bitwise xor on bit strings",
+      "criterion": "word#16#FF00 xor word#16#F0F0 が word#16#0FF0 になる",
+      "criterion_en": "word#16#FF00 xor word#16#F0F0 gives word#16#0FF0",
+      "page": "index",
+      "section": "operators.bitwise_and_or_xor",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.bitwise_and_or_xor.operator_xor"
+        }
+      ]
+    },
+    {
+      "id": "operators.bitwise_and_or_xor.mixed_width",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ビット幅の異なるビット列型どうしの演算",
+      "title_en": "Operations between bit strings of different widths",
+      "criterion": "w : word; で w := byte#16#0F or word#16#FFF0; を書け、w が 16#FFFF になる",
+      "criterion_en": "With w : word;, w := byte#16#0F or word#16#FFF0; is accepted and w becomes 16#FFFF",
+      "page": "index",
+      "section": "operators.bitwise_and_or_xor",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.byte_bit",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "byte 型変数のビットの部分アクセス（%X）",
+      "title_en": "Bit partial access on a byte variable (%X)",
+      "criterion": "byte 型の変数 v について v.%X0〜v.%X7 で各ビットを bool として読める",
+      "criterion_en": "For a byte variable v, v.%X0 to v.%X7 read each bit as a bool",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.byte_bit"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.word_bit",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "word 型変数のビットの部分アクセス（%X）",
+      "title_en": "Bit partial access on a word variable (%X)",
+      "criterion": "word 型の変数 v について v.%X0〜v.%X15 で各ビットを bool として読める",
+      "criterion_en": "For a word variable v, v.%X0 to v.%X15 read each bit as a bool",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.word_bit"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.dword_bit",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dword 型変数のビットの部分アクセス（%X）",
+      "title_en": "Bit partial access on a dword variable (%X)",
+      "criterion": "dword 型の変数 v について v.%X0〜v.%X31 で各ビットを bool として読める",
+      "criterion_en": "For a dword variable v, v.%X0 to v.%X31 read each bit as a bool",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.dword_bit"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.lword_bit",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "lword 型変数のビットの部分アクセス（%X）",
+      "title_en": "Bit partial access on an lword variable (%X)",
+      "criterion": "lword 型の変数 v について v.%X0〜v.%X63 で各ビットを bool として読める",
+      "criterion_en": "For an lword variable v, v.%X0 to v.%X63 read each bit as a bool",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.lword_bit"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.word_byte",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "word 型変数のバイトの部分アクセス（%B）",
+      "title_en": "Byte partial access on a word variable (%B)",
+      "criterion": "word 型の変数 v について v.%B0 が下位バイト、v.%B1 が上位バイトを byte として返す",
+      "criterion_en": "For a word variable v, v.%B0 returns the low byte and v.%B1 the high byte as byte values",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.word_byte"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.dword_byte",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dword 型変数のバイトの部分アクセス（%B）",
+      "title_en": "Byte partial access on a dword variable (%B)",
+      "criterion": "dword 型の変数 v について v.%B0〜v.%B3 で各バイトを byte として読める",
+      "criterion_en": "For a dword variable v, v.%B0 to v.%B3 read each byte as a byte value",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.dword_byte"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.lword_byte",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "lword 型変数のバイトの部分アクセス（%B）",
+      "title_en": "Byte partial access on an lword variable (%B)",
+      "criterion": "lword 型の変数 v について v.%B0〜v.%B7 で各バイトを byte として読める",
+      "criterion_en": "For an lword variable v, v.%B0 to v.%B7 read each byte as a byte value",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.lword_byte"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.dword_word",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "dword 型変数のワードの部分アクセス（%W）",
+      "title_en": "Word partial access on a dword variable (%W)",
+      "criterion": "dword 型の変数 v について v.%W0 と v.%W1 で各ワードを word として読める",
+      "criterion_en": "For a dword variable v, v.%W0 and v.%W1 read each half as a word value",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.dword_word"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.lword_word",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "lword 型変数のワードの部分アクセス（%W）",
+      "title_en": "Word partial access on an lword variable (%W)",
+      "criterion": "lword 型の変数 v について v.%W0〜v.%W3 で各ワードを word として読める",
+      "criterion_en": "For an lword variable v, v.%W0 to v.%W3 read each 16-bit part as a word value",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.lword_word"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.lword_dword",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "lword 型変数のダブルワードの部分アクセス（%D）",
+      "title_en": "Double word partial access on an lword variable (%D)",
+      "criterion": "lword 型の変数 v について v.%D0 と v.%D1 で各ダブルワードを dword として読める",
+      "criterion_en": "For an lword variable v, v.%D0 and v.%D1 read each 32-bit half as a dword value",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": [
+        {
+          "row": "operators.partial_access.lword_dword"
+        }
+      ]
+    },
+    {
+      "id": "operators.partial_access.bit_shorthand",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビットの部分アクセスの省略形（%X を省く）",
+      "title_en": "Short form of bit partial access without %X",
+      "criterion": "word 型の変数 v について v.6 が v.%X6 と同じビットを返す",
+      "criterion_en": "For a word variable v, v.6 returns the same bit as v.%X6",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.position_out_of_range_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型の幅を超えるビット位置の部分アクセスのエラー",
+      "title_en": "Error for a bit access beyond the width of the type",
+      "criterion": "word 型の変数 v に対する v.%X16 が拒否される",
+      "criterion_en": "For a word variable v, v.%X16 is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.byte_out_of_range_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "型の幅を超えるバイト位置の部分アクセスのエラー",
+      "title_en": "Error for a byte access beyond the width of the type",
+      "criterion": "word 型の変数 v に対する v.%B2 が拒否される",
+      "criterion_en": "For a word variable v, v.%B2 is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.direct_variable_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "直接表現変数への部分アクセスのエラー",
+      "title_en": "Error for a partial access on a directly represented variable",
+      "criterion": "%IW10.%X0 のように、直接表現変数に部分アクセスを書くと拒否される",
+      "criterion_en": "A partial access written on a directly represented variable, such as %IW10.%X0, is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.write_target",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "部分アクセスへの代入（v.%X0 := true など）",
+      "title_en": "Assignment to a partial access, such as v.%X0 := true",
+      "criterion": "w : word := 0; で w.%X0 := true; を書け、w が 16#0001 になる",
+      "criterion_en": "With w : word := 0;, w.%X0 := true; is accepted and w becomes 16#0001",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.on_literal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "ビット列リテラルに対する部分アクセス",
+      "title_en": "Partial access applied to a bit string literal",
+      "criterion": "b : bool; で b := word#16#0001.%X0; を書け、b が true になる",
+      "criterion_en": "With b : bool;, b := word#16#0001.%X0; is accepted and b is true",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.on_expression",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "式やファンクション呼び出しの結果に対する部分アクセス",
+      "title_en": "Partial access applied to the result of an expression or function call",
+      "criterion": "word の w1、w2 と word を返すファンクション f で、b := (w1 or w2).%X0; と b := f().%X0; の両方を書ける",
+      "criterion_en": "With word w1, w2 and a function f returning a word, both b := (w1 or w2).%X0; and b := f().%X0; are accepted",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.same_width",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "変数と同じ幅の部分アクセス（word 型の %W0）",
+      "title_en": "Partial access as wide as the variable (%W0 on a word)",
+      "criterion": "w : word; で w.%W0 を読む文を書け、w と同じ値になる",
+      "criterion_en": "With w : word;, a statement reading w.%W0 is accepted and gives the value of w",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.partial_access.same_width_lword",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "変数と同じ幅の部分アクセス（lword 型の %L0）",
+      "title_en": "Partial access as wide as the variable (%L0 on an lword)",
+      "criterion": "l : lword; で l.%L0 を読む文を書け、l と同じ値になる",
+      "criterion_en": "With l : lword;, a statement reading l.%L0 is accepted and gives the value of l",
+      "page": "index",
+      "section": "operators.partial_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.sizeof.variable",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "変数の大きさを返す演算子（sizeof など）",
+      "title_en": "Operator giving the size of a variable (sizeof and the like)",
+      "criterion": "製品の書き方で dint 型の変数 v の大きさ（バイト数）を求め、4 になれば yes（例: n := sizeof(v);）",
+      "criterion_en": "In the product's syntax, the size in bytes of a dint variable v is 4: yes (example: n := sizeof(v);)",
+      "page": "index",
+      "section": "operators.sizeof",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.assignment.chained",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "多重代入 a := b := 1",
+      "title_en": "Chained assignment a := b := 1",
+      "criterion": "x := y := 7; を受け付け、x と y の両方が 7 になる（IEC 61131-3 の文法にはない書き方）",
+      "criterion_en": "x := y := 7; is accepted and both x and y become 7 (not in the IEC 61131-3 syntax)",
+      "page": "index",
+      "section": "operators.assignment",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.max_dimensions",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "配列の最大次元数",
+      "title_en": "Maximum number of array dimensions",
+      "criterion": "1 つの配列の次元の数に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Dimensions of one array: a fixed number (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "operators.array_access",
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.max_elements",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "配列の最大要素数",
+      "title_en": "Maximum number of array elements",
+      "criterion": "1 つの配列の要素の数に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Elements of one array: a fixed number (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "operators.array_access",
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.max_index_range",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "添字の値の最大範囲",
+      "title_en": "Largest range of index values",
+      "criterion": "配列の添字の下限と上限に書ける値の範囲に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。範囲（2 つの数）は notes に書く",
+      "criterion_en": "Values allowed as bounds of an array subscript: a fixed range (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The range (two numbers) goes in notes",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "書ける範囲が決まっている",
+        "no_fixed_limit": "範囲の決まりなし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed range",
+        "no_fixed_limit": "no fixed range (memory only)"
+      },
+      "limit_range": true,
+      "page": "index",
+      "section": "operators.array_access",
+      "rows": []
+    },
+    {
+      "id": "operators.array_access.constant_bounds",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "定数式による添字の範囲",
+      "title_en": "Index bounds from constant expressions",
+      "criterion": "var constant n: int := 5; end_var の後に a: array[0..n - 1] of int; を宣言でき、upper_bound(a, 1) が 4 になる",
+      "criterion_en": "After var constant n: int := 5; end_var, a: array[0..n - 1] of int; compiles and upper_bound(a, 1) is 4",
+      "page": "index",
+      "section": "operators.array_access",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数の演算子 + の結果が型の範囲を超えたときのエラー（a + b）",
+      "title_en": "Error when integer + goes beyond the range of the type (a + b)",
+      "criterion": "sint の FB の入力 a、b に呼び出し側が 127 と 1 を渡したとき、a + b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 127 and 1 given by the caller to the sint inputs a and b of an FB, a + b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数の演算子 - の結果が型の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when integer - goes beyond the range of the type (a - b)",
+      "criterion": "sint の FB の入力 a、b に呼び出し側が -128 と 1 を渡したとき、a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With -128 and 1 given by the caller to the sint inputs a and b of an FB, a - b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.unsigned_add_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "符号なし整数の演算子 + の結果が型の範囲を超えたときのエラー（a + b）",
+      "title_en": "Error when unsigned integer + goes beyond the range of the type (a + b)",
+      "criterion": "usint の FB の入力 a、b に呼び出し側が 255 と 1 を渡したとき、a + b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 255 and 1 given by the caller to the usint inputs a and b of an FB, a + b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.unsigned_sub_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "符号なし整数の演算子 - の結果が型の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when unsigned integer - goes beyond the range of the type (a - b)",
+      "criterion": "usint の FB の入力 a、b に呼び出し側が 0 と 1 を渡したとき、a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 0 and 1 given by the caller to the usint inputs a and b of an FB, a - b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.constant_expression_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "定数だけの式の結果が型の範囲を超えたときのエラー（sint#127 + 1）",
+      "title_en": "Error for overflow in an expression of constants only (sint#127 + 1)",
+      "criterion": "si := sint#127 + 1;（si は sint）がエラーになる（コンパイル時でも実行時でもよい）",
+      "criterion_en": "si := sint#127 + 1; (si is sint) is an error (when compiling or at run time)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.mul_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数の演算子 * の結果が型の範囲を超えたときのエラー（a * b）",
+      "title_en": "Error when integer * goes beyond the range of the type (a * b)",
+      "criterion": "sint の FB の入力 a、b に呼び出し側が 100 と 2 を渡したとき、a * b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 100 and 2 given by the caller to the sint inputs a and b of an FB, a * b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.unsigned_mul_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "符号なし整数の演算子 * の結果が型の範囲を超えたときのエラー（a * b）",
+      "title_en": "Error when unsigned integer * goes beyond the range of the type (a * b)",
+      "criterion": "usint の FB の入力 a、b に呼び出し側が 100 と 3 を渡したとき、a * b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 100 and 3 given by the caller to the usint inputs a and b of an FB, a * b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.div_overflow",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "整数の演算子 / で型の最小値を -1 で割ったときのエラー（a / b）",
+      "title_en": "Error when integer / divides the smallest value of the type by -1 (a / b)",
+      "criterion": "sint の FB の入力 a、b に呼び出し側が -128 と -1 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With -128 and -1 given by the caller to the sint inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_overflow_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の演算子 + の結果が型の範囲を超えたときのエラー（a + b）",
+      "title_en": "Error when + on real goes beyond the type's range (a + b)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 3.0e38 と 3.0e38 を渡したとき、a + b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 3.0e38 and 3.0e38 given by the caller to the real inputs a and b of an FB, a + b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.add_overflow_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の演算子 + の結果が型の範囲を超えたときのエラー（a + b）",
+      "title_en": "Error when + on lreal goes beyond the type's range (a + b)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が 1.0e308 と 1.0e308 を渡したとき、a + b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e308 and 1.0e308 given by the caller to the lreal inputs a and b of an FB, a + b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_overflow_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の演算子 - の結果が型の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when - on real goes beyond the type's range (a - b)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が -3.0e38 と 3.0e38 を渡したとき、a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With -3.0e38 and 3.0e38 given by the caller to the real inputs a and b of an FB, a - b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.add_sub.sub_overflow_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の演算子 - の結果が型の範囲を超えたときのエラー（a - b）",
+      "title_en": "Error when - on lreal goes beyond the type's range (a - b)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が -1.0e308 と 1.0e308 を渡したとき、a - b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With -1.0e308 and 1.0e308 given by the caller to the lreal inputs a and b of an FB, a - b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.add_sub",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.mul_overflow_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の演算子 * の結果が型の範囲を超えたときのエラー（a * b）",
+      "title_en": "Error when * on real goes beyond the type's range (a * b)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 1.0e30 と 1.0e30 を渡したとき、a * b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e30 and 1.0e30 given by the caller to the real inputs a and b of an FB, a * b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.mul_overflow_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の演算子 * の結果が型の範囲を超えたときのエラー（a * b）",
+      "title_en": "Error when * on lreal goes beyond the type's range (a * b)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が 1.0e200 と 1.0e200 を渡したとき、a * b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e200 and 1.0e200 given by the caller to the lreal inputs a and b of an FB, a * b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.div_overflow_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の演算子 / の結果が型の範囲を超えたときのエラー（a / b）",
+      "title_en": "Error when / on real goes beyond the type's range (a / b)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 1.0e30 と 1.0e-30 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e30 and 1.0e-30 given by the caller to the real inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.div_overflow_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の演算子 / の結果が型の範囲を超えたときのエラー（a / b）",
+      "title_en": "Error when / on lreal goes beyond the type's range (a / b)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が 1.0e200 と 1.0e-200 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e200 and 1.0e-200 given by the caller to the lreal inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.nonzero_by_zero_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の 0 でない値を演算子 / で 0.0 で割ったときのエラー（a / b で a が 1.0、b が 0.0）",
+      "title_en": "Error when a non-zero real is divided by 0.0 with / (a / b, a = 1.0, b = 0.0)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 1.0 と 0.0 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0 and 0.0 given by the caller to the real inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.nonzero_by_zero_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の 0 でない値を演算子 / で 0.0 で割ったときのエラー（a / b で a が 1.0、b が 0.0）",
+      "title_en": "Error when a non-zero lreal is divided by 0.0 with / (a / b, a = 1.0, b = 0.0)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が 1.0 と 0.0 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0 and 0.0 given by the caller to the lreal inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.zero_by_zero_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の 0.0 を演算子 / で 0.0 で割ったときのエラー（a / b で a、b が 0.0）",
+      "title_en": "Error when a real 0.0 is divided by 0.0 with / (a / b, a = b = 0.0)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 0.0 と 0.0 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 0.0 and 0.0 given by the caller to the real inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.zero_by_zero_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の 0.0 を演算子 / で 0.0 で割ったときのエラー（a / b で a、b が 0.0）",
+      "title_en": "Error when an lreal 0.0 is divided by 0.0 with / (a / b, a = b = 0.0)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が 0.0 と 0.0 を渡したとき、a / b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 0.0 and 0.0 given by the caller to the lreal inputs a and b of an FB, a / b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.denormal",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "非正規化数になる演算の結果",
+      "title_en": "Results that fall into the denormalized range",
+      "criterion": "lreal の FB の入力 a、b に 1.0e-300 と 1.0e10 を渡したとき、a / b が 0 でない値（約 1.0e-310）なら gradual_underflow、0.0 なら flush_to_zero、それ以外は other",
+      "criterion_en": "An FB has lreal inputs a = 1.0e-300 and b = 1.0e10. a / b nonzero (about 1.0e-310): gradual_underflow; 0.0: flush_to_zero; anything else: other",
+      "choices": [
+        "gradual_underflow",
+        "flush_to_zero",
+        "other"
+      ],
+      "choice_labels": {
+        "gradual_underflow": "非正規化数を残す（0 でない）",
+        "flush_to_zero": "0.0 にする"
+      },
+      "choice_labels_en": {
+        "gradual_underflow": "gradual underflow (not 0)",
+        "flush_to_zero": "flushed to 0.0"
+      },
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.expt.expt_overflow_real",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "real の演算子 ** の結果が型の範囲を超えたときのエラー（a ** b）",
+      "title_en": "Error when ** on real goes beyond the type's range (a ** b)",
+      "criterion": "real の FB の入力 a、b に呼び出し側が 1.0e30 と 2.0 を渡したとき、a ** b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e30 and 2.0 given by the caller to the real inputs a and b of an FB, a ** b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.expt",
+      "rows": []
+    },
+    {
+      "id": "operators.expt.expt_overflow_lreal",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "lreal の演算子 ** の結果が型の範囲を超えたときのエラー（a ** b）",
+      "title_en": "Error when ** on lreal goes beyond the type's range (a ** b)",
+      "criterion": "lreal の FB の入力 a、b に呼び出し側が 1.0e200 と 2.0 を渡したとき、a ** b がエラー（実行の停止、eno が false、エラーのフラグなど）になる",
+      "criterion_en": "With 1.0e200 and 2.0 given by the caller to the lreal inputs a and b of an FB, a ** b is an error (execution stops, eno is false, an error flag, and the like)",
+      "page": "index",
+      "section": "operators.expt",
+      "rows": []
+    },
+    {
+      "id": "operators.mul_div_mod.number_times_duration",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "数値 * 持続時間（被演算子が逆順の乗算）",
+      "title_en": "Number times duration (multiplication with operands swapped)",
+      "criterion": "n : dint := 2; t : time; で t := n * t#1s; を書け、t が t#2s になる",
+      "criterion_en": "With n : dint := 2; t : time;, t := n * t#1s; is accepted and t becomes t#2s",
+      "page": "index",
+      "section": "operators.mul_div_mod",
+      "rows": []
+    },
+    {
+      "id": "operators.equality.reference_null",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照と null の = ・ <> による比較",
+      "title_en": "Comparison of a reference with null by = and <>",
+      "criterion": "r <> null や r = null が参照の有無に応じて true または false になる",
+      "criterion_en": "r <> null and r = null yield true or false depending on whether r designates something",
+      "page": "index",
+      "section": "operators.equality",
+      "group": null,
+      "rows": [
+        {
+          "row": "types.reference.null_comparison"
+        }
+      ]
+    }
+  ]
+}

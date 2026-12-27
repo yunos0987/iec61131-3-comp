@@ -1,0 +1,13 @@
+{
+  "products": {
+    "demo-full": [{"host": "docs.demo-full.example", "path_prefix": "/manual/", "query_params": ["id"]},
+                  {"host": "www.demo-full.example", "path_prefix": "/"}],
+    "demo-mixed": [{"host": "docs.demo-mixed.example", "path_prefix": "/manual/"},
+                   {"host": "www.demo-mixed.example", "path_prefix": "/"}],
+    "demo-sparse": [{"host": "www.demo-sparse.example", "path_prefix": "/news/"}],
+    "demo-variants": [{"host": "docs.demo-variants.example", "path_prefix": "/plc/"},
+                      {"host": "www.demo-variants.example", "path_prefix": "/"}],
+    "demo-versions": [{"host": "docs.demo-versions.example", "path_prefix": "/manual/"},
+                      {"host": "www.demo-versions.example", "path_prefix": "/release/"}]
+  }
+}

@@ -1,0 +1,3392 @@
+{
+  "area": "oop",
+  "title": "オブジェクト指向",
+  "title_en": "Object-oriented programming",
+  "items": [
+    {
+      "id": "oop.class.declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスの宣言",
+      "title_en": "Declaring a class",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、メンバ変数とメソッドを持つクラスを宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class with member variables and methods can be declared",
+      "page": "oo",
+      "section": "oop.class",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.class.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスの宣言（class 〜 end_class）",
+      "title_en": "Declaring a class (class ... end_class)",
+      "criterion": "class と end_class の間にメンバ変数とメソッドを持つクラスを宣言できる",
+      "criterion_en": "A class with member variables and methods can be declared between class and end_class",
+      "page": "oo",
+      "section": "oop.class",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.class.declaration"
+        }
+      ]
+    },
+    {
+      "id": "oop.class.instance_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラス型の変数の宣言",
+      "title_en": "Declaring a variable of a class type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラス型の変数を宣言でき、メンバ変数はクラスで決めた初期値で始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a variable of a class type can be declared, and its members start with the class defaults",
+      "page": "oo",
+      "section": "oop.class",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.class.instance",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "c: Counter; によるクラスのインスタンスの宣言",
+      "title_en": "Declaration of a class instance as c: Counter;",
+      "criterion": "c: Counter; のようにクラス型の変数を宣言でき、メンバ変数はクラスで決めた初期値で始まる",
+      "criterion_en": "A variable of a class type can be declared, as in c: Counter; and its members start with the class defaults",
+      "page": "oo",
+      "section": "oop.class",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.class.instance"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.var_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスのメンバ変数の宣言",
+      "title_en": "Declaring member variables of a class",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスにメンバ変数を宣言でき、メソッドから読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), member variables can be declared in a class, and the methods can read and write them",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.var",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスのメンバ変数の宣言（var 〜 end_var）",
+      "title_en": "Declaration of member variables of a class (var ... end_var)",
+      "criterion": "クラスの中に var ブロックを書いてメンバ変数を宣言でき、メソッドから読み書きできる",
+      "criterion_en": "A var block inside a class declares member variables, which the methods can read and write",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.var"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.initial_value_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値付きのクラスのメンバ変数",
+      "title_en": "Class member variable declared with an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数を初期値付きで宣言でき、インスタンスがその値で始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a member variable of a class can be declared with an initial value, and each instance starts with it",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.initial_value",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": ":= によるクラスのメンバ変数の初期値",
+      "title_en": "Initial values of member variables of a class with :=",
+      "criterion": "クラスのメンバ変数の宣言に := で初期値を書け、インスタンスがその値で始まる",
+      "criterion_en": "A member variable declaration in a class can give an initial value with := and each instance starts with it",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.initial_value"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.public_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "public を指定したクラスのメンバ変数",
+      "title_en": "Class member variable specified as public",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数に public を指定し、クラスの外からインスタンス名とドットで読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a member variable of a class can be specified as public and read and written outside the class through the instance",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.public",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var public によるクラスのメンバ変数",
+      "title_en": "Class member variables with var public",
+      "criterion": "var public で宣言した変数を、クラスの外からインスタンス名とドットで読み書きできる",
+      "criterion_en": "A variable declared in var public is readable and writable outside the class through the instance",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.public"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.private_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "private を指定したクラスのメンバ変数",
+      "title_en": "Class member variable specified as private",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数に private を指定し、同じクラスのメソッドから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a member variable of a class can be specified as private and used by the methods of its own class",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.private",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var private によるクラスのメンバ変数",
+      "title_en": "Class member variables with var private",
+      "criterion": "var private で宣言した変数を、同じクラスのメソッドから使える",
+      "criterion_en": "A variable declared in var private can be used by the methods of its own class",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.private"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.private_access_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "private のメンバ変数を派生クラスから使ったときのエラー",
+      "title_en": "Error for using a private member variable from a derived class",
+      "criterion": "var private で宣言した変数を派生クラスのメソッドから使うとコンパイルエラーになる",
+      "criterion_en": "Using a variable declared in var private from a method of a derived class is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.private_outside_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "private のメンバ変数をクラスの外から使ったときのエラー",
+      "title_en": "Error for using a private member variable from outside the class",
+      "criterion": "var private で宣言した変数をクラスの外から使うとコンパイルエラーになる",
+      "criterion_en": "Using a variable declared in var private from outside the class is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.internal_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "internal を指定したクラスのメンバ変数",
+      "title_en": "Class member variable specified as internal",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数に internal を指定し、同じ名前空間の中から使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a member variable of a class can be specified as internal and used inside its own namespace",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.internal",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var internal によるクラスのメンバ変数",
+      "title_en": "Class member variables with var internal",
+      "criterion": "var internal で宣言した変数を、同じ名前空間の中から使える",
+      "criterion_en": "A variable declared in var internal can be used inside its own namespace",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.internal_in_class"
+        },
+        {
+          "row": "oop.member_variable.internal_in_namespace"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.internal_access_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "internal のメンバ変数をほかの名前空間から使ったときのエラー",
+      "title_en": "Error for using an internal member variable from another namespace",
+      "criterion": "var internal で宣言した変数を、ほかの名前空間から使うとコンパイルエラーになる",
+      "criterion_en": "Using a variable declared in var internal from another namespace is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.protected_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "protected を指定したクラスのメンバ変数",
+      "title_en": "Class member variable specified as protected",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数に protected を指定して、同じクラスと派生クラスのメソッドから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class member variable specified as protected can be used inside the class and its derived classes",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.protected",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var protected によるクラスのメンバ変数",
+      "title_en": "Class member variables with var protected",
+      "criterion": "var protected の変数を、同じクラスと派生クラスのメソッドから使える",
+      "criterion_en": "A variable in var protected can be used inside the class and inside its derived classes",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.protected"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.default_protected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "アクセス指定のない var のクラスのメンバ変数の派生クラスからの使用",
+      "title_en": "Using a class member variable in var without a specifier from a derived class",
+      "criterion": "アクセス指定のない var の変数を、派生クラスのメソッドから使える",
+      "criterion_en": "A variable in a var block without a specifier can be used in the methods of derived classes",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.protected"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.protected_access_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "protected のメンバ変数をクラスの外から使ったときのエラー",
+      "title_en": "Error for using a protected member variable from outside the class",
+      "criterion": "var protected の変数を、クラスの外（インスタンス名経由）から使うとコンパイルエラーになる",
+      "criterion_en": "Using a variable in var protected from outside the class (through the instance name) is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.internal_without_namespace",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "名前空間を持たない実装での internal 指定の扱い",
+      "title_en": "Handling of internal in an implementation without namespaces",
+      "criterion": "名前空間のない実装で class C に var internal x : int; end_var を書き、クラス C の外で、インスタンス c を介して c.x := 1; を書いてビルドする。宣言がエラーなら rejected、c.x := 1; が通れば same_as_public、宣言は通り c.x := 1; がアクセスのエラーなら ignored、それ以外は other",
+      "criterion_en": "No namespaces: var internal x : int; end_var in class C, c.x := 1; outside class C via instance c. Declaration error: rejected; c.x := 1; passes: same_as_public; access error only: ignored; else other",
+      "choices": [
+        "rejected",
+        "same_as_public",
+        "ignored",
+        "other"
+      ],
+      "choice_labels": {
+        "rejected": "エラーになる",
+        "same_as_public": "public と同じに扱う",
+        "ignored": "指定を無視する"
+      },
+      "choice_labels_en": {
+        "rejected": "rejected",
+        "same_as_public": "treated as public",
+        "ignored": "ignored"
+      },
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.instance_initial_values_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "public 変数に初期値を与えたクラスのインスタンス",
+      "title_en": "Class instance with an initial value given to a public variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのインスタンスを宣言するときに、その public 変数の初期値を与えられる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an initial value can be given to a public variable of a class instance where the instance is declared",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.instance_initial_values",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "acc: Account := (owner := 'Alice'); による public 変数の初期値の指定",
+      "title_en": "Setting public members with acc: Account := (owner := 'Alice');",
+      "criterion": "acc: Account := (owner := 'Alice'); のように、インスタンスの宣言で public 変数の初期値を書ける",
+      "criterion_en": "An instance declaration can give initial values to public variables, as in acc: Account := (owner := 'Alice');",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.instance_initial_values"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.instance_private_init_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インスタンスの宣言で private の変数の初期値を指定したときのエラー",
+      "title_en": "Initial values for private variables in an instance declaration are an error",
+      "criterion": "インスタンスの宣言で private の変数に初期値を書くと拒否される",
+      "criterion_en": "Giving an initial value to a private variable in an instance declaration is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.var_external_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスの外部変数",
+      "title_en": "External variable of a class",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスに int の外部変数 g を宣言し、メソッドからグローバル変数 g を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class can declare an int external variable g, and its methods read and write the global g",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.var_external",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラス内の var_external",
+      "title_en": "var_external in a class",
+      "criterion": "クラスに var_external g: int; end_var を書き、メソッドからグローバル変数 g を読み書きできる",
+      "criterion_en": "A class can declare var_external g: int; end_var and its methods read and write the global g",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.var_external"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.var_external_constant_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "constant 属性付きのクラスの外部変数",
+      "title_en": "External variable of a class with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスに constant 属性付きの外部変数を宣言し、メソッドから定数のグローバル変数を読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class can declare an external variable with the constant attribute, and its methods read a constant global through it",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.var_external_constant",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラス内の var_external constant",
+      "title_en": "var_external constant in a class",
+      "criterion": "クラスに var_external constant を書き、メソッドから定数のグローバル変数を読める",
+      "criterion_en": "A class can declare var_external constant and its methods read a constant global through it",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.var_external_constant"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.retain_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのクラスのメンバ変数",
+      "title_en": "Class member variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数を retain 属性付きで宣言でき、その変数の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a member variable of a class can be declared with the retain attribute, and its value is kept after a warm restart",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.retain",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var retain によるクラスのメンバ変数",
+      "title_en": "Class member variables with var retain",
+      "criterion": "クラスの中で var retain を宣言でき、その変数の値がウォームスタート後も残る",
+      "criterion_en": "Inside a class, var retain is accepted and its variables keep their values after a warm restart",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.retain"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.non_retain_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きのクラスのメンバ変数",
+      "title_en": "Class member variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメンバ変数を non_retain 属性付きで宣言でき、その変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class member variable can be declared with the non_retain attribute and returns to its initial value after a warm restart",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.non_retain",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var non_retain によるクラスのメンバ変数",
+      "title_en": "Class member variables with var non_retain",
+      "criterion": "クラスの中で var non_retain を宣言でき、その変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "Inside a class, var non_retain is accepted and its variables return to their initial values after a warm restart",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.member_variable.non_retain"
+        }
+      ]
+    },
+    {
+      "id": "oop.member_variable.redeclared_in_child_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "基底クラスと同じ名前のメンバ変数を宣言したときのエラー",
+      "title_en": "Error for declaring a member variable with a name of the base class",
+      "criterion": "class A に var public v: int; end_var があるとき、class B extends A に var v: int; end_var を書くとエラーになる",
+      "criterion_en": "With var public v: int; end_var in class A, writing var v: int; end_var in class B extends A is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.redeclared_in_child_rejected_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "基底 FB と同じ名前の変数を宣言したときのエラー",
+      "title_en": "Error for declaring a variable with a name of the base function_block",
+      "criterion": "function_block A に var v: int; end_var があるとき、function_block B extends A に var v: int; end_var を書くとエラーになる",
+      "criterion_en": "With var v: int; end_var in function_block A, writing var v: int; end_var in function_block B extends A is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.constant_with_access_specifier",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "アクセス指定子と constant の組み合わせ",
+      "title_en": "Access specifier combined with constant",
+      "criterion": "クラスで constant を先に書いた var constant private gain: lreal := 2.75; end_var を受け付け、gain を読める",
+      "criterion_en": "A class accepts var constant private gain: lreal := 2.75; end_var, with constant first, and gain can be read",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.member_variable.access_specifier_before_constant",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "アクセス指定子を constant の前に書いた宣言（var private constant）",
+      "title_en": "Access specifier written before constant (var private constant)",
+      "criterion": "FB で、アクセス指定子を先に書いた var private constant gain: lreal := 2.75; end_var を受け付け、FB の中で gain を読める",
+      "criterion_en": "A function block accepts var private constant gain: lreal := 2.75; end_var, with the access specifier first, and gain can be read in the FB",
+      "page": "oo",
+      "section": "oop.member_variable",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスのメソッドの宣言",
+      "title_en": "Declaring a method in a class",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスにメソッドを宣言して処理を書け、インスタンスに対して呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method can be declared in a class and called on an instance",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスのメソッドの宣言（method 〜 end_method）",
+      "title_en": "Method declaration in a class (method ... end_method)",
+      "criterion": "クラスの中に method と end_method で処理を書け、インスタンスに対して呼び出せる",
+      "criterion_en": "A method can be written between method and end_method inside a class and called on an instance",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.declaration"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.call_via_member",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "メンバ変数のインスタンスのメソッドの呼び出し a.b.m()",
+      "title_en": "Calling a method of a member instance with a.b.m()",
+      "criterion": "クラス A の var public のメンバ変数 b がクラス B のインスタンスのとき、A のインスタンス a に対して a.b.m(); と書いて b のメソッド m を呼び出せる",
+      "criterion_en": "When member variable b of class A, declared in var public, is an instance of class B, a.b.m(); on an instance a of A calls method m of b",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.result_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "戻り値の型を持つメソッド",
+      "title_en": "Method with a result type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、戻り値の型を int にしたメソッド pop を宣言し、本体でメソッド名に代入した値が呼び出しの結果になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method pop with the result type int can be declared, and the value assigned to its name in the body is the call's result",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.result",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "メソッドの戻り値（method 名前 : 型）",
+      "title_en": "Method result (method name : type)",
+      "criterion": "method pop: int と宣言し、本体でメソッド名に代入した値が呼び出しの結果になる",
+      "criterion_en": "With method pop: int, the value assigned to the method name in the body is the result of the call",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.result_elementary",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの基本データ型の戻り値",
+      "title_en": "Method return value of an elementary type",
+      "criterion": "method public m : int のように、メソッドの戻り値の型に基本データ型（bool・整数型・実数型・ビット列型・持続時間型・日付型・文字列型など）を書け、inst.m() の値を同じ型の変数に代入できる",
+      "criterion_en": "The method result type can be an elementary type (bool, integer, real, bit string, duration, date, string, ...), as in method public m : int, and inst.m() can be assigned to a variable of its type",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.result_struct",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの構造体型の戻り値",
+      "title_en": "Method return value of a structure type",
+      "criterion": "type で宣言した構造体型 Point を method public m : Point のように戻り値の型に書け、inst.m() の値を Point 型の変数に代入できる",
+      "criterion_en": "A structure type Point declared with type can be the method result type, as in method public m : Point, and inst.m() can be assigned to a variable of type Point",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.result_enum",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの列挙型の戻り値",
+      "title_en": "Method return value of an enumerated type",
+      "criterion": "type で宣言した列挙型 Color を method public m : Color のように戻り値の型に書け、inst.m() の値を Color 型の変数に代入できる",
+      "criterion_en": "An enumerated type Color declared with type can be the method result type, as in method public m : Color, and inst.m() can be assigned to a variable of type Color",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.result_array",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの配列型の戻り値",
+      "title_en": "Method return value of an array type",
+      "criterion": "type で宣言した配列型 Arr3（array[1..3] of int）を method public m : Arr3 のように戻り値の型に書け、inst.m() の値を Arr3 型の変数に代入できる",
+      "criterion_en": "An array type Arr3 (array[1..3] of int) declared with type can be the method result type, as in method public m : Arr3, and inst.m() can be assigned to an Arr3 variable",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.public_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "public を指定したクラスのメソッド",
+      "title_en": "Class method specified as public",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメソッドに public を指定し、クラスの外からインスタンスに対して呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a class can be specified as public and called on an instance from outside the class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.public",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method public によるクラスのメソッド",
+      "title_en": "Class methods with method public",
+      "criterion": "method public と宣言したメソッドを、クラスの外からインスタンスに対して呼び出せる",
+      "criterion_en": "A method declared method public can be called on an instance from outside the class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.public"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.private_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "private を指定したクラスのメソッド",
+      "title_en": "Class method specified as private",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメソッドに private を指定し、同じクラスの中から呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a class can be specified as private and called inside its own class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.private",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method private によるクラスのメソッド",
+      "title_en": "Class methods with method private",
+      "criterion": "method private のメソッドを同じクラスの中から呼び出せる",
+      "criterion_en": "A method declared private can be called inside its own class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.private"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.private_call_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "private のメソッドを派生クラスから呼び出したときのエラー",
+      "title_en": "Error for calling a private method from a derived class",
+      "criterion": "method private のメソッドを派生クラスから呼び出すとコンパイルエラーになる",
+      "criterion_en": "Calling a method declared private from a derived class is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.private_call_outside_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "private のメソッドをクラスの外から呼び出したときのエラー",
+      "title_en": "Error for calling a private method from outside the class",
+      "criterion": "method private のメソッドをクラスの外から呼び出すとコンパイルエラーになる",
+      "criterion_en": "Calling a method declared private from outside the class is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.internal_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "internal を指定したクラスのメソッド",
+      "title_en": "Class method specified as internal",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメソッドに internal を指定し、同じ名前空間の中から呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a class can be specified as internal and called inside its own namespace",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.internal",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method internal によるクラスのメソッド",
+      "title_en": "Class methods with method internal",
+      "criterion": "クラスの method internal のメソッドを同じ名前空間の中から呼び出せる",
+      "criterion_en": "A method of a class declared internal can be called inside its own namespace",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.internal_in_class"
+        },
+        {
+          "row": "oop.method.internal_in_namespace"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.internal_call_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "internal のメソッドをほかの名前空間から呼び出したときのエラー",
+      "title_en": "Error for calling an internal method from another namespace",
+      "criterion": "method internal のメソッドをほかの名前空間から呼び出すとコンパイルエラーになる",
+      "criterion_en": "Calling a method declared internal from another namespace is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.protected_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "protected を指定したクラスのメソッド",
+      "title_en": "Class method specified as protected",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスのメソッドに protected を指定して、同じクラスと派生クラスから呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a class specified as protected can be called in the class and in its derived classes",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.protected",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method protected によるクラスのメソッド",
+      "title_en": "Class methods with method protected",
+      "criterion": "method protected のメソッドを、同じクラスと派生クラスから呼び出せる",
+      "criterion_en": "A method declared protected can be called in the class and in its derived classes",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.protected"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.default_protected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "アクセス指定のないクラスのメソッドの派生クラスからの呼び出し",
+      "title_en": "Calling a class method without a specifier from a derived class",
+      "criterion": "アクセス指定のないメソッドを、派生クラスから呼び出せる",
+      "criterion_en": "A method without a specifier can be called in derived classes",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.protected"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.protected_call_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "protected のメソッドをクラスの外から呼び出したときのエラー",
+      "title_en": "Error for calling a protected method from outside the class",
+      "criterion": "method protected のメソッドを、クラスの外（インスタンス名経由）から呼び出すとコンパイルエラーになる",
+      "criterion_en": "Calling a method declared protected from outside the class (through the instance name) is a compile error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.internal_without_namespace",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "名前空間を持たない実装でのメソッドの internal 指定の扱い",
+      "title_en": "Handling of internal methods in an implementation without namespaces",
+      "criterion": "名前空間のない実装で class C に method internal m を書き、クラス C の外で、インスタンス c を介して c.m(); を書いてビルドする。宣言がエラーなら rejected、c.m(); が通れば same_as_public、宣言は通り c.m(); がアクセスのエラーなら ignored、それ以外は other",
+      "criterion_en": "Without namespaces: method internal m in class C, c.m(); outside class C via instance c. Declaration error: rejected; c.m(); passes: same_as_public; access error only: ignored; else other",
+      "choices": [
+        "rejected",
+        "same_as_public",
+        "ignored",
+        "other"
+      ],
+      "choice_labels": {
+        "rejected": "エラーになる",
+        "same_as_public": "public と同じに扱う",
+        "ignored": "指定を無視する"
+      },
+      "choice_labels_en": {
+        "rejected": "rejected",
+        "same_as_public": "treated as public",
+        "ignored": "ignored"
+      },
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.temporary_variables",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッド内の変数は呼び出しごとに初期化される",
+      "title_en": "Variables of a method do not keep values between calls",
+      "criterion": "メソッドの var に代入した値が、次の呼び出しでは初期値に戻っている",
+      "criterion_en": "A value assigned to a var of a method is back at its initial value on the next call",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.var_temp_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "メソッドの一時変数",
+      "title_en": "Temporary variable of a method",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、メソッドに一時変数を宣言でき、内部変数と同じく一時的な変数として使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method can declare a temporary variable, which works as temporary storage like its internal variables",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.var_temp",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "メソッド内の var_temp",
+      "title_en": "var_temp in a method",
+      "criterion": "メソッドの中に var_temp ブロックを書け、var と同じく一時的な変数として使える",
+      "criterion_en": "A var_temp block can be written in a method and works as temporary storage like var",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.overloading",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "メソッドのオーバーロード（同名で引数の型が違うメソッド）",
+      "title_en": "Method overloading (same name, different parameter types)",
+      "criterion": "同じクラスに同じ名前で引数の型が違うメソッドを 2 つ宣言でき、呼び出しの引数で選ばれる",
+      "criterion_en": "Two methods with the same name and different parameter types can be declared in one class and the call picks one by its arguments",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.this.method_call.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中の this によるメソッド呼び出し",
+      "title_en": "Method call with this in a method of a class",
+      "criterion": "クラスのメソッドの中で this に続けて同じインスタンスのメソッドを呼び出せる（this の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "Inside a method of a class, this followed by a method name calls a method of the same instance (with or without ^ after this; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.variable.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中の this による変数のアクセス",
+      "title_en": "Variable access with this in a method of a class",
+      "criterion": "クラスのメソッドの中で this に続けて変数名を書き、同じインスタンスの変数を読み書きできる（this の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "Inside a method of a class, this followed by a variable name reads and writes that variable of the same instance (with or without ^ after this; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.value.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中で this を引数に渡す",
+      "title_en": "this passed as an argument in a method of a class",
+      "criterion": "クラスのメソッドの中で this だけを引数に渡せ、同じインスタンスを表す（this の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "Inside a method of a class, this alone can be passed as an argument and stands for the same instance (with or without ^ after this; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.value_ref.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中での ref(this)",
+      "title_en": "ref(this) in a method of a class",
+      "criterion": "クラスのメソッドの中で ref(this) と書け、同じインスタンスへの参照になる",
+      "criterion_en": "Inside a method of a class, ref(this) can be written and refers to the same instance",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.no_dereference.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中の this を ^ なしで書く",
+      "title_en": "this written without ^ in a method of a class",
+      "criterion": "クラスのメソッドの中で this.x := 1; と this.m(); が、this とピリオドの間に何も書かずにコンパイルできる（this を ^ でデリファレンスするポインタとして書かない）",
+      "criterion_en": "Inside a method of a class, this.x := 1; and this.m(); compile with nothing between this and the period (this is not a pointer that needs ^)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.method_call.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の本体・メソッドの中の this によるメソッド呼び出し",
+      "title_en": "Method call with this in function_block bodies and methods",
+      "criterion": "FB の本体やメソッドの中で this に続けて同じインスタンスのメソッドを呼び出せる（this の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "Inside function_block bodies and methods, this followed by a method name calls a method of the same instance (with or without ^ after this; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.variable.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の本体・メソッドの中の this による変数のアクセス",
+      "title_en": "Variable access with this in function_block bodies and methods",
+      "criterion": "FB の本体やメソッドの中で this に続けて変数名を書き、同じインスタンスの変数を読み書きできる（this の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "Inside function_block bodies and methods, this followed by a variable name reads and writes that variable of the same instance (with or without ^ after this; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.value.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の本体・メソッドの中で this を引数に渡す",
+      "title_en": "this passed as an argument in function_block bodies and methods",
+      "criterion": "FB の本体やメソッドの中で this だけを引数に渡せ、同じインスタンスを表す（this の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "In function_block bodies and methods, this alone can be passed as an argument for the same instance (with or without ^ after this; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.value_ref.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の本体・メソッドの中での ref(this)",
+      "title_en": "ref(this) in function_block bodies and methods",
+      "criterion": "FB の本体やメソッドの中で ref(this) と書け、同じインスタンスへの参照になる",
+      "criterion_en": "In function_block bodies and methods, ref(this) can be written and refers to the same instance",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.this.no_dereference.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の本体・メソッドの中の this を ^ なしで書く",
+      "title_en": "this written without ^ in function_block bodies and methods",
+      "criterion": "FB の本体やメソッドの中で this.x := 1; と this.m(); が、this とピリオドの間に何も書かずにコンパイルできる（this を ^ でデリファレンスするポインタとして書かない）",
+      "criterion_en": "Inside function_block bodies and methods, this.x := 1; and this.m(); compile with nothing between this and the period (this is not a pointer that needs ^)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.this_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.super.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中の super",
+      "title_en": "super in a method of a class",
+      "criterion": "派生クラスのメソッドの中で super に続けて基底クラスのメソッドを呼び出せる（super の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "In a derived class method, super followed by a method name calls the base class version of that method (with or without ^ after super; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.super_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.super.no_dereference.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスのメソッドの中の super を ^ なしで書く",
+      "title_en": "super written without ^ in a method of a class",
+      "criterion": "派生クラスのメソッドの中で super.m(); が、super とピリオドの間に何も書かずにコンパイルできる（super を ^ でデリファレンスするポインタとして書かない）",
+      "criterion_en": "In a derived class method, super.m(); compiles with nothing between super and the period (super is not a pointer that needs ^)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.super_in_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.super.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB のメソッドの中の super",
+      "title_en": "super in function_block methods",
+      "criterion": "派生 FB のメソッドの中で super に続けて基底 FB のメソッドを呼び出せる（super の後の ^ の有無は問わない。^ のない形は別の項目）",
+      "criterion_en": "In a derived function_block method, super followed by a method name calls the base version of that method (with or without ^ after super; the form without it is a separate item)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.super_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.super.no_dereference.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB のメソッドの中の super を ^ なしで書く",
+      "title_en": "super written without ^ in function_block methods",
+      "criterion": "派生 FB のメソッドの中で super.m(); が、super とピリオドの間に何も書かずにコンパイルできる（super を ^ でデリファレンスするポインタとして書かない）",
+      "criterion_en": "In a derived function_block method, super.m(); compiles with nothing between super and the period (super is not a pointer that needs ^)",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.super_in_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.super_chain",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "super を重ねた祖先のメソッドの呼び出し",
+      "title_en": "Calling an ancestor method through super twice",
+      "criterion": "super を 2 回続けて書き、祖父母のクラスのメソッドを呼び出せる",
+      "criterion_en": "super written twice in a row calls the method of the grandparent class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.override_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "override を指定した派生クラスのメソッド",
+      "title_en": "Derived class method specified as override",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、派生クラスで public のメソッドに override を指定して宣言し、そのメソッドが基底クラス型として扱うインスタンスでも呼ばれる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a public method of a derived class can be declared as override and runs even when the instance is used through the base class type",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.override",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "override によるメソッドのオーバーライド",
+      "title_en": "Overriding a method with override",
+      "criterion": "派生クラスで method public override と宣言したメソッドが、基底クラス型として扱うインスタンスでも呼ばれる",
+      "criterion_en": "A method declared with override in a derived class runs even when the instance is used through the base class type",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.override"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.override_required",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "override なしの同名メソッドのエラー",
+      "title_en": "Redefining an inherited method without override is an error",
+      "criterion": "基底クラスのメソッドと同じ名前のメソッドを override なしで宣言するとコンパイルエラーになる",
+      "criterion_en": "Redeclaring a method name inherited from the base class without the keyword override is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.override_access_match",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "public のメソッドを protected でオーバーライドしたときのエラー",
+      "title_en": "Error for overriding a public method as protected",
+      "criterion": "public のメソッドを protected でオーバーライドする宣言が拒否される",
+      "criterion_en": "Overriding a public method as protected is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.override_private_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "private のメソッドのオーバーライドのエラー",
+      "title_en": "Error for overriding a private method",
+      "criterion": "private のメソッドをオーバーライドする宣言が拒否される",
+      "criterion_en": "Overriding a private method is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.default_parameter_binding",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "省略した引数の初期値は宣言側の型のメソッドから取る",
+      "title_en": "Defaults of omitted parameters come from the declared type",
+      "criterion": "基底クラス型の変数で呼んだとき、省略した引数の初期値が基底クラスのメソッドの宣言の値になる",
+      "criterion_en": "When called through a base-class-typed variable, an omitted parameter takes the default written in the base class method",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_method_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "abstract を指定したメソッド",
+      "title_en": "Method specified as abstract",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、abstract クラスに、abstract を指定した本体のない public のメソッドを宣言でき、派生クラスで実装できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a public method specified as abstract, without a body, can be declared in an abstract class and implemented in a derived class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_method",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method public abstract による抽象メソッド",
+      "title_en": "Abstract method with method public abstract",
+      "criterion": "method public abstract と宣言した本体のないメソッドを abstract クラスに書け、派生クラスで実装できる",
+      "criterion_en": "A method declared abstract without a body can be written in an abstract class and implemented in a derived class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.abstract_class_or_method"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.abstract_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "abstract メソッドを実装しない派生クラスのエラー",
+      "title_en": "A derived class that leaves an abstract method unimplemented is an error",
+      "criterion": "abstract でない派生クラスが、基底クラスの abstract メソッドを実装しないと、そのクラスの宣言が拒否される",
+      "criterion_en": "A derived class that is not abstract and does not implement an abstract method of its base class is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "abstract を指定したクラス",
+      "title_en": "Class specified as abstract",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、abstract を指定したクラスを宣言でき、派生クラスの基底に使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class specified as abstract can be declared and used as the base of a derived class",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "class abstract による抽象クラス",
+      "title_en": "Abstract class with class abstract",
+      "criterion": "class abstract と宣言したクラスを書け、class B extends A のように派生クラスの基底に使える",
+      "criterion_en": "A class declared class abstract can be written and used as the base of a derived class, as in class B extends A",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.abstract_class_or_method"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.abstract_instance_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "abstract クラスのインスタンスの宣言のエラー",
+      "title_en": "Declaring an instance of an abstract class is an error",
+      "criterion": "class abstract と宣言したクラス A を型とする変数の宣言（a : A;）が拒否される",
+      "criterion_en": "Declaring a variable whose type is a class A declared class abstract (a : A;) is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_method_decl_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "final を指定したクラスのメソッド",
+      "title_en": "Class method specified as final",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスの中で public のメソッドに final を指定した宣言が受け付けられ、そのメソッドを呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a public method of a class specified as final is accepted and can be called",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_method_declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method public final によるメソッドの宣言",
+      "title_en": "Declaring a method with method public final",
+      "criterion": "クラスの中で method public final m と final を付けたメソッドの宣言が受け付けられ、そのメソッドを呼び出せる",
+      "criterion_en": "A method declared with final in a class, as in method public final m, is accepted and can be called",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.final_method_declaration"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.final_method_override_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "final メソッドをオーバーライドしたときのエラー",
+      "title_en": "Overriding a final method is an error",
+      "criterion": "method final と宣言したメソッドを派生クラスでオーバーライドするとコンパイルエラーになる",
+      "criterion_en": "Overriding a method declared final in a derived class is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_class_declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "final を指定したクラス",
+      "title_en": "Class specified as final",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、final を指定したクラスの宣言が受け付けられ、そのクラスのインスタンスを使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class specified as final is accepted and its instances can be used",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_class_declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "class final によるクラスの宣言",
+      "title_en": "Declaring a class with class final",
+      "criterion": "class final C のように final を付けたクラスの宣言が受け付けられ、そのクラスのインスタンスを使える",
+      "criterion_en": "A class declared with final, as in class final C, is accepted and its instances can be used",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.method.final_class_declaration"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.final_class_extends_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "final クラスを継承したときのエラー",
+      "title_en": "Extending a final class is an error",
+      "criterion": "class final と宣言したクラスを extends で継承するとコンパイルエラーになる",
+      "criterion_en": "Extending a class declared class final is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.no_result_in_expression_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "戻り値のないメソッドを式の中で呼び出したときのエラー",
+      "title_en": "Calling a method without a result inside an expression is an error",
+      "criterion": "public で戻り値のないメソッド m を x := c.m() + 1; のように式の中で呼び出すと拒否される",
+      "criterion_en": "Calling a public method m without a result inside an expression, as in x := c.m() + 1;, is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.own_call_without_this_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "this を付けない自インスタンスのメソッド呼び出しのエラー",
+      "title_en": "Calling an own method without this is an error",
+      "criterion": "同名のファンクションがないとき、クラスのメソッドの中で同じクラスのメソッド up を this. なしで up(inc := 5) と書くと拒否される",
+      "criterion_en": "With no function of that name, writing up(inc := 5) without this. inside a method of the same class is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.this_in_function_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの本体での this のエラー",
+      "title_en": "Error for this in a function body",
+      "criterion": "ファンクションの本体に this を書くとエラーになる",
+      "criterion_en": "Writing this in the body of a function is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.this_in_program_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プログラムの本体での this のエラー",
+      "title_en": "Error for this in a program body",
+      "criterion": "プログラムの本体に this を書くとエラーになる",
+      "criterion_en": "Writing this in the body of a program is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.super_in_function_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの本体での super のエラー",
+      "title_en": "Error for super in a function body",
+      "criterion": "ファンクションの本体に super.m() を書くとエラーになる",
+      "criterion_en": "Writing super.m() in the body of a function is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.super_in_program_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プログラムの本体での super のエラー",
+      "title_en": "Error for super in a program body",
+      "criterion": "プログラムの本体に super.m() を書くとエラーになる",
+      "criterion_en": "Writing super.m() in the body of a program is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_combination_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "abstract と override を一緒に書いたメソッドのエラー",
+      "title_en": "A method declared abstract and override is an error",
+      "criterion": "method public abstract override m のように、abstract と override を一緒に書いたメソッドの宣言が拒否される",
+      "criterion_en": "A method declared with both abstract and override, as in method public abstract override m, is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_in_concrete_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "抽象クラスでないクラスの abstract メソッドのエラー",
+      "title_en": "An abstract method in a class that is not abstract is an error",
+      "criterion": "class abstract でないクラスに method public abstract m を書くと拒否される",
+      "criterion_en": "Writing method public abstract m in a class not declared class abstract is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_without_method_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "抽象メソッドのない抽象クラスのエラー",
+      "title_en": "An abstract class without an abstract method is an error",
+      "criterion": "抽象メソッドを 1 つも持たない class abstract A の宣言が拒否される",
+      "criterion_en": "Declaring class abstract A without any abstract method is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.override_without_base_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "オーバーライド先のない override のエラー",
+      "title_en": "Error for override with no inherited method",
+      "criterion": "基底クラスに m がないのに、派生クラスで method public override m と書くとエラーになる",
+      "criterion_en": "Writing method public override m in a derived class whose ancestors have no method m is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスのプロパティの読み取りの処理",
+      "title_en": "Read accessor of a class property",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスにプロパティの読み取りの処理を定義し、インスタンス名とドットとプロパティ名で値を読むとその処理が実行される",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a read accessor of a property can be defined in a class, and it runs when the property is read through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスのプロパティの property_get",
+      "title_en": "property_get in a class",
+      "criterion": "クラスに property_get を書き、インスタンス名とドットとプロパティ名で値を読むとその処理が実行される",
+      "criterion_en": "A property_get in a class runs when the property is read through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.property.get.class"
+        }
+      ]
+    },
+    {
+      "id": "oop.property.set.class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスのプロパティの書き込みの処理",
+      "title_en": "Write accessor of a class property",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスにプロパティの書き込みの処理を定義し、プロパティに代入するとその処理が代入された値で実行される",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a write accessor of a property can be defined in a class and runs with the assigned value when the property is written",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスのプロパティの property_set",
+      "title_en": "property_set in a class",
+      "criterion": "クラスに property_set を書き、プロパティに代入するとその処理が代入された値で実行される",
+      "criterion_en": "A property_set in a class runs with the assigned value when the property is written through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.property.set.class"
+        }
+      ]
+    },
+    {
+      "id": "oop.property.get.fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB のプロパティの読み取りの処理",
+      "title_en": "Read accessor of a function_block property",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB にプロパティの読み取りの処理を定義し、インスタンスからプロパティを読むとその処理が実行される",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a read accessor of a property can be defined in a function_block, and it runs when the property is read through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB のプロパティの property_get",
+      "title_en": "property_get in a function_block",
+      "criterion": "FB に property_get を書き、インスタンスからプロパティを読むとその処理が実行される",
+      "criterion_en": "A property_get in a function_block runs when the property is read through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.property.get.fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.property.set.fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB のプロパティの書き込みの処理",
+      "title_en": "Write accessor of a function_block property",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB にプロパティの書き込みの処理を定義し、インスタンスのプロパティに代入するとその処理が実行される",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a write accessor of a property can be defined in a function_block, and it runs when the property is written through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB のプロパティの property_set",
+      "title_en": "property_set in a function_block",
+      "criterion": "FB に property_set を書き、インスタンスのプロパティに代入するとその処理が実行される",
+      "criterion_en": "A property_set in a function_block runs when the property is written through an instance",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.property.set.fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.property.get.interface_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースのプロパティの読み取りの処理の宣言",
+      "title_en": "Read accessor of a property declared in an interface",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェースに本体のないプロパティの読み取りの処理を宣言でき、それを実装するクラスで本体を書ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface can declare a read accessor of a property without a body, and a class implementing the interface can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.interface",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "インタフェースの property_get の宣言",
+      "title_en": "property_get prototype in an interface",
+      "criterion": "インタフェースに本体のない property_get を宣言でき、それを実装するクラスで本体を書ける",
+      "criterion_en": "An interface can declare a property_get without a body, and a class implementing the interface can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.property.get.interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.property.get.interface_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースのプロパティの読み取りの処理の宣言（FB で実装）",
+      "title_en": "Read accessor of a property declared in an interface, implemented by a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェースに本体のないプロパティの読み取りの処理を宣言でき、それを実装する FB で本体を書ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface can declare a read accessor of a property without a body, and a function_block implementing it can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.interface_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "インタフェースの property_get の宣言（FB で実装）",
+      "title_en": "property_get prototype in an interface, implemented by a function_block",
+      "criterion": "インタフェースに本体のない property_get を宣言でき、それを実装する FB で本体を書ける",
+      "criterion_en": "An interface can declare a property_get without a body, and a function_block implementing the interface can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.concrete_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースの property_get を実装しないクラスのエラー",
+      "title_en": "A class that leaves a property_get of its interface unimplemented is an error",
+      "criterion": "インタフェースが宣言した property_get を、implements でそのインタフェースを挙げたクラス（abstract は付けない）が宣言しないと拒否される",
+      "criterion_en": "A class (not abstract) whose implements names an interface but which does not declare a property_get of that interface is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.abstract_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースの property_get を宣言しない abstract のクラスのエラー",
+      "title_en": "An abstract class that does not declare a property_get of its interface is an error",
+      "criterion": "インタフェースが宣言した property_get を、implements でそのインタフェースを挙げた abstract のクラスが宣言しないと拒否される",
+      "criterion_en": "An abstract class whose implements names an interface but which does not declare a property_get of that interface is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.interface_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースのプロパティの書き込みの処理の宣言",
+      "title_en": "Write accessor of a property declared in an interface",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェースに本体のないプロパティの書き込みの処理を宣言でき、それを実装するクラスで本体を書ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface can declare a write accessor of a property without a body, and a class implementing the interface can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.interface",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "インタフェースの property_set の宣言",
+      "title_en": "property_set prototype in an interface",
+      "criterion": "インタフェースに本体のない property_set を宣言でき、それを実装するクラスで本体を書ける",
+      "criterion_en": "An interface can declare a property_set without a body, and a class implementing the interface can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.property.set.interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.property.set.interface_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースのプロパティの書き込みの処理の宣言（FB で実装）",
+      "title_en": "Write accessor of a property declared in an interface, implemented by a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェースに本体のないプロパティの書き込みの処理を宣言でき、それを実装する FB で本体を書ける",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface can declare a write accessor of a property without a body, and a function_block implementing it can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.interface_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "インタフェースの property_set の宣言（FB で実装）",
+      "title_en": "property_set prototype in an interface, implemented by a function_block",
+      "criterion": "インタフェースに本体のない property_set を宣言でき、それを実装する FB で本体を書ける",
+      "criterion_en": "An interface can declare a property_set without a body, and a function_block implementing the interface can give its body",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.concrete_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースの property_set を実装しないクラスのエラー",
+      "title_en": "A class that leaves a property_set of its interface unimplemented is an error",
+      "criterion": "インタフェースが宣言した property_set を、implements でそのインタフェースを挙げたクラス（abstract は付けない）が宣言しないと拒否される",
+      "criterion_en": "A class (not abstract) whose implements names an interface but which does not declare a property_set of that interface is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.abstract_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースの property_set を宣言しない abstract のクラスのエラー",
+      "title_en": "An abstract class that does not declare a property_set of its interface is an error",
+      "criterion": "インタフェースが宣言した property_set を、implements でそのインタフェースを挙げた abstract のクラスが宣言しないと拒否される",
+      "criterion_en": "An abstract class whose implements names an interface but which does not declare a property_set of that interface is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.one_side_only_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "読み取りの処理だけを持つプロパティ",
+      "title_en": "Property with only a read accessor",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、読み取りの処理だけのプロパティを宣言して値を読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a property with only a read accessor can be declared and read",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.one_side_only",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "property_get だけのプロパティ",
+      "title_en": "Property with only property_get",
+      "criterion": "property_get だけのプロパティを宣言して値を読める",
+      "criterion_en": "A property with only property_get can be declared and read",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set_only_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "書き込みの処理だけを持つプロパティ",
+      "title_en": "Property with only a write accessor",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、書き込みの処理だけのプロパティを宣言して代入できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a property with only a write accessor can be declared and written",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set_only",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "property_set だけのプロパティ",
+      "title_en": "Property with only property_set",
+      "criterion": "property_set だけのプロパティを宣言して代入できる",
+      "criterion_en": "A property with only property_set can be declared and written",
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.one_side_misuse_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "読み取り専用プロパティへの代入のエラー",
+      "title_en": "Error for writing a read-only property",
+      "criterion": "property_get だけのプロパティへの代入がコンパイルエラーになる",
+      "criterion_en": "Writing a property that has only property_get is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set_only_read_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "書き込み専用プロパティの読み取りのエラー",
+      "title_en": "Error for reading a write-only property",
+      "criterion": "property_set だけのプロパティの読み取りがコンパイルエラーになる",
+      "criterion_en": "Reading a property that has only property_set is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.get.var_input_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "property_get の var_input のエラー",
+      "title_en": "A var_input in a property_get is an error",
+      "criterion": "property_get の中に var_input x: int; end_var を書くと拒否される",
+      "criterion_en": "Writing var_input x: int; end_var inside a property_get is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set.var_input_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "property_set の var_input のエラー",
+      "title_en": "A var_input in a property_set is an error",
+      "criterion": "property_set の中に var_input x: int; end_var を書くと拒否される",
+      "criterion_en": "Writing var_input x: int; end_var inside a property_set is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.type_mismatch_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "get と set でプロパティの型が違うときのエラー",
+      "title_en": "Different property types in get and set are an error",
+      "criterion": "property_get p: int と property_set p: real を同じクラスに書くと拒否される",
+      "criterion_en": "Declaring property_get p: int and property_set p: real in one class is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.method_call_syntax_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "プロパティをメソッドの形で呼び出したときのエラー",
+      "title_en": "Error for calling a property like a method",
+      "criterion": "public のプロパティ p1 を持つインスタンス obj で x := obj.p1(); と書くとエラーになる",
+      "criterion_en": "For an instance obj with a public property p1, writing x := obj.p1(); is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.property.set_name_assignment_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "property_set の中でプロパティ名に代入したときのエラー",
+      "title_en": "Assigning to the property name inside property_set is an error",
+      "criterion": "property_set inch の本体に inch := 0.0; と書くと拒否される",
+      "criterion_en": "Writing inch := 0.0; in the body of property_set inch is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.property",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.extends.class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスの継承",
+      "title_en": "Class inheritance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラス B をクラス A から派生させて宣言し、A のメンバ変数とメソッドを B のインスタンスから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class B can be declared as derived from a class A, and the member variables and methods of A are available on instances of B",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.extends.class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスの継承 extends",
+      "title_en": "Class inheritance with extends",
+      "criterion": "class B extends A で、A のメンバ変数とメソッドを B のインスタンスから使える",
+      "criterion_en": "With class B extends A, the member variables and methods of A are available on instances of B",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.extends.class"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.single_inheritance",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスの多重継承のエラー",
+      "title_en": "Multiple inheritance of classes is an error",
+      "criterion": "extends の後に 2 つのクラスを書くとコンパイルエラーになる",
+      "criterion_en": "Naming two classes after extends is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.single_inheritance_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の多重継承のエラー",
+      "title_en": "Multiple inheritance of function_blocks is an error",
+      "criterion": "function_block の extends の後に 2 つの FB を書くとコンパイルエラーになる",
+      "criterion_en": "Naming two function_blocks after extends in a function_block is rejected at compile time",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.class_extends_fb_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスが FB を継承したときのエラー",
+      "title_en": "A class extending a function_block is an error",
+      "criterion": "クラスの extends に FB 型を書くと拒否される",
+      "criterion_en": "Naming a function_block type after extends in a class is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースの宣言",
+      "title_en": "Declaring an interface",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、メソッドのプロトタイプを並べたインタフェースを宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface listing method prototypes can be declared",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "インタフェースの宣言（interface 〜 end_interface）",
+      "title_en": "Interface declaration (interface ... end_interface)",
+      "criterion": "interface と end_interface の間にメソッドのプロトタイプを並べたインタフェースを宣言できる",
+      "criterion_en": "An interface listing method prototypes can be declared between interface and end_interface",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.method_prototype_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースの本体のないメソッド",
+      "title_en": "Method without a body in an interface",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェースに本体のないメソッドを宣言でき、アクセス指定がなくても public として扱われる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method without a body can be declared in an interface and counts as public without a specifier",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.method_prototype",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "本体のない method 〜 end_method によるインタフェースのメソッドのプロトタイプ",
+      "title_en": "Method prototype in an interface with method ... end_method without a body",
+      "criterion": "インタフェースの中に本体のない method 〜 end_method を書け、アクセス指定がなくても public として扱われる",
+      "criterion_en": "A method ... end_method without a body can be written in an interface and counts as public without a specifier",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.method_prototype"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスによるインタフェースの実装",
+      "title_en": "A class implementing an interface",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラス C がインタフェース I を実装すると宣言し、I のメソッドを C に public で実装できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class C can be declared as implementing an interface I, with the methods of I implemented in C as public methods",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "クラスによるインタフェースの実装 implements",
+      "title_en": "A class implementing an interface with implements",
+      "criterion": "class C implements I と書き、I のメソッドを C に public で実装できる",
+      "criterion_en": "class C implements I can be written, with the methods of I implemented in C as public methods",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.class_implements_one"
+        },
+        {
+          "row": "oop.inheritance_and_interface.implements_one_interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.concrete_class_missing_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを実装しないクラスのエラー",
+      "title_en": "Error for a class that leaves a method of its interface unimplemented",
+      "criterion": "class C implements I（C に abstract は付けない）で、I のメソッドを C で宣言しないとエラーになる",
+      "criterion_en": "With class C implements I (C not abstract), not declaring a method of I in C is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.abstract_class_missing_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを宣言しない abstract のクラスのエラー",
+      "title_en": "Error for an abstract class that does not declare a method of its interface",
+      "criterion": "abstract を付けたクラス C が implements I のとき、I のメソッドを C で宣言しないとエラーになる",
+      "criterion_en": "With an abstract class C that implements I, not declaring a method of I in C is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.class_method_private_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを private で実装するクラスのエラー",
+      "title_en": "Error for a class that implements a method of its interface as private",
+      "criterion": "class C implements I で、I のメソッドを C で private を付けて宣言するとエラーになる",
+      "criterion_en": "With class C implements I, declaring a method of I in C as private is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.class_method_protected_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを protected で実装するクラスのエラー",
+      "title_en": "Error for a class that implements a method of its interface as protected",
+      "criterion": "class C implements I で、I のメソッドを C で protected を付けて宣言するとエラーになる",
+      "criterion_en": "With class C implements I, declaring a method of I in C as protected is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.class_method_internal_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを internal で実装するクラスのエラー",
+      "title_en": "Error for a class that implements a method of its interface as internal",
+      "criterion": "class C implements I で、I のメソッドを C で internal を付けて宣言するとエラーになる",
+      "criterion_en": "With class C implements I, declaring a method of I in C as internal is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.concrete_fb_missing_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを実装しない FB のエラー",
+      "title_en": "Error for a function_block that leaves a method of its interface unimplemented",
+      "criterion": "function_block F implements I（F に abstract は付けない）で、I のメソッドを F で宣言しないとエラーになる",
+      "criterion_en": "With function_block F implements I (F not abstract), not declaring a method of I in F is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.abstract_fb_missing_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを宣言しない abstract の FB のエラー",
+      "title_en": "Error for an abstract function_block that does not declare a method of its interface",
+      "criterion": "abstract を付けた FB F が implements I のとき、I のメソッドを F で宣言しないとエラーになる",
+      "criterion_en": "With an abstract function_block F that implements I, not declaring a method of I in F is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.fb_method_private_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを private で実装する FB のエラー",
+      "title_en": "Error for a function_block that implements a method of its interface as private",
+      "criterion": "function_block F implements I で、I のメソッドを F で private を付けて宣言するとエラーになる",
+      "criterion_en": "With function_block F implements I, declaring a method of I in F as private is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.fb_method_protected_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを protected で実装する FB のエラー",
+      "title_en": "Error for a function_block that implements a method of its interface as protected",
+      "criterion": "function_block F implements I で、I のメソッドを F で protected を付けて宣言するとエラーになる",
+      "criterion_en": "With function_block F implements I, declaring a method of I in F as protected is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_one.fb_method_internal_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースのメソッドを internal で実装する FB のエラー",
+      "title_en": "Error for a function_block that implements a method of its interface as internal",
+      "criterion": "function_block F implements I で、I のメソッドを F で internal を付けて宣言するとエラーになる",
+      "criterion_en": "With function_block F implements I, declaring a method of I in F as internal is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_several.class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "複数のインタフェースを実装するクラスの宣言",
+      "title_en": "Declaring a class that implements several interfaces",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、クラスが複数のインタフェース（I1 と I2 など）を実装すると宣言し、それらを実装できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a class can be declared as implementing several interfaces, such as I1 and I2, and implement them",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_several.class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "implements I1, I2 によるクラスの複数のインタフェースの実装",
+      "title_en": "A class implementing several interfaces with implements I1, I2",
+      "criterion": "class C implements I1, I2 のように、カンマで区切って複数のインタフェースを実装できる",
+      "criterion_en": "A class can implement several interfaces separated by commas, as in class C implements I1, I2",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.class_implements_several"
+        },
+        {
+          "row": "oop.inheritance_and_interface.implements_several_interfaces"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_variable.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェース型の変数（クラスのインスタンスを参照）",
+      "title_en": "Variable of an interface type referring to a class instance",
+      "criterion": "インタフェース型の変数にそれを実装したクラスのインスタンスを代入し、メソッドを呼ぶと実体のクラスのメソッドが実行される",
+      "criterion_en": "An interface-typed variable accepts any class instance whose class implements that interface, and calls through it run the code of the actual class",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.interface_variable_in_class"
+        },
+        {
+          "row": "oop.inheritance_and_interface.interface_typed_variable"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_variable_null",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェース型の変数の初期値 null",
+      "title_en": "Initial value null of an interface variable",
+      "criterion": "インタフェース型の変数が宣言直後に null と等しい（v = null が true）",
+      "criterion_en": "An interface variable equals null right after its declaration (v = null is true)",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.null_interface_call_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "null のままのインタフェース型の変数によるメソッド呼び出しのエラー",
+      "title_en": "Error for calling a method through an interface variable that holds null",
+      "criterion": "null のままのインタフェース型の変数 v で v.m(); とメソッドを呼び出すとエラーになる",
+      "criterion_en": "Calling a method as v.m(); through an interface variable v that still holds null is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_in_out_rejected",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "インタフェース型の var_in_out のエラー",
+      "title_en": "An interface type as var_in_out is an error",
+      "criterion": "var_in_out の型にインタフェース型を書くと拒否される",
+      "criterion_en": "Declaring a var_in_out of an interface type is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_parameter",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェース型の入力変数",
+      "title_en": "Input variable of an interface type",
+      "criterion": "var_input の i: I;（I はインタフェース型）を持つファンクションに、I を実装したクラスのインスタンスを渡すと、i.m(); で実体のクラスのメソッド m が実行される",
+      "criterion_en": "When an instance of a class that implements I is passed to a function with var_input i: I; (I an interface type), i.m(); runs method m of the actual class",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.polymorphism_in_out.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out によるクラスのポリモーフィズム",
+      "title_en": "Polymorphism of classes through var_in_out",
+      "criterion": "基底クラス型の var_in_out に派生クラスのインスタンスを渡せ、オーバーライドしたメソッドが実行される",
+      "criterion_en": "A var_in_out typed with the base class accepts a derived class instance, and overridden methods run",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.polymorphism_in_out.class"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.polymorphism_reference.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照によるクラスのポリモーフィズム",
+      "title_en": "Polymorphism of classes through references",
+      "criterion": "ref_to 基底クラス型の変数に派生クラスのインスタンスへの参照を入れられ、オーバーライドしたメソッドが実行される",
+      "criterion_en": "A ref_to variable typed with the base class can point to a derived class instance, and overridden methods run",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.inheritance_and_interface.polymorphism_reference.class"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.signature_mismatch_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースと違う引数でメソッドを実装したときのエラー",
+      "title_en": "Error for implementing an interface method with another signature",
+      "criterion": "インタフェースの method m に var_input a: int; があるとき、実装クラスの method public m で a を real にするとエラーになる",
+      "criterion_en": "When method m of an interface has var_input a: int;, writing method public m with a: real in the class is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.signature_mismatch_rejected_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB でインタフェースと違う引数でメソッドを実装したときのエラー",
+      "title_en": "Error for implementing an interface method with another signature in a function_block",
+      "criterion": "インタフェースの method m に var_input a: int; があるとき、実装する FB の method public m で a を real にするとエラーになる",
+      "criterion_en": "When method m of an interface has var_input a: int;, an FB that implements it with method public m and a: real is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_equality",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェース型変数どうしの比較",
+      "title_en": "Comparing two interface variables",
+      "criterion": "同じインスタンスを代入した i1, i2 で i1 = i2 が true、別のインスタンスなら false になる",
+      "criterion_en": "With i1 and i2 assigned the same instance, i1 = i2 is true; with different instances it is false",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.interface_inheritance.extends_one_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "インタフェースの継承",
+      "title_en": "Interface inheritance",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェース J をインタフェース I から派生させて宣言し、J を実装するクラスで I のメソッドも J のメソッドとして実装できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface J can be declared as derived from an interface I, and a class implementing J can implement I's methods as part of J",
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.interface_inheritance.extends_one",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "インタフェースの継承 extends",
+      "title_en": "Interface inheritance with extends",
+      "criterion": "interface J extends I と書け、J を実装するクラスで I のメソッドも J のメソッドとして実装できる",
+      "criterion_en": "interface J extends I can be written, and a class implementing J can implement the methods of I as part of J",
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.interface_inheritance.extends_interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.interface_inheritance.concrete_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "基底インタフェースのメソッドを実装しないクラスのエラー",
+      "title_en": "Error for a class that leaves a method of a base interface unimplemented",
+      "criterion": "interface J extends I のとき、J を実装するクラス（abstract は付けない）が I のメソッドを宣言しないとエラーになる",
+      "criterion_en": "With interface J extends I, a class (not abstract) implementing J that does not declare a method of I is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.interface_inheritance.abstract_unimplemented_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "基底インタフェースのメソッドを宣言しない abstract のクラスのエラー",
+      "title_en": "Error for an abstract class that does not declare a method of a base interface",
+      "criterion": "interface J extends I のとき、J を実装する abstract のクラスが I のメソッドを宣言しないとエラーになる",
+      "criterion_en": "With interface J extends I, an abstract class implementing J that does not declare a method of I is an error",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.interface_inheritance.extends_several_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "複数のインタフェースから派生させたインタフェースの宣言",
+      "title_en": "Declaring an interface derived from several interfaces",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、インタフェースを複数のインタフェース（I と J など）から派生させて宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an interface can be declared as derived from several interfaces, such as I and J",
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.interface_inheritance.extends_several",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "extends I, J による複数のインタフェースからの継承",
+      "title_en": "An interface extending several interfaces with extends I, J",
+      "criterion": "interface K extends I, J のようにカンマで区切って複数のインタフェースを継承できる",
+      "criterion_en": "An interface can extend several interfaces separated by commas, as in interface K extends I, J",
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.interface_inheritance.extends_interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.interface_inheritance.base_must_be_interface",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェースがクラスや FB を継承したときのエラー",
+      "title_en": "An interface extending a class or function_block is an error",
+      "criterion": "インタフェースの extends にクラス型や FB 型を書くと拒否される",
+      "criterion_en": "An interface whose extends list names a class type or a function_block type is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.interface_inheritance",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.assignment_attempt.interface",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェース型の代入試行 ?=",
+      "title_en": "Assignment attempt ?= between interface variables",
+      "criterion": "実体が左辺のインタフェースを実装していれば有効な参照が入り、実装していなければ null が入る",
+      "criterion_en": "If the actual instance implements the interface on the left, a valid reference is stored; otherwise null is stored",
+      "page": "oo",
+      "section": "oop.assignment_attempt",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.assignment_attempt.interface"
+        }
+      ]
+    },
+    {
+      "id": "oop.assignment_attempt.reference.class",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "クラスへの参照の代入試行 ?=",
+      "title_en": "?= on class references",
+      "criterion": "ref_to 基底クラスから ref_to 派生クラスへの ?= で、実体が派生クラスなら参照が入り、そうでなければ null が入る",
+      "criterion_en": "?= from a ref_to of a base class into a ref_to of a derived class stores the reference when the instance is of the derived class, otherwise null",
+      "page": "oo",
+      "section": "oop.assignment_attempt",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.assignment_attempt.references"
+        }
+      ]
+    },
+    {
+      "id": "oop.assignment_attempt.reference.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB への参照の代入試行 ?=",
+      "title_en": "?= on function_block references",
+      "criterion": "ref_to 基底 FB から ref_to 派生 FB への ?= で、実体が派生 FB なら参照が入り、そうでなければ null が入る",
+      "criterion_en": "?= from a ref_to of a base function_block to a ref_to of a derived one stores the reference when the instance matches, otherwise null",
+      "page": "oo",
+      "section": "oop.assignment_attempt",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.assignment_attempt.references"
+        }
+      ]
+    },
+    {
+      "id": "oop.assignment_attempt.interface_to_reference",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "インタフェース型変数から参照への代入試行",
+      "title_en": "?= from an interface variable to a reference",
+      "criterion": "派生クラスのインスタンスを持つインタフェース変数 i から r: ref_to Derived へ r ?= i; とすると有効な参照が入り、別のクラスなら null になる",
+      "criterion_en": "r ?= i; from an interface variable i holding a Derived instance into r: ref_to Derived gives a valid reference, null otherwise",
+      "page": "oo",
+      "section": "oop.assignment_attempt",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.assignment_attempt.references"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.method_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB のメソッド",
+      "title_en": "Method of a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB にメソッドを宣言して処理を書け、インスタンスに対して呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method can be declared in a function_block and called on an instance",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.function_block.method",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method 〜 end_method による FB のメソッドの宣言",
+      "title_en": "Method declaration in a function_block with method ... end_method",
+      "criterion": "FB の中に method と end_method で処理を書け、インスタンスに対して呼び出せる",
+      "criterion_en": "A method can be written between method and end_method inside a function_block and called on an instance",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.method"
+        },
+        {
+          "row": "oop.function_block.oofb"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.no_body",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "本体の文がなくメソッドだけを持つ FB",
+      "title_en": "FB with methods only and no body statements",
+      "criterion": "本体の文を書かずにメソッド m だけを持つ function_block F を宣言でき、F のインスタンス f に対して f.m(); と呼び出せる",
+      "criterion_en": "A function_block F with a method m and no body statements can be declared, and f.m(); calls the method on an instance f of F",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.public_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "public を指定した FB のメソッド",
+      "title_en": "FB method specified as public",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB のメソッドに public を指定し、FB の外からインスタンスに対して呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a function_block can be specified as public and called on an instance from outside",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.public_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method public による FB のメソッド",
+      "title_en": "FB methods with method public",
+      "criterion": "FB の中で method public と宣言したメソッドを、FB の外からインスタンスに対して呼び出せる",
+      "criterion_en": "A method declared method public in a function_block can be called on an instance from outside",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.method_public"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.extends_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB の継承（基底が FB）",
+      "title_en": "FB inheritance (base is a function_block)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB B を FB A から派生させて宣言し、A の変数とメソッドを B のインスタンスから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block B can be declared as derived from a function_block A, and B's instances can use A's variables and methods",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.function_block.extends_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の継承 extends（基底が FB）",
+      "title_en": "FB inheritance with extends (base is a function_block)",
+      "criterion": "function_block B extends A で、A の変数とメソッドを B のインスタンスから使える",
+      "criterion_en": "With function_block B extends A, the variables and methods of A are available on instances of B",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.extends_fb"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.extends_class_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "クラスから派生させた FB",
+      "title_en": "FB derived from a class",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB をクラスから派生させて宣言でき、そのクラスのメソッドを FB のインスタンスから使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can be declared as derived from a class and use that class's methods on its instances",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.function_block.extends_class",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB のクラスからの継承 extends",
+      "title_en": "A function_block extending a class with extends",
+      "criterion": "function_block の extends にクラス型を書け、そのクラスのメソッドを FB のインスタンスから使える",
+      "criterion_en": "A function_block can name a class after extends and use that class's methods on its instances",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.extends_class"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.implements_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "FB によるインタフェースの実装",
+      "title_en": "FB implementing an interface",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB F がインタフェース I を実装すると宣言でき、I のメソッドを public で実装できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block F can be declared as implementing an interface I, with the methods of I implemented as public",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.function_block.implements",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB によるインタフェースの実装 implements",
+      "title_en": "A function_block implementing an interface",
+      "criterion": "function_block F implements I と書け、I のメソッドを public で実装できる",
+      "criterion_en": "function_block F implements I can be written, with the methods of I implemented as public",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.implements"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.override_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "override を指定した派生 FB のメソッド",
+      "title_en": "Derived function_block method specified as override",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、派生 FB で public のメソッドに override を指定して宣言し、そのメソッドが基底 FB のメソッドの代わりに実行される",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a public method of a derived function_block can be declared with override specified, and it runs in place of the base version",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.function_block.override",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB のメソッドの override",
+      "title_en": "override of a method in a function_block",
+      "criterion": "派生 FB で method public override と宣言したメソッドが、基底 FB のメソッドの代わりに実行される",
+      "criterion_en": "A method declared with override in a derived function_block runs in place of the base version",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.override"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.super_body_call",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "super() による基底 FB の本体の呼び出し",
+      "title_en": "Running the base function_block body with super()",
+      "criterion": "派生 FB の本体で super(); と書くと基底 FB の本体が実行され、書かなければ実行されない",
+      "criterion_en": "In a derived function_block body, super(); runs the base function_block body; without that call the base function_block body is skipped",
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.super_body_call"
+        }
+      ]
+    },
+    {
+      "id": "oop.function_block.super_call_in_method_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの中の super() のエラー",
+      "title_en": "super() inside a method is an error",
+      "criterion": "FB のメソッドの中に super(); を書くと拒否される",
+      "criterion_en": "super(); written inside a function_block method is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.function_block",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_fb_declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "final を指定した FB",
+      "title_en": "FB specified as final",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、final を指定した FB の宣言が受け付けられ、そのインスタンスを使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block specified as final is accepted and its instances can be used",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_fb_declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "function_block final による FB の宣言",
+      "title_en": "Declaring a function_block with function_block final",
+      "criterion": "function_block final F のように final を付けた FB の宣言が受け付けられ、そのインスタンスを使える",
+      "criterion_en": "A function_block declared with final, as in function_block final F, is accepted and its instances can be used",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.final_declaration"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.final_fb_extends_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "final の FB の継承のエラー",
+      "title_en": "Extending a final function_block is an error",
+      "criterion": "function_block final と宣言した FB を function_block B extends F のように継承すると拒否される",
+      "criterion_en": "Extending a function_block declared function_block final, as in function_block B extends F, is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_method_decl_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "final を指定した FB のメソッド",
+      "title_en": "FB method specified as final",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の中で public のメソッドに final を指定した宣言が受け付けられ、そのメソッドを呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a public method of a function_block specified as final is accepted and can be called",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.final_method_declaration_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method public final による FB のメソッドの宣言",
+      "title_en": "Declaring a method of a function_block with method public final",
+      "criterion": "FB の中で method public final m と final を付けたメソッドの宣言が受け付けられ、そのメソッドを呼び出せる",
+      "criterion_en": "A method declared with final in a function_block, as in method public final m, is accepted and can be called",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.final_method_declaration"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.final_override_rejected_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB の final メソッドのオーバーライドのエラー",
+      "title_en": "Overriding a final method of a function_block is an error",
+      "criterion": "FB で method final と宣言したメソッドを派生 FB でオーバーライドすると拒否される",
+      "criterion_en": "Overriding a method declared final in a function_block in a derived function_block is rejected",
+      "restriction": true,
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.private_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "private を指定した FB のメソッド",
+      "title_en": "FB method specified as private",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB のメソッドに private を指定し、同じ FB の中から呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a function_block can be specified as private and called inside its own function_block",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.private_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method private による FB のメソッド",
+      "title_en": "FB methods with method private",
+      "criterion": "method private のメソッドを同じ FB の中から呼び出せる",
+      "criterion_en": "A method declared private can be called inside its own function_block",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.method_private"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.internal_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "internal を指定した FB のメソッド",
+      "title_en": "FB method specified as internal",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB のメソッドに internal を指定し、同じ名前空間の中で呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a function_block can be specified as internal and called inside its own namespace",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.internal_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method internal による FB のメソッド",
+      "title_en": "FB methods with method internal",
+      "criterion": "FB の method internal のメソッドを同じ名前空間の中で呼び出せる",
+      "criterion_en": "A method of a function block declared internal can be called inside its own namespace",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.method_internal"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.protected_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "protected を指定した FB のメソッド",
+      "title_en": "FB method specified as protected",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB のメソッドに protected を指定して、その FB と派生 FB の中で呼び出せる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a method of a function_block specified as protected can be called in it and in derived function_blocks",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.protected_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "method protected による FB のメソッド",
+      "title_en": "FB methods with method protected",
+      "criterion": "method protected のメソッドを、その FB と派生 FB の中で呼び出せる",
+      "criterion_en": "A method declared protected can be called in the function_block and in derived function_blocks",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.method_protected"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.default_protected_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "アクセス指定のない FB のメソッドの派生 FB からの呼び出し",
+      "title_en": "Calling an FB method without a specifier from a derived FB",
+      "criterion": "アクセス指定のないメソッドを、派生 FB の中で呼び出せる",
+      "criterion_en": "A method without a specifier can be called in derived function_blocks",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.method_protected"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_several.fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "複数のインタフェースを実装する FB の宣言",
+      "title_en": "Declaring a function_block that implements several interfaces",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB が複数のインタフェース（I1 と I2 など）を実装すると宣言でき、I1 と I2 のメソッドを public で実装できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can be declared as implementing several interfaces, such as I1 and I2, implementing their methods as public",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.inheritance_and_interface.implements_several.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "implements I1, I2 による FB の複数のインタフェースの実装",
+      "title_en": "A function_block implementing several interfaces with implements I1, I2",
+      "criterion": "function_block F implements I1, I2 と書け、I1 と I2 のメソッドを public で実装できる",
+      "criterion_en": "function_block F implements I1, I2 can be written, implementing the methods of I1 and I2 as public",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.implements_several"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.interface_variable.fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB インスタンスを参照するインタフェース型変数",
+      "title_en": "Interface variable referring to an FB instance",
+      "criterion": "インタフェース I を実装する FB のインスタンスを I 型変数に代入し、その変数でメソッドを呼ぶと FB のメソッドが動く",
+      "criterion_en": "An instance of an FB implementing I can be assigned to an I variable, and a call through it runs the FB's method",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.interface_variable"
+        }
+      ]
+    },
+    {
+      "id": "oop.method.abstract_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "abstract を指定した FB とメソッド",
+      "title_en": "FB and method specified as abstract",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、abstract を指定した FB A に、abstract を指定した public のメソッド m を宣言し、A から派生させた FB B で m を実装して B のインスタンスを使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an abstract function_block A can have a public abstract method m, and B derived from A that implements m can be instantiated",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "oop.method.abstract_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "function_block abstract と method public abstract による抽象 FB と抽象メソッド",
+      "title_en": "Abstract function_block and method with function_block abstract and method public abstract",
+      "criterion": "function_block abstract A に method public abstract m を書き、function_block B extends A で m を実装して B のインスタンスを使える",
+      "criterion_en": "function_block abstract A with method public abstract m can be written, and B extends A implementing m can be instantiated",
+      "page": "oo",
+      "section": "oop.method",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.abstract"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.polymorphism_in_out.fb_equal",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out による FB のポリモーフィズム（同じシグネチャ）",
+      "title_en": "FB polymorphism through var_in_out (equal signature)",
+      "criterion": "変数を足さずに m を override した派生 FB B のインスタンスを、var_in_out x: A（A は基底 FB）に渡せ、x.m() で B の m が動く",
+      "criterion_en": "A var_in_out x: A of the base FB A accepts an instance of B, which extends A, adds no variables and overrides m, and x.m() runs the m of B",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.polymorphism_in_out.equal"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.polymorphism_in_out.fb_compatible",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "var_in_out による FB のポリモーフィズム（互換シグネチャ）",
+      "title_en": "FB polymorphism through var_in_out (compatible signature)",
+      "criterion": "B が var_input を足し var_in_out は足さない A の派生 FB で、m を override したとき、var_in_out x: A に B のインスタンスを渡せ、x.m() で B の m が動く",
+      "criterion_en": "With B extending A by a var_input but no var_in_out and overriding m, a var_in_out x: A accepts an instance of B and x.m() runs the m of B",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.polymorphism_in_out.compatible"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.polymorphism_reference.fb_equal",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照による FB のポリモーフィズム（同じシグネチャ）",
+      "title_en": "FB polymorphism through a reference (equal signature)",
+      "criterion": "変数を足さずに m を override した派生 FB B のインスタンスへの参照を r: ref_to A に入れられ、r^.m() で B の m が動く",
+      "criterion_en": "r: ref_to A can hold a reference to an instance of B, which extends A, adds no variables and overrides m, and r^.m() runs the m of B",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.polymorphism_reference.equal"
+        }
+      ]
+    },
+    {
+      "id": "oop.inheritance_and_interface.polymorphism_reference.fb_compatible",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照による FB のポリモーフィズム（互換シグネチャ）",
+      "title_en": "FB polymorphism through a reference (compatible signature)",
+      "criterion": "var_input を足し var_in_out は足さない派生 FB B のインスタンスへの参照を r: ref_to A に入れられ、r^.m() で B の m が動く",
+      "criterion_en": "r: ref_to A can hold a reference to an instance of B, which extends A, adds a var_input but no var_in_out and overrides m, and r^.m() runs the m of B",
+      "page": "oo",
+      "section": "oop.inheritance_and_interface",
+      "group": null,
+      "rows": [
+        {
+          "row": "oop.function_block.polymorphism_reference.compatible"
+        }
+      ]
+    }
+  ]
+}

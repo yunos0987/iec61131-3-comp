@@ -1,0 +1,303 @@
+{
+  "product": "openplc",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the function works on a converted value.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.operands": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_sets_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.signed_unsigned_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.unsigned_signed_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "uint to int is accepted; usint or uint to dint is refused.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dint_to_real_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; digits can be lost: 16777217 gives 16777216.0.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler refuses the assignment.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bit_string_widening": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_integer_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the fraction is cut off: 2.7 gives 2.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.lreal_to_real_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.result_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.untyped_literal_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "integer_division",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.narrowing_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the upper bits are cut off.",
+      "src": [
+        {
+          "ref": "s1"
+        }
+      ]
+    }
+  }
+}

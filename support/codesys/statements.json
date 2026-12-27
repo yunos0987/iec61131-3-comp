@@ -1,0 +1,508 @@
+{
+  "product": "codesys",
+  "area": "statements",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_if.html",
+      "title": "ST Statement: IF - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_for.html",
+      "title": "ST Statement: FOR - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_case.html",
+      "title": "ST Statement: CASE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_while.html",
+      "title": "ST Statement: WHILE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_repeat.html",
+      "title": "ST Statement: REPEAT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_exst_instruction_continue.html",
+      "title": "EXST Statement: CONTINUE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_exit.html",
+      "title": "ST Statement: EXIT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_return.html",
+      "title": "ST Statement: RETURN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_jmp.html",
+      "title": "ST Statement: JMP - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_try_catch_finally_endtry.html",
+      "title": "Operator: __TRY, __CATCH, __FINALLY, __ENDTRY - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_exst_operator_expression.html",
+      "title": "ExST Assignment as An Expression - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_declaring_variables.html",
+      "title": "Variable Declaration - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0216.html",
+      "title": "Compiler Error C0216 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0218.html",
+      "title": "Compiler Error C0218 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_reference_datatypes.html",
+      "title": "Data Types - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "statements.if.else": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Statement: IF"
+        }
+      ]
+    },
+    "statements.if.elsif": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Statement: IF"
+        }
+      ]
+    },
+    "statements.if.if": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Statement: IF"
+        }
+      ]
+    },
+    "statements.for.by": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST Statement: FOR"
+        }
+      ]
+    },
+    "statements.for.for": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST Statement: FOR"
+        }
+      ]
+    },
+    "statements.for.negative_step": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ST Statement: FOR"
+        }
+      ]
+    },
+    "statements.case.case": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.else": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.label_list": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.label_range": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.max_selections": {
+      "value": "no_fixed_limit",
+      "notes": "The help allows any number of labels, at least two.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.while.no_termination_error": {
+      "status": "yes",
+      "notes": "The help says a loop whose condition stays true ends in a run-time error.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "ST Statement: WHILE"
+        }
+      ]
+    },
+    "statements.while.while": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "ST Statement: WHILE"
+        }
+      ]
+    },
+    "statements.repeat.repeat": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "ST Statement: REPEAT"
+        }
+      ]
+    },
+    "statements.continue.in_for": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "EXST Statement: CONTINUE"
+        }
+      ]
+    },
+    "statements.continue.in_while": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "EXST Statement: CONTINUE"
+        }
+      ]
+    },
+    "statements.exit.in_for": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST Statement: EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_repeat": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST Statement: EXIT"
+        }
+      ]
+    },
+    "statements.exit.in_while": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "ST Statement: EXIT"
+        }
+      ]
+    },
+    "statements.return.in_function_block": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "ST Statement: RETURN"
+        }
+      ]
+    },
+    "statements.jump.label_jump": {
+      "status": "yes",
+      "notes": "Keyword `jmp`, label written before the statement.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "ST Statement: JMP"
+        }
+      ]
+    },
+    "statements.exception.try_catch": {
+      "status": "yes",
+      "notes": "Keywords `__try` and `__catch`; the exception codes include a division by zero.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "__TRY, __CATCH, __FINALLY, __ENDTRY"
+        }
+      ]
+    },
+    "statements.assignment.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example assigns an int variable to real variables without a conversion.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "ExST Assignment as An Expression"
+        }
+      ]
+    },
+    "statements.case.empty_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example has a lone `;` as the body of a for loop.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Variable Declaration, Example"
+        }
+      ]
+    },
+    "statements.case.duplicate_labels_first_clause": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Labels must all differ; a value in two clauses is compile error C0216.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s13",
+          "loc": "Compiler Error C0216"
+        }
+      ]
+    },
+    "statements.case.non_constant_label_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        }
+      ]
+    },
+    "statements.case.real_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.string_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.wstring_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.date_time_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.tod_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.dt_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.duration_selector": {
+      "status": "no",
+      "notes": "The condition has to be an integer variable, and each label an integer constant.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0218"
+        }
+      ]
+    },
+    "statements.case.unsigned_selector": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s15",
+          "loc": "Integer data type"
+        }
+      ]
+    },
+    "statements.case.bit_string_selector": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST Statement: CASE"
+        },
+        {
+          "ref": "s15",
+          "loc": "Integer data type"
+        }
+      ]
+    },
+    "statements.assignment.char_value": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "statements.assignment.wchar_value": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "statements.case.char_selector": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "statements.case.wchar_selector": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

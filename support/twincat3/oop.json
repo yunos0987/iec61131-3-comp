@@ -1,0 +1,893 @@
+{
+  "product": "twincat3",
+  "area": "oop",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21154763915.html",
+      "title": "Compiler Error C0097 - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529638539.html",
+      "title": "Attribute 'estimated-stack-usage' - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530307467.html",
+      "title": "Object Method - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528843147.html",
+      "title": "THIS - Beckhoff Information System"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528837771.html",
+      "title": "SUPER - Beckhoff Information System"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21146467339.html",
+      "title": "Compiler Error C0045 - Beckhoff Information System"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21154957707.html",
+      "title": "Compiler Error C0122 - Beckhoff Information System"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530335371.html",
+      "title": "Object Property - Beckhoff Information System"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/4256479627.html",
+      "title": "Object Interface property - Beckhoff Information System"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/4256428299.html",
+      "title": "Object Interface - Beckhoff Information System"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21154762379.html",
+      "title": "Compiler Error C0096 - Beckhoff Information System"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/3537333899.html",
+      "title": "Extending a function block - Beckhoff Information System"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/4262436875.html",
+      "title": "Implementation of an interface - Beckhoff Information System"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2527343499.html",
+      "title": "Extending interfaces - Beckhoff Information System"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529176459.html",
+      "title": "__QUERYINTERFACE - Beckhoff Information System"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530279563.html",
+      "title": "Object Function block - Beckhoff Information System"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2527348875.html",
+      "title": "Method call - Beckhoff Information System"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/6413748235.html",
+      "title": "ABSTRACT concept - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "oop.member_variable.redeclared_in_child_rejected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Compiler Error C0097"
+        }
+      ]
+    },
+    "oop.method.result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Sample: Calculation of the factorial"
+        }
+      ]
+    },
+    "oop.method.result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Sample: Calculation of the factorial"
+        }
+      ]
+    },
+    "oop.method.temporary_variables": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Notes on methods"
+        }
+      ]
+    },
+    "oop.method.this.method_call.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Written as `this^.METH_DoIt();`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "THIS"
+        }
+      ]
+    },
+    "oop.method.this.variable.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Written as `this^.nVarB := 222;`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "THIS"
+        }
+      ]
+    },
+    "oop.method.this.value.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The own instance is passed to a function as `this^`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "THIS"
+        }
+      ]
+    },
+    "oop.method.super.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Written as `super^.METH_DoIt();`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "SUPER"
+        }
+      ]
+    },
+    "oop.method.this_in_function_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`this` and `super` are written with ^ in TwinCAT.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Compiler Error C0045"
+        },
+        {
+          "ref": "s7",
+          "loc": "Compiler Error C0122"
+        }
+      ],
+      "split_from": "oop.method.this_super_outside_rejected"
+    },
+    "oop.method.this_in_program_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`this` and `super` are written with ^ in TwinCAT.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Compiler Error C0045"
+        },
+        {
+          "ref": "s7",
+          "loc": "Compiler Error C0122"
+        }
+      ],
+      "split_from": "oop.method.this_super_outside_rejected"
+    },
+    "oop.method.super_in_program_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example writes `super^.meth(...)` in a program and gets error C0122.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Compiler Error C0122"
+        }
+      ],
+      "split_from": "oop.method.super_outside_rejected"
+    },
+    "oop.property.get.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.get.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Declared as `property p : T` with a Get accessor below it, not with `property_get`.",
+      "alt_name": "property (Get accessor)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Declared as `property p : T` with a Set accessor below it, not with `property_set`.",
+      "alt_name": "property (Set accessor)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.get.interface_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object Interface property"
+        },
+        {
+          "ref": "s10",
+          "loc": "Example 2"
+        }
+      ]
+    },
+    "oop.property.get.interface_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "An interface property is declared as `property p : T` with a Get accessor, not with `property_get`.",
+      "alt_name": "property (Get accessor)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object Interface property"
+        },
+        {
+          "ref": "s10",
+          "loc": "Example 2"
+        }
+      ]
+    },
+    "oop.property.set.interface_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object Interface property"
+        },
+        {
+          "ref": "s10",
+          "loc": "Example 2"
+        }
+      ]
+    },
+    "oop.property.set.interface_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "An interface property is declared as `property p : T` with a Set accessor, not with `property_set`.",
+      "alt_name": "property (Set accessor)",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object Interface property"
+        },
+        {
+          "ref": "s10",
+          "loc": "Example 2"
+        }
+      ]
+    },
+    "oop.property.one_side_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.one_side_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Declared as `property p : T`; it keeps only a Get accessor when the Set accessor is deleted.",
+      "alt_name": "property (Get accessor)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Declared as `property p : T`; it keeps only a Set accessor when the Get accessor is deleted.",
+      "alt_name": "property (Set accessor)",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.single_inheritance_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Compiler Error C0096"
+        },
+        {
+          "ref": "s12",
+          "loc": "Extending a function block"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Object Interface"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable_null": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "An interface variable not yet assigned holds 0; the help compares it with 0 (`iSample <> 0`), not with null.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Interface applications"
+        },
+        {
+          "ref": "s10",
+          "loc": "Notes"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.signature_mismatch_rejected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Implementation of an interface"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_one_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Dialog Add Interface"
+        },
+        {
+          "ref": "s14",
+          "loc": "Extending interfaces"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_one": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Extending interfaces"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_several_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Extending interfaces"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_several": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Extending interfaces"
+        }
+      ]
+    },
+    "oop.assignment_attempt.interface": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Written as `__queryinterface(source, dest)`, which returns a bool; both interfaces must extend `__System.IQueryInterface`. On failure dest is 0.",
+      "alt_name": "__QUERYINTERFACE",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "__QUERYINTERFACE"
+        }
+      ]
+    },
+    "oop.function_block.method_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Object Method"
+        },
+        {
+          "ref": "s16",
+          "loc": "Object Function block"
+        }
+      ]
+    },
+    "oop.method.public_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        }
+      ]
+    },
+    "oop.method.public_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s2",
+          "loc": "Sample: Calculation of the factorial"
+        }
+      ]
+    },
+    "oop.function_block.extends_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Extending a basic function block with a new function block"
+        }
+      ]
+    },
+    "oop.function_block.extends_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Extending a function block"
+        }
+      ]
+    },
+    "oop.function_block.implements_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Implementing an interface in a new function block"
+        }
+      ]
+    },
+    "oop.function_block.implements": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Implementation of an interface"
+        }
+      ]
+    },
+    "oop.function_block.override_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A method with the same name and declaration in the derived function block overwrites the base method; the help shows no override keyword.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Method call as virtual function call"
+        },
+        {
+          "ref": "s12",
+          "loc": "Extending a function block"
+        }
+      ]
+    },
+    "oop.method.final_method_decl_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The modifier `final` is added to the method declaration by hand.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        }
+      ]
+    },
+    "oop.method.private_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.private_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.internal_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.internal_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.protected_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.protected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.method.default_protected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A method without a specifier is public (not protected), so a derived function block can call it.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Dialog Add method"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Interface applications"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Interface applications"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable.fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Interface applications"
+        },
+        {
+          "ref": "s17",
+          "loc": "Method call as virtual function call"
+        }
+      ]
+    },
+    "oop.method.abstract_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Keyword `abstract` on the function block and on the method; from TwinCAT 3.1 Build 4024.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "ABSTRACT concept"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.fb_equal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Method call as virtual function call"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.fb_compatible": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Method call as virtual function call"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_reference.fb_equal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Written with `reference to A` and called as `r.m()` without ^; the call runs the method of the instance's own type.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Method call as virtual function call"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_reference.fb_compatible": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Written with `reference to A` and called as `r.m()` without ^; the call runs the method of the instance's own type.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Method call as virtual function call"
+        }
+      ]
+    },
+    "oop.function_block.method": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Object Function block"
+        }
+      ]
+    }
+  }
+}

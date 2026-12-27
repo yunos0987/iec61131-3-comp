@@ -1,0 +1,5240 @@
+{
+  "product": "fpwin-pro7",
+  "area": "stdfunc",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019192.html",
+      "title": "LEN - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019190.html",
+      "title": "LEFT - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019200.html",
+      "title": "RIGHT - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019196.html",
+      "title": "MID - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019180.html",
+      "title": "CONCAT - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019188.html",
+      "title": "INSERT - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019182.html",
+      "title": "DELETE - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019198.html",
+      "title": "REPLACE - Control FPWIN Pro7 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019184.html",
+      "title": "FIND - Control FPWIN Pro7 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017605.html",
+      "title": "SHL - Control FPWIN Pro7 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017603.html",
+      "title": "SHR - Control FPWIN Pro7 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017609.html",
+      "title": "ROL - Control FPWIN Pro7 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017607.html",
+      "title": "ROR - Control FPWIN Pro7 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019092.html",
+      "title": "SEL - Control FPWIN Pro7 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017402.html",
+      "title": "LIMIT - Control FPWIN Pro7 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019090.html",
+      "title": "MUX - Control FPWIN Pro7 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017370.html",
+      "title": "ABS - Control FPWIN Pro7 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017372.html",
+      "title": "ACOS - Control FPWIN Pro7 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017378.html",
+      "title": "ASIN - Control FPWIN Pro7 online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017380.html",
+      "title": "ATAN - Control FPWIN Pro7 online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017384.html",
+      "title": "COS - Control FPWIN Pro7 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017388.html",
+      "title": "EXP - Control FPWIN Pro7 online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017404.html",
+      "title": "LN - Control FPWIN Pro7 online help"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017406.html",
+      "title": "LOG - Control FPWIN Pro7 online help"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017408.html",
+      "title": "SIN - Control FPWIN Pro7 online help"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017410.html",
+      "title": "SQRT - Control FPWIN Pro7 online help"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017416.html",
+      "title": "TAN - Control FPWIN Pro7 online help"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019086.html",
+      "title": "MAX - Control FPWIN Pro7 online help"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019088.html",
+      "title": "MIN - Control FPWIN Pro7 online help"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018104.html",
+      "title": "TRUNC_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018150.html",
+      "title": "TRUNC_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018186.html",
+      "title": "INT_TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018026.html",
+      "title": "TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018194.html",
+      "title": "TIME_TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s35": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018092.html",
+      "title": "WORD_BCD_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s36": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018096.html",
+      "title": "DINT_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s37": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018098.html",
+      "title": "UINT_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s38": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018100.html",
+      "title": "UDINT_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s39": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018119.html",
+      "title": "INT_TO_UINT - Control FPWIN Pro7 online help"
+    },
+    "s40": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018121.html",
+      "title": "DINT_TO_UINT - Control FPWIN Pro7 online help"
+    },
+    "s41": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018123.html",
+      "title": "UDINT_TO_UINT - Control FPWIN Pro7 online help"
+    },
+    "s42": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018142.html",
+      "title": "INT_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s43": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018144.html",
+      "title": "UINT_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s44": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018146.html",
+      "title": "UDINT_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s45": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018165.html",
+      "title": "INT_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s46": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018167.html",
+      "title": "UINT_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s47": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018169.html",
+      "title": "DINT_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s48": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018188.html",
+      "title": "DINT_TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s49": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018190.html",
+      "title": "UINT_TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s50": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018192.html",
+      "title": "UDINT_TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s51": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018148.html",
+      "title": "REAL_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s52": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018171.html",
+      "title": "REAL_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s53": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018052.html",
+      "title": "DWORD_TO_WORD - Control FPWIN Pro7 online help"
+    },
+    "s54": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018071.html",
+      "title": "WORD_TO_DWORD - Control FPWIN Pro7 online help"
+    },
+    "s55": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018035.html",
+      "title": "WORD_TO_BOOL - Control FPWIN Pro7 online help"
+    },
+    "s56": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018037.html",
+      "title": "DWORD_TO_BOOL - Control FPWIN Pro7 online help"
+    },
+    "s57": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018048.html",
+      "title": "BOOL_TO_WORD - Control FPWIN Pro7 online help"
+    },
+    "s58": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018067.html",
+      "title": "BOOL_TO_DWORD - Control FPWIN Pro7 online help"
+    },
+    "s59": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018184.html",
+      "title": "DWORD_TO_REAL - Control FPWIN Pro7 online help"
+    },
+    "s60": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018081.html",
+      "title": "REAL_TO_DWORD - Control FPWIN Pro7 online help"
+    },
+    "s61": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018140.html",
+      "title": "DWORD_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s62": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018094.html",
+      "title": "DWORD_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s63": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018161.html",
+      "title": "DWORD_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s64": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018090.html",
+      "title": "WORD_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s65": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018113.html",
+      "title": "WORD_TO_UINT - Control FPWIN Pro7 online help"
+    },
+    "s66": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018159.html",
+      "title": "WORD_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s67": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018088.html",
+      "title": "BOOL_TO_INT - Control FPWIN Pro7 online help"
+    },
+    "s68": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018111.html",
+      "title": "BOOL_TO_UINT - Control FPWIN Pro7 online help"
+    },
+    "s69": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018134.html",
+      "title": "BOOL_TO_DINT - Control FPWIN Pro7 online help"
+    },
+    "s70": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018157.html",
+      "title": "BOOL_TO_UDINT - Control FPWIN Pro7 online help"
+    },
+    "s71": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018054.html",
+      "title": "INT_TO_WORD - Control FPWIN Pro7 online help"
+    },
+    "s72": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018056.html",
+      "title": "DINT_TO_WORD - Control FPWIN Pro7 online help"
+    },
+    "s73": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018058.html",
+      "title": "UINT_TO_WORD - Control FPWIN Pro7 online help"
+    },
+    "s74": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018060.html",
+      "title": "UDINT_TO_WORD - Control FPWIN Pro7 online help"
+    },
+    "s75": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018075.html",
+      "title": "DINT_TO_DWORD - Control FPWIN Pro7 online help"
+    },
+    "s76": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018077.html",
+      "title": "UINT_TO_DWORD - Control FPWIN Pro7 online help"
+    },
+    "s77": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018079.html",
+      "title": "UDINT_TO_DWORD - Control FPWIN Pro7 online help"
+    },
+    "s78": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018212.html",
+      "title": "DT_TO_DATE - Control FPWIN Pro7 online help"
+    },
+    "s79": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018217.html",
+      "title": "DT_TO_TOD - Control FPWIN Pro7 online help"
+    },
+    "s80": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019221.html",
+      "title": "ADD_TIME - Control FPWIN Pro7 online help"
+    },
+    "s81": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018569.html",
+      "title": "ADD_TOD_TIME - Control FPWIN Pro7 online help"
+    },
+    "s82": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018567.html",
+      "title": "ADD_DT_TIME - Control FPWIN Pro7 online help"
+    },
+    "s83": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019239.html",
+      "title": "SUB_TIME - Control FPWIN Pro7 online help"
+    },
+    "s84": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018611.html",
+      "title": "SUB_DATE_DATE - Control FPWIN Pro7 online help"
+    },
+    "s85": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018617.html",
+      "title": "SUB_TOD_TIME - Control FPWIN Pro7 online help"
+    },
+    "s86": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018619.html",
+      "title": "SUB_TOD_TOD - Control FPWIN Pro7 online help"
+    },
+    "s87": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018615.html",
+      "title": "SUB_DT_TIME - Control FPWIN Pro7 online help"
+    },
+    "s88": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018613.html",
+      "title": "SUB_DT_DT - Control FPWIN Pro7 online help"
+    },
+    "s89": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017374.html",
+      "title": "ADD - Control FPWIN Pro7 online help"
+    },
+    "s90": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017412.html",
+      "title": "SUB - Control FPWIN Pro7 online help"
+    },
+    "s91": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017398.html",
+      "title": "MUL - Control FPWIN Pro7 online help"
+    },
+    "s92": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017392.html",
+      "title": "DIV - Control FPWIN Pro7 online help"
+    },
+    "s93": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017396.html",
+      "title": "MOD - Control FPWIN Pro7 online help"
+    },
+    "s94": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019233.html",
+      "title": "MUL_TIME_INT - Control FPWIN Pro7 online help"
+    },
+    "s95": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019231.html",
+      "title": "MUL_TIME_DINT - Control FPWIN Pro7 online help"
+    },
+    "s96": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019227.html",
+      "title": "DIV_TIME_INT - Control FPWIN Pro7 online help"
+    },
+    "s97": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019225.html",
+      "title": "DIV_TIME_DINT - Control FPWIN Pro7 online help"
+    },
+    "s98": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019235.html",
+      "title": "MUL_TIME_REAL - Control FPWIN Pro7 online help"
+    },
+    "s99": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000019229.html",
+      "title": "DIV_TIME_REAL - Control FPWIN Pro7 online help"
+    },
+    "s100": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018573.html",
+      "title": "CONCAT_DATE_TOD - Control FPWIN Pro7 online help"
+    },
+    "s101": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018571.html",
+      "title": "CONCAT_DATE_INT - Control FPWIN Pro7 online help"
+    },
+    "s102": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018577.html",
+      "title": "CONCAT_TOD_INT - Control FPWIN Pro7 online help"
+    },
+    "s103": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018575.html",
+      "title": "CONCAT_DT_INT - Control FPWIN Pro7 online help"
+    },
+    "s104": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018607.html",
+      "title": "SPLIT_DT_INT - Control FPWIN Pro7 online help"
+    },
+    "s105": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018605.html",
+      "title": "SPLIT_DATE_INT - Control FPWIN Pro7 online help"
+    },
+    "s106": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018609.html",
+      "title": "SPLIT_TOD_INT - Control FPWIN Pro7 online help"
+    },
+    "s107": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000018579.html",
+      "title": "DAY_OF_WEEK0 - Control FPWIN Pro7 online help"
+    },
+    "s108": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014742.html",
+      "title": "TIME_OF_DAY - Control FPWIN Pro7 online help"
+    },
+    "s109": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014740.html",
+      "title": "DATE_AND_TIME - Control FPWIN Pro7 online help"
+    },
+    "s110": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014896.html",
+      "title": "Declaring local variables - Control FPWIN Pro7 online help"
+    },
+    "s111": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000005072.html",
+      "title": "DUT pool - Control FPWIN Pro7 online help"
+    },
+    "s112": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "stdfunc.len.len": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "len(string): int",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.left.left": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "left(in: string, l: int): string",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.right.right": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "right(in: string, l: int): string",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.mid.mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "mid(in: string, l: int, p: int): string",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.concat.concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "concat(string, string, ...): string",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.insert.insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "insert(in1: string, in2: string, p: int): string",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.delete.delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "delete(in: string, l: int, p: int): string",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.replace.replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "replace(in1: string, in2: string, l: int, p: int): string",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.find.find": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "find(in1: string, in2: string): int",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.len.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "int",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.find.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "int",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.mid.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.concat.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.insert.position_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.string.common.one_based_position": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.shl.shl": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Takes bool, word and dword; byte is not listed.",
+      "interface": "shl(in: any_bit, n: any_bit): any_bit",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.shr.shr": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Takes bool, word and dword; byte is not listed.",
+      "interface": "shr(in: any_bit, n: any_bit): any_bit",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.rol.rol": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Takes bool, word and dword; byte is not listed.",
+      "interface": "rol(in: any_bit, n: any_bit): any_bit",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.ror.ror": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Takes bool, word and dword; byte is not listed.",
+      "interface": "ror(in: any_bit, n: any_bit): any_bit",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.sel.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sel(g: bool, in0: any, in1: any): any",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.limit.limit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Takes int, dint, uint, udint, real and lreal.",
+      "interface": "limit(mn: any_num, in: any_num, mx: any_num): any_num",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.limit.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.mux.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "At most 28 inputs.",
+      "interface": "mux(k: int, in0: any, in1: any, ...): any",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.mux.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.abs.abs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "abs(any_num): any_num",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.abs.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.abs.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sqrt(any_real): any_real",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.ln.ln": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ln(any_real): any_real",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.log.log": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "log(any_real): any_real",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.exp.exp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The input must lie between -87.33 and 88.72.",
+      "interface": "exp(any_real): any_real",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.sin.sin": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help has no ST example for this function.",
+      "interface": "sin(any_real): any_real",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.cos.cos": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "cos(any_real): any_real",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.tan.tan": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help has no ST example for this function.",
+      "interface": "tan(any_real): any_real",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.asin.asin": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "asin(any_real): any_real",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.acos.acos": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "acos(any_real): any_real",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.atan.atan": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "atan(any_real): any_real",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.ln.ln_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.overloaded_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s26",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.real_argument_result_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "real",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.real_argument_result_type_abs": {
+      "variants": [
+        "default"
+      ],
+      "value": "real",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.sqrt.negative_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.ln.non_positive_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.log.non_positive_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.exp.overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.exp.overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.asin.out_of_domain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.acos.out_of_domain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sets the system variable sys_bIsOperationErrorHold.",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Error flags"
+        }
+      ]
+    },
+    "stdfunc.max.max": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "2 to 28 inputs of any type except string.",
+      "interface": "max(any, any, ...): any",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.min.min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "2 to 28 inputs of any type except string.",
+      "interface": "min(any, any, ...): any",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The name is trunc_to_int; there is also trunc_to_dint.",
+      "alt_name": "trunc_to_int",
+      "interface": "trunc_to_int(any_real): int",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s31",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The name is trunc_to_int; there is also trunc_to_dint.",
+      "alt_name": "trunc_to_int",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s31",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.typed_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help calls these names redundant and recommends the ones such as `to_real`.",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "INT_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.overloaded_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "`to_real` does not list `time` and `string`, which have `time_to_real` and `string_to_real`.",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s34",
+          "loc": "TIME_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "WORD_BCD_TO_INT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s36",
+          "loc": "DINT_TO_INT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s37",
+          "loc": "UINT_TO_INT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s38",
+          "loc": "UDINT_TO_INT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s39",
+          "loc": "INT_TO_UINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s40",
+          "loc": "DINT_TO_UINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s41",
+          "loc": "UDINT_TO_UINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s42",
+          "loc": "INT_TO_DINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s43",
+          "loc": "UINT_TO_DINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s44",
+          "loc": "UDINT_TO_DINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s45",
+          "loc": "INT_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s46",
+          "loc": "UINT_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s47",
+          "loc": "DINT_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "INT_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s48",
+          "loc": "DINT_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s49",
+          "loc": "UINT_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s50",
+          "loc": "UDINT_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s51",
+          "loc": "REAL_TO_DINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s52",
+          "loc": "REAL_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s53",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s54",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Every value other than 0 gives true, not only one with bit 0 set.",
+      "src": [
+        {
+          "ref": "s55",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Every value other than 0 gives true, not only one with bit 0 set.",
+      "src": [
+        {
+          "ref": "s56",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s57",
+          "loc": "BOOL_TO_WORD"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s58",
+          "loc": "BOOL_TO_DWORD"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s59",
+          "loc": "DWORD_TO_REAL"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.real_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s60",
+          "loc": "REAL_TO_DWORD"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s61",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s62",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s63",
+          "loc": "DWORD_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s64",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s65",
+          "loc": "WORD_TO_UINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s66",
+          "loc": "WORD_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s67",
+          "loc": "BOOL_TO_INT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s68",
+          "loc": "BOOL_TO_UINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s69",
+          "loc": "BOOL_TO_DINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s70",
+          "loc": "BOOL_TO_UDINT"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s71",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s72",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s73",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s74",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s75",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s76",
+          "loc": "UINT_TO_DWORD"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s77",
+          "loc": "UDINT_TO_DWORD"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s78",
+          "loc": "DT_TO_DATE"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s79",
+          "loc": "DT_TO_TOD"
+        }
+      ]
+    },
+    "stdfunc.selection.max_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.max_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.min_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.selection.limit_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s80",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "add_tod_time(tod, time): tod",
+      "src": [
+        {
+          "ref": "s81",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "add_dt_time(dt, time): dt",
+      "src": [
+        {
+          "ref": "s82",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sub_time(time, time): time",
+      "src": [
+        {
+          "ref": "s83",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_date_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sub_date_date(date, date): time",
+      "src": [
+        {
+          "ref": "s84",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sub_tod_time(tod, time): tod",
+      "src": [
+        {
+          "ref": "s85",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sub_tod_tod(tod, tod): time",
+      "src": [
+        {
+          "ref": "s86",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sub_dt_time(dt, time): dt",
+      "src": [
+        {
+          "ref": "s87",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sub_dt_dt(dt, dt): time",
+      "src": [
+        {
+          "ref": "s88",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_date_date_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The result overflows and the carry flag is set.",
+      "src": [
+        {
+          "ref": "s84",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_dt_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The result overflows and the carry flag is set.",
+      "src": [
+        {
+          "ref": "s88",
+          "loc": "Remarks"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; `add_time`, `add_tod_time` and `add_dt_time` add times.",
+      "src": [
+        {
+          "ref": "s89",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_tod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; `add_time`, `add_tod_time` and `add_dt_time` add times.",
+      "src": [
+        {
+          "ref": "s89",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_dt_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; `add_time`, `add_tod_time` and `add_dt_time` add times.",
+      "src": [
+        {
+          "ref": "s89",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; functions such as `sub_time` and `sub_dt_dt` subtract times and dates.",
+      "src": [
+        {
+          "ref": "s90",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_date_date_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; functions such as `sub_time` and `sub_dt_dt` subtract times and dates.",
+      "src": [
+        {
+          "ref": "s90",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; functions such as `sub_time` and `sub_dt_dt` subtract times and dates.",
+      "src": [
+        {
+          "ref": "s90",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_tod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; functions such as `sub_time` and `sub_dt_dt` subtract times and dates.",
+      "src": [
+        {
+          "ref": "s90",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; functions such as `sub_time` and `sub_dt_dt` subtract times and dates.",
+      "src": [
+        {
+          "ref": "s90",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_dt_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; functions such as `sub_time` and `sub_dt_dt` subtract times and dates.",
+      "src": [
+        {
+          "ref": "s90",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mul_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; `mul_time_int` and similar functions multiply a time.",
+      "src": [
+        {
+          "ref": "s91",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_number_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; `div_time_int` and similar functions divide a time by a number.",
+      "src": [
+        {
+          "ref": "s92",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_time_lint_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint, udint, real or lreal; `div_time_int` and similar functions divide a time by a number.",
+      "src": [
+        {
+          "ref": "s92",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are int, dint, uint or udint.",
+      "src": [
+        {
+          "ref": "s93",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The name carries the type of the factor: `mul_time_int`, `mul_time_dint`, `mul_time_real`.",
+      "alt_name": "mul_time_int",
+      "interface": "mul_time_int(time, int): time",
+      "src": [
+        {
+          "ref": "s94",
+          "loc": "MUL_TIME_INT"
+        },
+        {
+          "ref": "s95",
+          "loc": "MUL_TIME_DINT"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The name carries the type of the divisor: `div_time_int`, `div_time_dint`, `div_time_real`.",
+      "alt_name": "div_time_int",
+      "interface": "div_time_int(time, int): time",
+      "src": [
+        {
+          "ref": "s96",
+          "loc": "DIV_TIME_INT"
+        },
+        {
+          "ref": "s97",
+          "loc": "DIV_TIME_DINT"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time_real_factor": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `mul_time_real`.",
+      "alt_name": "mul_time_real",
+      "interface": "mul_time_real(time, real): time",
+      "src": [
+        {
+          "ref": "s98",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_real_factor": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `div_time_real`.",
+      "alt_name": "div_time_real",
+      "interface": "div_time_real(time, real): time",
+      "src": [
+        {
+          "ref": "s99",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "concat_date_tod(date, tod): dt",
+      "src": [
+        {
+          "ref": "s100",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `concat_date_int`; an output `error` tells invalid input.",
+      "alt_name": "concat_date_int",
+      "interface": "concat_date_int(year: int, month: int, day: int; error: bool): date",
+      "src": [
+        {
+          "ref": "s101",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `concat_tod_int`; an output `error` tells invalid input. A tod counts whole seconds, so it cannot hold the milliseconds.",
+      "alt_name": "concat_tod_int",
+      "interface": "concat_tod_int(hour: int, minute: int, second: int, millisecond: int; error: bool): tod",
+      "src": [
+        {
+          "ref": "s102",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s108",
+          "loc": "TIME_OF_DAY"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `concat_dt_int`; an output `error` tells invalid input. A dt counts whole seconds, so it cannot hold the milliseconds.",
+      "alt_name": "concat_dt_int",
+      "interface": "concat_dt_int(year: int, month: int, day: int, hour: int, minute: int, second: int, millisecond: int; error: bool): dt",
+      "src": [
+        {
+          "ref": "s103",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s109",
+          "loc": "DATE_AND_TIME"
+        }
+      ]
+    },
+    "stdfunc.time.concat.extra_precision_fields": {
+      "variants": [
+        "default"
+      ],
+      "value": "none",
+      "src": [
+        {
+          "ref": "s103",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s104",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `split_date_int`.",
+      "alt_name": "split_date_int",
+      "interface": "split_date_int(in: date; year: int, month: int, day: int)",
+      "src": [
+        {
+          "ref": "s105",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `split_tod_int`.",
+      "alt_name": "split_tod_int",
+      "interface": "split_tod_int(in: tod; hour: int, minute: int, second: int, millisecond: int)",
+      "src": [
+        {
+          "ref": "s106",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `split_dt_int`.",
+      "alt_name": "split_dt_int",
+      "interface": "split_dt_int(in: dt; year: int, month: int, day: int, hour: int, minute: int, second: int, millisecond: int)",
+      "src": [
+        {
+          "ref": "s104",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_date_output_types": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_types",
+      "notes": "Each output is an int.",
+      "src": [
+        {
+          "ref": "s105",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_tod_output_types": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_types",
+      "notes": "Each output is an int.",
+      "src": [
+        {
+          "ref": "s106",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_dt_output_types": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_types",
+      "notes": "Each output is an int.",
+      "src": [
+        {
+          "ref": "s104",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.day_of_week": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `day_of_week0`.",
+      "alt_name": "day_of_week0",
+      "interface": "day_of_week0(date): int",
+      "src": [
+        {
+          "ref": "s107",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.numbering": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Named `day_of_week0`.",
+      "alt_name": "day_of_week0",
+      "src": [
+        {
+          "ref": "s107",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.output_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "The output may be an int, a uint or a word.",
+      "src": [
+        {
+          "ref": "s107",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.enum.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s110",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s111",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "stdfunc.enum.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no enumerated types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s110",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s111",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "stdfunc.selection.min_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`min` takes any type except `string`.",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `usint` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `sint` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `char` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `byte` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `sint` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `usint` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `sint` and `byte` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `usint` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `byte` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltime_to_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ldate` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ltod` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltod_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldate_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ustring` and `wstring` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wstring` and `ustring` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wstring` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ustring` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `wstring` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `ustring` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `char` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `char` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `uchar` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wchar` and `uchar` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `usint` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.usint_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `usint` and `char` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uint_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.udint_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `wstring` and `byte` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ustring` and `byte` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `wstring` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `byte` and `ustring` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.max_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.min_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.len.len_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.concat.char_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.concat.wchar_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.insert.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.insert.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.replace.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.replace.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.find.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.find.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ltod` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ltod` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldate` and `ltod` types.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.endian.wchar_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "stdfunc.endian.uchar_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s112",
+          "loc": "Elementary data types"
+        }
+      ]
+    }
+  }
+}

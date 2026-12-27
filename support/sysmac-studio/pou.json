@@ -1,0 +1,993 @@
+{
+  "product": "sysmac-studio",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    }
+  },
+  "statements": {
+    "pou.function.recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. A function or function block calling itself, or its caller, is a build error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Every function has exactly one return value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no temporary kind of variable; the internal variables of a function keep no value after the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Sysmac Studio warns when a function uses a global variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        }
+      ]
+    },
+    "pou.function_declaration.array_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. The return value may be of any elementary or enumerated type, not an array.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A function cannot call function blocks, and its internal variables cannot be of a function block type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        }
+      ]
+    },
+    "pou.function_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        }
+      ]
+    },
+    "pou.function_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.function_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FUN 呼出）"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind, and internal variables of function blocks and programs keep their values.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind, and internal variables of function blocks and programs keep their values.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.function_block_call.omitted_keeps_previous": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_block_call.en_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function blocks have no en.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_block_call.eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "eno can be declared as a bool output of the function block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_block_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（FB 呼出）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_input_member_read": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Input variables of a function block cannot be of a function block type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "pou.function_block_declaration.fb_external_called": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Global variables cannot be of a function block type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In-out parameters can never be left out of a call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Inputs can be read, and written, from outside, as `inst.in1`, within the same program.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-4 プログラムの詳細"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_input_at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_output_at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind, and internal variables of function blocks and programs keep their values.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have only internal and external variables; no input, output or in-out variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind, and internal variables of function blocks and programs keep their values.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.parameter_passing.by_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "default"
+      ],
+      "value": "reference",
+      "notes": "The variable itself is passed; a change inside takes effect on the caller's variable at once.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "pou.function_declaration.result_elementary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Elementary and enumerated types are allowed as the return value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_declaration.result_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Arrays, structures and unions are not allowed as the return value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_declaration.result_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Elementary and enumerated types are allowed as the return value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_declaration.result_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Arrays, structures and unions are not allowed as the return value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ],
+      "split_from": "pou.function_declaration.result_type_range"
+    },
+    "pou.function_block_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no temporary kind of variable; the internal variables of a function keep no value after the call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    }
+  }
+}

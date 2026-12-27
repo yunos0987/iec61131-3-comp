@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mapping-exceptions.schema.json",
+  "title": "Feature items allowed to refer to rows outside one mirror group (spec/mapping-exceptions.json, optional)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["exceptions"],
+  "properties": {
+    "exceptions": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["item", "rows", "reason"],
+        "properties": {
+          "item": {"$ref": "common.schema.json#/$defs/item_id"},
+          "rows": {"type": "array", "minItems": 2, "maxItems": 16, "uniqueItems": true,
+                   "items": {"$ref": "common.schema.json#/$defs/row_id"}},
+          "reason": {"type": "string", "display": "text", "maxLength": 300}
+        }
+      }
+    }
+  }
+}

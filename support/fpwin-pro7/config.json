@@ -1,0 +1,155 @@
+{
+  "product": "fpwin-pro7",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014680.html",
+      "title": "Tasks - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014681.html",
+      "title": "Assigning a program to a task - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program is put in a periodic interrupt task.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tasks"
+        },
+        {
+          "ref": "s2",
+          "loc": "Interval"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program is put in an interrupt task.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Tasks"
+        }
+      ]
+    },
+    "config.task.task_priority": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Tasks have no settable priority; it is always 31.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Priority"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Assigning a program to a task"
+        }
+      ]
+    },
+    "config.program_instance.program_without_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A program that is not assigned to a task is not processed.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Note"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Note"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Not in the table of the elementary data types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Elementary data types"
+        }
+      ]
+    }
+  }
+}

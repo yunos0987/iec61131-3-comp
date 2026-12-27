@@ -1,0 +1,19 @@
+{
+  "id": "demo-variants",
+  "vendor": "Demo Vendor D",
+  "name": "Demo Studio D",
+  "short_name": "Demo D",
+  "aliases": [],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://www.demo-variants.example/",
+  "variants": [
+    {"id": "large", "name": "Large series"},
+    {"id": "compact", "name": "Compact series"}
+  ],
+  "default_variant": "large",
+  "versions": [
+    {"id": "3.0", "date": "2024-02"},
+    {"id": "3.2", "date": "2025-08"}
+  ]
+}

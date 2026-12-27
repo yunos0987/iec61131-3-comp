@@ -1,0 +1,54 @@
+{
+  "product": "fpwin-pro7",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014713.html",
+      "title": "Local variables - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014715.html",
+      "title": "Variables classes - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "scope.identifier.local_scope": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Local variables"
+        }
+      ]
+    },
+    "scope.identifier.external_constant_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    },
+    "scope.identifier.external_constant_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table of the classes"
+        }
+      ]
+    }
+  }
+}

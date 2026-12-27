@@ -1,0 +1,961 @@
+{
+  "product": "sysmac-studio",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-6 派生データ型"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "variables.var_in_out.duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-8 POU の制限事項"
+        }
+      ]
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-8 POU の制限事項"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_external.declared_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.var_external.declared_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The retain attribute cannot be set on external variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.var_external.shared_between_programs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_global.in_namespace_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Namespaces hold only POU definitions and data types; programs cannot be given one.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（コンスタント）"
+        }
+      ]
+    },
+    "variables.constant.struct_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（コンスタント）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "variables.constant.array_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（コンスタント）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（初期値）"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（コンスタント）"
+        }
+      ]
+    },
+    "variables.constant.on_var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Inputs of function blocks and functions can have the constant attribute.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Output variables cannot have the constant attribute.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only to addresses of the CJ unit memory, such as %D100 or %W0.00, on CPUs that have it (not NX701).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（AT（割付先）指定）"
+        }
+      ]
+    },
+    "variables.at.location_i": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The `at` setting takes only the CJ unit memory areas CIO, WR, HR, DM and EM.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（AT（割付先）指定）"
+        }
+      ]
+    },
+    "variables.at.location_q": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The `at` setting takes only the CJ unit memory areas CIO, WR, HR, DM and EM.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（AT（割付先）指定）"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The `at` setting takes only the CJ unit memory areas CIO, WR, HR, DM and EM.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（AT（割付先）指定）"
+        }
+      ]
+    },
+    "variables.at.array_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "An array is placed as a whole, only at CJ unit memory addresses such as %D100 (not NX701).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（AT（割付先）指定）"
+        }
+      ]
+    },
+    "variables.at.with_constant_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The retain setting must match the memory area (HR, DM and EM retain).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（AT（割付先）指定）"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Set in the variable table: the Edge attribute of the input is set to rising.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（エッジ）"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Set in the variable table: the Edge attribute of the input is set to falling.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（エッジ）"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have no input variables; the edge attribute is for bool inputs of function blocks only.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（エッジ）"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have no input variables; the edge attribute is for bool inputs of function blocks only.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（エッジ）"
+        }
+      ]
+    },
+    "variables.edge.function_input_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The Edge attribute can be set only on bool inputs of function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.non_retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.cold_start_reset": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only when the download is made with the setting to initialize retained variables; otherwise they keep their values.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-9 状態変化に応じた変数の値の変化"
+        }
+      ]
+    },
+    "variables.retain.retain_input_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.retain_input_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have no input or output variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.retain.retain_output_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have no input or output variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.retain.non_retain_input_prog_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have no input or output variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.retain.non_retain_output_prog_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs have no input or output variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.global_with_non_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.retain.function_var_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-4 変数の属性"
+        }
+      ]
+    },
+    "variables.retain.unqualified_warm_restart": {
+      "variants": [
+        "default"
+      ],
+      "value": "initialized",
+      "notes": "Variables without the retain attribute return to their initial values.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-8 変数の各属性の説明（保持）"
+        }
+      ]
+    },
+    "variables.en_eno.without": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "An omitted en of a function works as true.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "variables.en_eno.error_sets_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-5 ファンクションブロック（FB）の詳細"
+        }
+      ]
+    },
+    "variables.en_eno.user_write_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "variables.en_eno.declared_by": {
+      "variants": [
+        "default"
+      ],
+      "value": "both",
+      "notes": "Sysmac Studio adds en when a function is made; eno is declared by the user as an output when wanted.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-7 ファンクションブロック（FB）、ファンクション（FUN）共通動作"
+        }
+      ]
+    },
+    "variables.en_eno.outputs_when_en_false": {
+      "variants": [
+        "default"
+      ],
+      "value": "unchanged",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-2-6 ファンクション（FUN）の詳細"
+        }
+      ]
+    },
+    "variables.var_in_out.fb_in_out_called": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "In-out variables cannot be of a POU instance type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type. Not among the 20 elementary types the manual lists.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual lists six kinds of user variables (internal, input, output, in-out, global, external); there is no temporary kind.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-3 ユーザ定義変数のPOU からみた種類"
+        }
+      ]
+    }
+  }
+}

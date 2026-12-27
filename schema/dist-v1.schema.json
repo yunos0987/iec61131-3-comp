@@ -1,0 +1,572 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dist-v1.schema.json",
+  "title": "Published format v1 (dist branch). See docs/dist-v1.md. Within v1 fields are only added; added fields are optional and have a default.",
+  "$defs": {
+    "nullable_commit": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/commit"}]},
+    "timestamp": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "nullable_timestamp": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/timestamp"}]},
+    "url": {"type": "string", "pattern": "^https://[!-~]{1,300}$"},
+    "state": {"type": "string", "enum": ["yes", "partial", "no", "unknown"]},
+    "bound": {"type": "string", "enum": ["at_most_partial", "at_least_partial"]},
+    "qualified_source_key": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}:s[0-9]{1,3}$"},
+
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "format_version", "generated_at", "data_updated_at", "source_commit",
+                   "content_commit", "superseded_by", "files"],
+      "properties": {
+        "format": {"type": "string", "const": "iec61131-3-compat-dist"},
+        "format_version": {"type": "integer", "const": 1},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "data_updated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "content_commit": {"$ref": "#/$defs/nullable_commit"},
+        "superseded_by": {
+          "oneOf": [
+            {"type": "null"},
+            {"type": "object", "additionalProperties": false, "required": ["format_version", "manifest_path"],
+             "properties": {"format_version": {"type": "integer", "minimum": 2, "maximum": 99},
+                            "manifest_path": {"type": "string", "pattern": "^v[0-9]{1,2}/manifest\\.json$"}}}
+          ]
+        },
+        "files": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "path", "bytes", "sha256"],
+            "properties": {
+              "kind": {"type": "string", "enum": ["page", "overview", "renames"]},
+              "page": {"$ref": "common.schema.json#/$defs/page_id"},
+              "path": {"type": "string", "pattern": "^v1/(overview|renames|pages/[a-z][a-z0-9_]{0,31})\\.json$"},
+              "bytes": {"type": "integer", "minimum": 0},
+              "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          }
+        }
+      }
+    },
+
+    "renames": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "source_commit", "generated_at", "data_updated_at", "sections", "items",
+                   "section_pages"],
+      "properties": {
+        "format_version": {"type": "integer", "const": 1},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "data_updated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "sections": {
+          "type": "object",
+          "maxProperties": 20000,
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){0,7}$"},
+          "additionalProperties": {"type": "array", "minItems": 1, "maxItems": 2000, "uniqueItems": true,
+                                   "items": {"$ref": "common.schema.json#/$defs/section_key"}}
+        },
+        "items": {
+          "type": "object",
+          "maxProperties": 20000,
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){1,7}$"},
+          "additionalProperties": {"type": "array", "minItems": 1, "maxItems": 2000, "uniqueItems": true,
+                                   "items": {"$ref": "common.schema.json#/$defs/item_id"}}
+        },
+        "section_pages": {
+          "type": "object",
+          "maxProperties": 20000,
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){0,7}$"},
+          "additionalProperties": {"$ref": "common.schema.json#/$defs/page_id"}
+        }
+      }
+    },
+
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "vendor", "name", "short_name", "aliases", "st_name", "based_on", "url", "variants",
+                   "default_variant", "versions", "latest_version", "unreviewed"],
+      "properties": {
+        "id": {"$ref": "common.schema.json#/$defs/product_id"},
+        "vendor": {"type": "string", "display": "name"},
+        "name": {"type": "string", "display": "name"},
+        "short_name": {"type": "string", "display": "name"},
+        "aliases": {"type": "array", "maxItems": 10, "items": {"type": "string", "display": "name"}},
+        "st_name": {"oneOf": [{"type": "null"}, {"type": "string", "display": "name"}]},
+        "based_on": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/product_id"}]},
+        "url": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/url"}]},
+        "variants": {"type": "array", "minItems": 1, "maxItems": 32,
+                     "items": {"type": "object", "additionalProperties": false, "required": ["id", "name"],
+                               "properties": {"id": {"$ref": "common.schema.json#/$defs/variant_id"},
+                                              "name": {"type": "string", "display": "name"}}}},
+        "default_variant": {"$ref": "common.schema.json#/$defs/variant_id"},
+        "versions": {"type": "array", "minItems": 0, "maxItems": 300,
+                     "items": {"type": "object", "additionalProperties": false, "required": ["id", "date"],
+                               "properties": {"id": {"$ref": "common.schema.json#/$defs/version_id"},
+                                              "date": {"$ref": "common.schema.json#/$defs/version_date"}}}},
+        "latest_version": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/version_id"}]},
+        "unreviewed": {"type": "boolean"},
+        "url_linked": {"type": "boolean", "const": false,
+                       "$comment": "only when url is not on the list of hosts that become links"},
+        "own_product": {"type": "boolean", "const": true,
+                        "$comment": "only on a product of the owner of the data (policy/display.json own_products)"}
+      }
+    },
+
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "area", "kind", "basis", "title", "title_en", "section", "group", "rows"],
+      "properties": {
+        "id": {"$ref": "common.schema.json#/$defs/item_id"},
+        "area": {"$ref": "common.schema.json#/$defs/area_id"},
+        "kind": {"type": "string", "enum": ["feature", "behavior"]},
+        "basis": {"type": "string", "enum": ["standard", "implementer_specific", "page_interpretation", "extension"]},
+        "title": {"type": "string", "display": "title"},
+        "title_en": {"type": "string", "display": "title"},
+        "criterion": {"type": "string", "display": "text"},
+        "criterion_en": {"type": "string", "display": "text"},
+        "choices": {"type": "array", "maxItems": 16, "items": {"$ref": "common.schema.json#/$defs/token_id"}},
+        "choice_labels": {"type": "object", "maxProperties": 16,
+                          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"},
+                          "additionalProperties": {"type": "string", "display": "title"},
+                          "default": "absent: no choice has a label (show the choice names)"},
+        "choice_labels_en": {"type": "object", "maxProperties": 16,
+                             "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"},
+                             "additionalProperties": {"type": "string", "display": "title"},
+                             "default": "absent: no choice has a label (show the choice names)"},
+        "conforming": {"type": "array", "maxItems": 16, "items": {"$ref": "common.schema.json#/$defs/token_id"},
+                       "default": "absent: the standard does not constrain the value"},
+        "restriction": {"type": "boolean", "default": false},
+        "asks": {"type": "string", "enum": ["function", "syntax"], "default": "absent: the item is not one of a pair"},
+        "renamed_from": {"type": "array", "maxItems": 16, "items": {"$ref": "common.schema.json#/$defs/item_id"}},
+        "section": {"$ref": "common.schema.json#/$defs/section_key"},
+        "group": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/token_id"}]},
+        "rows": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["row", "row_state", "ed4_element"],
+            "properties": {
+              "row": {"$ref": "common.schema.json#/$defs/row_id"},
+              "row_state": {"$ref": "common.schema.json#/$defs/row_state"},
+              "aspect": {"$ref": "common.schema.json#/$defs/aspect"},
+              "ed4_element": {"type": "boolean",
+                              "$comment": "the row is an element of edition 4; the same value as ed4_element of the row in the overview"}
+            }
+          }
+        }
+      }
+    },
+
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["src"],
+      "properties": {
+        "variants": {"type": "array", "minItems": 1, "maxItems": 32,
+                     "items": {"$ref": "common.schema.json#/$defs/variant_id"}, "default": "all variants"},
+        "status": {"$ref": "common.schema.json#/$defs/status"},
+        "value": {"type": "string", "display": "token"},
+        "limit": {"type": "integer", "minimum": 1, "maximum": 999999999999999, "default": "the number is not known",
+                  "$comment": "the number of a limit, only with value fixed_limit"},
+        "version_added": {"$ref": "common.schema.json#/$defs/version_ref"},
+        "version_removed": {"$ref": "common.schema.json#/$defs/version_ref"},
+        "notes": {"type": "string", "display": "text"},
+        "alt_name": {"type": "string", "display": "token"},
+        "interface": {"type": "string", "display": "text", "maxLength": 300,
+                      "$comment": "the declaration of the function or function block in this product"},
+        "conditions": {"type": "array", "maxItems": 8, "items": {"$ref": "common.schema.json#/$defs/condition"}},
+        "split_from": {"$ref": "common.schema.json#/$defs/item_id"},
+        "src": {"type": "array", "minItems": 1, "maxItems": 8,
+                "items": {"type": "object", "additionalProperties": false, "required": ["ref"],
+                          "properties": {"ref": {"$ref": "#/$defs/qualified_source_key"},
+                                         "loc": {"type": "string", "display": "title", "maxLength": 60}}}}
+      }
+    },
+
+    "effective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state"],
+      "properties": {
+        "state": {"$ref": "#/$defs/state"},
+        "value": {"type": "string", "display": "token"},
+        "conditions": {"type": "boolean", "default": false},
+        "removed": {"type": "boolean", "default": false},
+        "conforms": {"type": "boolean", "default": "absent: the item has no conforming list or the entry has no value"}
+      }
+    },
+
+    "statement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entries", "unreviewed", "effective"],
+      "properties": {
+        "entries": {"type": "array", "minItems": 1, "maxItems": 32, "items": {"$ref": "#/$defs/entry"}},
+        "unreviewed": {"type": "boolean"},
+        "effective": {
+          "type": "object",
+          "propertyNames": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,31}$"},
+          "additionalProperties": {"$ref": "#/$defs/effective"}
+        }
+      }
+    },
+
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": {"$ref": "common.schema.json#/$defs/source_type"},
+        "url": {"$ref": "#/$defs/url"},
+        "title": {"type": "string", "display": "title"},
+        "revision": {"type": "string", "display": "token"},
+        "version_tested": {"$ref": "common.schema.json#/$defs/version_id"},
+        "method": {"type": "string", "display": "text"},
+        "url_linked": {"type": "boolean", "const": false,
+                       "$comment": "only when url is not on the list of hosts that become links"}
+      }
+    },
+
+    "item_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["yes", "partial", "no", "unknown"],
+      "properties": {
+        "yes": {"type": "integer", "minimum": 0},
+        "partial": {"type": "integer", "minimum": 0},
+        "no": {"type": "integer", "minimum": 0},
+        "unknown": {"type": "integer", "minimum": 0}
+      }
+    },
+
+    "summary": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){0,7}$"},
+      "additionalProperties": {
+        "type": "object",
+        "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}$"},
+        "additionalProperties": {"$ref": "#/$defs/item_counts"}
+      }
+    },
+
+    "section_listing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_count", "feature_count", "path", "bytes", "sha256"],
+      "properties": {
+        "item_count": {"type": "integer", "minimum": 1},
+        "feature_count": {"type": "integer", "minimum": 0},
+        "shown_count": {"type": "integer", "minimum": 0,
+                        "$comment": "items the site shows in the support table, all items except those marked restriction"},
+        "path": {"type": "string",
+                 "pattern": "^v1/sections/[a-z][a-z0-9_]{0,31}/[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){0,7}\\.json$"},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "page", "source_commit", "generated_at", "data_updated_at", "products",
+                   "sections", "summary"],
+      "properties": {
+        "format_version": {"type": "integer", "const": 1},
+        "page": {"$ref": "common.schema.json#/$defs/page_id"},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "data_updated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "products": {"type": "array", "maxItems": 200, "items": {"$ref": "#/$defs/product"}},
+        "sections": {
+          "type": "object",
+          "maxProperties": 2000,
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){0,7}$"},
+          "additionalProperties": {"$ref": "#/$defs/section_listing"}
+        },
+        "summary": {"$ref": "#/$defs/summary"}
+      }
+    },
+
+    "section_counts": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}$"},
+      "additionalProperties": {"$ref": "#/$defs/item_counts"}
+    },
+
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "page", "section", "source_commit", "generated_at", "data_updated_at",
+                   "products", "items", "support", "sources", "summary"],
+      "properties": {
+        "format_version": {"type": "integer", "const": 1},
+        "page": {"$ref": "common.schema.json#/$defs/page_id"},
+        "section": {"$ref": "common.schema.json#/$defs/section_key"},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "data_updated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "products": {"type": "array", "maxItems": 200, "items": {"$ref": "#/$defs/product"}},
+        "items": {"type": "array", "minItems": 1, "maxItems": 2000, "items": {"$ref": "#/$defs/item"}},
+        "support": {
+          "type": "object",
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}$"},
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){1,7}$"},
+            "additionalProperties": {"$ref": "#/$defs/statement"}
+          }
+        },
+        "sources": {
+          "type": "object",
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}$"},
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}:s[0-9]{1,3}$"},
+            "additionalProperties": {"$ref": "#/$defs/source"}
+          }
+        },
+        "summary": {"$ref": "#/$defs/section_counts"}
+      }
+    },
+
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "yes", "partial", "no", "unknown", "unknown_at_most_partial", "unknown_at_least_partial",
+                   "conflicts", "known", "compliance", "known_ratio", "data_insufficient"],
+      "properties": {
+        "total": {"type": "integer", "minimum": 0},
+        "yes": {"type": "integer", "minimum": 0},
+        "partial": {"type": "integer", "minimum": 0},
+        "no": {"type": "integer", "minimum": 0},
+        "unknown": {"type": "integer", "minimum": 0},
+        "unknown_at_most_partial": {"type": "integer", "minimum": 0},
+        "unknown_at_least_partial": {"type": "integer", "minimum": 0},
+        "conflicts": {"type": "integer", "minimum": 0,
+                      "$comment": "always 0: no row is marked as a conflict"},
+        "known": {"type": "integer", "minimum": 0},
+        "compliance": {"oneOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "known_ratio": {"oneOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "data_insufficient": {"type": "boolean"}
+      }
+    },
+
+    "row_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "basis"],
+      "properties": {
+        "state": {"$ref": "#/$defs/state"},
+        "basis": {"type": "string", "enum": ["items"],
+                  "$comment": "items: derived from the item states of the row (each from its item statement)"},
+        "bound": {"$ref": "#/$defs/bound"},
+        "conflict": {"type": "boolean", "default": false,
+                     "$comment": "not written: an item answer decides its row"}
+      }
+    },
+
+    "overview_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "order", "main_section", "category", "ed4_element", "row_state", "label_en", "label_ja",
+                   "in_denominator", "items", "status"],
+      "properties": {
+        "id": {"$ref": "common.schema.json#/$defs/row_id"},
+        "order": {"type": "integer", "minimum": 1, "maximum": 2000,
+                  "$comment": "position of the row in spec/rows.json, from 1"},
+        "main_section": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/section_key"}],
+                         "$comment": "the main section of the row; null when no item refers to the row (group it by category)"},
+        "category": {"$ref": "common.schema.json#/$defs/category"},
+        "ed4_element": {"type": "boolean", "$comment": "the row is an element of edition 4"},
+        "row_state": {"$ref": "common.schema.json#/$defs/row_state"},
+        "label_en": {"type": "string", "display": "title"},
+        "label_ja": {"type": "string", "display": "title"},
+        "in_denominator": {"type": "boolean"},
+        "aspects": {"type": "array", "maxItems": 8, "items": {"$ref": "common.schema.json#/$defs/aspect"}},
+        "mirror_of": {"type": "object", "additionalProperties": false, "required": ["row"],
+                      "properties": {"row": {"$ref": "common.schema.json#/$defs/row_id"},
+                                     "aspect": {"$ref": "common.schema.json#/$defs/aspect"}}},
+        "items": {
+          "type": "array",
+          "maxItems": 2000,
+          "items": {"type": "object", "additionalProperties": false, "required": ["item", "page", "section"],
+                    "properties": {"item": {"$ref": "common.schema.json#/$defs/item_id"},
+                                   "page": {"$ref": "common.schema.json#/$defs/page_id"},
+                                   "section": {"$ref": "common.schema.json#/$defs/section_key"},
+                                   "aspect": {"$ref": "common.schema.json#/$defs/aspect"}}}
+        },
+        "status": {
+          "type": "object",
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9]{0,19}(-[a-z0-9]{1,20}){0,4}$"},
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,31}$"},
+            "additionalProperties": {"$ref": "#/$defs/row_status"}
+          }
+        }
+      }
+    },
+
+    "overview_product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "vendor", "name", "short_name", "default_variant", "latest_version", "unreviewed",
+                   "unreviewed_statements", "unreviewed_removed", "variants"],
+      "properties": {
+        "id": {"$ref": "common.schema.json#/$defs/product_id"},
+        "vendor": {"type": "string", "display": "name"},
+        "name": {"type": "string", "display": "name"},
+        "short_name": {"type": "string", "display": "name"},
+        "default_variant": {"$ref": "common.schema.json#/$defs/variant_id"},
+        "latest_version": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/version_id"}]},
+        "unreviewed": {"type": "boolean"},
+        "unreviewed_statements": {"type": "integer", "minimum": 0},
+        "unreviewed_removed": {"type": "integer", "minimum": 0},
+        "url": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/url"}],
+                "$comment": "the product page, as on the products of the section files"},
+        "url_linked": {"type": "boolean", "const": false,
+                       "$comment": "only when url is not on the list of hosts that become links"},
+        "own_product": {"type": "boolean", "const": true,
+                        "$comment": "only on a product of the owner of the data (policy/display.json own_products)"},
+        "variants": {
+          "type": "object",
+          "propertyNames": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,31}$"},
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["totals", "categories", "by_ed4_element"],
+            "properties": {
+              "totals": {"$ref": "#/$defs/counts"},
+              "categories": {
+                "type": "object",
+                "propertyNames": {"type": "string", "pattern": "^[a-z][a-z_]{0,31}$"},
+                "additionalProperties": {"$ref": "#/$defs/counts"}
+              },
+              "by_ed4_element": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["ed4_element", "other"],
+                "$comment": "counts over the denominator rows that are elements of edition 4 and over the other ones; the two add up to totals",
+                "properties": {"ed4_element": {"$ref": "#/$defs/counts"},
+                               "other": {"$ref": "#/$defs/counts"}}
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "overview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "source_commit", "generated_at", "data_updated_at", "edition",
+                   "denominator_states", "data_insufficient_below", "count_unreviewed", "accept_tested",
+                   "categories", "row_counts", "rows", "products", "unreferenced_rows"],
+      "properties": {
+        "format_version": {"type": "integer", "const": 1},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "data_updated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "edition": {"type": "string", "enum": ["4"]},
+        "denominator_states": {"type": "array", "minItems": 1, "maxItems": 3,
+                               "items": {"$ref": "common.schema.json#/$defs/row_state"}},
+        "data_insufficient_below": {"type": "number", "minimum": 0, "maximum": 1},
+        "count_unreviewed": {"type": "boolean"},
+        "accept_tested": {"type": "boolean"},
+        "categories": {"type": "array", "maxItems": 16,
+                       "items": {"type": "object", "additionalProperties": false, "required": ["id", "rows"],
+                                 "properties": {"id": {"$ref": "common.schema.json#/$defs/category"},
+                                                "rows": {"type": "integer", "minimum": 0}}}},
+        "row_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["rows", "ed4_element", "other"],
+          "$comment": "denominator rows, of them the elements of edition 4, and the other ones (ed4_element + other = rows)",
+          "properties": {"rows": {"type": "integer", "minimum": 0},
+                         "ed4_element": {"type": "integer", "minimum": 0},
+                         "other": {"type": "integer", "minimum": 0}}
+        },
+        "rows": {"type": "array", "maxItems": 2000, "items": {"$ref": "#/$defs/overview_row"}},
+        "products": {"type": "array", "maxItems": 200, "items": {"$ref": "#/$defs/overview_product"}},
+        "unreferenced_rows": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["off_page", "other"],
+          "properties": {
+            "off_page": {"type": "array", "maxItems": 2000, "items": {"$ref": "common.schema.json#/$defs/row_id"}},
+            "other": {"type": "array", "maxItems": 2000, "items": {"$ref": "common.schema.json#/$defs/row_id"}}
+          }
+        },
+        "notices": {
+          "$comment": "texts for the site from policy/display.json notices, and the address of the form for a correction or removal request",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["own_products", "contact_en", "contact_ja", "contact_url"],
+          "properties": {
+            "own_products": {"type": "array", "maxItems": 10, "items": {"$ref": "common.schema.json#/$defs/product_id"}},
+            "own_product_en": {"type": "string", "display": "text"},
+            "own_product_ja": {"type": "string", "display": "text"},
+            "contact_en": {"type": "string", "display": "text"},
+            "contact_ja": {"type": "string", "display": "text"},
+            "contact_url": {"$ref": "#/$defs/url"}
+          }
+        }
+      }
+    },
+
+    "snapshot_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "kind", "page", "source_commit", "generated_at", "products", "sections",
+                   "summary"],
+      "properties": {
+        "format_version": {"type": "integer", "const": 1},
+        "kind": {"type": "string", "const": "summary"},
+        "page": {"$ref": "common.schema.json#/$defs/page_id"},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "products": {"type": "array", "maxItems": 200,
+                     "items": {"type": "object", "additionalProperties": false,
+                               "required": ["id", "short_name", "default_variant", "unreviewed"],
+                               "properties": {"id": {"$ref": "common.schema.json#/$defs/product_id"},
+                                              "short_name": {"type": "string", "display": "name"},
+                                              "default_variant": {"$ref": "common.schema.json#/$defs/variant_id"},
+                                              "unreviewed": {"type": "boolean"}}}},
+        "sections": {
+          "type": "object",
+          "maxProperties": 2000,
+          "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}(\\.[a-z0-9_]{1,32}){0,7}$"},
+          "additionalProperties": {
+            "type": "object", "additionalProperties": false, "required": ["item_count", "feature_count"],
+            "properties": {"item_count": {"type": "integer", "minimum": 1},
+                           "feature_count": {"type": "integer", "minimum": 0},
+                           "shown_count": {"type": "integer", "minimum": 0,
+                                           "$comment": "as in the page summary"}}
+          }
+        },
+        "summary": {"$ref": "#/$defs/summary"}
+      }
+    },
+
+    "snapshot_section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format_version", "kind", "page", "section", "source_commit", "generated_at", "section_data"],
+      "properties": {
+        "format_version": {"type": "integer", "const": 1},
+        "kind": {"type": "string", "const": "section"},
+        "page": {"$ref": "common.schema.json#/$defs/page_id"},
+        "section": {"$ref": "common.schema.json#/$defs/section_key"},
+        "source_commit": {"$ref": "#/$defs/nullable_commit"},
+        "generated_at": {"$ref": "#/$defs/nullable_timestamp"},
+        "section_data": {"$ref": "#/$defs/section"}
+      }
+    }
+  }
+}

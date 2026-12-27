@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "policy-display.schema.json",
+  "title": "Display order of the products in the published files (policy/display.json; optional; changed by the owner only)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["product_order"],
+  "properties": {
+    "$comment": {"type": "string", "display": "text"},
+    "product_order": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["first", "last", "basis"],
+      "description": "Order of the products arrays: the ids of first as written, then every product named in neither list sorted by id, then the ids of last as written. basis is for the owner and is not published.",
+      "properties": {
+        "first": {"type": "array", "maxItems": 100, "items": {"$ref": "common.schema.json#/$defs/product_id"}},
+        "last": {"type": "array", "maxItems": 100, "items": {"$ref": "common.schema.json#/$defs/product_id"}},
+        "basis": {"type": "string", "display": "text", "maxLength": 300}
+      }
+    },
+    "own_products": {
+      "type": "array", "maxItems": 10, "uniqueItems": true,
+      "items": {"$ref": "common.schema.json#/$defs/product_id"},
+      "description": "Optional. Products made by the owner of the data; the build marks them with own_product true in every published products array (docs/dist-v1.md)."
+    },
+    "notices": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contact_en", "contact_ja"],
+      "description": "Optional. Texts that the build copies into v1/overview.json (notices) for the site to show: how makers and others ask for a correction or removal (the build adds the address of the form).",
+      "properties": {
+        "own_product_en": {"type": "string", "display": "text", "maxLength": 300},
+        "own_product_ja": {"type": "string", "display": "text", "maxLength": 300},
+        "contact_en": {"type": "string", "display": "text", "maxLength": 300},
+        "contact_ja": {"type": "string", "display": "text", "maxLength": 300}
+      }
+    }
+  }
+}

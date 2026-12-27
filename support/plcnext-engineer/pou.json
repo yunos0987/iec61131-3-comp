@@ -1,0 +1,924 @@
+{
+  "product": "plcnext-engineer",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/POU_Function.htm",
+      "title": "Function POUs in PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Variables_Properties.htm",
+      "title": "Variable/Port Properties - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/VariableDeclarationKeywords.htm",
+      "title": "Variable Declaration Keywords (Usage) - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/IECProg_Instantiation.htm",
+      "title": "Instantiation: Program and FB Instances - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/POU_FunctionBlock.htm",
+      "title": "Function Block POUs in PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/InOutVariables_Rules_Pecularities.htm",
+      "title": "InOut Variables: Rules and Specific Characteristics - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1139.htm",
+      "title": "Semantic Error (SEM1139) - PLCnext Engineer online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/POU_Program.htm",
+      "title": "Program POUs in PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SEM1259.htm",
+      "title": "Semantic Error (SEM1259) - PLCnext Engineer online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1047.htm",
+      "title": "Semantic Error (SEM1047) - PLCnext Engineer online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/EN_ENO.htm",
+      "title": "Execution Control: EN/ENO - PLCnext Engineer online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ENENO_UserPOUs.htm",
+      "title": "Writing user-defined FUs/FBs with EN/ENO - Best Practice - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "pou.function.recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Every function must have a result type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        }
+      ]
+    },
+    "pou.function_declaration.without_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Every function must have a result type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Input' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        },
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        },
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        },
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        },
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Local' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        },
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "'External' is not available in functions.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "'External' is not available in functions.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function blocks cannot be called in functions.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        },
+        {
+          "ref": "s4",
+          "loc": "Function block instantiation"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Function blocks cannot be called in functions.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "General information on function POUs"
+        },
+        {
+          "ref": "s4",
+          "loc": "Function block instantiation"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function call in ST"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Instance declaration"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Function block instantiation"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "General information on function block POUs"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Input' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Output' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        },
+        {
+          "ref": "s5",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'InOut' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        },
+        {
+          "ref": "s6",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Local' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        },
+        {
+          "ref": "s5",
+          "loc": "General information on function block POUs"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'External' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Init' column of the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Init' column of the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Init' column of the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The first ST example calls the instance with parameter names and does not receive its output outvar1.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Semantic Error (SEM1139)"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function block call in ST"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_public_read_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Access' column set to `public`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Inputs can be read and written through the instance name (unlike in-out variables).",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "pou.function_block_member_access.var_private_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Access' column set to `private`.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Program instances"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Local' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        },
+        {
+          "ref": "s8",
+          "loc": "General information on program POUs"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'External' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Init' column of the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "default"
+      ],
+      "value": "reference",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "pou.parameter_passing.input_to_in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Input variables are listed as suitable in-out arguments.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "pou.function.method_recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Semantic Error (SEM1259)"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.program.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.function_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Semantic Error (SEM1047)"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "'InOut' exists in function blocks only.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.program.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "'InOut' exists in function blocks only.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'IN Port' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'OUT Port' in the variables table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "pou.program.not_callable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "General information on program POUs"
+        }
+      ]
+    },
+    "pou.program.call_in_fb_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "General information on program POUs"
+        }
+      ]
+    },
+    "pou.function_block_call.en_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only for user-defined function blocks that declare `en` and `eno`, not for the standard ones.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        },
+        {
+          "ref": "s12",
+          "loc": "User-defined IEC 61131-3 function block POUs"
+        }
+      ]
+    },
+    "pou.function_block_call.eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Only for user-defined function blocks that declare `en` and `eno`, not for the standard ones.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        },
+        {
+          "ref": "s12",
+          "loc": "User-defined IEC 61131-3 function block POUs"
+        }
+      ]
+    }
+  }
+}

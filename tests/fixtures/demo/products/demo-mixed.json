@@ -1,0 +1,15 @@
+{
+  "id": "demo-mixed",
+  "vendor": "Demo Vendor B",
+  "name": "Demo Studio B",
+  "short_name": "Demo B",
+  "aliases": [],
+  "st_name": "Structured Text",
+  "based_on": null,
+  "url": "https://www.demo-mixed.example/products/studio.html",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": [
+    {"id": "5.4", "date": "2025-06"}
+  ]
+}

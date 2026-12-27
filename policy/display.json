@@ -1,0 +1,14 @@
+{
+  "$comment": "Order of the products in the products arrays of the published files, changed by the owner only (chapter 11 of the operations document): the ids of first, then every product named in neither list sorted by id, then the ids of last. Rule: first lists every product by short_name in alphabetical order (case ignored); last is empty. basis is not published. own_products and notices are published (the products' own_product flag and the notices of the overview).",
+  "product_order": {
+    "first": ["abb-automation-builder", "codesys", "fpwin-pro7", "gxworks3", "jiecc", "kv-studio", "machine-expert",
+              "openplc", "oprex-uacs", "plcnext-engineer", "studio5000", "sysmac-studio", "siemens-step7-tia", "twincat3"],
+    "last": [],
+    "basis": "Products are listed by short_name (the name the site shows) in alphabetical order, case ignored; the order says nothing about support."
+  },
+  "own_products": [],
+  "notices": {
+    "contact_en": "Makers and anybody else can ask for a correction or the removal of data with the Issue form Propose a change to the page text, kind Correction or removal request.",
+    "contact_ja": "メーカーほかどなたでも、Issue フォーム「ページの記述への提案」の種類「訂正・削除の依頼」で、データの訂正や削除を頼めます。"
+  }
+}

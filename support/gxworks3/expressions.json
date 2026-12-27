@@ -1,0 +1,372 @@
+{
+  "product": "gxworks3",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R/MELSEC iQ-F ストラクチャードテキスト(ST)プログラミングガイドブック (SH-081445, G)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-F FX5プログラミングマニュアル(プログラム設計編) (JY997D54601, L)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R CPUユニットユーザーズマニュアル（応用編） (SH-081224, AT)"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.real_to_lreal": [
+      {
+        "variants": [
+          "iq-r"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "4.2 整数と実数 自動変換できるデータ型"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "iq-f"
+        ],
+        "status": "no",
+        "notes": "There is no `lreal` type.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "4.3 データ型 基本データ型"
+          }
+        ]
+      }
+    ],
+    "expressions.type_conversion.implicit.signed_unsigned_rejected": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Between types of the same size; the 16-bit type without sign is `word`. A `word` value goes into a `dint` variable without a conversion function.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.unsigned_signed_rejected": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "Between types of the same size; the 16-bit type without sign is `word`. A `word` value goes into a `dint` variable without a conversion function.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dint_to_real_rejected": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        },
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動変換できるデータ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_integer_rejected": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        },
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動変換できるデータ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.lreal_to_real_rejected": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        },
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動変換できるデータ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_word": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Only integer and real types are converted automatically.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.string_to_wstring": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Only integer and real types are converted automatically.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.operands": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 算術式の演算結果のデータ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.result_type": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 算術式の演算結果のデータ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "notes": "For example from `word` or `int` to `dint`; there is no `usint` type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        },
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動変換できるデータ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters_output": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "Automatic conversion is for assignments, inputs and arithmetic.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数 自動で行われる型変換"
+        },
+        {
+          "ref": "s1",
+          "loc": "付1 ST言語仕様 ワードデバイスの型変換"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.time_to_ltime": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.tod_to_ltod": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dt_to_ldt": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no date and time of day types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There are no `char` and `wchar` types.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "23.4 データ型 基本データ型"
+        },
+        {
+          "ref": "s2",
+          "loc": "4.3 データ型 基本データ型"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.narrowing_rejected": {
+      "variants": [
+        "iq-r",
+        "iq-f"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4.2 整数と実数"
+        }
+      ]
+    }
+  }
+}

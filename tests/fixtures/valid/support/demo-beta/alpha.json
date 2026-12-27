@@ -1,0 +1,11 @@
+{
+  "product": "demo-beta",
+  "area": "alpha",
+  "sources": {
+    "s1": {"type": "tested", "version_tested": "2.0", "method": "Checked with the demo compiler"}
+  },
+  "statements": {
+    "alpha.lit.one": {"status": "no", "src": [{"ref": "s1"}]},
+    "alpha.lit.two": {"status": "yes", "src": [{"ref": "s1"}]}
+  }
+}

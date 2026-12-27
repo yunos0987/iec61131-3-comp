@@ -1,0 +1,372 @@
+{
+  "product": "plcnext-engineer",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/eCLR_Config_TaskProperties.htm",
+      "title": "Task/Event Properties and Types (non-safety-related Controllers only) - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/IEC_CreateProgramInstance.htm",
+      "title": "Creating a Program Instance by Assigning a Program to a Task - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/eCLR_TaskConfig.htm",
+      "title": "Task Configuration - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LEX0002InvalidDirectVariable.htm",
+      "title": "Lexical Error (LEX0002) - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SystemLimits_PLCnE.htm",
+      "title": "System Limits of PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/eCLR_Config_TaskWatchdog.htm",
+      "title": "Tasks and Watchdogs - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/FB_VarConfig.htm",
+      "title": "Instance-related Located Variables: 'Instance' and 'Program' - PLCnext Engineer online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/elementarydatatypes.htm",
+      "title": "Elementary Data Types according to IEC 61131-3 - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/VariablesDeclarations.htm",
+      "title": "Variables - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A cyclic task in the 'Tasks and Events' editor.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Task types"
+        },
+        {
+          "ref": "s1",
+          "loc": "Task properties"
+        }
+      ]
+    },
+    "config.task.event_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Task types"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Creating a Program Instance by Assigning a Program to a Task"
+        }
+      ]
+    },
+    "config.task.priority_zero_highest": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Task properties"
+        }
+      ]
+    },
+    "config.program_instance.program_without_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Programs not assigned to a task are not executed.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "General information on tasks"
+        }
+      ]
+    },
+    "config.program_instance.program_input_from_direct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "config.program_instance.program_output_to_direct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Order of the instances in the task's table.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Execution order of tasks and programs"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority_scheduled",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Execution order of tasks and programs"
+        }
+      ]
+    },
+    "config.task.first_program": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Execution order of tasks and programs"
+        },
+        {
+          "ref": "s1",
+          "loc": "Task properties"
+        }
+      ]
+    },
+    "config.task.max_tasks": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "Depends on the controller; 16 user tasks for AXC F 2152.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "System Limits of PLCnext Engineer"
+        }
+      ]
+    },
+    "config.task.interval_resolution": {
+      "variants": [
+        "default"
+      ],
+      "value": "finer_than_1ms",
+      "notes": "Intervals below 1 ms are entered as fractions of a millisecond.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Task properties"
+        }
+      ]
+    },
+    "config.var_config.partly_specified_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.partly_specified_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.partly_specified_memory": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.var_config.partly_specified_prog": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ],
+      "split_from": "config.var_config.partly_specified"
+    },
+    "config.task.deadline_overrun": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "When the watchdog time of the task is set below the run time.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Tasks and Watchdogs"
+        }
+      ]
+    },
+    "config.var_config.initial_value_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "For variables of usage 'Instance', which stand for I/O; set in the Data List of the resource.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Local variable becomes instance-related 'Instance' variable"
+        }
+      ]
+    },
+    "config.var_config.var_config_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Each instance gets its own process data item, not an address; set in the Data List of the resource.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Local variable becomes instance-related 'Instance' variable"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mutex` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mutex` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sema` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sema` type.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "config.resource.resource_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Global' in the Data List of the 'IEC 61131-3' node.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Scope of variables"
+        }
+      ]
+    }
+  }
+}

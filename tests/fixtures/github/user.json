@@ -1,0 +1,15 @@
+{
+  "login": "example-user",
+  "id": 2000001,
+  "node_id": "U_synthetic",
+  "type": "User",
+  "site_admin": false,
+  "name": "<b>Example</b> @someone",
+  "company": null,
+  "blog": "https://evil.example",
+  "public_repos": 0,
+  "followers": 0,
+  "following": 0,
+  "created_at": "2020-01-01T00:00:00Z",
+  "updated_at": "2026-11-01T00:00:00Z"
+}

@@ -1,0 +1,243 @@
+{
+  "product": "sysmac-studio",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "Sysmac Studio Version 1 オペレーションマニュアル (SBCA-470, AF)"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語の表現）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語の表現）"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語のキーワードと演算子）"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual names two comment forms only: (* *) and //.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語の表現）"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The manual says comments cannot be nested.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語の表現）"
+        }
+      ]
+    },
+    "common.character_set.iso10646": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "common.character_set.iso10646_string_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-3-5 データ型"
+        }
+      ]
+    },
+    "common.keyword.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語の表現）"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        },
+        {
+          "ref": "s3",
+          "loc": "11-4 Sysmac Studio 操作のエラーメッセージ"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        },
+        {
+          "ref": "s3",
+          "loc": "11-4 Sysmac Studio 操作のエラーメッセージ"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A name may not begin with an underscore.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-5-3 ST 言語（ST 言語の表現）"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 127,
+      "notes": "127 bytes in UTF-8; a Japanese character takes about 3 bytes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-3-12 変数名などのプログラム関連の名称の制限"
+        }
+      ]
+    }
+  }
+}

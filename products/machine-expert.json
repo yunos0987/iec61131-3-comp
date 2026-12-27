@@ -1,0 +1,11 @@
+{
+  "id": "machine-expert",
+  "vendor": "Schneider Electric",
+  "name": "EcoStruxure Machine Expert",
+  "short_name": "Machine Expert",
+  "based_on": null,
+  "url": "https://www.se.com/us/en/product-range/2226/",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": [{"id": "V2.6.1", "date": "2026-10-28"}]
+}

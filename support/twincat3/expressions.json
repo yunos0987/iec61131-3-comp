@@ -1,0 +1,119 @@
+{
+  "product": "twincat3",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528853899.html",
+      "title": "Operators - Beckhoff Information System"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/21161896715.html",
+      "title": "Compiler Error C0201 - Beckhoff Information System"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529316491.html",
+      "title": "Numeric Constants - Beckhoff Information System"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2529388939.html",
+      "title": "Data types - Beckhoff Information System"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says conversions from a smaller to a larger type are possible implicitly.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Implicit type conversions"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says conversions from a smaller to a larger type are possible implicitly.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Implicit type conversions"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bit_string_widening": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help says conversions from a smaller to a larger type are possible implicitly.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Implicit type conversions"
+        }
+      ]
+    },
+    "expressions.type_conversion.untyped_literal_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "integer_division",
+      "notes": "The help says number constants are integers, so 1/10 gives 0.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Numeric Constants"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char` and no `wchar`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Standard data types"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Standard data types"
+        }
+      ]
+    }
+  }
+}

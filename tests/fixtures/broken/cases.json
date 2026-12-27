@@ -1,0 +1,283 @@
+{
+  "$comment": "Broken fixtures. Each case starts from a copy of tests/fixtures/<base> (default: valid), applies ops (see tests/helpers.py apply_ops) and must make the validator report exactly one finding with code expect in file. notes: the codes of the notes that validate may print on standard error for the case (any other line fails). outside_tests copies the tree outside the tests directory.",
+  "cases": {
+    "duplicate-key": {
+      "expect": "json-duplicate-key", "file": "products/demo-beta.json",
+      "ops": [{"op": "write_text", "file": "products/demo-beta.json",
+               "text": "{\"id\": \"demo-beta\", \"id\": \"demo-beta\"}\n"}]
+    },
+    "nan": {
+      "expect": "json-nan", "file": "spec/rows.json",
+      "ops": [{"op": "write_text", "file": "spec/rows.json",
+               "text": "{\"edition\": \"4\", \"rows\": [], \"x\": NaN}\n"}]
+    },
+    "infinity": {
+      "expect": "json-nan", "file": "spec/rows.json",
+      "ops": [{"op": "write_text", "file": "spec/rows.json",
+               "text": "{\"edition\": \"4\", \"rows\": [], \"x\": -Infinity}\n"}]
+    },
+    "lone-surrogate": {
+      "expect": "json-lone-surrogate", "file": "items/beta.json",
+      "ops": [{"op": "write_text", "file": "items/beta.json",
+               "text": "{\"area\": \"beta\", \"title\": \"a\\ud800b\", \"title_en\": \"x\", \"items\": []}\n"}]
+    },
+    "bom": {
+      "expect": "json-bom", "file": "products/demo-alpha.json",
+      "ops": [{"op": "prefix_hex", "file": "products/demo-alpha.json", "hex": "efbbbf"}]
+    },
+    "not-utf8": {
+      "expect": "json-not-utf8", "file": "products/demo-alpha.json",
+      "ops": [{"op": "prefix_hex", "file": "products/demo-alpha.json", "hex": "20ff"}]
+    },
+    "too-deep": {
+      "expect": "json-too-deep", "file": "support/demo-beta/alpha.json",
+      "ops": [{"op": "write_text", "file": "support/demo-beta/alpha.json",
+               "text": "{\"x\": [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[1]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}\n"}]
+    },
+    "too-large": {
+      "expect": "json-too-large", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "pad_over_limit", "file": "support/demo-alpha/alpha.json"}]
+    },
+    "number-too-long": {
+      "expect": "json-number-too-long", "file": "spec/rows.json",
+      "ops": [{"op": "write_text", "file": "spec/rows.json",
+               "text": "{\"edition\": \"4\", \"rows\": [], \"x\": 12345678901234567890}\n"}]
+    },
+    "syntax": {
+      "expect": "json-syntax", "file": "spec/rows.json",
+      "ops": [{"op": "write_text", "file": "spec/rows.json", "text": "{\"edition\": \"4\", \"rows\": [],}\n"}]
+    },
+    "proto-key": {
+      "expect": "schema-property-name", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/__proto__",
+               "value": {"type": "tested", "version_tested": "V3", "method": "Checked"}}]
+    },
+    "constructor-ref": {
+      "expect": "schema-pattern", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.lit.one/src/0/ref", "value": "constructor"}]
+    },
+
+    "display-name-bidi": {
+      "expect": "display-bidi", "file": "products/demo-alpha.json",
+      "ops": [{"op": "set", "file": "products/demo-alpha.json", "pointer": "/name", "value": "Demo ‮PLC"}]
+    },
+    "display-name-zero-width": {
+      "expect": "display-zero-width", "file": "products/demo-alpha.json",
+      "ops": [{"op": "set", "file": "products/demo-alpha.json", "pointer": "/name", "value": "Demo​PLC"}]
+    },
+    "display-name-host-like": {
+      "expect": "display-host-like", "file": "products/demo-alpha.json",
+      "ops": [{"op": "set", "file": "products/demo-alpha.json", "pointer": "/name", "value": "Demo PLC see plc-shop.com"}]
+    },
+    "display-title-bidi": {
+      "expect": "display-bidi", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/0/title_en", "value": "Demo ⁧item⁩ one"}]
+    },
+    "display-title-zero-width": {
+      "expect": "display-zero-width", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/0/title_en", "value": "Demo‍ item one"}]
+    },
+    "display-text-bidi": {
+      "expect": "display-bidi", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.func.name_form/notes", "value": "名前の形は‏一部の型だけ"}]
+    },
+    "display-text-zero-width": {
+      "expect": "display-zero-width", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.func.name_form/notes", "value": "名前の形は﻿一部の型だけ"}]
+    },
+    "display-text-host-like": {
+      "expect": "display-host-like", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.func.name_form/notes", "value": "詳しくは ｅｖｉｌ．ｅｘａｍｐｌｅ．ｃｏｍ を参照"}]
+    },
+    "display-token-bidi": {
+      "expect": "display-bidi", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/revision", "value": "2023‭-02"}]
+    },
+    "display-token-zero-width": {
+      "expect": "display-zero-width", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/revision", "value": "2023‌-02"}]
+    },
+    "display-token-host-like": {
+      "expect": "display-host-like", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/revision", "value": "rev 2 at 203.0.113.9"}]
+    },
+
+    "url-userinfo": {
+      "expect": "url-userinfo", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://user@docs.demo-alpha.example/manual/ch1.html"}]
+    },
+    "url-port": {
+      "expect": "url-port", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://docs.demo-alpha.example:8443/manual/ch1.html"}]
+    },
+    "url-backslash": {
+      "expect": "url-backslash", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://evil.example\\@docs.demo-alpha.example/manual/ch1.html"}]
+    },
+    "url-non-ascii": {
+      "expect": "url-non-ascii", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://docs.demo-alpha.example/manual/ché.html"}]
+    },
+    "url-encoded-slash": {
+      "expect": "url-encoded-slash", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://docs.demo-alpha.example/manual/a%2F..%2Fb.html"}]
+    },
+    "url-not-canonical-host-case": {
+      "expect": "url-not-canonical", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://Docs.Demo-Alpha.example/manual/ch1.html"}]
+    },
+    "url-not-canonical-dot-segment": {
+      "expect": "url-not-canonical", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "https://docs.demo-alpha.example/manual/../blog/ch1.html"}]
+    },
+    "url-http": {
+      "expect": "url-scheme", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s1/url",
+               "value": "http://docs.demo-alpha.example/manual/ch1.html"}]
+    },
+
+    "unknown-schema-keyword": {
+      "expect": "schema-unknown-keyword", "file": "schema/product.schema.json",
+      "ops": [{"op": "copy_schema"},
+              {"op": "set", "file": "schema/product.schema.json", "pointer": "/properties/name/maxLenght", "value": 10}]
+    },
+    "untyped-string": {
+      "expect": "schema-untyped-string", "file": "schema/product.schema.json",
+      "ops": [{"op": "copy_schema"},
+              {"op": "set", "file": "schema/product.schema.json", "pointer": "/properties/vendor", "value": {"type": "string"}}]
+    },
+    "free-map-without-key-pattern": {
+      "expect": "schema-free-map-without-key-pattern", "file": "schema/support.schema.json",
+      "ops": [{"op": "copy_schema"},
+              {"op": "remove", "file": "schema/support.schema.json", "pointer": "/properties/statements/propertyNames"}]
+    },
+
+    "variant-overlap": {
+      "expect": "variant-overlap", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.lit.two/1/variants", "value": ["lite", "std"]}]
+    },
+    "variant-overlap-all-and-listed": {
+      "expect": "variant-overlap", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "remove", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.lit.two/0/variants"}]
+    },
+    "aspect-missing": {
+      "expect": "aspect-required", "file": "items/alpha.json",
+      "ops": [{"op": "remove", "file": "items/alpha.json", "pointer": "/items/2/rows/0/aspect"}]
+    },
+    "behavior-with-rows": {
+      "expect": "behavior-has-rows", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/5/rows", "value": [{"row": "demo.type.without_item"}]}]
+    },
+    "feature-two-rows-not-mirror": {
+      "expect": "feature-rows-not-mirror-group", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/1/rows/-", "value": {"row": "demo.type.without_item"}}]
+    },
+    "yes-with-alt-name": {
+      "expect": "yes-with-alt-name", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.lit.one/alt_name", "value": "LITX"}]
+    },
+    "partial-without-notes": {
+      "expect": "partial-without-notes", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "remove", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.func.name_form/notes"}]
+    },
+    "version-not-in-product": {
+      "expect": "ref-unknown-version", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.lit.one/version_added", "value": "V9"}]
+    },
+    "version-dates-not-monotonic": {
+      "expect": "version-dates-not-monotonic", "file": "products/demo-alpha.json",
+      "ops": [{"op": "set", "file": "products/demo-alpha.json", "pointer": "/versions/2/date", "value": "2019-01"}]
+    },
+    "demo-product-outside-tests": {
+      "expect": "demo-product-outside-tests", "file": "products/demo-solo.json",
+      "base": "solo", "outside_tests": true, "ops": []
+    },
+    "unknown-item": {
+      "expect": "ref-unknown-item", "file": "support/demo-beta/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-beta/alpha.json",
+               "pointer": "/statements/alpha.lit.three", "value": {"status": "yes", "src": [{"ref": "s1"}]}}]
+    },
+    "unknown-source-ref": {
+      "expect": "ref-unknown-source", "file": "support/demo-beta/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-beta/alpha.json",
+               "pointer": "/statements/alpha.lit.one/src/0/ref", "value": "s7"}]
+    },
+    "manual-without-url": {
+      "expect": "source-url-required", "file": "support/demo-alpha/beta.json",
+      "ops": [{"op": "remove", "file": "support/demo-alpha/beta.json", "pointer": "/sources/s1/url"},
+              {"op": "remove", "file": "support/demo-alpha/beta.json", "pointer": "/sources/s1/title"}]
+    },
+    "value-not-in-choices": {
+      "expect": "value-not-in-choices", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json",
+               "pointer": "/statements/alpha.lit.overflow/value", "value": "explode"}]
+    },
+    "restriction-no-without-notes": {
+      "expect": "status-no-without-notes", "file": "support/demo-beta/alpha.json", "notes": ["row-restriction-only"],
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/0/restriction", "value": true}]
+    },
+    "restriction-on-behavior": {
+      "expect": "item-restriction-on-behavior", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/5/restriction", "value": true}]
+    },
+    "conforming-on-feature": {
+      "expect": "item-conforming-on-feature", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/0/conforming", "value": ["error"]}]
+    },
+    "conforming-not-a-choice": {
+      "expect": "item-conforming-not-a-choice", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/5/basis", "value": "standard"},
+              {"op": "set", "file": "items/alpha.json", "pointer": "/items/5/conforming", "value": ["error", "explode"]}]
+    },
+    "conforming-basis": {
+      "expect": "item-conforming-basis", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/5/conforming", "value": ["error"]}]
+    },
+    "trailing-newline-source-key": {
+      "expect": "schema-property-name", "file": "support/demo-alpha/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-alpha/alpha.json", "pointer": "/sources/s9\n",
+               "value": {"type": "tested", "version_tested": "V3", "method": "Checked"}}]
+    },
+    "trailing-newline-statement-key": {
+      "expect": "schema-property-name", "file": "support/demo-beta/alpha.json",
+      "ops": [{"op": "set", "file": "support/demo-beta/alpha.json", "pointer": "/statements/alpha.lit.old\n",
+               "value": {"status": "yes", "src": [{"ref": "s1"}]}}]
+    },
+    "trailing-newline-version-date": {
+      "expect": "schema-pattern", "file": "products/demo-alpha.json",
+      "ops": [{"op": "set", "file": "products/demo-alpha.json", "pointer": "/versions/2/date", "value": "2023-02\n"}]
+    },
+    "trailing-newline-version-id": {
+      "expect": "schema-pattern", "file": "products/demo-beta.json",
+      "ops": [{"op": "set", "file": "products/demo-beta.json", "pointer": "/versions/1/id", "value": "2.0\n"}]
+    },
+    "trailing-newline-page-id": {
+      "expect": "schema-pattern", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/1/page", "value": "index\n"}]
+    },
+    "trailing-newline-item-id": {
+      "expect": "schema-pattern", "file": "items/alpha.json",
+      "ops": [{"op": "set", "file": "items/alpha.json", "pointer": "/items/0/id", "value": "alpha.lit.one\n"}]
+    },
+    "trailing-newline-row-id": {
+      "expect": "schema-pattern", "file": "spec/rows.json",
+      "ops": [{"op": "set", "file": "spec/rows.json", "pointer": "/rows/0/id", "value": "demo.lit.form_one\n"}]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "demo-full",
+  "vendor": "Demo Vendor A",
+  "name": "Demo Studio A",
+  "short_name": "Demo A",
+  "aliases": ["Demo Studio A Classic"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://www.demo-full.example/products/studio.html",
+  "variants": [{"id": "std", "name": "Standard"}],
+  "default_variant": "std",
+  "versions": [
+    {"id": "V2.0", "date": "2023-04"},
+    {"id": "V2.1", "date": "2024-10-01"}
+  ]
+}

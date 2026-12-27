@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rows.schema.json",
+  "title": "Row master: rows of the feature tables (spec/rows.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["edition", "rows"],
+  "properties": {
+    "edition": {"type": "string", "enum": ["4"],
+                "$comment": "4: the row ids are names (common.schema.json row_id); the data is based on IEC 61131-3 and follows edition 4 where editions 3 and 4 differ; ed4_element marks each row that is an element of edition 4 that edition 3 does not have; the labels are our own words"},
+    "rows": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "category", "state", "label_en", "label_ja", "mirror_of", "ed4_element"],
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/row_id"},
+          "category": {"$ref": "common.schema.json#/$defs/category"},
+          "state": {"$ref": "common.schema.json#/$defs/row_state"},
+          "label_en": {"type": "string", "display": "title"},
+          "label_ja": {"type": "string", "display": "title"},
+          "aspects": {"type": "array", "minItems": 2, "maxItems": 8, "uniqueItems": true,
+                      "items": {"$ref": "common.schema.json#/$defs/aspect"}},
+          "mirror_of": {
+            "oneOf": [
+              {"type": "null"},
+              {"type": "object", "additionalProperties": false, "required": ["row"],
+               "properties": {"row": {"$ref": "common.schema.json#/$defs/row_id"},
+                              "aspect": {"$ref": "common.schema.json#/$defs/aspect"}}}
+            ]
+          },
+          "ed4_element": {"type": "boolean",
+                          "$comment": "present on every row: true when the row is an element of edition 4 (a feature that edition 3 does not have), false otherwise; published as ed4_element (docs/dist-v1.md)"}
+        }
+      }
+    }
+  }
+}

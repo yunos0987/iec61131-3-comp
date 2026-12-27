@@ -1,0 +1,1194 @@
+{
+  "product": "fpwin-pro7",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014939.html",
+      "title": "Expressions - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014940.html",
+      "title": "Operators of ST editor - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017669.html",
+      "title": "AND - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014941.html",
+      "title": "Operands - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014699.html",
+      "title": "Functions - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014950.html",
+      "title": "Particularities of ST editor - Control FPWIN Pro7 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014944.html",
+      "title": "Function block calls - Control FPWIN Pro7 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014715.html",
+      "title": "Variables classes - Control FPWIN Pro7 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014748.html",
+      "title": "Use 1-dim array elements in the program - Control FPWIN Pro7 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014752.html",
+      "title": "Use 2-dim array elements in the program - Control FPWIN Pro7 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014745.html",
+      "title": "Array - Control FPWIN Pro7 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017390.html",
+      "title": "EXPT - Control FPWIN Pro7 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017693.html",
+      "title": "NOT - Control FPWIN Pro7 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017677.html",
+      "title": "OR - Control FPWIN Pro7 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017685.html",
+      "title": "XOR - Control FPWIN Pro7 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017374.html",
+      "title": "ADD - Control FPWIN Pro7 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017412.html",
+      "title": "SUB - Control FPWIN Pro7 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017398.html",
+      "title": "MUL - Control FPWIN Pro7 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017392.html",
+      "title": "DIV - Control FPWIN Pro7 online help"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000017396.html",
+      "title": "MOD - Control FPWIN Pro7 online help"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014896.html",
+      "title": "Declaring local variables - Control FPWIN Pro7 online help"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000005072.html",
+      "title": "DUT pool - Control FPWIN Pro7 online help"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000006441.html",
+      "title": "Data types - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "operators.precedence.parentheses": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Expressions"
+        }
+      ]
+    },
+    "operators.precedence.levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.expt.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s3",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Table of the operands"
+        }
+      ]
+    },
+    "operators.call.nested_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "At most 10 to 16 levels, depending on the model.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Maximum of nested function calls"
+        }
+      ]
+    },
+    "operators.call.function_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Example"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Function block calls"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Table of the operands"
+        }
+      ]
+    },
+    "operators.member_access.fb_output_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "VAR_OUTPUT, output variables"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.array_access.expression_subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Expressions"
+        }
+      ]
+    },
+    "operators.array_access.array_of_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says an array cannot be an element of another array.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Note"
+        }
+      ]
+    },
+    "operators.array_access.constant_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The example of the help reads element 99 of an array of 5 without an error message.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Note"
+        }
+      ]
+    },
+    "operators.array_access.runtime_subscript_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says the index is not checked against the bounds.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Note"
+        }
+      ]
+    },
+    "operators.array_access.max_dimensions": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "limit": 3,
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Declaration"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s13",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s3",
+          "loc": "Truth table"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s14",
+          "loc": "Truth table"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s15",
+          "loc": "Truth table"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.evaluation": {
+      "variants": [
+        "default"
+      ],
+      "value": "full_evaluation",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Expressions"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Takes `word` and `dword`; there is no `byte`.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s16",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s16",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s16",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s17",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s18",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s19",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "ST body"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s18",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s19",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s20",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        },
+        {
+          "ref": "s18",
+          "loc": "Parameters"
+        },
+        {
+          "ref": "s19",
+          "loc": "Parameters"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Operators of ST editor"
+        }
+      ]
+    },
+    "operators.ref.assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s22",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "operators.ref.null": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s22",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "operators.ref.distinct_from_assignment": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no reference types: the type classes for a declaration are elementary types, data unit types (DUT) and function blocks.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Declaring local variables"
+        },
+        {
+          "ref": "s22",
+          "loc": "DUT pool"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ltod` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ltod` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There are no `ldt` and `ltime` types.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_number_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `byte` type.",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Elementary data types"
+        }
+      ]
+    }
+  }
+}

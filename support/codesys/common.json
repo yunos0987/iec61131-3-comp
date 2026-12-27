@@ -1,0 +1,264 @@
+{
+  "product": "codesys",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_comment.html",
+      "title": "ST Comments - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_pragma_conditional.html",
+      "title": "Conditional Pragmas - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_rules.html",
+      "title": "Rules - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_keywords.html",
+      "title": "Keywords - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_instruction_jmp.html",
+      "title": "ST Statement: JMP - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_using_pragmas.html",
+      "title": "Using Pragmas - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_pragma_attribute_estimated_stack_usage.html",
+      "title": "Attribute: estimated-stack-usage - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "common.comment.block_paren_star": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.comment.line": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.conditional_compilation.defined_name": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Compiler define"
+        }
+      ]
+    },
+    "common.conditional_compilation.syntax": {
+      "value": "pragma_if",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Conditional Pragmas"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Keywords"
+        },
+        {
+          "ref": "s3",
+          "loc": "Rules for multiple use (namespaces)"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Keywords"
+        },
+        {
+          "ref": "s3",
+          "loc": "Rules for multiple use (namespaces)"
+        }
+      ],
+      "split_from": "common.keyword.reserved"
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example names a jump label `_label1`.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "ST Statement: JMP"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "no_fixed_limit",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Rules for variables"
+        }
+      ]
+    },
+    "common.pragma.braces": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Pragma in CODESYS"
+        }
+      ]
+    },
+    "common.pragma.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "attribute",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Attribute: estimated-stack-usage"
+        }
+      ]
+    },
+    "common.pragma.unknown": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A pragma the compiler does not know is treated as a comment.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Pragma in CODESYS"
+        }
+      ]
+    },
+    "common.conditional_compilation.value_condition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "hasvalue, hasconstantvalue"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "status": "no",
+      "notes": "Comments are written as `(* *)`, `//` or `///`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "status": "no",
+      "notes": "Comments are written as `(* *)`, `//` or `///`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Comments"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "product": "abb-automation-builder",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable_var_in_out.html",
+      "title": "Variable: VAR_IN_OUT - Automation Builder 2.9 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_function_add_outputs.html",
+      "title": "Functions with additional outputs - Automation Builder 2.9 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_function_call.html",
+      "title": "Calling a function - Automation Builder 2.9 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_function.html",
+      "title": "Object: Function - Automation Builder 2.9 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable_var_temp.html",
+      "title": "Variable: VAR_TEMP - Automation Builder 2.9 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_fb_call.html",
+      "title": "Calling a function block - Automation Builder 2.9 online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_fb.html",
+      "title": "Object: Function Block - Automation Builder 2.9 online help"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable_var_external.html",
+      "title": "Variable: VAR_EXTERNAL - Automation Builder 2.9 online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_program.html",
+      "title": "Object: Program - Automation Builder 2.9 online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_program_call.html",
+      "title": "Calling a program - Automation Builder 2.9 online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable_var_input.html",
+      "title": "Variable: VAR_INPUT - Automation Builder 2.9 online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_obj_method_recursive_call.html",
+      "title": "Recursive method call - Automation Builder 2.9 online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_cmp_error_c0040.html",
+      "title": "Compiler Error C0040 - Automation Builder 2.9 online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_cmp_error_c0039.html",
+      "title": "Compiler Error C0039 - Automation Builder 2.9 online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_datatype_declaration.html",
+      "title": "Data Type: ANY, ANY_<type>, Declaration - Automation Builder 2.9 online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_datatype_any.html",
+      "title": "Data Type: ANY, ANY_<type> - Automation Builder 2.9 online help"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_method_fb_init_start_app.html",
+      "title": "\"Start of application\" operating case - Automation Builder 2.9 online help"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_declaring_variable%20init.html",
+      "title": "Variable Initialization - Automation Builder 2.9 online help"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://help.plc.abb.com/AB290_en/_cds_variable_var_output.html",
+      "title": "Variable: VAR_OUTPUT - Automation Builder 2.9 online help"
+    }
+  },
+  "statements": {
+    "pou.function_block_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "default"
+      ],
+      "value": "reference",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.program.var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Functions with additional outputs"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Functions with additional outputs"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Functions with additional outputs"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Functions with additional outputs"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Calling a function"
+        }
+      ]
+    },
+    "pou.function_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Object: Function"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Object: Function"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Object: Function"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Object: Function"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Object: Function"
+        }
+      ]
+    },
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Object: Function"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says var_temp is possible only in programs and function blocks.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_before_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted: the help says inputs and outputs of an instance can be accessed from outside.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example calls a tof instance with in and pt only and receives no output.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Calling a function block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Object: Function Block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Object: Function Block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Object: Function Block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Object: Function Block"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Variable: VAR_EXTERNAL"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Variable: VAR_EXTERNAL"
+        }
+      ]
+    },
+    "pou.program.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object: Program"
+        }
+      ]
+    },
+    "pou.program.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object: Program"
+        }
+      ]
+    },
+    "pou.program.var": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object: Program"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Object: Program"
+        }
+      ]
+    },
+    "pou.program.not_callable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help does not allow a program call in a function.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Calling a program"
+        }
+      ]
+    },
+    "pou.program.call_in_fb_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help lets function blocks call a program; the call is accepted.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Calling a program"
+        }
+      ]
+    },
+    "pou.parameter_passing.by_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Variable: VAR_INPUT"
+        }
+      ]
+    },
+    "pou.function.method_recursion": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The compiler gives a warning for a recursive call.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Recursive method call"
+        }
+      ]
+    },
+    "pou.function_call.positional_incomplete_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Compiler Error C0040"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A call that does not assign the var_in_out is compile error C0039.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0039"
+        }
+      ]
+    },
+    "pou.generic_parameter.function_input_any_num": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Inputs of type `any` or `any_<type>`; only variables can be passed.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Data Type: ANY, ANY_<type>, Declaration"
+        },
+        {
+          "ref": "s16",
+          "loc": "Data Type: ANY, ANY_<type>"
+        }
+      ]
+    },
+    "pou.generic_parameter.function_input_any": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Inputs of type `any` or `any_<type>`; only variables can be passed.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Data Type: ANY, ANY_<type>, Declaration"
+        },
+        {
+          "ref": "s16",
+          "loc": "Data Type: ANY, ANY_<type>"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "\"Start of application\" operating case"
+        }
+      ]
+    },
+    "pou.function_block.instance_initial_values_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "\"Start of application\" operating case"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.program.var_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Variable Initialization"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Calling a program"
+        },
+        {
+          "ref": "s11",
+          "loc": "Variable: VAR_INPUT"
+        }
+      ]
+    },
+    "pou.program.var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Calling a program"
+        },
+        {
+          "ref": "s11",
+          "loc": "Variable: VAR_INPUT"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Calling a program"
+        },
+        {
+          "ref": "s19",
+          "loc": "Variable: VAR_OUTPUT"
+        }
+      ]
+    },
+    "pou.program.var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Calling a program"
+        },
+        {
+          "ref": "s19",
+          "loc": "Variable: VAR_OUTPUT"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Allowed but not needed: a POU can use a global variable without it.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Variable: VAR_EXTERNAL"
+        }
+      ]
+    },
+    "pou.program.var_external": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Allowed but not needed: a POU can use a global variable without it.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Variable: VAR_EXTERNAL"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says var_temp is possible only in programs and function blocks.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says var_temp is possible only in programs and function blocks.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says var_temp is possible only in programs and function blocks.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Variable: VAR_TEMP"
+        }
+      ]
+    }
+  }
+}

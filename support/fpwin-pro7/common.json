@@ -1,0 +1,275 @@
+{
+  "product": "fpwin-pro7",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014952.html",
+      "title": "Comments in ST editor - Control FPWIN Pro7 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014743.html",
+      "title": "STRING - Control FPWIN Pro7 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014950.html",
+      "title": "Particularities of ST editor - Control FPWIN Pro7 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014729.html",
+      "title": "Variable identifiers - Control FPWIN Pro7 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014941.html",
+      "title": "Operands - Control FPWIN Pro7 online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://infohub.industry.panasonic.eu/data/fpwin/en/topics/t-0000014949.html",
+      "title": "Conditional compilation statements - Control FPWIN Pro7 online help"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From version 7.6.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Single-line comments"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-line comments"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "From version 7.6.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-line comments"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Only with the compile option for nested multi-line comments switched on.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Nesting of multi-line comments"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Only with the compile option for nested multi-line comments switched on.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Nesting of multi-line comments"
+        }
+      ]
+    },
+    "common.comment.in_string_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Introduction"
+        }
+      ]
+    },
+    "common.character_set.iso10646_string_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With the prefix `utf8#`; without it a literal takes the characters of latin-1.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "UTF-8 string literals"
+        }
+      ]
+    },
+    "common.character_set.string_literal_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "iso10646_all",
+      "notes": "With the prefix `utf8#`; without it a literal takes the characters of latin-1.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "UTF-8 string literals"
+        }
+      ]
+    },
+    "common.keyword.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help warns that earlier versions told upper and lower case apart.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Case of letters"
+        }
+      ]
+    },
+    "common.identifier.case_insensitive": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help warns that earlier versions told upper and lower case apart.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Case of letters"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Note"
+        }
+      ]
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Table of the operands"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Example"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Example"
+        }
+      ]
+    },
+    "common.identifier.invalid_forms_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Note"
+        }
+      ]
+    },
+    "common.identifier.double_underscore_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Note"
+        }
+      ]
+    },
+    "common.identifier.trailing_underscore_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Note"
+        }
+      ]
+    },
+    "common.conditional_compilation.value_condition": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Example for external constant variables"
+        }
+      ]
+    },
+    "common.conditional_compilation.syntax": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "`#if condition #then ... #elsif condition #then ... #else ... #end_if;`",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Example"
+        }
+      ]
+    }
+  }
+}

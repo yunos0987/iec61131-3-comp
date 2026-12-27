@@ -1,0 +1,18 @@
+{
+  "id": "demo-versions",
+  "vendor": "Demo Vendor E",
+  "name": "Demo Studio E",
+  "short_name": "Demo E",
+  "aliases": [],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://docs.demo-versions.example/manual/index.html",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": [
+    {"id": "V1", "date": "2021-03"},
+    {"id": "V2", "date": "2022-09"},
+    {"id": "V3", "date": "2024-01"},
+    {"id": "V4", "date": "2025-11"}
+  ]
+}

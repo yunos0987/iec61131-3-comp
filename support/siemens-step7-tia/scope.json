@@ -1,0 +1,64 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/declaring-the-block-interface/declare-block-interface-in-the-textual-view/declaration-sections",
+      "title": "Declaration sections - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/programming-basics/using-and-addressing-operands/addressing-operands/addressing-plc-tags/addressing-plc-tags",
+      "title": "Addressing PLC tags - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "scope.identifier.global_needs_external": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Declaration sections"
+        },
+        {
+          "ref": "s2",
+          "loc": "Symbolic addressing of PLC tags"
+        }
+      ]
+    },
+    "scope.identifier.external_constant_fb": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Declaration sections"
+        }
+      ]
+    },
+    "scope.identifier.external_constant_function": {
+      "variants": [
+        "s7-1500",
+        "s7-1200"
+      ],
+      "status": "no",
+      "notes": "There is no var_external section. Global tags are used directly, by their name in double quotes.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Declaration sections"
+        }
+      ]
+    }
+  }
+}

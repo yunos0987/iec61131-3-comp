@@ -1,0 +1,2756 @@
+{
+  "area": "variables",
+  "title": "変数",
+  "title_en": "Variables",
+  "items": [
+    {
+      "id": "variables.initial_value.elementary_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "基本データ型の変数に初期値を与える",
+      "title_en": "Giving an elementary-type variable an initial value",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、int や lreal などの変数に宣言で初期値を与えると、実行開始時にその値を持っている",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an int or lreal variable given an initial value in its declaration starts with that value",
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.initial_value.elementary",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": ":= による基本データ型の変数の初期値",
+      "title_en": "Elementary-type variable initialized with := in its declaration",
+      "criterion": "int や lreal などの変数に宣言で := と値を書くと、実行開始時にその値を持っている",
+      "criterion_en": "Writing := and a value after an int or lreal variable in its declaration makes the variable start with that value",
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.initial_value.elementary"
+        }
+      ]
+    },
+    {
+      "id": "variables.initial_value.constant_expression_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "変数の初期値に定数式を使う",
+      "title_en": "Constant expression as the initial value of a variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ローカル定数 n（int、値 4）を宣言し、変数 a（int）の初期値に n * 2 + 1 を与えると、a が 9 から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), with a local constant n (int, value 4), a variable a (int) given the initial value n * 2 + 1 starts at 9",
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.initial_value.constant_expression",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var の := と定数式による変数の初期値",
+      "title_en": "Initial value of a variable from a constant expression after := in var",
+      "criterion": "var constant n: int := 4; end_var の後の var a: int := n * 2 + 1; end_var で、a が 9 から始まる",
+      "criterion_en": "After var constant n: int := 4; end_var, a declared in var a: int := n * 2 + 1; end_var starts at 9",
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.initial_value.constant_expression"
+        }
+      ]
+    },
+    {
+      "id": "variables.initial_value.type_const_expression_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "初期値に定数式を使ったデータ型",
+      "title_en": "Data type whose initial value is a constant expression",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、real を元にした型 t を初期値 2.0 * 3.0 で定義し、t の変数を初期値を書かずに宣言すると 6.0 から始まる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a type t based on real with the initial value 2.0 * 3.0: a t variable declared without an initial value starts at 6.0",
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.initial_value.type_constant_expression",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "type 〜 end_type の := と定数式による型の初期値",
+      "title_en": "Type initial value from a constant expression after := in type ... end_type",
+      "criterion": "type t: real := 2.0 * 3.0; end_type と宣言した型の変数を、初期値を書かずに宣言すると 6.0 から始まる",
+      "criterion_en": "A variable of type t from type t: real := 2.0 * 3.0; end_type, declared without its own initial value, starts at 6.0",
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.initial_value.type_constant_expression"
+        }
+      ]
+    },
+    {
+      "id": "variables.initial_value.evaluation_timing",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "var の初期値が評価されるタイミング",
+      "title_en": "When the initial values of var are evaluated",
+      "criterion": "var x : int := 5; を持つ POU を動かして x := 7; とした後、x の初期値を 6 に変えて書き込む（コールドスタートなし。マニュアルか試験）。x が 7 のままなら cold_start_only、6 になれば after_definition_change、それ以外は other",
+      "criterion_en": "Run a POU with var x : int := 5;, set x := 7;, change the initial value to 6, download without cold start (manual or test). x stays 7: cold_start_only; x becomes 6: after_definition_change; else other",
+      "choices": [
+        "cold_start_only",
+        "after_definition_change",
+        "other"
+      ],
+      "choice_labels": {
+        "cold_start_only": "コールドスタートのときだけ",
+        "after_definition_change": "定義を変えた後にも"
+      },
+      "choice_labels_en": {
+        "cold_start_only": "at cold start only",
+        "after_definition_change": "also after a change of the definition"
+      },
+      "page": "index",
+      "section": "variables.initial_value",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var.declaration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "内部変数の宣言",
+      "title_en": "Declaring an internal variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、基本データ型の内部変数を宣言し、その POU の中で読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an internal variable of an elementary type can be declared and read and written inside the POU",
+      "page": "index",
+      "section": "variables.var",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var 〜 end_var による変数宣言",
+      "title_en": "Variable declaration with var and end_var",
+      "criterion": "var と end_var の間に基本データ型の変数を宣言し、その POU の中で読み書きできる",
+      "criterion_en": "Variables of elementary types listed between var and end_var can be read and written inside that POU",
+      "page": "index",
+      "section": "variables.var",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var.declaration"
+        }
+      ]
+    },
+    {
+      "id": "variables.var.user_type_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "ユーザー定義型の内部変数",
+      "title_en": "Internal variable of a user-defined data type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、ユーザー定義のデータ型（例: 構造体 Point）を定義し、その型の内部変数 pt を宣言して、その POU の中で読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an internal variable pt of a user-defined type (such as a structure Point) can be declared, read and written in the POU",
+      "page": "index",
+      "section": "variables.var",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var.user_type",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var 〜 end_var によるユーザー定義型の変数の宣言",
+      "title_en": "Variable of a user-defined data type declared with var and end_var",
+      "criterion": "type と end_type の間で宣言したデータ型（例: 構造体 Point）を型名にして var と end_var の間に pt: Point; と宣言した変数を、その POU の中で読み書きできる",
+      "criterion_en": "After a data type is declared between type and end_type (for example a structure Point), a variable declared between var and end_var as pt: Point; can be read and written inside that POU",
+      "page": "index",
+      "section": "variables.var",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var.user_type"
+        }
+      ]
+    },
+    {
+      "id": "variables.var.max_variables",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "1 つの宣言ブロックに書ける変数の最大数",
+      "title_en": "Largest number of variables in one declaration block",
+      "criterion": "1 つの var 〜 end_var のブロックの変数の数に製品が決めた数があれば（マニュアルか試験）fixed_limit、メーカーが上限なし（メモリだけ）とするなら no_fixed_limit、それ以外は other。数が分かれば fixed_limit=255 のように書く",
+      "criterion_en": "Variables in one var ... end_var block: a fixed number (manual or test): fixed_limit; maker states no limit (memory only): no_fixed_limit; else other. The number, if known: fixed_limit=255",
+      "choices": [
+        "fixed_limit",
+        "no_fixed_limit",
+        "other"
+      ],
+      "choice_labels": {
+        "fixed_limit": "上限の数がある",
+        "no_fixed_limit": "上限なし（メモリしだい）"
+      },
+      "choice_labels_en": {
+        "fixed_limit": "fixed upper limit",
+        "no_fixed_limit": "no fixed limit (memory only)"
+      },
+      "page": "index",
+      "section": "variables.var",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.declared",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "一時変数の宣言",
+      "title_en": "Declaring a temporary variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、基本データ型の一時変数を宣言し、その POU の中で読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a temporary variable of an elementary type can be declared and read and written inside the POU",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_temp 〜 end_var による一時変数の宣言",
+      "title_en": "Temporary variable declaration with var_temp and end_var",
+      "criterion": "var_temp と end_var の間に基本データ型の変数を宣言し、その POU の中で読み書きできる",
+      "criterion_en": "Variables of elementary types listed between var_temp and end_var can be read and written inside that POU",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinitialized",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "数値型の一時変数の呼び出しごとの初期化",
+      "title_en": "Numeric temporary variables reset in every call",
+      "criterion": "数値型（int・lreal など）の var_temp の変数が、POU の呼び出しのたびに宣言の初期値（なければ型のデフォルト初期値）から始まる。n: int := 5; に 9 を代入しても、次の呼び出しでは 5 から始まる",
+      "criterion_en": "In every call, a var_temp of a numeric type (int, lreal and so on) starts from its initial value (else the default): n: int := 5; set to 9 starts from 5 in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinit_bool_bit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "bool・ビット列型の一時変数の呼び出しごとの初期化",
+      "title_en": "bool and bit string temporary variables reset in every call",
+      "criterion": "bool・ビット列型（bool・word など）の var_temp の変数が、POU の呼び出しのたびに宣言の初期値（なければ型のデフォルト初期値）から始まる。w: word := 16#00FF; に 16#FFFF を代入しても、次の呼び出しでは 16#00FF から始まる",
+      "criterion_en": "In every call, a var_temp of bool or a bit string type (bool, word and so on) starts from its initial value (else the default): w: word := 16#00FF; set to 16#FFFF starts from 16#00FF in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinit_duration_date_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "時間・日付時刻型の一時変数の呼び出しごとの初期化",
+      "title_en": "Duration and date and time temporary variables reset in every call",
+      "criterion": "時間・日付時刻型（time・date・tod・dt など）の var_temp の変数が、POU の呼び出しのたびに宣言の初期値（なければ型のデフォルト初期値）から始まる。t: time := t#1s; に t#5s を代入しても、次の呼び出しでは t#1s から始まる",
+      "criterion_en": "In every call, a var_temp of a duration or date and time type (time, date, tod, dt) starts from its initial value (else the default): t: time := t#1s; set to t#5s starts from t#1s in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "文字列・文字型の一時変数の呼び出しごとの初期化",
+      "title_en": "String and character temporary variables reset in every call",
+      "criterion": "文字列・文字型（string・wstring・char・wchar）の var_temp の変数が、POU の呼び出しのたびに宣言の初期値（なければ型のデフォルト初期値）から始まる。s: string := 'ab'; に 'xy' を代入しても、次の呼び出しでは 'ab' から始まる",
+      "criterion_en": "In every call, a string or character var_temp (string, wstring, char, wchar) starts from its initial value (else the default): s: string := 'ab'; set to 'xy' starts from 'ab' in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinit_struct",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "構造体型の一時変数の呼び出しごとの初期化",
+      "title_en": "Structure temporary variables reset in every call",
+      "criterion": "構造体型の var_temp の変数のメンバが、POU の呼び出しのたびに型の宣言の初期値（なければ型のデフォルト初期値）から始まる。メンバ m の初期値が 5 の構造体の変数 p で、p.m に 9 を代入しても、次の呼び出しでは 5 から始まる",
+      "criterion_en": "In every call, the members of a var_temp structure p start from the initial values of the type (else the defaults): with member m initially 5, p.m set to 9 starts from 5 in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinit_array",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "配列型の一時変数の呼び出しごとの初期化",
+      "title_en": "Array temporary variables reset in every call",
+      "criterion": "配列型の var_temp の変数の要素が、POU の呼び出しのたびに宣言の初期値（なければ型のデフォルト初期値）から始まる。添字 1..3、初期値 [1, 2, 3] の配列 a で、a[1] に 9 を代入しても、次の呼び出しでは 1 から始まる",
+      "criterion_en": "In every call, the elements of a var_temp array a start from their initial values (else the defaults): with a indexed 1..3 and initial values [1, 2, 3], a[1] set to 9 starts from 1 in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_temp.reinit_reference",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照型の一時変数の呼び出しごとの初期化",
+      "title_en": "Reference temporary variables reset in every call",
+      "criterion": "参照型（ref_to）の var_temp の変数が、POU の呼び出しのたびに宣言の初期値（なければ null）から始まる。初期値のない r に ref(g)（g は FB の var の変数）を入れても、次の呼び出しでは null から始まる",
+      "criterion_en": "In every call, a var_temp of a reference type (ref_to) starts from its initial value (else null): r without an initial value, set to ref(g) (g a var of the FB), starts from null in the next call",
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.input_declared",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "入力変数の宣言",
+      "title_en": "Declaring an input variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、基本データ型の入力変数を宣言し、呼び出しで渡した値を POU の中で読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an input variable of an elementary type can be declared, and the POU reads the value passed in a call",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.input_declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_input 〜 end_var による入力変数の宣言",
+      "title_en": "Input variable declaration with var_input and end_var",
+      "criterion": "var_input と end_var の間に基本データ型の変数を宣言し、呼び出しで渡した値を POU の中で読める",
+      "criterion_en": "Variables of elementary types listed between var_input and end_var receive the values passed in a call and can be read inside the POU",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.input_array",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "配列型の入力変数",
+      "title_en": "Input variable of an array type",
+      "criterion": "配列変数 v を、ファンクションの var_input の a: array[0..2] of int; に渡すと受け付けられ、呼び出し先で a[2] が v[2] の値になる",
+      "criterion_en": "An array variable v passed to var_input a: array[0..2] of int; of a function is accepted, and a[2] in the function has the value of v[2]",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.input_struct",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "構造体型の入力変数",
+      "title_en": "Input variable of a structured type",
+      "criterion": "構造体型 Point の変数 p を、ファンクションの var_input の q: Point; に渡すと受け付けられ、呼び出し先で q.x が p.x の値になる",
+      "criterion_en": "A variable p of the structured type Point passed to var_input q: Point; of a function is accepted, and q.x in the function has the value of p.x",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.output_declared",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "出力変数の宣言",
+      "title_en": "Declaring an output variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、基本データ型の出力変数を宣言し、POU の中で書いた値を呼び出し側で受け取れる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an output variable of an elementary type can be declared, and the caller receives the value the POU writes",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.output_declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_output 〜 end_var による出力変数の宣言",
+      "title_en": "Output variable declaration with var_output and end_var",
+      "criterion": "var_output と end_var の間に基本データ型の変数を宣言し、POU の中で書いた値を呼び出し側で受け取れる",
+      "criterion_en": "Variables of elementary types listed between var_output and end_var can be written inside the POU, and the caller receives the values",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.output_array",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "配列型の出力変数",
+      "title_en": "Output variable of an array type",
+      "criterion": "var_output に r: array[0..2] of int; を宣言したファンクションを f(r => v); と呼ぶと、ファンクションの中で r[1] に書いた 7 が呼び出し側の v[1] に入る",
+      "criterion_en": "Calling a function with var_output r: array[0..2] of int; as f(r => v); puts the 7 written to r[1] in the function into v[1] of the caller",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.output_struct",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "構造体型の出力変数",
+      "title_en": "Output variable of a structured type",
+      "criterion": "var_output に r: Point;（構造体型）を宣言したファンクションを f(r => v); と呼ぶと、ファンクションの中で r.x に書いた 7 が呼び出し側の v.x に入る",
+      "criterion_en": "Calling a function with var_output r: Point; (a structured type) as f(r => v); puts the 7 written to r.x in the function into v.x of the caller",
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_input_var_output.input_assignment_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "POU 内での入力変数への代入のエラー",
+      "title_en": "Error on assignment to a var_input inside the POU",
+      "criterion": "POU の本体で、その POU の var_input の変数に代入する文を書くと、エラーになる",
+      "criterion_en": "A statement in a POU body that assigns to one of that POU's var_input variables is reported as an error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_input_var_output",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.declared",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "入出力変数の宣言",
+      "title_en": "Declaring an in-out variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、int の入出力変数を宣言し、呼び出しで渡した int の変数を POU の中で読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an int in-out variable can be declared, and the POU reads and writes the int variable passed in a call",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_in_out 〜 end_var による入出力変数の宣言",
+      "title_en": "In-out variable declaration with var_in_out and end_var",
+      "criterion": "var_in_out と end_var の間に int の変数を宣言し、呼び出しで渡した int の変数を POU の中で読み書きできる",
+      "criterion_en": "An int variable listed between var_in_out and end_var can read and write, inside the POU, the int variable passed in a call",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.bool_bit_string",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への bool・ビット列型の変数の受け渡し",
+      "title_en": "Passing a bool or bit string variable to var_in_out",
+      "criterion": "bool・ビット列型（bool・word など）の変数を、同じ型の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a variable of bool or a bit string type (bool, word and so on) to a var_in_out parameter of the same type is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.duration_date_time",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への時間・日付時刻型の変数の受け渡し",
+      "title_en": "Passing a duration or date and time variable to var_in_out",
+      "criterion": "時間・日付時刻型（time・date・tod・dt など）の変数を、同じ型の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a variable of a duration or date and time type (time, date, tod, dt and so on) to a var_in_out parameter of the same type is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.array",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への配列型の変数の受け渡し",
+      "title_en": "Passing an array variable to var_in_out",
+      "criterion": "配列型の変数を、同じ型（添字の範囲も同じ）の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその配列に残る",
+      "criterion_en": "Passing an array variable to a var_in_out parameter of the same type (with the same subscript ranges) is accepted, and changes made by the called POU stay in that array",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.string_type",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への string の変数の受け渡し",
+      "title_en": "Passing a string variable to var_in_out",
+      "criterion": "string[20] の変数を、string[20] の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a string[20] variable to a var_in_out parameter of type string[20] is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.wstring_type",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への wstring の変数の受け渡し",
+      "title_en": "Passing a wstring variable to var_in_out",
+      "criterion": "wstring[20] の変数を、wstring[20] の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a wstring[20] variable to a var_in_out parameter of type wstring[20] is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.char_type",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への char の変数の受け渡し",
+      "title_en": "Passing a char variable to var_in_out",
+      "criterion": "char の変数を、char の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a char variable to a var_in_out parameter of type char is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.wchar_type",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への wchar の変数の受け渡し",
+      "title_en": "Passing a wchar variable to var_in_out",
+      "criterion": "wchar の変数を、wchar の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a wchar variable to a var_in_out parameter of type wchar is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.structure",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への構造体型の変数の受け渡し",
+      "title_en": "Passing a structure variable to var_in_out",
+      "criterion": "構造体型の変数全体を、同じ型の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えがその変数に残る",
+      "criterion_en": "Passing a whole structure variable to a var_in_out parameter of the same type is accepted, and changes made by the called POU stay in that variable",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.reference_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "参照型の入出力変数のエラー",
+      "title_en": "A reference type as var_in_out is an error",
+      "criterion": "var_in_out に参照型（ref_to の型）の変数を宣言すると拒否される",
+      "criterion_en": "Declaring a var_in_out of a reference type (a ref_to type) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.string_length_mismatch",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "入出力変数への宣言の長さが違う文字列の受け渡し",
+      "title_en": "Passing a string of a different declared length to var_in_out",
+      "criterion": "var_in_out s: string[20]; を持つファンクションに、長さの違う string[10] で宣言した変数を渡せる",
+      "criterion_en": "A variable declared as string[10] (a different length) can be passed to a function with var_in_out s: string[20];",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.array_bounds_mismatch",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "入出力変数への添字の範囲が違う配列の受け渡し",
+      "title_en": "Passing an array with different subscript ranges to var_in_out",
+      "criterion": "var_in_out の a が array[1..10] のファンクションに、添字の範囲だけが違う array[0..9] の変数（ほかは同じ型）を渡せる",
+      "criterion_en": "A variable of array[0..9] can be passed to a function whose var_in_out a is array[1..10] (only the subscript ranges differ)",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.array_element",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への配列の要素の受け渡し",
+      "title_en": "Passing an array element to var_in_out",
+      "criterion": "配列 a の要素 a[2] を、要素と同じ型の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えが a[2] に残る",
+      "criterion_en": "Passing the element a[2] of an array a to a var_in_out parameter of the element's type is accepted, and changes made by the called POU stay in a[2]",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.struct_member",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数への構造体のメンバの受け渡し",
+      "title_en": "Passing a structure member to var_in_out",
+      "criterion": "構造体の変数 p のメンバ p.m を、m と同じ型の var_in_out の引数に渡すと受け付けられ、呼び出し先での書き換えが p.m に残る",
+      "criterion_en": "Passing the member p.m of a structure variable p to a var_in_out parameter of the member's type is accepted, and changes made by the called POU stay in p.m",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.bit_access_argument",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "入出力変数へのビット列の 1 ビットの受け渡し",
+      "title_en": "Passing one bit of a bit string to var_in_out",
+      "criterion": "bool の var_in_out b を持つファンクションに word の変数 w の w.%X0 を渡せ、b への代入が w のビット 0 に残る",
+      "criterion_en": "w.%X0 of a word variable w can be passed to a function with a bool var_in_out b, and an assignment to b stays in bit 0 of w",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.non_variable_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数にリテラルや式を渡したときのエラー",
+      "title_en": "Error for passing a literal or an expression to var_in_out",
+      "criterion": "var_in_out の引数にリテラルや式（5 や x + 1）を渡すとコンパイルエラーになる",
+      "criterion_en": "Passing a literal or an expression (5 or x + 1) to a var_in_out parameter is a compile error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.positional",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数を持つ POU の位置指定の呼び出し",
+      "title_en": "Positional call of a POU that has var_in_out",
+      "criterion": "var_in_out を持つファンクションを、仮引数名を書かずに引数を並べる形で呼び出せる",
+      "criterion_en": "A function with var_in_out parameters can be called by listing the arguments without parameter names",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.constant_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out に constant の変数を渡したときのエラー",
+      "title_en": "Error when a constant variable is passed to var_in_out",
+      "criterion": "var constant k: int := 1; end_var の k を、呼び出しで var_in_out の引数に渡すとエラーになる",
+      "criterion_en": "Passing k of var constant k: int := 1; end_var to a var_in_out parameter in a call is an error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.missing_global_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "対応するグローバル変数がない外部変数のエラー",
+      "title_en": "Error for var_external without a matching global",
+      "criterion": "どこにも var_global の実体がない名前を var_external で宣言したプログラムがビルド時に拒否される",
+      "criterion_en": "A program that declares in var_external a name that no var_global defines is rejected when built",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.type_mismatch_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "グローバル変数と型が違う外部変数のエラー",
+      "title_en": "Error for var_external with a different type",
+      "criterion": "var_external に書いた型が var_global の型と違うプログラムがビルド時に拒否される",
+      "criterion_en": "A program whose var_external names another type than the var_global is rejected when built",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.constant_mismatch_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "constant のグローバル変数を constant なしで参照したときのエラー",
+      "title_en": "Error for a constant global seen without constant",
+      "criterion": "var_global constant の変数を constant を付けない var_external で参照すると、エラーになる",
+      "criterion_en": "Referring to a variable of var_global constant from a var_external block without constant is reported as an error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.initial_value_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "外部変数の初期値のエラー",
+      "title_en": "Error for an initial value on var_external",
+      "criterion": "var_external の宣言に := で初期値を書く（x : int := 5;）と拒否される",
+      "criterion_en": "Writing := and a value on a var_external declaration (x : int := 5;) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.declared",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "外部変数の宣言",
+      "title_en": "Declaring an external variable",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、var_global の変数を外部変数として宣言し、その POU の中でグローバル変数を読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a var_global variable can be declared as an external variable, and the POU reads and writes the global through it",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.declaration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_external 〜 end_var による外部変数宣言",
+      "title_en": "External variable declaration with var_external and end_var",
+      "criterion": "var_external と end_var の間に、var_global の変数と同じ名前・同じ型の変数を宣言し、その POU の中でグローバル変数を読み書きできる",
+      "criterion_en": "A variable with the name and type of a var_global variable can be declared between var_external and end_var, and the POU reads and writes the global through it",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.declared_constant",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "constant 属性付きの外部変数の宣言",
+      "title_en": "Declaring an external variable with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、var_global constant の変数を constant 属性付きの外部変数として宣言し、その POU の中で値として読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a var_global constant variable can be declared as an external variable with the constant attribute and read as a value in the POU",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.constant",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_external constant による外部変数宣言",
+      "title_en": "External variable declaration with var_external constant",
+      "criterion": "var_global constant の変数を、var_external constant 〜 end_var で宣言して、その POU の中で値として読める",
+      "criterion_en": "A variable of var_global constant can be declared in a var_external constant block and read as a value in that POU",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var_global.external_constant_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.var_external.declared_retain",
+      "kind": "feature",
+      "basis": "extension",
+      "asks": "function",
+      "title": "retain 属性付きの外部変数の宣言",
+      "title_en": "Declaring an external variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、var_global の変数を retain 属性付きの外部変数として宣言でき、その POU の中で読み書きできる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a var_global variable can be declared as an external variable with the retain attribute, and the POU reads and writes it",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.retain",
+      "kind": "feature",
+      "basis": "extension",
+      "asks": "syntax",
+      "title": "var_external retain による外部変数宣言",
+      "title_en": "External variable declaration with var_external retain",
+      "criterion": "var_external retain 〜 end_var に var_global の変数を宣言した POU のビルドが通り、その変数を読み書きできる",
+      "criterion_en": "A POU that declares a var_global variable in a var_external retain block builds, and it reads and writes the variable",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.shared_between_programs",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "外部変数を通したプログラム間のデータ共有",
+      "title_en": "Sharing data between programs through var_external",
+      "criterion": "同じ resource で動く 2 つのプログラムが、resource の var_global の変数 g を var_external で宣言すると、一方のプログラムが g に書いた値を他方のプログラムで読める",
+      "criterion_en": "Two programs running in the same resource both declare the resource's var_global variable g in var_external; a value one program writes to g can be read in the other",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.const_writable_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "constant なしのグローバル変数を constant 属性付きの外部変数で参照",
+      "title_en": "Global without constant used through an external variable with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、constant を付けない var_global の変数を、POU で constant 属性付きの外部変数として宣言して読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a POU can declare a var_global variable without constant as an external variable with the constant attribute and read it",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_external.constant_for_writable_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "constant なしのグローバル変数を var_external constant で参照",
+      "title_en": "var_external constant for a global without constant",
+      "criterion": "constant を付けない var_global の変数を、POU の var_external constant で宣言して読める",
+      "criterion_en": "A POU can declare a var_global variable without constant in its var_external constant block and read it",
+      "page": "index",
+      "section": "variables.var_external",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_global.constant_in_resource_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "constant 属性付きの resource のグローバル変数",
+      "title_en": "Global variable of a resource with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource に constant 属性付きのグローバル変数を初期値付きで宣言し、その値を POU から読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a global variable with the constant attribute and an initial value declared in a resource gives a value that POUs can read",
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_global.constant_in_resource",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "resource 内の var_global constant",
+      "title_en": "var_global constant in a resource",
+      "criterion": "resource の中に var_global constant を書いて初期値を与え、その値を POU から読める",
+      "criterion_en": "A var_global constant block in a resource gives values that POUs can read",
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var_global.constant_in_resource"
+        },
+        {
+          "row": "variables.var_external.constant_in_resource"
+        }
+      ]
+    },
+    {
+      "id": "variables.var_global.constant_resource_write_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "resource 内の var_global constant への代入のエラー",
+      "title_en": "Error for assigning to a var_global constant of a resource",
+      "criterion": "resource の var_global constant で宣言した変数に POU から代入するとエラーになる",
+      "criterion_en": "A POU that assigns to a var_global constant variable of a resource gets an error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_global.const_in_configuration_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "constant 属性付きの configuration のグローバル変数",
+      "title_en": "Global variable of a configuration with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、configuration に constant 属性付きのグローバル変数を初期値付きで宣言し、その値を POU から読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a global variable with the constant attribute and an initial value declared in a configuration gives a value that POUs can read",
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_global.constant_in_configuration",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "configuration 内の var_global constant",
+      "title_en": "var_global constant in a configuration",
+      "criterion": "configuration の中に var_global constant を書いて初期値を与え、その値を POU から読める",
+      "criterion_en": "A var_global constant block in a configuration gives values that POUs can read",
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var_global.constant_in_configuration"
+        }
+      ]
+    },
+    {
+      "id": "variables.var_global.constant_config_write_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "configuration 内の var_global constant への代入のエラー",
+      "title_en": "Error for assigning to a var_global constant of a configuration",
+      "criterion": "configuration の var_global constant で宣言した変数に POU から代入するとエラーになる",
+      "criterion_en": "A POU that assigns to a var_global constant variable of a configuration gets an error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_global.in_namespace_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "名前空間の中のグローバル変数",
+      "title_en": "Global variable in a namespace",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、名前空間 Plant の中にグローバル変数 g_count（int）と、それを外部変数として使うプログラムを置け、ビルドが通る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a global g_count (int) and a program using it as an external variable can be placed in namespace Plant, and it builds",
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_global.in_namespace",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "名前空間の中の var_global",
+      "title_en": "var_global in a namespace",
+      "criterion": "namespace Plant の中に var_global g_count: int; end_var と、それを var_external で使うプログラムを書け、ビルドが通る",
+      "criterion_en": "var_global g_count: int; end_var and a program that uses it through var_external can be written in namespace Plant, and the project builds",
+      "page": "index",
+      "section": "variables.var_global",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.located_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "アドレスに割り付けたグローバル変数",
+      "title_en": "Global variable placed at an address",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource のグローバル変数 start（bool）をアドレス %IX0.0 に割り付けて宣言し、POU から外部変数として読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a global variable start (bool) of a resource declared at the address %IX0.0 can be read by a POU as an external variable",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.located",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_global の中の at 付き変数",
+      "title_en": "Located variable in var_global",
+      "criterion": "resource の var_global に start at %IX0.0: bool; を宣言し、POU から var_external で読める",
+      "criterion_en": "A resource var_global declares start at %IX0.0: bool; and a POU reads it through var_external",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.var_global.located"
+        }
+      ]
+    },
+    {
+      "id": "variables.constant.var_constant_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "constant 属性付きの内部変数（ローカル定数）",
+      "title_en": "Internal variable with the constant attribute (local constant)",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、constant 属性付きの内部変数を初期値付きで宣言し、その名前を式の中で値として使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), internal variables declared with the constant attribute and initial values can be used as values in expressions",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.var_constant",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var constant によるローカル定数",
+      "title_en": "Local constants with var constant",
+      "criterion": "var constant の中に初期値付きで宣言した名前を、式の中で値として使える",
+      "criterion_en": "Names declared with initial values in a var constant block can be used as values in expressions",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.constant.var_constant"
+        }
+      ]
+    },
+    {
+      "id": "variables.constant.struct_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "構造体型のローカル定数",
+      "title_en": "Local constant of a structure type",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、構造体型 Point の constant 属性付きの内部変数 origin を、メンバ x・y の初期値 0 で宣言でき、origin.x を式の中で値として使える",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), origin of structure type Point, declared with the constant attribute and x, y set to 0, gives origin.x as a value in expressions",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.struct",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "構造体型の定数（var constant）",
+      "title_en": "Constant of a structure type (var constant)",
+      "criterion": "構造体型 Point の var constant origin: Point := (x := 0, y := 0); end_var を宣言でき、origin.x を式の中で値として使える",
+      "criterion_en": "var constant origin: Point := (x := 0, y := 0); end_var of the structure type Point compiles, and origin.x can be used as a value in expressions",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.array_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "配列のローカル定数",
+      "title_en": "Local constant array",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、int の配列 table（添字 0..2）を constant 属性付きの内部変数として初期値 10、20、30 で宣言でき、table[1] を式の中で値として使え、20 になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an int array table (0..2) declared with the constant attribute and values 10, 20, 30 gives 20 for table[1] in expressions",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.array",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "配列の定数（var constant）",
+      "title_en": "Constant array (var constant)",
+      "criterion": "var constant table: array[0..2] of int := [10, 20, 30]; end_var を宣言でき、table[1] を式の中で値として使え、20 になる",
+      "criterion_en": "var constant table: array[0..2] of int := [10, 20, 30]; end_var compiles, and table[1] can be used as a value in expressions and gives 20",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.assignment_error",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "定数への代入のエラー",
+      "title_en": "Error on assignment to a constant",
+      "criterion": "constant を付けて宣言した変数に代入する文を書くと、コンパイル時にエラーになる",
+      "criterion_en": "A statement that assigns to a variable declared with constant is rejected when compiled",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.without_initial_value",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "初期値のない var constant",
+      "title_en": "var constant declared without an initial value",
+      "criterion": "var constant c : int; end_var（初期値なし）を宣言でき、ビルドが通る",
+      "criterion_en": "var constant c : int; end_var (no initial value) can be declared and the build passes",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.on_var_input",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "var_input への constant",
+      "title_en": "constant written on var_input",
+      "criterion": "function_block に var_input constant x : int; end_var を書け、ビルドが通る",
+      "criterion_en": "var_input constant x : int; end_var can be written in a function_block and the build passes",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.output_with_constant",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "constant 属性付きの FB の出力変数",
+      "title_en": "FB output variable with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の出力変数に constant 属性を付け、初期値付きで宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an output variable of an FB can be declared with the constant attribute and an initial value",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.on_var_output",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "var_output constant の宣言",
+      "title_en": "Declaring var_output constant",
+      "criterion": "var_output constant 〜 end_var に初期値付きの変数を宣言した FB のビルドが通る",
+      "criterion_en": "An FB that declares a variable with an initial value in a var_output constant block builds",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.in_out_with_constant",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "constant 属性付きの FB の入出力変数",
+      "title_en": "FB in-out variable with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の入出力変数に constant 属性を付けて宣言でき、呼び出しで渡した変数をその FB の中で読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an in-out variable of an FB can be declared with the constant attribute, and the FB reads the variable passed in a call",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.on_var_in_out",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "var_in_out constant の宣言",
+      "title_en": "Declaring var_in_out constant",
+      "criterion": "var_in_out constant 〜 end_var に変数を宣言した FB のビルドが通り、呼び出しで渡した変数をその FB の中で読める",
+      "criterion_en": "An FB that declares a variable in a var_in_out constant block builds, and inside the FB it reads the variable passed in a call",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.temp_with_constant",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "constant 属性付きの FB の一時変数",
+      "title_en": "FB temporary variable with the constant attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の一時変数に constant 属性を付けて初期値付きで宣言でき、その値を読める",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a temporary variable of an FB can be declared with the constant attribute and an initial value, and the FB reads the value",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.constant.on_var_temp",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "var_temp constant の宣言",
+      "title_en": "Declaring var_temp constant",
+      "criterion": "var_temp constant 〜 end_var に初期値付きの変数を宣言した FB のビルドが通り、その値を読める",
+      "criterion_en": "An FB that declares a variable with an initial value in a var_temp constant block builds, and it reads the value",
+      "page": "index",
+      "section": "variables.constant",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.at_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "変数とアドレスの関連付け",
+      "title_en": "Variable linked to an address",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、変数を % で始まるアドレスに割り付けて宣言すると、その変数の読み書きがそのアドレスへのアクセスになる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a variable declared at an address starting with % reads and writes that address",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.at",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "at による変数とアドレスの関連付け",
+      "title_en": "Placing a variable at an address with at",
+      "criterion": "変数宣言に at と % で始まるアドレスを書くと、その変数の読み書きがそのアドレスへのアクセスになる",
+      "criterion_en": "Writing at and an address starting with % in a declaration makes reads and writes of the variable go to that address",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.location_i",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入力のアドレス %I",
+      "title_en": "Input location %I",
+      "criterion": "at %IX0.0 や at %IW2 のように %I で始まるアドレスに変数を置き、入力の値を読める",
+      "criterion_en": "A variable placed at an address starting with %I, such as %IX0.0 or %IW2, reads the input",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.location_i"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.location_q",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "出力のアドレス %Q",
+      "title_en": "Output location %Q",
+      "criterion": "at %QX0.0 や at %QW3 のように %Q で始まるアドレスに変数を置き、書いた値が出力に出る",
+      "criterion_en": "A variable placed at an address starting with %Q, such as %QX0.0 or %QW3, drives the output when written",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.location_q"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.location_m",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メモリのアドレス %M",
+      "title_en": "Memory location %M",
+      "criterion": "at %MD10 のように %M で始まるアドレスに変数を置き、内部メモリとして読み書きできる",
+      "criterion_en": "A variable placed at an address starting with %M, such as %MD10, reads and writes internal memory",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.location_m"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.size_x",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ビット幅の指定 X",
+      "title_en": "Bit size X",
+      "criterion": "%IX0.7 のように幅に X を書いたアドレスに bool 変数を置ける",
+      "criterion_en": "A bool variable can be placed at an address whose size letter is X, such as %IX0.7",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.size_x"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.size_b",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "バイト幅の指定 B",
+      "title_en": "Byte size B",
+      "criterion": "%IB5 のように幅に B を書いたアドレスに byte 幅の変数を置ける",
+      "criterion_en": "A variable of byte width can be placed at an address whose size letter is B, such as %IB5",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.size_b"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.size_w",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ワード幅の指定 W",
+      "title_en": "Word size W",
+      "criterion": "%IW2 のように幅に W を書いたアドレスに word 幅の変数（int など）を置ける",
+      "criterion_en": "A variable of word width, such as int, can be placed at an address whose size letter is W, such as %IW2",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.size_w"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.size_d",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ダブルワード幅の指定 D",
+      "title_en": "Double word size D",
+      "criterion": "%MD10 のように幅に D を書いたアドレスに dword 幅の変数（dint など）を置ける",
+      "criterion_en": "A variable of dword width, such as dint, can be placed at an address whose size letter is D, such as %MD10",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.size_d"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.size_l",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ロングワード幅の指定 L",
+      "title_en": "Long word size L",
+      "criterion": "%ML4 のように幅に L を書いたアドレスに lword 幅の変数（lint など）を置ける",
+      "criterion_en": "A variable of lword width, such as lint, can be placed at an address whose size letter is L",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.size_l"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.single_level",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "番号 1 つのアドレス",
+      "title_en": "Address with a single number",
+      "criterion": "%IW2 や %MD10 のように、番号を 1 つだけ書いたアドレスを使える",
+      "criterion_en": "Addresses with one number only, such as %IW2 or %MD10, are accepted",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.single_level"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.hierarchical",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ドットで区切った階層アドレス",
+      "title_en": "Address levels separated by periods",
+      "criterion": "%IX0.7 のように、番号をドットで区切って階層を表したアドレスを使える",
+      "criterion_en": "Addresses whose numbers are split into levels by periods, such as %IX0.7, are accepted",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.hierarchical"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.bit_without_size",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "幅の記号を省いたビットのアドレス（%I5）",
+      "title_en": "Bit address without size prefix (%I5)",
+      "criterion": "x at %I5: bool; のように幅の記号を書かないアドレスに bool 型の変数を置ける",
+      "criterion_en": "A bool variable can be placed at an address without size prefix, as in x at %I5: bool;",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.at.bit_without_size"
+        }
+      ]
+    },
+    {
+      "id": "variables.at.array_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "アドレスに割り付けた配列の変数",
+      "title_en": "Array variable placed at an address",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、int の配列 out_words（添字 0..4）を %QW8 に割り付けて宣言でき、out_words[1] が %QW8 の次のワードの位置（番号がワード単位なら %QW9、バイト単位なら %QW10）を読み書きする",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an int array out_words (0..4) can be declared at %QW8, and out_words[1] is the next word after %QW8",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.array",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "配列の変数の at",
+      "title_en": "at on an array variable",
+      "criterion": "out_words at %QW8: array[0..4] of int; を宣言でき、out_words[1] が %QW8 の次のワードの位置（番号がワード単位なら %QW9、バイト単位なら %QW10）を読み書きする",
+      "criterion_en": "out_words at %QW8: array[0..4] of int; can be declared, and out_words[1] reads and writes the word after %QW8 (%QW9, or %QW10 if numbers count bytes)",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.address_numbering",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "アドレスの番号体系",
+      "title_en": "Numbering scheme of addresses",
+      "criterion": "ビットの入力のアドレスの形（マニュアルか試験）が 1 つの番号（%IX15）なら simple、ピリオドでつないだ番号（%IX0.7）なら hierarchical、両方なら both、それ以外は other。メーカーの仕様を notes に書いてもよい",
+      "criterion_en": "Form of a bit input address (manual or test): one number, as %IX15: simple; numbers joined by a period, as %IX0.7: hierarchical; both: both; else other. Notes may give the maker's specification",
+      "choices": [
+        "simple",
+        "hierarchical",
+        "both",
+        "other"
+      ],
+      "choice_labels": {
+        "simple": "1 つの番号（%IX15）",
+        "hierarchical": "ピリオドでつなぐ（%IX0.7）",
+        "both": "両方の形"
+      },
+      "choice_labels_en": {
+        "simple": "one number (%IX15)",
+        "hierarchical": "numbers joined by periods (%IX0.7)",
+        "both": "both forms"
+      },
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.at.with_constant_retain",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "at と constant・retain の組み合わせ",
+      "title_en": "at combined with constant or retain",
+      "criterion": "var constant x at %MW10 : int := 1; end_var と var retain y at %MW12 : int; end_var の両方を書け、ビルドが通る",
+      "criterion_en": "Both var constant x at %MW10 : int := 1; end_var and var retain y at %MW12 : int; end_var can be written and built",
+      "page": "index",
+      "section": "variables.at",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.edge.r_edge_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "立ち上がりエッジを検出する FB の入力変数",
+      "title_en": "FB input variable that detects a rising edge",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の bool の入力変数に r_edge 属性を付けると、前回 false で今回 true の呼び出しでだけ true になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), with the r_edge attribute on a bool input of a function_block, the input is true only in a call where it went from false to true",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.edge.r_edge",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の入力の r_edge 属性",
+      "title_en": "r_edge on a function_block input",
+      "criterion": "FB の bool 型 var_input に r_edge を付けると、前回 false で今回 true の呼び出しでだけ true になる",
+      "criterion_en": "With r_edge on a bool var_input of a function_block, the input reads true only in a call where the argument went from false to true",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.edge.r_edge"
+        }
+      ]
+    },
+    {
+      "id": "variables.edge.f_edge_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "立ち下がりエッジを検出する FB の入力変数",
+      "title_en": "FB input variable that detects a falling edge",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の bool の入力変数に f_edge 属性を付けると、前回 true で今回 false の呼び出しでだけ true になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), with the f_edge attribute on a bool input of a function_block, the input is true only in a call where it went from true to false",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.edge.f_edge",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の入力の f_edge 属性",
+      "title_en": "f_edge on a function_block input",
+      "criterion": "FB の bool 型 var_input に f_edge を付けると、前回 true で今回 false の呼び出しでだけ true になる",
+      "criterion_en": "With f_edge on a bool var_input of a function_block, the input reads true only in a call where the argument went from true to false",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.edge.f_edge"
+        }
+      ]
+    },
+    {
+      "id": "variables.edge.program_r_edge_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "立ち上がりエッジを検出するプログラムの入力変数",
+      "title_en": "Program input variable that detects a rising edge",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の bool の入力変数に r_edge 属性を付けると、前回 false で今回 true の実行でだけ true になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), with the r_edge attribute on a bool input of a program, the input is true only in a run where it went from false to true",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.edge.program_r_edge",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの入力の r_edge 属性",
+      "title_en": "r_edge on a program input",
+      "criterion": "program の bool 型 var_input に r_edge を付けると、前回 false で今回 true の実行でだけ true になる",
+      "criterion_en": "With r_edge on a bool var_input of a program, the input is true only in a run where it was false before and is true now",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.edge.program_r_edge"
+        }
+      ]
+    },
+    {
+      "id": "variables.edge.program_f_edge_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "立ち下がりエッジを検出するプログラムの入力変数",
+      "title_en": "Program input variable that detects a falling edge",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の bool の入力変数に f_edge 属性を付けると、前回 true で今回 false の実行でだけ true になる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), with the f_edge attribute on a bool input of a program, the input is true only in a run where it went from true to false",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.edge.program_f_edge",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの入力の f_edge 属性",
+      "title_en": "f_edge on a program input",
+      "criterion": "program の bool 型 var_input に f_edge を付けると、前回 true で今回 false の実行でだけ true になる",
+      "criterion_en": "With f_edge on a bool var_input of a program, the input is true only in a run where it was true before and is false now",
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.edge.program_f_edge"
+        }
+      ]
+    },
+    {
+      "id": "variables.edge.function_input_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの入力変数への r_edge 属性のエラー",
+      "title_en": "Error for the r_edge attribute on an input of a function",
+      "criterion": "function で var_input x: bool r_edge; end_var を宣言すると拒否される（画面で宣言する製品では、この属性を選べない）",
+      "criterion_en": "In a function, var_input x: bool r_edge; end_var is rejected (on a screen for declarations, the attribute is not offered)",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.edge.first_call",
+      "kind": "behavior",
+      "basis": "page_interpretation",
+      "title": "初回呼び出しでのエッジ属性付き入力の値",
+      "title_en": "Value of an edge input at the first call",
+      "criterion": "var_input x : bool r_edge; の FB を、最初の呼び出しから x := true で呼ぶ。その呼び出しで中の x が true なら edge_detected、false なら no_edge",
+      "criterion_en": "Call an FB with var_input x : bool r_edge; with x := true from the very first call. x reads true inside in that call: edge_detected; false: no_edge",
+      "choices": [
+        "edge_detected",
+        "no_edge"
+      ],
+      "choice_labels": {
+        "edge_detected": "エッジとして検出する",
+        "no_edge": "エッジとしない"
+      },
+      "choice_labels_en": {
+        "edge_detected": "edge detected",
+        "no_edge": "no edge"
+      },
+      "page": "index",
+      "section": "variables.edge",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_var_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きの FB の内部変数",
+      "title_en": "FB internal variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で retain 属性付きの内部変数を宣言でき、その値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), inside a function_block, internal variables with the retain attribute can be declared and keep their values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_var_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var の retain",
+      "title_en": "retain on var in a function_block",
+      "criterion": "function_block の中で var retain を宣言でき、その変数の値がウォームスタート後も残る",
+      "criterion_en": "Inside a function_block, var retain is accepted and its variables keep their values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_var_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.retain_var_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのプログラムの内部変数",
+      "title_en": "Program internal variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で retain 属性付きの内部変数を宣言でき、その値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), inside a program, internal variables with the retain attribute can be declared and keep their values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_var_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの var の retain",
+      "title_en": "retain on var in a program",
+      "criterion": "program の中で var retain を宣言でき、その変数の値がウォームスタート後も残る",
+      "criterion_en": "Inside a program, var retain is accepted and its variables keep their values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_var_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_var_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きの FB の内部変数",
+      "title_en": "FB internal variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で non_retain 属性付きの内部変数を宣言でき、その変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB can declare internal variables with the non_retain attribute; they return to their initial values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_var_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var の non_retain",
+      "title_en": "non_retain on var in a function_block",
+      "criterion": "function_block の中で var non_retain を宣言でき、その変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "Inside a function_block, var non_retain is accepted and its variables return to their initial values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_var_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_var_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きのプログラムの内部変数",
+      "title_en": "Program internal variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で non_retain 属性付きの内部変数を宣言でき、その変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare internal variables with the non_retain attribute; they return to their initial values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_var_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの var の non_retain",
+      "title_en": "non_retain on var in a program",
+      "criterion": "program の中で var non_retain を宣言でき、その変数がウォームスタート後に初期値へ戻る",
+      "criterion_en": "Inside a program, var non_retain is accepted and its variables return to their initial values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_var_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.cold_start_reset",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "コールドスタートでの retain 変数の初期化",
+      "title_en": "retain variables reset at a cold restart",
+      "criterion": "コールドスタート（ダウンロード後の初回起動など）では、retain の変数も宣言の初期値から始まる",
+      "criterion_en": "After a cold restart, for example the first start after a download, retain variables also begin with their declared initial values",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_input_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きの FB の入力変数",
+      "title_en": "FB input variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で retain 属性付きの入力変数を宣言でき、その入力の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an input variable with the retain attribute, and the input's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_input_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var_input の retain",
+      "title_en": "retain on var_input of a function_block",
+      "criterion": "function_block の中で var_input retain を宣言でき、その入力の値がウォームスタート後も残る",
+      "criterion_en": "A function_block can declare var_input retain, and the input's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_input_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.retain_output_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きの FB の出力変数",
+      "title_en": "FB output variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で retain 属性付きの出力変数を宣言でき、その出力の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a function_block can declare an output variable with the retain attribute, and the output's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_output_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var_output の retain",
+      "title_en": "retain on var_output of a function_block",
+      "criterion": "function_block の中で var_output retain を宣言でき、その出力の値がウォームスタート後も残る",
+      "criterion_en": "A function_block can declare var_output retain, and the output's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_output_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_input_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きの FB の入力変数",
+      "title_en": "FB input variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で non_retain 属性付きの入力変数を宣言でき、その入力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB can declare an input variable with the non_retain attribute; it returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_input_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var_input の non_retain",
+      "title_en": "non_retain on var_input of a function_block",
+      "criterion": "function_block の中で var_input non_retain を宣言でき、その入力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "A function_block can declare var_input non_retain, and the input returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_input_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_output_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きの FB の出力変数",
+      "title_en": "FB output variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で non_retain 属性付きの出力変数を宣言でき、その出力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB can declare an output variable with the non_retain attribute; it returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_output_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の var_output の non_retain",
+      "title_en": "non_retain on var_output of a function_block",
+      "criterion": "function_block の中で var_output non_retain を宣言でき、その出力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "A function_block can declare var_output non_retain, and the output returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_output_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.retain_input_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのプログラムの入力変数",
+      "title_en": "Program input variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で retain 属性付きの入力変数を宣言でき、その入力の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an input variable with the retain attribute, and the input's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_input_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの var_input の retain",
+      "title_en": "retain on var_input of a program",
+      "criterion": "program の中で var_input retain を宣言でき、その入力の値がウォームスタート後も残る",
+      "criterion_en": "A program can declare var_input retain, and the input's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_input_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.retain_output_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのプログラムの出力変数",
+      "title_en": "Program output variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で retain 属性付きの出力変数を宣言でき、その出力の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an output variable with the retain attribute, and the output's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_output_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの var_output の retain",
+      "title_en": "retain on var_output of a program",
+      "criterion": "program の中で var_output retain を宣言でき、その出力の値がウォームスタート後も残る",
+      "criterion_en": "A program can declare var_output retain, and the output's value survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_output_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_input_prog_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きのプログラムの入力変数",
+      "title_en": "Program input variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で non_retain 属性付きの入力変数を宣言でき、その入力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an input variable with the non_retain attribute; it returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_input_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの var_input の non_retain",
+      "title_en": "non_retain on var_input of a program",
+      "criterion": "program の中で var_input non_retain を宣言でき、その入力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "A program can declare var_input non_retain, and the input returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_input_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_output_prog_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きのプログラムの出力変数",
+      "title_en": "Program output variable with the non_retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で non_retain 属性付きの出力変数を宣言でき、その出力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare an output variable with the non_retain attribute; it returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_output_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの var_output の non_retain",
+      "title_en": "non_retain on var_output of a program",
+      "criterion": "program の中で var_output non_retain を宣言でき、その出力がウォームスタート後に初期値へ戻る",
+      "criterion_en": "A program can declare var_output non_retain, and the output returns to its initial value after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_output_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.retain_instance_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きの FB の中の FB インスタンス",
+      "title_en": "FB instance with the retain attribute in a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で ton のインスタンス hold_timer を retain 属性付きの内部変数として宣言でき、hold_timer の内部の値（et など）がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB can declare a ton instance hold_timer with the retain attribute, and its internal values (et, ...) survive a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_instance_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の中の FB インスタンスの var retain",
+      "title_en": "var retain on an FB instance in a function_block",
+      "criterion": "function_block の中で var retain hold_timer: ton; end_var を宣言でき、hold_timer の内部の値（et など）がウォームスタート後も残る",
+      "criterion_en": "A function_block can declare var retain hold_timer: ton; end_var, and the instance's internal values (et, ...) survive a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_instance_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_instance_fb_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きの FB の中の FB インスタンス",
+      "title_en": "FB instance with the non_retain attribute in a function_block",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、function_block の中で ton のインスタンス hold_timer を non_retain 属性付きの内部変数として宣言でき、hold_timer の内部の値がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), an FB can declare a ton instance hold_timer with the non_retain attribute, and a warm restart resets its internal values",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_instance_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "FB の中の FB インスタンスの var non_retain",
+      "title_en": "var non_retain on an FB instance in a function_block",
+      "criterion": "function_block の中で var non_retain hold_timer: ton; end_var を宣言でき、hold_timer の内部の値がウォームスタート後に初期値へ戻る",
+      "criterion_en": "A function_block can declare var non_retain hold_timer: ton; end_var, and the instance's internal values return to their initial values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_instance_fb"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.retain_instance_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのプログラムの中の FB インスタンス",
+      "title_en": "FB instance with the retain attribute in a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で ton のインスタンス hold_timer を retain 属性付きの内部変数として宣言でき、hold_timer の内部の値（et など）がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare a ton instance hold_timer with the retain attribute; its internal values (et, ...) survive a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_instance_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの中の FB インスタンスの var retain",
+      "title_en": "var retain on an FB instance in a program",
+      "criterion": "program の中で var retain hold_timer: ton; end_var を宣言でき、hold_timer の内部の値（et など）がウォームスタート後も残る",
+      "criterion_en": "A program can declare var retain hold_timer: ton; end_var, and the instance's internal values (et, ...) survive a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.retain_instance_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.non_retain_inst_program_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "non_retain 属性付きのプログラムの中の FB インスタンス",
+      "title_en": "FB instance with the non_retain attribute in a program",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、program の中で ton のインスタンス hold_timer を non_retain 属性付きの内部変数として宣言でき、hold_timer の内部の値がウォームスタート後に初期値へ戻る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a program can declare a ton instance hold_timer with the non_retain attribute, and a warm restart resets its internal values",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.non_retain_instance_program",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "プログラムの中の FB インスタンスの var non_retain",
+      "title_en": "var non_retain on an FB instance in a program",
+      "criterion": "program の中で var non_retain hold_timer: ton; end_var を宣言でき、hold_timer の内部の値がウォームスタート後に初期値へ戻る",
+      "criterion_en": "A program can declare var non_retain hold_timer: ton; end_var, and the instance's internal values return to their initial values after a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.retain.non_retain_instance_program"
+        }
+      ]
+    },
+    {
+      "id": "variables.retain.var_global_any_form",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "function",
+      "title": "retain 属性付きのグローバル変数",
+      "title_en": "Global variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、resource に dint のグローバル変数 g を retain 属性付きで宣言でき、g の値がウォームスタート後も残る",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a resource can declare a dint global variable g with the retain attribute, and g survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.var_global",
+      "kind": "feature",
+      "basis": "standard",
+      "asks": "syntax",
+      "title": "var_global の retain",
+      "title_en": "retain on var_global",
+      "criterion": "resource に var_global retain g: dint; end_var を宣言でき、g の値がウォームスタート後も残る",
+      "criterion_en": "A resource can declare var_global retain g: dint; end_var, and g survives a warm restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.global_with_non_retain",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "non_retain 属性付きのグローバル変数",
+      "title_en": "Global variable with the non_retain attribute",
+      "criterion": "resource に var_global non_retain g: dint; end_var を宣言できる（画面で宣言する製品では、グローバル変数にこの属性を選べる）",
+      "criterion_en": "A resource can declare var_global non_retain g: dint; end_var (on a screen for declarations, a global variable is offered this attribute)",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.persistent",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "persistent 属性付きの変数",
+      "title_en": "Variable with the persistent attribute",
+      "criterion": "製品の書き方で（例: var persistent、var_global persistent retain）、変数に persistent 属性を付けて宣言でき、コールドスタートの後も値が残る",
+      "criterion_en": "In the product's syntax (for example var persistent or var_global persistent retain), a variable can be declared with the persistent attribute and keeps its value after a cold restart",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.temp_with_retain",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "retain 属性付きの一時変数",
+      "title_en": "Temporary variable with the retain attribute",
+      "criterion": "製品の書き方で（テキストでも、変数の表などの画面でもよい）、FB の一時変数に retain 属性を付けて宣言できる",
+      "criterion_en": "In the product's syntax (text, or a screen such as a variable table), a temporary variable of an FB can be declared with the retain attribute",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.retain_var_temp",
+      "kind": "feature",
+      "basis": "extension",
+      "title": "var_temp の retain",
+      "title_en": "retain on var_temp",
+      "criterion": "var_temp retain 〜 end_var に変数を宣言した FB のビルドが通る",
+      "criterion_en": "An FB that declares a variable in a var_temp retain block builds",
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.function_var_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクションの内部変数への retain 属性のエラー",
+      "title_en": "Error for the retain attribute on an internal variable of a function",
+      "criterion": "function で var retain x: int; end_var を宣言すると拒否される（画面で宣言する製品では、この属性を選べない）",
+      "criterion_en": "In a function, var retain x: int; end_var is rejected (on a screen for declarations, the attribute is not offered)",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.unqualified_warm_restart",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "retain も non_retain も付けない変数のウォームスタート後の値",
+      "title_en": "Value after a warm restart of variables with neither qualifier",
+      "criterion": "retain も non_retain もない var cnt: dint; end_var に 5 を入れてウォームスタートしたとき、5 なら retained、初期値 0 なら initialized、それ以外は other",
+      "criterion_en": "var cnt: dint; end_var (no qualifier) holds 5 before a warm restart: retained if it is still 5, initialized if it is 0, anything else other",
+      "choices": [
+        "retained",
+        "initialized",
+        "other"
+      ],
+      "choice_labels": {
+        "retained": "値が残る（5）",
+        "initialized": "初期値に戻る（0）"
+      },
+      "choice_labels_en": {
+        "retained": "value kept (5)",
+        "initialized": "back to the initial value (0)"
+      },
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.in_out_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out の retain のエラー",
+      "title_en": "Error for retain on var_in_out",
+      "criterion": "FB で var_in_out retain x: int; end_var を宣言すると拒否される",
+      "criterion_en": "In an FB, var_in_out retain x: int; end_var is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.retain.in_out_non_retain_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_in_out の non_retain のエラー",
+      "title_en": "Error for non_retain on var_in_out",
+      "criterion": "FB で var_in_out non_retain y: int; end_var を宣言すると拒否される",
+      "criterion_en": "In an FB, var_in_out non_retain y: int; end_var is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.retain",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.without",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en・eno を書かない呼び出し",
+      "title_en": "Call without en and eno",
+      "criterion": "en も eno も書かずにファンクションを呼び出すと、常に実行される",
+      "criterion_en": "A function called without en and without eno always runs",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.en_eno.without"
+        }
+      ]
+    },
+    {
+      "id": "variables.en_eno.en_only",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en だけを書いた呼び出し",
+      "title_en": "Call with en only",
+      "criterion": "add(en := go, in1 := x, in2 := y) のように en だけを書き、go が false のときは実行されない",
+      "criterion_en": "In a call such as add(en := go, in1 := x, in2 := y) with en only, the function does not run while go is false",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.en_eno.en_only"
+        }
+      ]
+    },
+    {
+      "id": "variables.en_eno.eno_only",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "eno だけを書いた呼び出し",
+      "title_en": "Call with eno only",
+      "criterion": "div(in1 := x, in2 := y, eno => ok) のように eno だけを書き、実行結果の成否を ok で受け取れる",
+      "criterion_en": "In a call such as div(in1 := x, in2 := y, eno => ok) with eno only, ok tells whether the call succeeded",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.en_eno.eno_only"
+        }
+      ]
+    },
+    {
+      "id": "variables.en_eno.en_and_eno",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en と eno を両方書いた呼び出し",
+      "title_en": "Call with both en and eno",
+      "criterion": "d := move(en := c, in := s, eno => ok) のように en と eno を両方書いて呼び出せる",
+      "criterion_en": "A call such as d := move(en := c, in := s, eno => ok) that names both en and eno is accepted",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": [
+        {
+          "row": "variables.en_eno.en_and_eno"
+        }
+      ]
+    },
+    {
+      "id": "variables.en_eno.en_false_skips",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en が false のとき本体を実行しない",
+      "title_en": "en false: POU body skipped",
+      "criterion": "en に false を渡すと、POU の本体が実行されない",
+      "criterion_en": "Passing false to en leaves the POU body unexecuted",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.en_false_eno_false",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en が false のときの eno",
+      "title_en": "en false: eno false",
+      "criterion": "en に false を渡すと、呼び出しの後の eno が false になる",
+      "criterion_en": "Passing false to en sets eno to false after the call",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.error_sets_eno_false",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "実行中の異常での eno",
+      "title_en": "eno false after an error",
+      "criterion": "POU の実行中に異常が起きると、呼び出し後の eno が false になる",
+      "criterion_en": "When an error occurs while the POU runs, eno reads false after the call",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.user_write_eno",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "POU 内での eno への代入",
+      "title_en": "Assignment to eno inside the POU",
+      "criterion": "POU の本体で eno に false を代入すると、呼び出し側が受け取る eno が false になる",
+      "criterion_en": "Assigning false to eno in the POU body makes the caller receive false through eno",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.formal_only",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en・eno を指定できるのはフォーマル呼び出しだけ",
+      "title_en": "en and eno only in formal calls",
+      "criterion": "ST では en・eno を仮引数名付きの呼び出しで指定でき、位置指定の呼び出しには含まれない",
+      "criterion_en": "In ST, en and eno can be named in a call with parameter names and are not part of a positional argument list",
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.no_ref",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "en・eno への ref のエラー",
+      "title_en": "Error for ref applied to en and eno",
+      "criterion": "ref(en) や ref(eno) のように en・eno の参照を取ろうとすると、エラーになる",
+      "criterion_en": "Trying to take a reference to en or eno with ref is reported as an error",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.outside_call_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "呼び出しの外での en への代入のエラー",
+      "title_en": "Error for assigning en outside a call",
+      "criterion": "FB のインスタンス inst について、呼び出しの外でメンバの en に true を代入する文が拒否される",
+      "criterion_en": "For an FB instance inst, a statement outside a call that assigns true to its member en is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.outside_eno_read_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "呼び出しの外での eno の読み取りのエラー",
+      "title_en": "Error for reading eno outside a call",
+      "criterion": "FB のインスタンス inst について、呼び出しの外でメンバの eno を読む文が拒否される",
+      "criterion_en": "For an FB instance inst, a statement outside a call that reads its member eno is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.declared_by",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "en・eno を宣言するのは処理系かユーザーか",
+      "title_en": "Whether en and eno are declared by the tool or by the user",
+      "criterion": "en・eno を宣言しない FB の中で eno := false; を書いたものと、var_input en : bool; と var_output eno : bool; を宣言した FB をビルドする。前者だけ通れば implicit、後者だけ通れば user_declared、両方通れば both、どちらも通らなければ other",
+      "criterion_en": "Build an FB writing eno := false; with en, eno undeclared, and one declaring them (var_input en, var_output eno). Only the first builds: implicit; the second: user_declared; both: both; neither: other",
+      "choices": [
+        "implicit",
+        "user_declared",
+        "both",
+        "other"
+      ],
+      "choice_labels": {
+        "implicit": "処理系が宣言する",
+        "user_declared": "ユーザーが宣言する",
+        "both": "どちらもできる"
+      },
+      "choice_labels_en": {
+        "implicit": "declared by the tool",
+        "user_declared": "declared by the user",
+        "both": "either"
+      },
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.args_when_en_false",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "en が false のときのほかの実引数の評価",
+      "title_en": "Evaluation of other arguments while en is false",
+      "criterion": "呼ぶたびに外部変数 cnt に 1 を足すファンクション g で、ファンクション f を r := f(en := false, x := g()); と呼ぶ。cnt が増えれば evaluated、増えなければ not_evaluated",
+      "criterion_en": "g adds 1 to the external cnt. Call function f as r := f(en := false, x := g());. cnt grows: evaluated; it does not: not_evaluated",
+      "choices": [
+        "evaluated",
+        "not_evaluated"
+      ],
+      "choice_labels": {
+        "evaluated": "評価する",
+        "not_evaluated": "評価しない"
+      },
+      "choice_labels_en": {
+        "evaluated": "evaluated",
+        "not_evaluated": "not evaluated"
+      },
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.error_definition",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "eno を false にする異常の定義",
+      "title_en": "What counts as an error that sets eno to false",
+      "criterion": "en := true で呼んだファンクションが int を入力 b（呼び出し側が 0 を渡す）で割る。eno が false なら eno_false、true のままなら eno_true、コントローラが止まるか例外になるなら stops、それ以外は other",
+      "criterion_en": "A function called with en := true divides an int by its input b, which the caller sets to 0: eno false: eno_false; eno true: eno_true; the controller stops or raises an exception: stops; else other",
+      "choices": [
+        "eno_false",
+        "eno_true",
+        "stops",
+        "other"
+      ],
+      "choice_labels": {
+        "eno_false": "eno が false になる",
+        "eno_true": "eno は true のまま",
+        "stops": "止まるか例外になる"
+      },
+      "choice_labels_en": {
+        "eno_false": "eno becomes false",
+        "eno_true": "eno stays true",
+        "stops": "stops or raises an exception"
+      },
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.languages",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "en・eno を使える言語",
+      "title_en": "Languages in which en and eno can be used",
+      "criterion": "en と eno を ST の呼び出し（f(en := c, eno => d)）と LD・FBD の両方で使えるなら st_and_graphical、LD・FBD だけなら graphical_only、ST だけなら st_only、どこでも使えないなら none、それ以外は other",
+      "criterion_en": "en and eno usable in ST calls (f(en := c, eno => d)) and in LD and FBD: st_and_graphical; in LD and FBD only: graphical_only; in ST only: st_only; nowhere: none; else other",
+      "choices": [
+        "st_and_graphical",
+        "graphical_only",
+        "st_only",
+        "none",
+        "other"
+      ],
+      "choice_labels": {
+        "st_and_graphical": "ST と LD・FBD で使える",
+        "graphical_only": "LD・FBD だけ",
+        "st_only": "ST だけ",
+        "none": "どこでも使えない"
+      },
+      "choice_labels_en": {
+        "st_and_graphical": "ST, LD and FBD",
+        "graphical_only": "LD and FBD only",
+        "st_only": "ST only",
+        "none": "nowhere"
+      },
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.en_eno.outputs_when_en_false",
+      "kind": "behavior",
+      "basis": "implementer_specific",
+      "title": "en が false の呼び出しで出力を受け取る変数の値",
+      "title_en": "Value of the receiving variable when en is false",
+      "criterion": "function f : int var_output q : int; end_var 〜 end_function で、d が 7 のとき r := f(en := false, q => d); を実行した後、d が 7 のままなら unchanged、ほかの値（0 など）が入れば written",
+      "criterion_en": "With function f : int var_output q : int; end_var ... end_function and d = 7, after r := f(en := false, q => d); runs: unchanged if d is still 7, written if d got another value (0, ...)",
+      "choices": [
+        "unchanged",
+        "written",
+        "other"
+      ],
+      "choice_labels": {
+        "unchanged": "元の値のまま（7）",
+        "written": "ほかの値が入る"
+      },
+      "choice_labels_en": {
+        "unchanged": "unchanged (7)",
+        "written": "another value written"
+      },
+      "page": "index",
+      "section": "variables.en_eno",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.return_value.function_name_variable",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション名の戻り値変数",
+      "title_en": "Result variable named after the function",
+      "criterion": "ファンクションの中でファンクション名に代入した値が、呼び出し式の値になる",
+      "criterion_en": "The value assigned to the name of the function inside its body becomes the value of the call expression",
+      "page": "index",
+      "section": "variables.return_value",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.return_value.in_function_without_result",
+      "kind": "feature",
+      "basis": "implementer_specific",
+      "title": "戻り値のないファンクションでの戻り値変数",
+      "title_en": "Result variable in a function without a result type",
+      "criterion": "戻り値の型のない function f の中で f := 1; と、その後に f を読む文を書け、値が読める",
+      "criterion_en": "In a function f without a result type, f := 1; and a later statement reading f are accepted and the value reads back",
+      "page": "index",
+      "section": "variables.return_value",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "variables.var_in_out.fb_in_out_called",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "入出力変数で渡した FB インスタンスの呼び出し",
+      "title_en": "Calling an instance passed as var_in_out",
+      "criterion": "var_in_out に t: ton; を持つ FB の本体で t(in := x, pt := t#1s); と呼び出せ、呼び出し側のインスタンスの状態が変わる",
+      "criterion_en": "In an FB with var_in_out t: ton;, the body can call t(in := x, pt := t#1s); and the caller's instance changes",
+      "page": "index",
+      "section": "variables.var_in_out",
+      "group": null,
+      "rows": [
+        {
+          "row": "pou.function_block_call.fb_in_out_called"
+        }
+      ]
+    },
+    {
+      "id": "variables.var_temp.fb_member_hidden",
+      "kind": "feature",
+      "basis": "page_interpretation",
+      "title": "FB インスタンスの一時変数へのアクセスのエラー",
+      "title_en": "Error for access to var_temp of a function_block instance",
+      "criterion": "FB の var_temp の変数をインスタンス名経由で読み書きする式（x := inst.t1;）が拒否される",
+      "criterion_en": "Reading or writing a var_temp variable of a function_block through the instance name (x := inst.t1;) is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "variables.var_temp",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

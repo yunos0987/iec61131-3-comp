@@ -1,0 +1,7 @@
+{
+  "denominator_states": ["active", "deprecated", "deleted"],
+  "count_unreviewed": true,
+  "accept_tested": true,
+  "data_insufficient_below": 0.5,
+  "off_page_categories": ["sfc", "graphical"]
+}

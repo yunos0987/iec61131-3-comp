@@ -1,0 +1,7433 @@
+{
+  "product": "openplc",
+  "area": "stdfunc",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/library-manager/creating-a-library",
+      "title": "Creating a Library - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-basics",
+      "title": "ST Language Basics - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-examples",
+      "title": "ST Programming Examples - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "stdfunc.conversion.naming.typed_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Example: the AnalogScale function"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.overloaded_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `word_bcd_to_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `bcd_to_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `bcd_to_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `bcd_to_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.bcd_to_int_overloaded_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `bcd_to_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `int_to_bcd_word` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.naming.int_to_bcd_overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_bcd_byte` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.common.accuracy": {
+      "variants": [
+        "default"
+      ],
+      "value": "round_nearest",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.common.nan_real_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0 (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.common.nan_lreal_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0 (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.common.infinity_real_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0 (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.common.infinity_lreal_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0 (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.round_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: to_int(4.5) gives 5.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.round_half_even_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: to_int(4.5) gives 5.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_real_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_lint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_dint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_int_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_sint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_ulint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_udint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_uint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lreal_to_usint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_lint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_dint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_int_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_sint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_ulint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_udint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_uint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.real_to_usint_half_even": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Halves are rounded away from 0: 2.5 gives 3.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.lint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.dint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Example: the AnalogScale function"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.int_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.sint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.ulint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.udint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.uint_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.numeric.usint_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.trunc.typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `real_trunc_dint` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `trunc_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.trunc.overloaded_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `trunc_int` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.lword_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Every value other than 0 gives true, not only one with bit 0 set.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Every value other than 0 gives true, not only one with bit 0 set.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Every value other than 0 gives true, not only one with bit 0 set.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Every value other than 0 gives true, not only one with bit 0 set.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.byte_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.bool_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.char_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.wchar_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.uchar_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.word_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit.dword_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converts the number, not the bit pattern.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converts the number, not the bit pattern: dword_to_real(16#3F800000) gives 1065353216.0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lword_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dword_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.word_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.byte_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_sint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.bool_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lreal_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converts the number, not the bit pattern: lreal_to_lword(1.0) gives 1.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.real_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converts the number, not the bit pattern: real_to_dword(1.0) gives 1.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.lint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.dint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.int_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A negative value is sign-extended: the upper bits become 1, not 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.sint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.ulint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.udint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.uint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.bit_numeric.usint_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltime_to_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldt_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The name exists, but the result is a wrong date.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.dt_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The name exists, but the date part stays in the result.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ltod_to_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.ldate_to_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.date_time.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The name exists, but the text is lost: a literal gives 'TRUE', and a variable stops the program.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The name exists, but the program stops when the function runs.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.char_to_usint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wchar_to_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uchar_to_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.usint_to_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.uint_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.udint_to_uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.string_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `string_to_array_of_byte` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.wstring_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wstring_to_array_of_byte` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.ustring_to_array_of_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `array_of_byte_to_string` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `array_of_byte_to_wstring` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.string.array_of_byte_to_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; lreal_to_dint(1.0e10) gives -2147483648 (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.string_representation": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The text is the number inside: time_to_string(t#1s500ms) gives '1500000000'.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.conversion.errors.from_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Reading stops at the first character that is not a digit: '16#1F' gives 16.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.overloaded_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.typed_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no function such as `add_dint`.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.real_argument_result_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "real",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.real_argument_result_type_add": {
+      "variants": [
+        "default"
+      ],
+      "value": "real",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.real_argument_result_type_expt": {
+      "variants": [
+        "default"
+      ],
+      "value": "real",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.real_argument_result_type_abs": {
+      "variants": [
+        "default"
+      ],
+      "value": "real",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.error_signal": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "The integer division by zero stops the program (tested on an x86-64 PC); add(2147483647, 1) wraps around to -2147483648 without an error.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.accuracy": {
+      "variants": [
+        "default"
+      ],
+      "value": "correctly_rounded",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.intermediate_overflow": {
+      "variants": [
+        "default"
+      ],
+      "value": "kept",
+      "notes": "The result is -55.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.nan_operand_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.nan_operand_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.infinite_operand_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.infinite_operand_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.numeric.common.negative_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "distinct",
+      "notes": "lreal_to_string(-0.0) shows the sign.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.abs.abs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.abs.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.abs.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.abs.most_negative_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is -128.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.sqrt_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sqrt.negative_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ln.ln": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ln.ln_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ln.non_positive_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; 0.0 gives -inf and -1.0 gives nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.log.log": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.log.non_positive_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; 0.0 gives -inf and -1.0 gives nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.exp.exp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.exp.overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.exp.overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sin.sin": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.cos.cos": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.tan.tan": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.tan.near_quarter_turn": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.asin.asin": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.asin.out_of_domain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.acos.acos": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.acos.out_of_domain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.atan.atan": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.atan2.atan2": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.atan2.both_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.unsigned_integer_mul": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.real_mul": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.formal_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_unsigned_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.add_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_unsigned_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.extensible.mul_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_unsigned_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is -inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.sub_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is -inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_integer_truncation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_integer_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_integer_literal_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_integer_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_nonzero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_nonzero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_zero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_zero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.div_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.mod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.unsigned_integer_div": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.unsigned_integer_mod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.mod_sign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.mod_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.mod_literal_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.mod_name_call_in_st": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_integer_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_zero_negative_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_zero_to_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 1.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_negative_base_fraction": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.arithmetic.non_extensible.expt_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bit_shift.typed_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no function such as `shl_byte`.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bit_shift.shl_negative_count_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bit_shift.shr_negative_count_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 0.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bit_shift.rol_negative_count_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; -1 turns the bits one place to the right.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bit_shift.ror_negative_count_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; -1 turns the bits one place to the left.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.shl.shl": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.shl.count_exceeds_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.shr.shr": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.shr.count_exceeds_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.rol.rol": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.rol.count_exceeds_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ror.ror": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ror.count_exceeds_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.typed_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no function such as `and_word`.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands_or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands_xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.bool_operands_not": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.bitwise_logic.name_call_in_st": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.and.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.and.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.or.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.or.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.xor.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.not.not": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types_sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Arrays work; a structure is refused.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.user_defined_types_mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Arrays work; a structure is refused.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.limit_non_numeric": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.max_min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.selection.min_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.enum.max_min": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler refuses the assignment of the result.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.enum.min": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler refuses the assignment of the result.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.move.move": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.sel.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.max.max": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Function Calls"
+        }
+      ]
+    },
+    "stdfunc.min.min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.limit.limit": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.limit.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.limit.mn_greater_than_mx": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is mx.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mux.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mux.k_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the last input is chosen.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mux.k_too_large": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the last input is chosen.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mux.typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no function such as `mux_dint`.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mux.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mux.omitted_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler asks for in1.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.bit_string_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.bit_string_mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.string_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.eq_on_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.lt_on_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.nan_operand": {
+      "variants": [
+        "default"
+      ],
+      "value": "unordered_ieee",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.signed_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "equal",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.comparison.gt_on_enum": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.gt.gt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.gt.gt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.gt.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ge.ge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ge.ge_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ge.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.eq.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.eq.eq_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.eq.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.le.le": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.le.le_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.le.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.lt.lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.lt.lt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.lt.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ne.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.ne.ne_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.one_based_position": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.wstring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The function does not take `wstring`; the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_left": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_right": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.ustring_arguments_find": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.mixed_types_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.negative_integer_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; left('pqr', -1) gives 'pqr'.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.missing_position_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result holds the characters that exist.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.too_long_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is cut to 254 characters.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.left_zero_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.right_zero_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.string.common.mid_zero_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.len.len": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Function Calls"
+        }
+      ]
+    },
+    "stdfunc.len.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "int",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.len.len_max": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `len_max` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.len.len_code_unit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.len.len_ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.left.left": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.right.right": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mid.mid": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.mid.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.concat.concat": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "String Operations"
+        }
+      ]
+    },
+    "stdfunc.concat.three_or_more": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`concat` takes two inputs.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.concat.char_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.concat.wchar_inputs": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.insert.insert": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.insert.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.insert.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.insert.position_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.delete.delete": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.delete.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.replace.replace": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.replace.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.replace.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.replace.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.find.find": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.find.return_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "int",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.find.char_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.find.wchar_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.find.empty_pattern": {
+      "variants": [
+        "default"
+      ],
+      "value": "zero",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_tod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_tod_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `add_tod_time` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_dt_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.overloaded_dt_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `add_dt_time` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.add.add_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_date_date_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops when the result is assigned to a time; the operator - works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_date_date_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_date_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sub_date_date` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sub_tod_time` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_tod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops when the result is assigned to a time; the operator - works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_tod_tod_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_tod_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sub_tod_tod` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_time_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_time_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sub_dt_time` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_dt_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops when the result is assigned to a time; the operator - works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.overloaded_dt_dt_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_dt_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `sub_dt_dt` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.sub_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.sub.negative_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mul_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops; `mul_time` and the operator * work.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mul_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_number_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops; the operator / works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_number_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_time_lint_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops when the result is assigned to an lint; `div_time` works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_div_time_lint_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_to_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mod_short": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with variables; with literals as the inputs the build stops.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.overloaded_mod_long": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mod_time` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `div_time_lreal` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_ltime_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time_real_factor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_real_factor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_number_zero_divisor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_time_zero_divisor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.mul_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.mul_div.div_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is a wrong, negative time (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.carry": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `concat_tod` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `concat_date` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `concat_tod` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `concat_dt` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.concat.concat_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `split_date` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `split_tod` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `split_dt` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.time.split.split_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.day_of_week": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `day_of_week` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.day_of_week.numbering": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `day_of_week` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.integer_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.real_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_little_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.wchar_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.duration_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_little_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.wstring_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.uchar_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `uchar` type.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.date_time_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_little_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.structured_values": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.structured_values_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.unlisted_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.endian.unlisted_members": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.to_big_endian.to_big_endian": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.to_little_endian.to_little_endian": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.from_big_endian.from_big_endian": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.from_little_endian.from_little_endian": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `to_big_endian` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.enum.sel": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler refuses the assignment of the result.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.enum.mux": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The compiler refuses the assignment of the result.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.enum.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops; the operator = works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.enum.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops; the operator <> works.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.is_valid.is_valid": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `is_valid` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.is_valid.is_valid_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `is_valid` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.is_valid.other_types": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `is_valid` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.is_valid_bcd.is_valid_bcd": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `is_valid_bcd` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    },
+    "stdfunc.assert.assert": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `assert` function.",
+      "src": [
+        {
+          "ref": "s4"
+        }
+      ]
+    }
+  }
+}

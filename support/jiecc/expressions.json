@@ -1,0 +1,384 @@
+{
+  "product": "jiecc",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles 1 to execute and print values with puts. A conversion was judged from the printed value; a restriction from the type error of --run (default --type-check=fail)."
+    },
+    "s2": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A behaviour was judged from the printed output; a restriction from the error of --run; an endless loop was stopped after 40 s."
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.implicit.parameters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_parameters.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.parameters_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_parameters.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.typed_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run does not know add_int (UNDEFINED_SYMBOL).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_typed_function.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_in_out_rejected.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.operands": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_operands.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_sets_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_char_sets_rejected.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_char_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_wchar_to_char_rejected.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.signed_unsigned_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_signed_unsigned_int_to_uint.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "implicit_signed_unsigned_uint_to_int.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.unsigned_signed_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_signed_unsigned_int_to_uint.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "implicit_signed_unsigned_uint_to_int.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dint_to_real_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_dint_to_real_rejected.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.time_to_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_time_to_ltime.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bool_to_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected BYTE but got BOOL\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_bool_to_bit_string.st"
+        }
+      ],
+      "split_from": "expressions.type_conversion.implicit.bool_to_bit_string"
+    },
+    "expressions.type_conversion.implicit.string_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected WSTRING but got STRING\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_string_to_wstring.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected WCHAR but got CHAR\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_char_to_wchar.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_real_to_lreal.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.bit_string_widening": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_bit_string_widening.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.tod_to_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_tod_to_ltod.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.dt_to_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_dt_to_ldt.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.date_to_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_date_to_ldate.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected STRING but got CHAR\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_char_to_string.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected WSTRING but got WCHAR\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_wchar_to_wstring.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.real_to_integer_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_real_to_integer_rejected.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "assignment_real_to_integer.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.lreal_to_real_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_lreal_to_real_rejected.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.ltime_to_time_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted: an ltime value of 2 s gives t#2s.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "implicit_ltime_to_time_rejected.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.result_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "30000 + 30000 of int gives -5536 in a dint variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "result_type.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.untyped_literal_type": {
+      "variants": [
+        "default"
+      ],
+      "value": "real_division",
+      "notes": "r := 7 / 2; gives 3.5.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "untyped_literal_type.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.undefined_pairs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "time to bool: the assignment is a type mismatch, and time_to_bool does not exist (UNDEFINED_SYMBOL).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "undefined_pairs.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "undefined_pairs_explicit.st"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.narrowing_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "-c converts it; --run stops with a type mismatch (\"expected INT but got DINT\"). With --allow-narrowing it is a warning.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "assignment_narrowing.st"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2396 @@
+{
+  "product": "openplc",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-basics",
+      "title": "ST Language Basics - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/using-custom-types",
+      "title": "Using custom types in code - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/array-datatypes",
+      "title": "Array data types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/programming-languages/structured-text/st-examples",
+      "title": "ST Programming Examples - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/pous",
+      "title": "Program Organization Units (POUs) - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/custom-data-types/enumerated-datatypes",
+      "title": "Enumerated data types - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s7": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "operators.precedence.parentheses": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Logical Operators"
+        }
+      ]
+    },
+    "operators.precedence.levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "The help ranks ** above unary minus, so -2.0 ** 2 reads as -(2.0 ** 2), but a test gave 4.0. * is above +.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Logical Operators"
+        },
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.precedence.left_operand_first": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.precedence.non_operator_tokens": {
+      "variants": [
+        "default"
+      ],
+      "value": "postfix_first",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.call.function_in_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function Calls"
+        }
+      ]
+    },
+    "operators.call.nested_call": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.call.function_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.call.function_statement_informal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.call.discarded_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Function Block Calls"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Structures, dot-notation field access"
+        }
+      ]
+    },
+    "operators.member_access.chained": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Nested combinations"
+        }
+      ]
+    },
+    "operators.member_access.call_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A syntax error.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.member_access.fb_output_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the output keeps the value until the next call sets it.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.member_access.fb_in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without a message.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Using an array in your code"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Arrays, indexed access"
+        }
+      ]
+    },
+    "operators.array_access.expression_subscript": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Arrays, indexed access"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Nested combinations"
+        }
+      ]
+    },
+    "operators.array_access.array_of_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.array_access.runtime_subscript_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help says there is no bounds check at run time and the result is undefined, but in a test the program stopped with an error (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Bounds-checking"
+        },
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.min_negation": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is -128.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The reason is the assignment: a usint is not converted to dint implicitly.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.minus_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.unary_plus_minus.plus_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Arithmetic Operators"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Arithmetic Operators"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Array Processing"
+        },
+        {
+          "ref": "s4",
+          "loc": "Temperature Control System"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.mixed_int_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the value is 25 hours, beyond the end of the day.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the value is -1 hour, before the start of the day.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "value": "other",
+      "notes": "time is signed: gives t#-22h.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Arithmetic Operators"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Arithmetic Operators"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Function"
+        },
+        {
+          "ref": "s4",
+          "loc": "Array Processing"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_truncation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_sign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_number": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_number_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The quotient has the type time and cannot be assigned to an lint.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide_duration_duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_by_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.integer_division_literal_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_literal_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The program stops (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply_duration_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_duration_number_out_of_range": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is a wrong, negative time (tested on an x86-64 PC).",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.left_associative": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A second ** without parentheses is a syntax error.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.integer_base": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.negative_base_fraction": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.zero_to_zero": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is 1.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.zero_negative_exponent": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.comparison.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.string_unequal_length": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Two literals can be compared; a comparison with a `wstring` variable does not build.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.bit_string_mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.real_rounding": {
+      "variants": [
+        "default"
+      ],
+      "value": "not_equal",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.comparison.enum_ordering": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the result of `Color#eRed < Color#eBlue` is true.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.equality.eq_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comparison Operators"
+        }
+      ]
+    },
+    "operators.equality.ne_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.bit_string_mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldate` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltod` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ldt` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.wstring": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Two literals can be compared; a comparison with a `wstring` variable does not build.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `char` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `wchar` type.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.enum_eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Using an enum in your code"
+        }
+      ]
+    },
+    "operators.equality.enum_ne": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.multi_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.equality.fb_instance": {
+      "variants": [
+        "default"
+      ],
+      "value": "rejected",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Logical Operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Logical Operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Logical Operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Logical Operators"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and_then": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`and_then` is a syntax error, and `and` calls f.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or_else": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`or_else` is a syntax error, and `or` calls f.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.evaluation": {
+      "variants": [
+        "default"
+      ],
+      "value": "full_evaluation",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.mixed_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.word_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.dword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.word_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.dword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.dword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.lword_word": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.lword_dword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.bit_shorthand": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "This is the only form; `v.%X6` is a syntax error.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.write_target": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.on_literal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.on_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.same_width": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.partial_access.same_width_lword": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A % after the dot is a syntax error; only single bits can be reached, as in v.0.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.sizeof.variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.assignment.chained": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_add_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_sub_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.constant_expression_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_mul_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_overflow": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result wraps around.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.add_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is -inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.add_sub.sub_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is -inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.mul_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.div_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.nonzero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.nonzero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.zero_by_zero_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.zero_by_zero_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is nan.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.denormal": {
+      "variants": [
+        "default"
+      ],
+      "value": "gradual_underflow",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.expt_overflow_real": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.expt.expt_overflow_lreal": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "No error; the result is inf.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    },
+    "operators.mul_div_mod.number_times_duration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The build stops when n * t is assigned to a time; t * n works.",
+      "src": [
+        {
+          "ref": "s7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1421 @@
+{
+  "product": "codesys",
+  "area": "operators",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_expressions.html",
+      "title": "ST Expressions - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_exst_operator_expression.html",
+      "title": "ExST Assignment as An Expression - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_add.html",
+      "title": "Operator: ADD - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_sub.html",
+      "title": "Operator: SUB - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_mul.html",
+      "title": "Operator: MUL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_div.html",
+      "title": "Operator: DIV - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_mod.html",
+      "title": "Operator: MOD - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_gt.html",
+      "title": "Operator: GT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_ge.html",
+      "title": "Operator: GE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_le.html",
+      "title": "Operator: LE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_lt.html",
+      "title": "Operator: LT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_ne.html",
+      "title": "Operator: NE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_not.html",
+      "title": "Operator: NOT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_and.html",
+      "title": "Operator: AND - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_or.html",
+      "title": "Operator: OR - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_xor.html",
+      "title": "Operator: XOR - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_and_then.html",
+      "title": "Operator: AND_THEN - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_or_else.html",
+      "title": "Operator: OR_ELSE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_isvalidref.html",
+      "title": "Operator: __ISVALIDREF - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_sizeof.html",
+      "title": "Operator: SIZEOF - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_partial_access.html",
+      "title": "Partial Variable Access - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_variables_accessing_bits.html",
+      "title": "Bit Access in Variables - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_variables_accessing_variables.html",
+      "title": "Access to Variables in Arrays, Structures, and Blocks - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_array.html",
+      "title": "Data Type: ARRAY OF - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_st_fb_call.html",
+      "title": "ST Function Block Call - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_method_call.html",
+      "title": "Calling a Method - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_method.html",
+      "title": "Object: Method - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s28": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_vartypes_var_in_out.html",
+      "title": "Variable: VAR_IN_OUT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s29": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_eq.html",
+      "title": "Operator: EQ - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s30": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_pou_checkbounds.html",
+      "title": "POU: CheckBounds - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s31": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0049.html",
+      "title": "Compiler Error C0049 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s32": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_ref_assignment.html",
+      "title": "Assignment Operator: REF= - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s33": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_reference.html",
+      "title": "Data Type: REFERENCE TO - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s34": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_expt.html",
+      "title": "Operator: EXPT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s35": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_reference_datatypes.html",
+      "title": "Data Types - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "operators.call.function_in_expression": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Expressions"
+        }
+      ]
+    },
+    "operators.call.method_in_expression": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "ST Expressions"
+        }
+      ]
+    },
+    "operators.precedence.boolean_levels": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of expressions"
+        }
+      ]
+    },
+    "operators.precedence.left_associative": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of expressions"
+        }
+      ]
+    },
+    "operators.precedence.parentheses": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of expressions"
+        }
+      ]
+    },
+    "operators.assignment.chained": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "ExST Assignment as An Expression"
+        }
+      ]
+    },
+    "operators.add_sub.add": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Operator: ADD"
+        }
+      ]
+    },
+    "operators.add_sub.add_dt_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Possible combinations for time data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_duration_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Possible combinations for time data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_ldt_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_ltod_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.add_tod_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "operators.add_sub.sub_date_date": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_dt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_dt_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_duration_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldate_ldate": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ldt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ldt_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_ltod_ltod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.add_sub.sub_tod_tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Possible combinations for date and time data types"
+        }
+      ]
+    },
+    "operators.mul_div_mod.multiply": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Operator: MUL"
+        }
+      ]
+    },
+    "operators.mul_div_mod.divide": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Operator: DIV"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operator: MOD"
+        }
+      ]
+    },
+    "operators.mul_div_mod.modulo_sign": {
+      "status": "partial",
+      "notes": "The help says the remainder of mod is never negative, so -7 mod 2 would not give -1.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Operator: MOD"
+        }
+      ]
+    },
+    "operators.comparison.gt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operator: GT"
+        }
+      ]
+    },
+    "operators.comparison.gt_unsigned": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Operator: GT"
+        }
+      ]
+    },
+    "operators.comparison.ge": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Operator: GE"
+        }
+      ]
+    },
+    "operators.comparison.ge_unsigned": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Operator: GE"
+        }
+      ]
+    },
+    "operators.comparison.le": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Operator: LE"
+        }
+      ]
+    },
+    "operators.comparison.le_unsigned": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Operator: LE"
+        }
+      ]
+    },
+    "operators.comparison.date_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.dt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.duration_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.duration_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.lt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT"
+        }
+      ]
+    },
+    "operators.comparison.lt_unsigned": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT"
+        }
+      ]
+    },
+    "operators.equality.ne": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.ne_unsigned": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.bitwise_not.bit_string": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Operator: NOT"
+        }
+      ]
+    },
+    "operators.logical_not.bool": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Operator: NOT"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.and": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Operator: AND"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Operator: AND"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.or": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Operator: OR"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Operator: OR"
+        }
+      ]
+    },
+    "operators.bitwise_and_or_xor.xor": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Operator: XOR"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.xor": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Operator: XOR"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.and_then": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Operator: AND_THEN"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.evaluation": {
+      "value": "full_evaluation",
+      "notes": "A plain `and` evaluates every operand; only `and_then` and `or_else` skip operands.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Operator: AND_THEN"
+        }
+      ]
+    },
+    "operators.logical_and_or_xor.or_else": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Operator: OR_ELSE"
+        }
+      ]
+    },
+    "operators.dereference.isvalidref": {
+      "status": "yes",
+      "notes": "Operator `__isvalidref`.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Operator: __ISVALIDREF"
+        }
+      ]
+    },
+    "operators.sizeof.variable": {
+      "status": "yes",
+      "notes": "Operator `sizeof`; the help recommends `xsizeof` from compiler `3.5.16.0`.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Operator: SIZEOF"
+        }
+      ]
+    },
+    "operators.partial_access.byte_bit": {
+      "status": "yes",
+      "notes": "The expression has the type `bit`.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.dword_bit": {
+      "status": "yes",
+      "notes": "The expression has the type `bit`.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.dword_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.dword_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_bit": {
+      "status": "yes",
+      "notes": "The expression has the type `bit`.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.lword_word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.on_expression": {
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Usage"
+        }
+      ]
+    },
+    "operators.partial_access.on_literal": {
+      "status": "no",
+      "notes": "Rejected.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Usage"
+        }
+      ]
+    },
+    "operators.partial_access.position_out_of_range_rejected": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.byte_out_of_range_rejected": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.same_width": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.same_width_lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.word_bit": {
+      "status": "yes",
+      "notes": "The expression has the type `bit`.",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Index maximum of partial types"
+        }
+      ]
+    },
+    "operators.partial_access.bit_shorthand": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Index access to bits integer variables"
+        }
+      ]
+    },
+    "operators.array_access.multi_dimensional": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Access to array elements"
+        }
+      ]
+    },
+    "operators.array_access.subscript": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Access to array elements"
+        }
+      ]
+    },
+    "operators.member_access.struct_member": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s23",
+          "loc": "Access to structure components"
+        }
+      ]
+    },
+    "operators.array_access.array_of_array": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Array of arrays"
+        }
+      ]
+    },
+    "operators.array_access.element_member": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "operators.call.fb_instance_statement": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "ST Function Block Call"
+        }
+      ]
+    },
+    "operators.call.method_formal_complete": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Additional outputs"
+        }
+      ]
+    },
+    "operators.call.method_non_formal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Calling a Method"
+        }
+      ]
+    },
+    "operators.call.method_statement": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s26",
+          "loc": "Additional outputs"
+        }
+      ]
+    },
+    "operators.call.method_formal_partial": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Calling a Method"
+        }
+      ]
+    },
+    "operators.member_access.fb_in_out_rejected": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s28",
+          "loc": "Variable: VAR_IN_OUT"
+        }
+      ]
+    },
+    "operators.array_access.max_index_range": {
+      "value": "fixed_limit",
+      "notes": "Index bounds are integers within the range of `dint`.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "One-dimensional array of fixed length"
+        }
+      ]
+    },
+    "operators.array_access.constant_out_of_range_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s30",
+          "loc": "POU: CheckBounds"
+        },
+        {
+          "ref": "s31",
+          "loc": "Compiler Error C0049"
+        }
+      ]
+    },
+    "operators.ref.assign": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With a `reference to` variable, which is read and written without ^.",
+      "src": [
+        {
+          "ref": "s32",
+          "loc": "Assignment Operator: REF="
+        },
+        {
+          "ref": "s33",
+          "loc": "Data Type: REFERENCE TO"
+        }
+      ]
+    },
+    "operators.ref.null": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`r ref= 0;` sets it; `__isvalidref(r)` then gives false.",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "Testing the validity of a reference"
+        }
+      ]
+    },
+    "operators.ref.distinct_from_assignment": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With a `reference to` variable, which is read and written without ^.",
+      "src": [
+        {
+          "ref": "s33",
+          "loc": "Data Type: REFERENCE TO"
+        }
+      ]
+    },
+    "operators.add_sub.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Operator: ADD"
+        },
+        {
+          "ref": "s4",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "operators.add_sub.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Operator: ADD"
+        },
+        {
+          "ref": "s4",
+          "loc": "Operator: SUB"
+        }
+      ]
+    },
+    "operators.mul_div_mod.unsigned_integer": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Operator: MUL"
+        },
+        {
+          "ref": "s6",
+          "loc": "Operator: DIV"
+        },
+        {
+          "ref": "s7",
+          "loc": "Operator: MOD"
+        }
+      ]
+    },
+    "operators.mul_div_mod.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Operator: MUL"
+        },
+        {
+          "ref": "s6",
+          "loc": "Operator: DIV"
+        }
+      ]
+    },
+    "operators.comparison.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT"
+        },
+        {
+          "ref": "s10",
+          "loc": "Operator: LE"
+        }
+      ]
+    },
+    "operators.comparison.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.comparison.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Operator: LT, permitted data types"
+        }
+      ]
+    },
+    "operators.equality.eq": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Operator: EQ"
+        }
+      ]
+    },
+    "operators.equality.eq_unsigned": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Operator: EQ"
+        }
+      ]
+    },
+    "operators.equality.real": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.bool": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.duration_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.duration_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.tod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.dt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.long_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.ltod": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.equality.ldt": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s29",
+          "loc": "Elementary data type"
+        },
+        {
+          "ref": "s12",
+          "loc": "Operator: NE"
+        }
+      ]
+    },
+    "operators.precedence.ampersand": {
+      "status": "no",
+      "notes": "The table of operators has no `&`; write `and`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of expressions"
+        }
+      ]
+    },
+    "operators.precedence.ampersand_bit_string": {
+      "status": "no",
+      "notes": "The table of operators has no `&`; write `and`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of expressions"
+        }
+      ]
+    },
+    "operators.expt.power": {
+      "status": "no",
+      "notes": "The table of operators has no `**`; use the function `expt`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Evaluation of expressions"
+        },
+        {
+          "ref": "s34",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "operators.comparison.char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "operators.comparison.wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "operators.equality.char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "operators.equality.wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s35",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

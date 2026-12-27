@@ -1,0 +1,783 @@
+{
+  "product": "codesys",
+  "area": "oop",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_method.html",
+      "title": "Object: Method - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_object_oriented_programming.html",
+      "title": "Object-Oriented Programming - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_extending_function_block.html",
+      "title": "Extension of a Function Block - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_implementing_interface.html",
+      "title": "Implementation of an Interface - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_interface.html",
+      "title": "Object: Interface - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_extending_interface.html",
+      "title": "Extension of an interface - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_property.html",
+      "title": "Object: Property - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_pointer_this.html",
+      "title": "Pointer: THIS - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_pointer_super.html",
+      "title": "Pointer: SUPER - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_content_operator.html",
+      "title": "Operator: Content Operator - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_method_call.html",
+      "title": "Calling a Method - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_queryinterface.html",
+      "title": "Operator: __QUERYINTERFACE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0045.html",
+      "title": "Compiler Error C0045 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0122.html",
+      "title": "Compiler Error C0122 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0533.html",
+      "title": "Compiler Warning C0533 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0097.html",
+      "title": "Compiler Error C0097 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0096.html",
+      "title": "Compiler Error C0096 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0089.html",
+      "title": "Compiler Error C0089 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_obj_interface_property.html",
+      "title": "Object: Interface Property - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "oop.function_block.method": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method"
+        },
+        {
+          "ref": "s2",
+          "loc": "Object-Oriented Programming"
+        }
+      ]
+    },
+    "oop.method.internal_fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.method.private_fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.method.protected_fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.method.default_protected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A method without an access specifier is public: access is not restricted, so a derived function block can call it.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Dialog: Add Method"
+        }
+      ]
+    },
+    "oop.method.public_fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.method.temporary_variables": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.function_block.extends_fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Extension of a Function Block"
+        }
+      ]
+    },
+    "oop.function_block.implements": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Implementation of an Interface"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable.fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Using interface variables"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_variable_null": {
+      "status": "partial",
+      "notes": "Until its first assignment the variable holds the value 0; the page on interfaces does not mention null.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Using interface variables"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.fb": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_several": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_one": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Extension of an interface"
+        }
+      ]
+    },
+    "oop.property.get.fb": {
+      "status": "partial",
+      "notes": "Declared as `property p : T` with a Get accessor below it, not with `property_get`.",
+      "alt_name": "property (Get accessor)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.get.var_input_rejected": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Editor: Property"
+        }
+      ],
+      "split_from": "oop.property.io_sections_rejected"
+    },
+    "oop.property.set.var_input_rejected": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Editor: Property"
+        }
+      ],
+      "split_from": "oop.property.io_sections_rejected"
+    },
+    "oop.property.one_side_only": {
+      "status": "partial",
+      "notes": "Declared as `property p : T`; it keeps only a Get accessor when the Set accessor is deleted.",
+      "alt_name": "property (Get accessor)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set_only": {
+      "status": "partial",
+      "notes": "Declared as `property p : T`; it keeps only a Set accessor when the Get accessor is deleted.",
+      "alt_name": "property (Set accessor)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set.fb": {
+      "status": "partial",
+      "notes": "Declared as `property p : T` with a Set accessor below it, not with `property_set`.",
+      "alt_name": "property (Set accessor)",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.method.this.method_call.fb": {
+      "status": "yes",
+      "notes": "Written as `this^.METH_DoIt();`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Pointer: THIS"
+        }
+      ]
+    },
+    "oop.method.this.value.fb": {
+      "status": "yes",
+      "notes": "The own instance is handed to a function as `this^`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Pointer: THIS"
+        }
+      ]
+    },
+    "oop.method.this.variable.fb": {
+      "status": "yes",
+      "notes": "The help sets a variable through `this^.iVarB`; this is a pointer, and a dereferenced pointer can be read as well.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Pointer: THIS"
+        },
+        {
+          "ref": "s10",
+          "loc": "Operator: Content Operator"
+        }
+      ]
+    },
+    "oop.method.super.fb": {
+      "status": "yes",
+      "notes": "Written as `super^.METH_DoIt();`.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Pointer: SUPER"
+        }
+      ]
+    },
+    "oop.method.result_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Calling a Method"
+        }
+      ]
+    },
+    "oop.method.result": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Calling a Method"
+        }
+      ]
+    },
+    "oop.method.this_in_function_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`this` and `super` are written with `^` in CODESYS.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Compiler Error C0045"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0122"
+        }
+      ],
+      "split_from": "oop.method.this_super_outside_rejected"
+    },
+    "oop.method.this_in_program_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`this` and `super` are written with `^` in CODESYS.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Compiler Error C0045"
+        },
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0122"
+        }
+      ],
+      "split_from": "oop.method.this_super_outside_rejected"
+    },
+    "oop.method.super_in_program_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The help's example writes `super^.meth(...)` in a program and gets error C0122.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Compiler Error C0122"
+        }
+      ],
+      "split_from": "oop.method.super_outside_rejected"
+    },
+    "oop.property.get.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.one_side_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.property.set_only_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Get and Set accessors"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.interface_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.method_prototype_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        },
+        {
+          "ref": "s4",
+          "loc": "Using interface variables"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_one_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Extension of an interface"
+        }
+      ]
+    },
+    "oop.interface_inheritance.extends_several_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        }
+      ]
+    },
+    "oop.assignment_attempt.interface": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Written as `__queryinterface(source, dest)`, which returns a bool; both interfaces must extend `__System.IQueryInterface`. On failure dest is 0.",
+      "alt_name": "__QUERYINTERFACE",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Operator: __QUERYINTERFACE"
+        }
+      ]
+    },
+    "oop.function_block.method_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method"
+        },
+        {
+          "ref": "s2",
+          "loc": "Object-Oriented Programming"
+        }
+      ]
+    },
+    "oop.method.public_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.function_block.extends_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Extension of a Function Block"
+        }
+      ]
+    },
+    "oop.function_block.implements_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Implementation of an Interface"
+        }
+      ]
+    },
+    "oop.function_block.override_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A method with the same name, inputs and output in the derived function block overrides; there is no override keyword in the help.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "General"
+        },
+        {
+          "ref": "s11",
+          "loc": "Method call as a virtual function call"
+        }
+      ]
+    },
+    "oop.method.private_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.method.internal_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.method.protected_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Object: Method, Declaration"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.implements_several.fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Object: Interface"
+        }
+      ]
+    },
+    "oop.method.abstract_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Option Abstract when adding the method; the function block is declared `function_block abstract`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Dialog: Add Method"
+        },
+        {
+          "ref": "s15",
+          "loc": "Compiler Warning C0533"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.fb_equal": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Method call as a virtual function call"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.polymorphism_in_out.fb_compatible": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Method call as a virtual function call"
+        }
+      ]
+    },
+    "oop.member_variable.redeclared_in_child_rejected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Compiler Error C0097"
+        }
+      ]
+    },
+    "oop.property.get.interface_fb": {
+      "status": "partial",
+      "notes": "An interface property is declared as `property p : T` with a Get accessor, not with `property_get`.",
+      "alt_name": "property (Get accessor)",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Object: Interface Property"
+        }
+      ]
+    },
+    "oop.property.get.interface_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Object: Interface Property"
+        }
+      ]
+    },
+    "oop.property.set.interface_fb": {
+      "status": "partial",
+      "notes": "An interface property is declared as `property p : T` with a Set accessor, not with `property_set`.",
+      "alt_name": "property (Set accessor)",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Object: Interface Property"
+        }
+      ]
+    },
+    "oop.property.set.interface_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Object: Interface Property"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.single_inheritance_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Compiler Error C0096"
+        }
+      ]
+    },
+    "oop.inheritance_and_interface.signature_mismatch_rejected_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Compiler Error C0089"
+        }
+      ]
+    }
+  }
+}

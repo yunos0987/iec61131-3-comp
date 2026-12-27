@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "policy-limits.schema.json",
+  "title": "Limits shared by the validator, the build and the site (policy/limits.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["json", "url", "charsets", "display_types", "dist"],
+  "properties": {
+    "$comment": {"type": "string", "display": "text"},
+    "json": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["max_file_bytes", "max_depth", "max_number_chars"],
+      "properties": {
+        "max_file_bytes": {"type": "integer", "minimum": 1024, "maximum": 67108864},
+        "max_depth": {"type": "integer", "minimum": 4, "maximum": 64},
+        "max_number_chars": {"type": "integer", "minimum": 1, "maximum": 64}
+      }
+    },
+    "url": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["max_length"],
+      "properties": {"max_length": {"type": "integer", "minimum": 16, "maximum": 2000}}
+    },
+    "charsets": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"},
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 64,
+        "items": {"type": "array", "minItems": 2, "maxItems": 2,
+                  "items": {"type": "integer", "minimum": 32, "maximum": 1114111}}
+      }
+    },
+    "display_types": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["charsets", "max_length", "multiline"],
+        "properties": {
+          "charsets": {"type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true,
+                       "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$"}},
+          "max_length": {"type": "integer", "minimum": 1, "maximum": 5000},
+          "multiline": {"type": "boolean"},
+          "host_like": {"type": "boolean",
+                        "$comment": "false: the host-like rule does not apply to the type (default true)"}
+        }
+      }
+    },
+    "dist": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fail_ratio", "page_side_max_bytes"],
+      "properties": {
+        "fail_ratio": {"type": "number", "minimum": 0.05, "maximum": 1},
+        "page_side_max_bytes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["manifest", "page", "section", "overview", "snapshot_summary", "snapshot_section",
+                       "snapshot_overview"],
+          "properties": {
+            "manifest": {"type": "integer", "minimum": 1024},
+            "page": {"type": "integer", "minimum": 1024},
+            "section": {"type": "integer", "minimum": 1024},
+            "overview": {"type": "integer", "minimum": 1024},
+            "snapshot_summary": {"type": "integer", "minimum": 1024},
+            "snapshot_section": {"type": "integer", "minimum": 1024},
+            "snapshot_overview": {"type": "integer", "minimum": 1024}
+          }
+        }
+      }
+    },
+    "basis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["measured_on", "fixture", "sizes_7_products", "sizes_20_products", "rule"],
+      "properties": {
+        "measured_on": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "fixture": {"type": "string", "display": "text"},
+        "rule": {"type": "string", "display": "text"},
+        "sizes_7_products": {"$ref": "#/$defs/sizes"},
+        "sizes_20_products": {"$ref": "#/$defs/sizes"},
+        "real_items": {"type": "string", "display": "text"},
+        "real_items_20_products": {"$ref": "#/$defs/sizes"}
+      }
+    }
+  },
+  "$defs": {
+    "sizes": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^[a-z][a-z0-9_./-]{0,63}$"},
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    }
+  }
+}

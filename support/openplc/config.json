@@ -1,0 +1,215 @@
+{
+  "product": "openplc",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/task-configuration/task-editor",
+      "title": "Task Editor - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/task-configuration/instance-management",
+      "title": "Instance Management - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/task-configuration/understanding-tasks",
+      "title": "Understanding Tasks - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/iec-concepts/tasks-instances",
+      "title": "Tasks & Instances - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/working-with-variables/global-variables",
+      "title": "Global variables - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Table View"
+        }
+      ]
+    },
+    "config.task.periodic_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Code View"
+        }
+      ]
+    },
+    "config.task.task_priority": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The example declares task Task1(interval := t#100ms, priority := 5);.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Code View"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Table View"
+        }
+      ]
+    },
+    "config.program_instance.program_with_task": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Using Code View"
+        }
+      ]
+    },
+    "config.task.priority_zero_highest": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Priority"
+        },
+        {
+          "ref": "s4",
+          "loc": "Priority"
+        }
+      ]
+    },
+    "config.program_instance.same_task_order": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "One Task, Multiple Programs"
+        }
+      ]
+    },
+    "config.task.execution_model": {
+      "variants": [
+        "default"
+      ],
+      "value": "priority_scheduled",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Multiple Tasks"
+        },
+        {
+          "ref": "s3",
+          "loc": "Priority"
+        }
+      ]
+    },
+    "config.synchronization.mutex": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mutex` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "config.synchronization.mutex_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `mutex` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "config.synchronization.semaphore": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`sema` is a function block of its library; there is no `sema` type with `sema_acquire` and `sema_release`.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "config.synchronization.semaphore_methods": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "`sema` is a function block of its library; there is no `sema` type with `sema_acquire` and `sema_release`.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "config.resource.resource_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Declaring a global"
+        }
+      ]
+    },
+    "config.resource.resource_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Declaring a global"
+        }
+      ]
+    }
+  }
+}

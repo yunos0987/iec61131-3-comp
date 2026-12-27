@@ -1,0 +1,16 @@
+{
+  "id": "siemens-step7-tia",
+  "vendor": "Siemens AG",
+  "name": "SIMATIC STEP 7 (TIA Portal)",
+  "short_name": "TIA Portal",
+  "aliases": ["STEP 7 in TIA Portal"],
+  "st_name": "SCL",
+  "based_on": null,
+  "url": "https://www.siemens.com/en-us/products/tia-portal/step7/",
+  "variants": [
+    {"id": "s7-1500", "name": "S7-1500"},
+    {"id": "s7-1200", "name": "S7-1200"}
+  ],
+  "default_variant": "s7-1500",
+  "versions": []
+}

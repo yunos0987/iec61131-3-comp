@@ -1,0 +1,177 @@
+{
+  "product": "kv-studio",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV STUDIO Ver.12 for KV-X500/X300 シリーズ ユーザーズマニュアル (084916, 2045-1)"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "13-7 入力補助機能・その他（コメント機能, 13-22）"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "13-7 入力補助機能・その他（コメント機能, 13-22）"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "13-7 入力補助機能・その他（コメント機能, 13-22）"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Names may hold full-width characters such as Japanese.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "fixed_limit",
+      "limit": 128,
+      "notes": "128 characters, full-width or half-width.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数とデータ型一覧, 4-14）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        }
+      ]
+    },
+    "common.character_set.iso10646": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "The samples hold Japanese; the character code is that of the project language.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "common.character_set.iso10646_string_literal": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "The samples hold Japanese; the character code is that of the project language.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "ST 代入文"
+        }
+      ]
+    },
+    "common.keyword.reserved_variable_name": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付-4 使用できない文字一覧（付-20, 付-21）"
+        }
+      ]
+    },
+    "common.keyword.reserved_type_name": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付-4 使用できない文字一覧（付-20, 付-21）"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付-4 使用できない文字一覧（付-20, 付-21）"
+        }
+      ]
+    },
+    "common.identifier.double_underscore_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "付-4 使用できない文字一覧（付-20, 付-21）"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "policy-review.schema.json",
+  "title": "Last main commit the owner has reviewed (policy/review.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reviewed_through"],
+  "properties": {
+    "reviewed_through": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/commit"}]}
+  }
+}

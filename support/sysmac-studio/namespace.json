@@ -1,0 +1,193 @@
+{
+  "product": "sysmac-studio",
+  "area": "namespace",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "NJ/NX シリーズ CPU ユニット ユーザーズマニュアル ソフトウェア編 (SBCA-467, AA)"
+    }
+  },
+  "statements": {
+    "namespace.declaration.namespace_function_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A namespace is set on each function, function block or data type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.namespace_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A namespace is set on each function, function block or data type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ],
+      "split_from": "namespace.declaration.namespace_any_form"
+    },
+    "namespace.declaration.nested_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_default": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "namespace.name_resolution.qualified_name": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Inside an algorithm the qualified name is written with backslashes, as \\\\A\\x, not with periods.",
+      "alt_name": "\\\\A\\x",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "namespace.name_resolution.using_pou_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A namespace is set on each function, function block or data type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        },
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A namespace cannot be set on a program; a program can import namespaces.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_function": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace is set in the data type editor for a data type and in the properties for a function or a function block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_fb": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace is set in the data type editor for a data type and in the properties for a function or a function block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace is set in the data type editor for a data type and in the properties for a function or a function block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_program": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A namespace cannot be set on a program.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-2 名前空間の仕様"
+        }
+      ]
+    },
+    "namespace.declaration.nested": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The namespace is set in the data type editor for a data type and in the properties for a function or a function block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "6-7-3 名前空間の使用手順"
+        }
+      ]
+    }
+  }
+}

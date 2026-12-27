@@ -1,0 +1,2440 @@
+{
+  "product": "codesys",
+  "area": "types",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_array.html",
+      "title": "Data Type: ARRAY OF - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_integer.html",
+      "title": "Constant: Numeric - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_bool.html",
+      "title": "Data Type: BOOL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_bool.html",
+      "title": "Constant: BOOL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_integer.html",
+      "title": "Integer data types - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_typedliterals.html",
+      "title": "Constant: Typed Literal - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_real.html",
+      "title": "Data Type: REAL, LREAL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s8": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_real.html",
+      "title": "Constant: REAL, LREAL - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_time.html",
+      "title": "Constant: TIME, LTIME - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_date_and_time_of_day.html",
+      "title": "Data type: DATE - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_date.html",
+      "title": "Constants: Date and Time - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_string.html",
+      "title": "Data Type: STRING - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_wstring.html",
+      "title": "Data Type: WSTRING - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_string.html",
+      "title": "String Constants - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_pointer.html",
+      "title": "Data Type: POINTER TO - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_enum.html",
+      "title": "Enumeration - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s17": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_structure.html",
+      "title": "Data Structure: STRUCT - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s18": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_union.html",
+      "title": "Data Structure: UNION - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s19": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_subint.html",
+      "title": "Subrange type - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s20": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_new.html",
+      "title": "Operator: __NEW - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s21": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_alias.html",
+      "title": "Alias - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s22": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operator_to_xxx.html",
+      "title": "Overloading conversion - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s23": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_variables_initialization.html",
+      "title": "Variable Initialization - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s24": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_time.html",
+      "title": "Data type: TIME, LTIME - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s25": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_datatype_reference.html",
+      "title": "Data Type: REFERENCE TO - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s26": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_declaring_array.html",
+      "title": "Declaring Arrays - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s27": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_reference_datatypes.html",
+      "title": "Data Types - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "types.string.string_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound": {
+      "status": "yes",
+      "notes": "The page gives 1..100 as an example of a dimension.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "One-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array.declaration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "One-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array.fb_element": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of a function block"
+        }
+      ]
+    },
+    "types.array.multidimensional": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array_init.fewer_values_filled": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array_init.initializer_list": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "One-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array_init.multidimensional_flat": {
+      "status": "partial",
+      "notes": "In the help's three-dimensional example the first index changes fastest, not the last one.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array_init.repetition": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of variable length"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of variable length"
+        }
+      ]
+    },
+    "types.bit_string.unsigned_literal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "types.integer.literal_binary": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "types.integer.literal_octal": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "types.integer.literal_typed": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "types.integer.literal_underscore": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "types.bool.bool": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type: BOOL"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bool.bool_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type: BOOL"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bool.literal_keyword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Constant: BOOL"
+        }
+      ]
+    },
+    "types.bit_string.byte": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.byte_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.dword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.dword_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.lword": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.lword_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.word": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.word_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.dint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.dint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.int": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.int_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.lint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.lint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.sint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.sint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.udint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.udint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.uint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.uint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.ulint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.ulint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.usint": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.integer.usint_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Integer data types"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.bit_string.literal_typed": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Constant: Typed Literal"
+        }
+      ]
+    },
+    "types.real.literal_typed": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Constant: Typed Literal"
+        }
+      ]
+    },
+    "types.real.lreal": {
+      "status": "partial",
+      "notes": "The help says it depends on the target device whether lreal stays 64-bit or is compiled as real.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Data Type: REAL, LREAL"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.real.lreal_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Data Type: REAL, LREAL"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.real.real": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Data Type: REAL, LREAL"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.real.real_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Data Type: REAL, LREAL"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.real.literal_decimal_point": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Constant: REAL, LREAL"
+        }
+      ]
+    },
+    "types.real.literal_exponent": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Constant: REAL, LREAL"
+        }
+      ]
+    },
+    "types.real.literal_exponent_upper": {
+      "status": "yes",
+      "notes": "The syntax allows `e` or `E`; examples such as `1.0E-44`.",
+      "src": [
+        {
+          "ref": "s8",
+          "loc": "Constant: REAL, LREAL"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.most_significant_overflow_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.prefix_long_ltime": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.prefix_long_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.prefix_short_t": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_d": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_d_upper": {
+      "status": "yes",
+      "notes": "The help permits the units in upper case.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_d_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_h": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_h_upper": {
+      "status": "yes",
+      "notes": "The help permits the units in upper case.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_h_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_m": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_m_upper": {
+      "status": "yes",
+      "notes": "The help permits the units in upper case.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_m_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_ms": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_ms_upper": {
+      "status": "yes",
+      "notes": "The help permits the units in upper case.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_ms_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_ns": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_ns_upper": {
+      "status": "yes",
+      "notes": "The help lists `NS | ns` for ltime constants.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_ns_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_s": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_s_upper": {
+      "status": "yes",
+      "notes": "The help permits the units in upper case.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_s_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.unit_us": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_us_upper": {
+      "status": "yes",
+      "notes": "The help lists `US | us` for ltime constants.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.unit_us_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.duration.time_largest_value": {
+      "value": "smaller_than_ltime",
+      "notes": "The table ends time at `t#49d17h2m47s295ms` (32 bits).",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        }
+      ]
+    },
+    "types.duration.time_resolution": {
+      "value": "coarser_than_ltime",
+      "notes": "The help gives time a resolution of milliseconds.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        }
+      ]
+    },
+    "types.date_and_time.date": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.date_and_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.dt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ltime_of_day": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ltod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ltod_initial_value": {
+      "status": "yes",
+      "notes": "The table lists midnight (`ltod#0:0:0`) as the default of ltod.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_initial_value": {
+      "status": "yes",
+      "notes": "The table lists `ld#1970-01-01` as the default of ldate.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ldt_initial_value": {
+      "status": "yes",
+      "notes": "The table lists midnight of `1970-01-01` as the default of ldt.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.time_of_day": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.tod_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.date_largest_value": {
+      "value": "smaller_than_ldate",
+      "notes": "The table ends date at `d#2106-02-07` (32 bits).",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.dt_largest_value": {
+      "value": "smaller_than_ldt",
+      "notes": "The table ends dt at 06:28:15 on `2106-02-07` (32 bits).",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.tod_resolution": {
+      "value": "coarser_than_ltod",
+      "notes": "The table gives tod a resolution of milliseconds.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.dt_resolution": {
+      "value": "coarser_than_ldt",
+      "notes": "The table gives dt a resolution of seconds.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.date_initial_value": {
+      "value": "same_as_ldate",
+      "notes": "The table lists `d#1970-01-01` as the default of date.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.dt_initial_value": {
+      "value": "same_as_ldt",
+      "notes": "The table lists midnight of `1970-01-01` as the default of dt.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.literal_d": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit date specification: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit date specification: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.literal_date_and_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit date and time specification: DATE_AND_TIME"
+        }
+      ]
+    },
+    "types.date_and_time.literal_dt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit date and time specification: DATE_AND_TIME"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ld": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "64-bit date specification: LDATE"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "64-bit date specification: LDATE"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldate_and_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "64-bit date and time specification: LDATE_AND_TIME"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ldt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "64-bit date and time specification: LDATE_AND_TIME"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltime_of_day": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "64-bit time specification: LTIME_OF_DAY"
+        }
+      ]
+    },
+    "types.date_and_time.literal_ltod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "64-bit time specification: LTIME_OF_DAY"
+        }
+      ]
+    },
+    "types.date_and_time.literal_time_of_day": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit time specification: TIME_OF_DAY"
+        }
+      ]
+    },
+    "types.date_and_time.literal_tod": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit time specification: TIME_OF_DAY"
+        }
+      ]
+    },
+    "types.string.default_max_length": {
+      "value": "fixed_capacity",
+      "notes": "80 characters when no size is given.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        }
+      ]
+    },
+    "types.string.string_max_length": {
+      "value": "no_fixed_limit",
+      "notes": "The help puts no basic limit on the length; functions of the Standard library work correctly up to 255 characters.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        }
+      ]
+    },
+    "types.string.storage_size": {
+      "value": "n_plus_1_bytes",
+      "notes": "With Latin-1, one byte per character and one more byte.",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        }
+      ]
+    },
+    "types.string.string": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        }
+      ]
+    },
+    "types.string.string_charset": {
+      "value": "latin1",
+      "notes": "UTF-8 instead when the compile option for UTF-8 strings is set (compiler `3.5.18.0` and later).",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        }
+      ]
+    },
+    "types.string.literal_double_quote": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Data Type: WSTRING"
+        }
+      ]
+    },
+    "types.string.literal_empty_double": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Data Type: WSTRING"
+        }
+      ]
+    },
+    "types.string.wstring": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Data Type: WSTRING"
+        }
+      ]
+    },
+    "types.string.wstring_charset": {
+      "value": "ucs2",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "Data Type: WSTRING"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_carriage_return_upper": {
+      "status": "yes",
+      "notes": "The table lists `$R` and `$r`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_dollar": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_form_feed": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_form_feed_upper": {
+      "status": "yes",
+      "notes": "The table lists `$P` and `$p`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_line_feed": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_line_feed_upper": {
+      "status": "yes",
+      "notes": "The table lists `$L` and `$l`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_newline": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_newline_upper": {
+      "status": "yes",
+      "notes": "The table lists `$N` and `$n`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_quote": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_tab": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.escape_tab_upper": {
+      "status": "yes",
+      "notes": "The table lists `$T` and `$t`.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.literal_hex2": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Hexadecimal code"
+        }
+      ]
+    },
+    "types.string.literal_pairs_single": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.string.literal_single_quote": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "String Constants"
+        }
+      ]
+    },
+    "types.string.newline_code": {
+      "value": "lf",
+      "notes": "`$N` stands for 16#0A.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Special cases"
+        }
+      ]
+    },
+    "types.pointer.address_operator": {
+      "status": "yes",
+      "notes": "Operator `adr`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Data Type: POINTER TO"
+        }
+      ]
+    },
+    "types.pointer.declaration": {
+      "status": "yes",
+      "notes": "`pointer to` with the content operator `^`.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Data Type: POINTER TO"
+        }
+      ]
+    },
+    "types.string.char_access_type": {
+      "status": "no",
+      "notes": "The help gives the result of `s[i]` on a string the type `byte`, not char.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Index access to pointers"
+        }
+      ]
+    },
+    "types.enum.declaration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration, Declaration"
+        }
+      ]
+    },
+    "types.enum.default_first_value": {
+      "status": "yes",
+      "notes": "The value that is 0 if there is one, usually the first.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Declaration and initialization of enumeration variables"
+        }
+      ]
+    },
+    "types.enum.initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration with explicit base data type"
+        }
+      ]
+    },
+    "types.enum.max_values": {
+      "value": "no_fixed_limit",
+      "notes": "The help allows any number of members, at least two.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration, Declaration"
+        }
+      ]
+    },
+    "types.named_value.declaration": {
+      "status": "partial",
+      "notes": "The base type is written after the list, as in `(eNone := 0, eTimeout := 10) dword`; int is the default and can be left out.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration with explicit base data type"
+        }
+      ]
+    },
+    "types.named_value.default_first_value": {
+      "status": "yes",
+      "notes": "The first value, or the value that is 0 if there is one.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Declaration and initialization of enumeration variables"
+        }
+      ]
+    },
+    "types.named_value.initial_value": {
+      "status": "partial",
+      "notes": "Written as `(...) dword := black`, with the base type after the list.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration with explicit base data type"
+        }
+      ]
+    },
+    "types.struct.declaration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Data Structure: STRUCT"
+        }
+      ]
+    },
+    "types.struct.member_initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.struct.member_types": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Data Structure: STRUCT"
+        }
+      ]
+    },
+    "types.struct.member_type_array": {
+      "status": "yes",
+      "notes": "The example members are `array[1..2] of int`.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Data Structure: STRUCT"
+        }
+      ]
+    },
+    "types.struct.member_type_string": {
+      "status": "yes",
+      "notes": "The help says a structure combines variables of any data type.",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Data Structure: STRUCT"
+        }
+      ]
+    },
+    "types.struct_init.initializer": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Declaration and initialization of structure variables"
+        }
+      ]
+    },
+    "types.union.declaration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s18",
+          "loc": "Data Structure: UNION"
+        }
+      ]
+    },
+    "types.subrange.constant_value_out_of_range": {
+      "status": "yes",
+      "notes": "The help says CODESYS gives an error message for a value outside the range in the declaration or the code.",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Subrange type"
+        }
+      ]
+    },
+    "types.subrange.declaration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Subrange type"
+        }
+      ]
+    },
+    "types.pointer.dynamic_allocate": {
+      "status": "yes",
+      "notes": "Operators `__new` and `__delete`; the application option for dynamic memory has to be on.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Operator: __NEW"
+        }
+      ],
+      "split_from": "types.pointer.dynamic_allocation"
+    },
+    "types.pointer.dynamic_release": {
+      "status": "yes",
+      "notes": "Operators `__new` and `__delete`; the application option for dynamic memory has to be on.",
+      "src": [
+        {
+          "ref": "s20",
+          "loc": "Operator: __NEW"
+        }
+      ],
+      "split_from": "types.pointer.dynamic_allocation"
+    },
+    "types.array.named_type": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.directly_derived.declaration": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.bool.from_number_conversion": {
+      "value": "nonzero_is_true",
+      "notes": "The example `to_bool(0.001)` gives true.",
+      "src": [
+        {
+          "ref": "s22",
+          "loc": "Overloading conversion"
+        }
+      ]
+    },
+    "types.duration.time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.duration.time_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.duration.ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "64-bit with nanosecond resolution, but the help gives the range from `ltime#0ns` up to about 213503 days: no negative values.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.duration.ltime_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.string.length_declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        },
+        {
+          "ref": "s13",
+          "loc": "Data Type: WSTRING"
+        }
+      ]
+    },
+    "types.string.wstring_length_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Data Type: STRING"
+        },
+        {
+          "ref": "s13",
+          "loc": "Data Type: WSTRING"
+        }
+      ]
+    },
+    "types.string.wchar_access": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help gives the result of `ws[i]` on a wstring the type `word`, not wchar.",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Index access to pointers"
+        }
+      ]
+    },
+    "types.enum.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration, Declaration"
+        }
+      ]
+    },
+    "types.enum.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration with explicit base data type"
+        }
+      ]
+    },
+    "types.named_value.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration with explicit base data type"
+        }
+      ]
+    },
+    "types.named_value.without_base_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration, Declaration"
+        }
+      ]
+    },
+    "types.named_value.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration with explicit base data type"
+        }
+      ]
+    },
+    "types.struct.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Syntax"
+        }
+      ]
+    },
+    "types.struct.member_initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s17",
+          "loc": "Syntax"
+        },
+        {
+          "ref": "s23",
+          "loc": "Default initialization values"
+        }
+      ]
+    },
+    "types.subrange.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s19",
+          "loc": "Subrange type"
+        }
+      ]
+    },
+    "types.reference.ref_to_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "`reference to`, set with `ref=` and dereferenced implicitly.",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Data Type: REFERENCE TO"
+        }
+      ]
+    },
+    "types.reference.variable_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Initialized to 0 from compiler `3.3.0.0`.",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Data Type: REFERENCE TO"
+        }
+      ]
+    },
+    "types.reference.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Bound in the declaration with `ref=` (or `:=`); no `^` is needed to read the target.",
+      "src": [
+        {
+          "ref": "s25",
+          "loc": "Data Type: REFERENCE TO"
+        }
+      ]
+    },
+    "types.array.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "One-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array.positive_lower_bound_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "One-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array.named_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.array.fb_element_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Multi-dimensional array of fixed length"
+        }
+      ]
+    },
+    "types.array.direct_nesting_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of arrays"
+        }
+      ]
+    },
+    "types.array.direct_nesting": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of arrays"
+        }
+      ]
+    },
+    "types.array_variable_length.in_out_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of variable length"
+        }
+      ]
+    },
+    "types.array_variable_length.multidimensional_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of variable length"
+        }
+      ]
+    },
+    "types.array_variable_length.function_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The help allows arrays of variable length only in var_in_out of functions, function blocks and methods.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Array of variable length"
+        },
+        {
+          "ref": "s26",
+          "loc": "Declaring Arrays"
+        }
+      ]
+    },
+    "types.directly_derived.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.directly_derived.from_user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.directly_derived.initial_value_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s21",
+          "loc": "Alias"
+        }
+      ]
+    },
+    "types.date_and_time.representation": {
+      "variants": [
+        "default"
+      ],
+      "value": "from_1970",
+      "notes": "Years 1970 to 2106; dt runs from `dt#1970-1-1-0:0:0` to `dt#2106-2-7-6:28:15`.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "32-bit date and time specification: DATE_AND_TIME"
+        }
+      ]
+    },
+    "types.date_and_time.ldate": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ldate_and_time": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.date_and_time.ldt": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Data type: DATE"
+        }
+      ]
+    },
+    "types.duration.negative": {
+      "status": "no",
+      "notes": "Both types start at 0, and the syntax of the literals has no sign.",
+      "src": [
+        {
+          "ref": "s24",
+          "loc": "Data type: TIME, LTIME"
+        },
+        {
+          "ref": "s9",
+          "loc": "Constant: TIME"
+        }
+      ]
+    },
+    "types.duration.prefix_short_lt": {
+      "status": "no",
+      "notes": "The prefix is `ltime#`; there is no short form.",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Constant: LTIME"
+        }
+      ]
+    },
+    "types.enum.qualified_literal": {
+      "status": "partial",
+      "notes": "Written with a dot instead of `#`: `Color.eGreen`.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Unique access to enumeration members"
+        }
+      ]
+    },
+    "types.enum.same_name_in_two_types": {
+      "status": "yes",
+      "notes": "Told apart as `Color.eRed` and `Alarm.eRed`, with a dot.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Unique access to enumeration members"
+        }
+      ]
+    },
+    "types.named_value.without_base_type_any_form": {
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Enumeration, Declaration"
+        }
+      ]
+    },
+    "types.character.char": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.char_initial_value": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.wchar_initial_value": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.char_literal": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.wchar_literal": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.char_literal_typed": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.wchar_literal_typed_single": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.char_characters": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.character.wchar_characters": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.unicode_string.ustring": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `ustring`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.unicode_string.uchar": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of standard data types has no `uchar`.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.unicode_string.literal_u": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.unicode_string.literal_typed": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` or `uchar` type.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "types.unicode_string.literal_hex6": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ustring` type.",
+      "src": [
+        {
+          "ref": "s27",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

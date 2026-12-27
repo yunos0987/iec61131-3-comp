@@ -1,0 +1,12 @@
+{
+  "sha": "8888888888888888888888888888888888888888",
+  "url": "https://api.github.com/repos/OWNER/REPO/git/trees/8888888888888888888888888888888888888888",
+  "tree": [
+    {"path": "support", "mode": "040000", "type": "tree", "sha": "9999999999999999999999999999999999999999",
+     "url": "https://api.github.com/repos/OWNER/REPO/git/trees/9999999999999999999999999999999999999999"},
+    {"path": "support/demo-alpha/alpha.json", "mode": "100644", "type": "blob",
+     "sha": "3333333333333333333333333333333333333333", "size": 30,
+     "url": "https://api.github.com/repos/OWNER/REPO/git/blobs/3333333333333333333333333333333333333333"}
+  ],
+  "truncated": false
+}

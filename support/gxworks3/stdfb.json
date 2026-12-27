@@ -1,0 +1,563 @@
+{
+  "product": "gxworks3",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "MELSEC iQ-R プログラミングマニュアル（CPUユニット用命令/汎用FUN/汎用FB編） (SH-081226, AE)"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "interface": "sr(s1: bool, r: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "41.1 二安定ファンクションブロック(セット優先) SR(_E)"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "41.1 二安定ファンクションブロック(セット優先) SR(_E)"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "interface": "rs(s: bool, r1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "41.2 二安定ファンクションブロック(リセット優先) RS(_E)"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "41.2 二安定ファンクションブロック(リセット優先) RS(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctu; there is no ctu_int name.",
+      "alt_name": "ctu",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.1 アップカウンタ CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctd; there is no ctd_int name.",
+      "alt_name": "ctd",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.2 ダウンカウンタ CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctud; there is no ctud_int name.",
+      "alt_name": "ctud",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.3 アップダウンカウンタ CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.1 アップカウンタ CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.2 ダウンカウンタ CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.3 アップダウンカウンタ CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "Counting stops when cv reaches pv; pv is 0 to 32767.",
+      "interface": "ctu(cu: bool, r: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.1 アップカウンタ CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.1 アップカウンタ CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "Counting stops when cv reaches 0; pv is 0 to 32767.",
+      "interface": "ctd(cd: bool, ld: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.2 ダウンカウンタ CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.2 ダウンカウンタ CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "Counting up stops at pv and counting down at 0; pv is 0 to 32767.",
+      "interface": "ctud(cu: bool, cd: bool, r: bool, ld: bool, pv: int; qu: bool, qd: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.3 アップダウンカウンタ CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.3 アップダウンカウンタ CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.3 アップダウンカウンタ CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.ctud.simultaneous_edges": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "cu wins: cv goes up by 1.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.3 アップダウンカウンタ CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.5 パルスタイマ TP(_E)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.6 オンディレイタイマ TON(_E)"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.7 オフディレイタイマ TOF(_E)"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.6 オンディレイタイマ TON(_E)"
+        }
+      ]
+    },
+    "stdfb.ton.pt_change_while_timing": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "old_pt_kept",
+      "notes": "A new pt takes effect at the next rising edge of in.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.6 オンディレイタイマ TON(_E)"
+        }
+      ]
+    },
+    "stdfb.tof.pt_change_while_timing": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "old_pt_kept",
+      "notes": "A new pt takes effect at the next falling edge of in.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.7 オフディレイタイマ TOF(_E)"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.5 パルスタイマ TP(_E)"
+        }
+      ]
+    },
+    "stdfb.tp.pt_change_while_timing": {
+      "variants": [
+        "iq-r"
+      ],
+      "value": "old_pt_kept",
+      "notes": "A new pt takes effect at the next pulse.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "43.5 パルスタイマ TP(_E)"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "R_TRIG(_E)"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "F_TRIG(_E)"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "TOF(_E)"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "TON(_E)"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "TOF(_E)"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "partial",
+      "notes": "There is no name with the type.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "TP(_E)"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTU(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTUD(_E)"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "iq-r"
+      ],
+      "status": "no",
+      "notes": "The counter counts in `int`.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "CTUD(_E)"
+        }
+      ]
+    }
+  }
+}

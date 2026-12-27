@@ -1,0 +1,11 @@
+{
+  "area": "delta",
+  "title": "デモ領域デルタ",
+  "title_en": "Demo area delta",
+  "items": [
+    {"id": "extra.shared.thing", "kind": "feature", "basis": "extension",
+     "title": "別の追加デモ項目", "title_en": "Another extra demo item",
+     "criterion": "別の追加機能を使える", "criterion_en": "The other extra feature can be used",
+     "page": "oo", "section": "extra.shared", "group": null, "rows": []}
+  ]
+}

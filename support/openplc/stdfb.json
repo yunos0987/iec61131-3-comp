@@ -1,0 +1,966 @@
+{
+  "product": "openplc",
+  "area": "stdfb",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/standard-function-blocks/bistable-blocks",
+      "title": "Bistable Function Blocks - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/standard-function-blocks/edge-detection-blocks",
+      "title": "Edge Detection Blocks - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/standard-function-blocks/counter-blocks",
+      "title": "Counter Function Blocks - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://edge.autonomylogic.com/docs/openplc-editor/standard-function-blocks/timer-blocks",
+      "title": "Timer Function Blocks - Autonomy Edge documentation, OpenPLC Editor, December 2026"
+    },
+    "s5": {
+      "type": "tested",
+      "version_tested": "4.4.1",
+      "method": "Each item as an ST program, translated by STruC++ 1.0.0 (the compiler in OpenPLC Editor 4.4.1), built with g++ and run on an x86-64 PC without OpenPLC Runtime. Judged from the printed values, or from the error of STruC++ or g++."
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "sr(s1: bool, r: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR: Set-Reset (Set Dominant)"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "SR: Set-Reset (Set Dominant)"
+        }
+      ]
+    },
+    "stdfb.sr.initial_q1": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.sr.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are s1 and r.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "rs(s: bool, r1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "RS: Reset-Set (Reset Dominant)"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "RS: Reset-Set (Reset Dominant)"
+        }
+      ]
+    },
+    "stdfb.rs.initial_q1": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.rs.long_input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The inputs are s and r1.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "R_TRIG: Rising Edge Trigger"
+        }
+      ]
+    },
+    "stdfb.r_trig.cold_restart": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "F_TRIG: Falling Edge Trigger"
+        }
+      ]
+    },
+    "stdfb.f_trig.cold_restart": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "q stays false on the first call.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ctu_int` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ctu_uint` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ctd_int` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ctd_uint` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ctud_int` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ctud_uint` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Data Type Variants"
+        }
+      ]
+    },
+    "stdfb.counter.pv_max_min.pv_max": {
+      "variants": [
+        "default"
+      ],
+      "value": "type_max",
+      "notes": "With `ctu`, whose cv is an int.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.counter.pv_max_min.pv_min": {
+      "variants": [
+        "default"
+      ],
+      "value": "above_type_min",
+      "notes": "With `ctd`, whose cv is an int: it does not count down below 0.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctu(cu: bool, r: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTU: Up Counter"
+        }
+      ]
+    },
+    "stdfb.ctu.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTU: Up Counter"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "How Counters Detect Edges"
+        }
+      ]
+    },
+    "stdfb.ctu.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at pv.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTU: Up Counter"
+        }
+      ]
+    },
+    "stdfb.ctu.pv_change": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTU: Up Counter"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctd(cd: bool, ld: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTD: Down Counter"
+        }
+      ]
+    },
+    "stdfb.ctd.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTD: Down Counter"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "How Counters Detect Edges"
+        }
+      ]
+    },
+    "stdfb.ctd.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at 0.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTD: Down Counter"
+        }
+      ]
+    },
+    "stdfb.ctd.pv_change": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ctud(cu: bool, cd: bool, r: bool, ld: bool, pv: int; qu: bool, qd: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTUD: Up-Down Counter"
+        }
+      ]
+    },
+    "stdfb.ctud.input_names": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTUD: Up-Down Counter"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctud.simultaneous_edges": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "CTUD: Up-Down Counter"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at pv.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation_min": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Counting already stops at 0.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ctud.load_over_count": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ltime` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TP: Pulse Timer"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TON: On-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TOF: Off-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "next_call",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_negative": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "q becomes true at the next call, and et is then t#-1s.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.timer.variants.scan_longer_than_pt": {
+      "variants": [
+        "default"
+      ],
+      "value": "et_equals_pt",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TON: On-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `ton_time` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.ton.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TON: On-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.ton.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TOF: Off-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `tof_time` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TOF: Off-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.tof.et_saturation": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TOF: Off-Delay Timer"
+        }
+      ]
+    },
+    "stdfb.tof.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TP: Pulse Timer"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no `tp_time` type.",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.tp.no_retrigger": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "TP: Pulse Timer"
+        }
+      ]
+    },
+    "stdfb.tp.et_after_pulse": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.tp.pt_change_while_timing": {
+      "variants": [
+        "default"
+      ],
+      "value": "new_pt_at_once",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    },
+    "stdfb.tp.pt_zero": {
+      "variants": [
+        "default"
+      ],
+      "value": "one_call",
+      "src": [
+        {
+          "ref": "s5"
+        }
+      ]
+    }
+  }
+}

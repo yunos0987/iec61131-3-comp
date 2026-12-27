@@ -1,0 +1,83 @@
+{
+  "area": "scope",
+  "title": "スコープ",
+  "title_en": "Scope",
+  "items": [
+    {
+      "id": "scope.identifier.local_scope",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ほかの POU の変数を名前で使ったときのエラー",
+      "title_en": "Error for using a variable of another POU by name",
+      "criterion": "ある POU の var の変数を別の POU から名前で参照すると、未定義の名前として拒否される",
+      "criterion_en": "Referring by name to a var variable of another POU is rejected as an unknown name",
+      "restriction": true,
+      "page": "index",
+      "section": "scope.identifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "scope.identifier.global_needs_external",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "var_external なしでグローバル変数を使ったときのエラー",
+      "title_en": "Error for using a global variable without var_external",
+      "criterion": "var_global の変数を、var_external で宣言していない POU から使うと、未定義の名前として拒否される",
+      "criterion_en": "Using a var_global variable in a POU that does not list it in var_external is rejected as an unknown name",
+      "restriction": true,
+      "page": "index",
+      "section": "scope.identifier",
+      "group": null,
+      "rows": []
+    },
+    {
+      "id": "scope.identifier.external_constant_fb",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "FB 内の var_external constant",
+      "title_en": "var_external constant in a function_block",
+      "criterion": "function_block の中に var_external constant を書き、定数のグローバル変数を読める",
+      "criterion_en": "A function_block can declare var_external constant and read a constant global through it",
+      "page": "index",
+      "section": "scope.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "scope.identifier.external_constant_fb"
+        }
+      ]
+    },
+    {
+      "id": "scope.identifier.external_constant_function",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "ファンクション内の var_external constant",
+      "title_en": "var_external constant in a function",
+      "criterion": "function の中に var_external constant を書き、定数のグローバル変数を読める",
+      "criterion_en": "A function can declare var_external constant and read a constant global through it",
+      "page": "index",
+      "section": "scope.identifier",
+      "group": null,
+      "rows": [
+        {
+          "row": "scope.identifier.external_constant_function"
+        }
+      ]
+    },
+    {
+      "id": "scope.name_conflict.method_var_same_name_rejected",
+      "kind": "feature",
+      "basis": "standard",
+      "title": "メソッドの変数と FB の変数の同名のエラー",
+      "title_en": "Error for a method variable named like a function_block variable",
+      "criterion": "FB のメソッドの var_temp に、その FB の var と同じ名前の変数を宣言すると拒否される",
+      "criterion_en": "Declaring in a method's var_temp a variable with the same name as a var of its FB is rejected",
+      "restriction": true,
+      "page": "index",
+      "section": "scope.name_conflict",
+      "group": null,
+      "rows": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "plcnext-engineer",
+  "vendor": "Phoenix Contact",
+  "name": "PLCnext Engineer",
+  "short_name": "PLCnext Engineer",
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://engineer.plcnext.help/latest/iecprogramming.htm",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": []
+}

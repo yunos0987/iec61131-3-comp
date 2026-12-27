@@ -1,0 +1,13 @@
+{
+  "id": "sysmac-studio",
+  "vendor": "OMRON Corporation",
+  "name": "Sysmac Studio",
+  "short_name": "Sysmac Studio",
+  "aliases": ["Sysmac Studio Version 1"],
+  "st_name": "ST",
+  "based_on": null,
+  "url": "https://www.fa.omron.co.jp/product/special/sysmac/lineup/software.html",
+  "variants": [{"id": "default", "name": "Default"}],
+  "default_variant": "default",
+  "versions": [{"id": "Ver.1.66", "date": "2026-04"}]
+}

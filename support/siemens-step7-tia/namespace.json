@@ -1,0 +1,116 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "namespace",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/using-software-units-s7-1500/categorizing-program-elements-in-namespaces-s7-1500",
+      "title": "Categorizing program elements in namespaces - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "namespace.declaration.namespace_function_any_form": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "In a software unit; the namespace is set in the properties of the block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Namespaces in software units"
+        },
+        {
+          "ref": "s1",
+          "loc": "Input and representation of namespaces in program code"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_fb_any_form": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "In a software unit; the namespace is set in the properties of the block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Namespaces in software units"
+        },
+        {
+          "ref": "s1",
+          "loc": "Input and representation of namespaces in program code"
+        }
+      ]
+    },
+    "namespace.declaration.nested_any_form": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "In a software unit; the namespace is set in the properties of the block.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Nesting of namespaces"
+        },
+        {
+          "ref": "s1",
+          "loc": "Input and representation of namespaces in program code"
+        }
+      ]
+    },
+    "namespace.name_resolution.qualified_name": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "In a software unit.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Input and representation of namespaces in program code"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_default": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "From a block in a namespace, the editor shows the name with `_.` in front.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Input and representation of namespaces in program code"
+        }
+      ]
+    },
+    "namespace.name_resolution.global_prefix": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "In a software unit.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Input and representation of namespaces in program code"
+        }
+      ]
+    },
+    "namespace.declaration.namespace_type_any_form": {
+      "variants": [
+        "s7-1500"
+      ],
+      "status": "yes",
+      "notes": "In a software unit; the namespace is set in the properties of the PLC data type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Namespaces in software units"
+        }
+      ]
+    }
+  }
+}

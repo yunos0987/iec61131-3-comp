@@ -1,0 +1,42 @@
+# Hourly re-judgment (docs/operations.md chapter 1) and the merge job: first finishes the closed pull
+# requests still labelled merge-queued and closes the form Issues that intake rejected but could not
+# close; then takes in the open form Issues labelled submission that intake never processed (no status
+# label, no comment of the automation, no pull request of their branch but one that intake created and
+# could not label; opened at least 30 minutes before, at most 5 per run, the oldest first); then re-judges
+# the open pull requests labelled merge-queued (at most 10 per run, lowest numbers
+# first) and merges those whose judgment is merge, then those labelled hold-temporary or hold-retry
+# (never hold-halted or hold-owner-review), which a merge judgment labels merge-queued for the next sweep
+# that this run starts. A form submission held with base-conflict is applied again on the current main
+# and judged again in the same run. Then publishes dist. A failed clean-up (of a closed merge-queued pull
+# request or of such a form Issue, or a form Issue that could not be taken in) makes the run fail after the
+# publish. Runs in the one merge/build group.
+name: Sweep and merge
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  sweep:
+    if: github.ref == 'refs/heads/main' && github.repository != 'OWNER/REPO'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: compat-main
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Sweep, merge and publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -I -B compat.py sweep --execute

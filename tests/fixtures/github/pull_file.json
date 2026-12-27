@@ -1,0 +1,12 @@
+{
+  "sha": "3333333333333333333333333333333333333333",
+  "filename": "support/demo-alpha/alpha.json",
+  "status": "modified",
+  "additions": 1,
+  "deletions": 1,
+  "changes": 2,
+  "blob_url": "https://github.com/OWNER/REPO/blob/1111111111111111111111111111111111111111/support/demo-alpha/alpha.json",
+  "raw_url": "https://github.com/OWNER/REPO/raw/1111111111111111111111111111111111111111/support/demo-alpha/alpha.json",
+  "contents_url": "https://api.github.com/repos/OWNER/REPO/contents/support/demo-alpha/alpha.json?ref=1111111111111111111111111111111111111111",
+  "patch": "@@ -1 +1 @@\n-old\n+new [x](https://evil.example) @someone"
+}

@@ -1,0 +1,1682 @@
+{
+  "product": "jiecc",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A value was judged from the printed output; a restriction from the error of --run (the semantic checks run there)."
+    },
+    "s2": {
+      "type": "tested",
+      "version_tested": "9.16.0",
+      "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
+      "method": "One ST file per item, run with Jiecc 9.16.0: -c to convert to XML, --run --max-cycles N to execute and print values with puts. A behaviour was judged from the printed output; a restriction from the error of --run; an endless loop was stopped after 40 s."
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "initial_value_elementary.st"
+        }
+      ]
+    },
+    "variables.initial_value.elementary": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "initial_value_elementary.st"
+        }
+      ]
+    },
+    "variables.initial_value.constant_expression_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects it: an initializer cannot read a variable, a constant included.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "initial_value_constant_expression.st"
+        }
+      ]
+    },
+    "variables.initial_value.constant_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects it: an initializer cannot read a variable, a constant included.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "initial_value_constant_expression.st"
+        }
+      ]
+    },
+    "variables.initial_value.type_const_expression_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects a default value in a type declaration (not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "initial_value_type_constant_expression.st"
+        }
+      ]
+    },
+    "variables.initial_value.type_constant_expression": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects a default value in a type declaration (not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "initial_value_type_constant_expression.st"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_declaration.st"
+        }
+      ]
+    },
+    "variables.var.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_declaration.st"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_user_type.st"
+        }
+      ]
+    },
+    "variables.var.user_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_user_type.st"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_declaration.st"
+        }
+      ]
+    },
+    "variables.var_temp.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_declaration.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_numeric.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_bool_bit_string.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_duration_date_time.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Works with string and wstring; with char and wchar it cannot be shown, because --run gives a char or wchar variable no value (no char literal, char# or s[i]).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_string.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_struct.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_array.st"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects reference types (not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_reinit_reference.st"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_input_output_declaration.st"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_input_output_declaration.st"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_input_output_declaration.st"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_input_output_declaration.st"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted with a warning in a function block and in a function; the assignment changes the input (it reads 7 afterwards).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_input_assignment_error.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "var_input_assignment_error_function.st"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_declaration.st"
+        }
+      ]
+    },
+    "variables.var_in_out.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_declaration.st"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_bool_bit_string.st"
+        }
+      ]
+    },
+    "variables.var_in_out.duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_duration_date_time.st"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_array.st"
+        }
+      ]
+    },
+    "variables.var_in_out.string_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_string.st"
+        }
+      ],
+      "split_from": "variables.var_in_out.string"
+    },
+    "variables.var_in_out.wstring_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_string.st"
+        }
+      ],
+      "split_from": "variables.var_in_out.string"
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_structure.st"
+        }
+      ]
+    },
+    "variables.var_in_out.string_length_mismatch": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A string[10] passed to a string[20] parameter is accepted; writing 15 characters through it stops the run (InterpreterFault: \"string length 15 exceeds the declared type STRING[10]\").",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_string_length_mismatch_short.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "var_in_out_string_length_mismatch.st"
+        }
+      ]
+    },
+    "variables.var_in_out.array_bounds_mismatch": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "a[1] in the function writes arr[0] of the caller.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_array_bounds_mismatch.st"
+        }
+      ]
+    },
+    "variables.var_in_out.array_element": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_array_element.st"
+        }
+      ]
+    },
+    "variables.var_in_out.struct_member": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_struct_member.st"
+        }
+      ]
+    },
+    "variables.var_in_out.bit_access_argument": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_bit_access_argument.st"
+        }
+      ]
+    },
+    "variables.var_in_out.non_variable_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_non_variable_literal.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "var_in_out_non_variable_expression.st"
+        }
+      ]
+    },
+    "variables.var_in_out.positional": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_positional.st"
+        }
+      ]
+    },
+    "variables.var_in_out.constant_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_constant_rejected.st"
+        }
+      ]
+    },
+    "variables.var_external.missing_global_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_missing_global.st"
+        }
+      ]
+    },
+    "variables.var_external.type_mismatch_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_type_mismatch.st"
+        }
+      ]
+    },
+    "variables.var_external.constant_mismatch_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_constant_mismatch.st"
+        }
+      ]
+    },
+    "variables.var_external.initial_value_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "--run refuses it before running; `jiecc -c` converts it to XML without an error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_initial_value.st"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_declaration.st"
+        }
+      ]
+    },
+    "variables.var_external.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_declaration.st"
+        }
+      ]
+    },
+    "variables.var_external.declared_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_constant.st"
+        }
+      ]
+    },
+    "variables.var_external.constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_constant.st"
+        }
+      ]
+    },
+    "variables.var_external.declared_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_retain.st"
+        }
+      ]
+    },
+    "variables.var_external.retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_retain.st"
+        }
+      ]
+    },
+    "variables.var_external.shared_between_programs": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_shared_between_programs.st"
+        }
+      ]
+    },
+    "variables.var_external.const_writable_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_constant_for_writable_global.st"
+        }
+      ]
+    },
+    "variables.var_external.constant_for_writable_global": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_external_constant_for_writable_global.st"
+        }
+      ]
+    },
+    "variables.var_global.constant_in_resource_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_constant_in_resource.st"
+        }
+      ]
+    },
+    "variables.var_global.constant_in_resource": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_constant_in_resource.st"
+        }
+      ]
+    },
+    "variables.var_global.constant_resource_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_constant_resource_write.st"
+        }
+      ]
+    },
+    "variables.var_global.const_in_configuration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects a var_global written directly in the configuration (only a resource-level var_global is supported).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_constant_in_configuration.st"
+        }
+      ]
+    },
+    "variables.var_global.constant_in_configuration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects a var_global written directly in the configuration (only a resource-level var_global is supported).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_constant_in_configuration.st"
+        }
+      ]
+    },
+    "variables.var_global.constant_config_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_constant_config_write.st"
+        }
+      ]
+    },
+    "variables.var_global.in_namespace_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects namespaces (not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_in_namespace.st"
+        }
+      ]
+    },
+    "variables.var_global.in_namespace": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects namespaces (not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_global_in_namespace.st"
+        }
+      ]
+    },
+    "variables.at.located_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_located_resource_global.st"
+        }
+      ]
+    },
+    "variables.at.located": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_located_resource_global.st"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_var_constant.st"
+        }
+      ]
+    },
+    "variables.constant.var_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_var_constant.st"
+        }
+      ]
+    },
+    "variables.constant.struct_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_struct.st"
+        }
+      ]
+    },
+    "variables.constant.struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_struct.st"
+        }
+      ]
+    },
+    "variables.constant.array_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_array.st"
+        }
+      ]
+    },
+    "variables.constant.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_array.st"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_assignment_error.st"
+        },
+        {
+          "ref": "s2",
+          "loc": "assignment_read_only_constant.st"
+        }
+      ]
+    },
+    "variables.constant.without_initial_value": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "The constant starts at the default of its type (0).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_without_initial_value.st"
+        }
+      ]
+    },
+    "variables.constant.on_var_input": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_input.st"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_output.st"
+        }
+      ]
+    },
+    "variables.constant.on_var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_output.st"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "-c gives the warning VAR_IN_OUT_WITH_CONSTANT and goes on.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_in_out.st"
+        }
+      ]
+    },
+    "variables.constant.on_var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "-c gives the warning VAR_IN_OUT_WITH_CONSTANT and goes on.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_in_out.st"
+        }
+      ]
+    },
+    "variables.constant.temp_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_temp.st"
+        }
+      ]
+    },
+    "variables.constant.on_var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "constant_on_var_temp.st"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter), so nothing is read or written.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_at.st"
+        }
+      ]
+    },
+    "variables.at.at": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter), so nothing is read or written.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_at.st"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter), so nothing is read or written.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_location_m.st"
+        }
+      ]
+    },
+    "variables.at.size_x": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_size_x.st"
+        }
+      ]
+    },
+    "variables.at.size_b": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_size_b.st"
+        }
+      ]
+    },
+    "variables.at.size_w": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_size_w.st"
+        }
+      ]
+    },
+    "variables.at.size_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_size_d.st"
+        }
+      ]
+    },
+    "variables.at.size_l": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_size_l.st"
+        }
+      ]
+    },
+    "variables.at.single_level": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_single_level.st"
+        }
+      ]
+    },
+    "variables.at.hierarchical": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_hierarchical.st"
+        }
+      ]
+    },
+    "variables.at.bit_without_size": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_bit_without_size.st"
+        }
+      ]
+    },
+    "variables.at.array_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter), so nothing is read or written.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_array.st"
+        }
+      ]
+    },
+    "variables.at.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Converted to XML with -c; --run rejects located variables (`at` is not supported by the interpreter), so nothing is read or written.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_array.st"
+        }
+      ]
+    },
+    "variables.at.address_numbering": {
+      "variants": [
+        "default"
+      ],
+      "value": "both",
+      "notes": "%IX15 and %IX0.7 are both converted to XML with -c; --run rejects located variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_single_level.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "at_hierarchical.st"
+        }
+      ]
+    },
+    "variables.at.with_constant_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "var constant and var retain with at are converted to XML with -c; --run rejects located variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "at_with_constant.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "at_with_retain.st"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_r_edge_fb.st"
+        }
+      ]
+    },
+    "variables.edge.r_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_r_edge_fb.st"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_f_edge_fb.st"
+        }
+      ]
+    },
+    "variables.edge.f_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_f_edge_fb.st"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_program_r_edge.st"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_program_r_edge.st"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_program_f_edge.st"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_program_f_edge.st"
+        }
+      ]
+    },
+    "variables.edge.function_input_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the input works as without the attribute.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_function_r_edge.st"
+        }
+      ]
+    },
+    "variables.edge.first_call": {
+      "variants": [
+        "default"
+      ],
+      "value": "edge_detected",
+      "notes": "An r_edge input reads true in a first call with true.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "edge_first_call.st"
+        }
+      ]
+    },
+    "variables.retain.cold_start_reset": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Each --run starts from the declared initial values; the interpreter has no warm restart.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_cold_start_reset.st"
+        }
+      ]
+    },
+    "variables.retain.global_with_non_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_var_global_non_retain.st"
+        }
+      ]
+    },
+    "variables.retain.persistent": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "var persistent is a syntax error.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_persistent.st"
+        }
+      ]
+    },
+    "variables.retain.temp_with_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_var_temp.st"
+        }
+      ]
+    },
+    "variables.retain.retain_var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_var_temp.st"
+        }
+      ]
+    },
+    "variables.retain.function_var_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted without effect; the variable starts at its initial value in every call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_function_var_retain.st"
+        }
+      ]
+    },
+    "variables.retain.in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the in-out variable works as without the qualifier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_in_out_retain.st"
+        }
+      ]
+    },
+    "variables.retain.in_out_non_retain_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted; the in-out variable works as without the qualifier.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "retain_in_out_non_retain.st"
+        }
+      ]
+    },
+    "variables.en_eno.without": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_without.st"
+        }
+      ]
+    },
+    "variables.en_eno.en_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "With en false, add is not executed and the result is 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_en_only_dint.st"
+        }
+      ]
+    },
+    "variables.en_eno.eno_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "eno => ok gives true after a good call and false when the function sets eno to false; a division by 0 in div stops the run (DIVISION_BY_ZERO) instead of giving false.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_eno_only_dint.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "en_eno_user_write_eno.st"
+        }
+      ]
+    },
+    "variables.en_eno.en_and_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Checked with add; move is not in the library of --run (UNDEFINED_SYMBOL).",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_en_and_eno_add.st"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_en_false_skips.st"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_en_false_skips.st"
+        }
+      ]
+    },
+    "variables.en_eno.error_sets_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "A division by 0 in the function stops the run (DIVISION_BY_ZERO); eno is not set to false.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_error_sets_eno_false.st"
+        }
+      ]
+    },
+    "variables.en_eno.user_write_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_user_write_eno.st"
+        }
+      ]
+    },
+    "variables.en_eno.formal_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_formal_only_named.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "en_eno_formal_only_positional.st"
+        }
+      ]
+    },
+    "variables.en_eno.outside_call_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted: `inst.en := true;` runs.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_outside_call_en.st"
+        }
+      ]
+    },
+    "variables.en_eno.outside_eno_read_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Accepted: `inst.eno` reads true.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_outside_call_eno.st"
+        }
+      ]
+    },
+    "variables.en_eno.declared_by": {
+      "variants": [
+        "default"
+      ],
+      "value": "both",
+      "notes": "eno can be used without a declaration; en and eno declared by the user also work.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_user_write_eno.st"
+        },
+        {
+          "ref": "s1",
+          "loc": "en_eno_user_declared.st"
+        }
+      ]
+    },
+    "variables.en_eno.args_when_en_false": {
+      "variants": [
+        "default"
+      ],
+      "value": "evaluated",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_args_when_en_false.st"
+        }
+      ]
+    },
+    "variables.en_eno.error_definition": {
+      "variants": [
+        "default"
+      ],
+      "value": "stops",
+      "notes": "The run stops with DIVISION_BY_ZERO.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_error_definition.st"
+        }
+      ]
+    },
+    "variables.en_eno.languages": {
+      "variants": [
+        "default"
+      ],
+      "value": "st_only",
+      "notes": "Jiecc reads text only and has no LD or FBD.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_formal_only_named.st"
+        }
+      ]
+    },
+    "variables.en_eno.outputs_when_en_false": {
+      "variants": [
+        "default"
+      ],
+      "value": "unchanged",
+      "notes": "d stays 7; the result r becomes 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "en_eno_outputs_when_en_false.st"
+        }
+      ]
+    },
+    "variables.return_value.function_name_variable": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_value_function_name_variable.st"
+        }
+      ]
+    },
+    "variables.return_value.in_function_without_result": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "In a function without a result type, --run refuses an assignment to the function name before running.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "return_value_without_result_read.st"
+        }
+      ]
+    },
+    "variables.var_in_out.fb_in_out_called": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_in_out_fb_in_out_called.st"
+        }
+      ]
+    },
+    "variables.var_temp.fb_member_hidden": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "var_temp_fb_member_hidden.st"
+        }
+      ]
+    }
+  }
+}

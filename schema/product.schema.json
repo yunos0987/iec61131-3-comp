@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "product.schema.json",
+  "title": "One product (products/<id>.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "vendor", "name", "short_name", "variants", "default_variant", "versions"],
+  "properties": {
+    "id": {"$ref": "common.schema.json#/$defs/product_id"},
+    "vendor": {"type": "string", "display": "name"},
+    "name": {"type": "string", "display": "name"},
+    "short_name": {"type": "string", "display": "name", "maxLength": 24},
+    "aliases": {"type": "array", "maxItems": 10, "uniqueItems": true,
+                "items": {"type": "string", "display": "name"}},
+    "st_name": {"oneOf": [{"type": "null"}, {"type": "string", "display": "name", "maxLength": 24}]},
+    "based_on": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/product_id"}]},
+    "url": {"oneOf": [{"type": "null"}, {"$ref": "common.schema.json#/$defs/https_url"}]},
+    "variants": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/variant_id"},
+          "name": {"type": "string", "display": "name", "maxLength": 40}
+        }
+      }
+    },
+    "default_variant": {"$ref": "common.schema.json#/$defs/variant_id"},
+    "versions": {
+      "$comment": "may be empty: no version of the product is confirmed yet (never invent a version or date)",
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 300,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "date"],
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/version_id"},
+          "date": {"$ref": "common.schema.json#/$defs/version_date"}
+        }
+      }
+    }
+  }
+}

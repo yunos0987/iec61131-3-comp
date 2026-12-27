@@ -1,0 +1,789 @@
+{
+  "product": "kv-studio",
+  "area": "stdfb",
+  "sources": {
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ コマンドリファレンス (KV STUDIO Ver.12 ヘルプ, 2025)"
+    }
+  },
+  "statements": {
+    "stdfb.sr.sr": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The inputs are named `set1` and `reset`.",
+      "alt_name": "set1, reset",
+      "interface": "sr(set1: bool, reset: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB 接点入出力 SR / RS"
+        }
+      ]
+    },
+    "stdfb.sr.set_dominant": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB 接点入出力 SR / RS"
+        }
+      ]
+    },
+    "stdfb.rs.rs": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The inputs are named `set` and `reset1`.",
+      "alt_name": "set, reset1",
+      "interface": "rs(set: bool, reset1: bool; q1: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB 接点入出力 SR / RS"
+        }
+      ]
+    },
+    "stdfb.rs.reset_dominant": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB 接点入出力 SR / RS"
+        }
+      ]
+    },
+    "stdfb.r_trig.r_trig": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "r_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB 接点入出力 R_TRIG / F_TRIG"
+        }
+      ]
+    },
+    "stdfb.f_trig.f_trig": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "f_trig(clk: bool; q: bool)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB 接点入出力 R_TRIG / F_TRIG"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctu; there is no ctu_int name.",
+      "alt_name": "ctu",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctu_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctd; there is no ctd_int name.",
+      "alt_name": "ctd",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctd_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The int counter is plain ctud; there is no ctud_int name.",
+      "alt_name": "ctud",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_dint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_lint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_udint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_ulint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.ctud_uint": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The typed counters exist for dint and udint only.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctu_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctd_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.variants.plain_ctud_int": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.pv_max_min.pv_max": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "type_max",
+      "notes": "cv stops counting up once it reaches pv.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.counter.pv_max_min.pv_min": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "above_type_min",
+      "notes": "cv does not count down once it is 0 or less.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctu.ctu": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "cv stops at pv: a rising edge of cu does not add 1 when cv >= pv.",
+      "interface": "ctu(cu: bool, r: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctu.edge_triggered_cu": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctu.saturation": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctu.reset_over_count": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTU / CTU_DINT / CTU_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctd.ctd": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "cv stops at 0: a rising edge of cd does not subtract 1 when cv <= 0.",
+      "interface": "ctd(cd: bool, ld: bool, pv: int; q: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctd.edge_triggered_cd": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctd.saturation": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctd.load_over_count": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTD / CTD_DINT / CTD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctud.ctud": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "cv does not count up when cv >= pv, nor down when cv <= 0.",
+      "interface": "ctud(cu: bool, cd: bool, r: bool, ld: bool, pv: int; qu: bool, qd: bool, cv: int)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctud.reset_over_load": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.ctud.saturation_min": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "cv stops at 0: cd does not subtract when cv <= 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tp_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The timers are ton, tof, tp and UpDownTimer, with pt and et of type time.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.timer.variants.ton_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The timers are ton, tof, tp and UpDownTimer, with pt and et of type time.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.timer.variants.tof_ltime": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "The timers are ton, tof, tp and UpDownTimer, with pt and et of type time.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tp_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TP"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_ton_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "stdfb.timer.variants.plain_tof_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TOF"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_zero": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "same_call",
+      "notes": "With pt of 0 or less, q is true while in is true and et is 0.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "stdfb.timer.variants.pt_negative": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "stdfb.ton.ton": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "ton(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "stdfb.ton.ton_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The timers are ton, tof, tp and UpDownTimer, with pt and et of type time.",
+      "alt_name": "ton",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.ton.et_saturation": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TON"
+        }
+      ]
+    },
+    "stdfb.tof.tof": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "tof(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TOF"
+        }
+      ]
+    },
+    "stdfb.tof.tof_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The timers are ton, tof, tp and UpDownTimer, with pt and et of type time.",
+      "alt_name": "tof",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.tof.restart_on_true": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TOF"
+        }
+      ]
+    },
+    "stdfb.tof.et_saturation": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TOF"
+        }
+      ]
+    },
+    "stdfb.tp.tp": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "interface": "tp(in: bool, pt: time; q: bool, et: time)",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TP"
+        }
+      ]
+    },
+    "stdfb.tp.tp_time": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "The timers are ton, tof, tp and UpDownTimer, with pt and et of type time.",
+      "alt_name": "tp",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ（一覧）"
+        }
+      ]
+    },
+    "stdfb.tp.et_after_pulse": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TP"
+        }
+      ]
+    },
+    "stdfb.tp.pt_zero": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "no_pulse",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ TP"
+        }
+      ]
+    },
+    "stdfb.ctud.load_over_count": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "FUN/FB タイマカウンタ CTUD / CTUD_DINT / CTUD_UDINT"
+        }
+      ]
+    }
+  }
+}

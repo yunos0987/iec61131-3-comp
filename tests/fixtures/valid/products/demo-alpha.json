@@ -1,0 +1,13 @@
+{
+  "id": "demo-alpha",
+  "vendor": "Demo Vendor A",
+  "name": "Demo PLC Studio A",
+  "short_name": "Demo A",
+  "aliases": ["DPS A"],
+  "st_name": "DST",
+  "based_on": null,
+  "url": "https://docs.demo-alpha.example/manual/index.html",
+  "variants": [{"id": "std", "name": "Standard"}, {"id": "lite", "name": "Lite"}],
+  "default_variant": "std",
+  "versions": [{"id": "V1", "date": "2020-01"}, {"id": "V2", "date": "2021-06"}, {"id": "V3", "date": "2023-02"}]
+}

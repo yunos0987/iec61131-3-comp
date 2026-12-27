@@ -1,0 +1,1120 @@
+{
+  "product": "plcnext-engineer",
+  "area": "variables",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Variables_Properties.htm",
+      "title": "Variable/Port Properties - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/VariableDeclarationKeywords.htm",
+      "title": "Variable Declaration Keywords (Usage) - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/userdefineddatatypes.htm",
+      "title": "User-defined Data Types - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/InOutVariables_Rules_Pecularities.htm",
+      "title": "InOut Variables: Rules and Specific Characteristics - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1140.htm",
+      "title": "Semantic Error (SEM1140) - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1126.htm",
+      "title": "Semantic Error (SEM1126) - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/IEC_ConstantVariables.htm",
+      "title": "Constant Variables - PLCnext Engineer online help"
+    },
+    "s9": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1063.htm",
+      "title": "Semantic Error (SEM1063) - PLCnext Engineer online help"
+    },
+    "s10": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LEX0002InvalidDirectVariable.htm",
+      "title": "Lexical Error (LEX0002) - PLCnext Engineer online help"
+    },
+    "s11": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/EN_ENO.htm",
+      "title": "Execution Control: EN/ENO - PLCnext Engineer online help"
+    },
+    "s12": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ENENO_Activation.htm",
+      "title": "Inserting POUs with EN/ENO - PLCnext Engineer online help"
+    },
+    "s13": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/ENENO_UserPOUs.htm",
+      "title": "Writing user-defined FUs/FBs with EN/ENO - Best Practice - PLCnext Engineer online help"
+    },
+    "s14": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1133.htm",
+      "title": "Semantic Error (SEM1133) - PLCnext Engineer online help"
+    },
+    "s15": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/retainhandling.htm",
+      "title": "Extended Retain Handling - PLCnext Engineer online help"
+    },
+    "s16": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/elementarydatatypes.htm",
+      "title": "Elementary Data Types according to IEC 61131-3 - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "variables.initial_value.elementary_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Init' column of the variables table.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.var.declaration_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Local' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var.user_type_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Using user-defined data types"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Input' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Output' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_in_out.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'InOut' in the variables table of an FB.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        },
+        {
+          "ref": "s4",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "variables.var_in_out.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "variables.var_in_out.structure": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "variables.var_in_out.non_variable_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Semantic Error (SEM1140)"
+        }
+      ]
+    },
+    "variables.var_in_out.constant_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "Semantic Error (SEM1140)"
+        }
+      ]
+    },
+    "variables.var_external.type_mismatch_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Semantic Error (SEM1126)"
+        }
+      ]
+    },
+    "variables.var_external.constant_mismatch_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.var_external.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'External' in the variables table.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_external.declared_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Constant' attribute on an 'External' variable in the variables table.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.var_global.constant_in_resource_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.var_global.constant_resource_write_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Semantic Error (SEM1063)"
+        }
+      ]
+    },
+    "variables.at.located": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.constant.var_constant_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Constant' attribute in the variables table; the value must be a literal.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.constant.assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s9",
+          "loc": "Semantic Error (SEM1063)"
+        },
+        {
+          "ref": "s14",
+          "loc": "Semantic Error (SEM1133)"
+        }
+      ]
+    },
+    "variables.at.at": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.location_i": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.location_q": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.location_m": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.size_x": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.size_b": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.size_w": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.size_d": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.size_l": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.single_level": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.hierarchical": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.bit_without_size": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.retain.retain_var_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Retain' attribute on a 'Local' variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.retain.retain_var_program_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Retain' attribute on a 'Local' variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.retain.retain_output_fb_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Retain' attribute on an 'Output' variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.retain.var_global_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "'Retain' attribute on a 'Global' variable.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.en_eno.without": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        }
+      ]
+    },
+    "variables.en_eno.en_and_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Adding/removing EN/ENO formal parameters for particular POUs"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_skips": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        }
+      ]
+    },
+    "variables.en_eno.en_false_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        }
+      ]
+    },
+    "variables.en_eno.user_write_eno": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "User-defined IEC 61131-3 function POUs"
+        }
+      ]
+    },
+    "variables.en_eno.formal_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s12",
+          "loc": "Adding/removing EN/ENO formal parameters for particular POUs"
+        }
+      ]
+    },
+    "variables.en_eno.declared_by": {
+      "variants": [
+        "default"
+      ],
+      "value": "both",
+      "notes": "Implicit for functions; user FBs declare `en` and `eno` as 'Input' and 'Output'.",
+      "src": [
+        {
+          "ref": "s13",
+          "loc": "User-defined IEC 61131-3 function POUs"
+        },
+        {
+          "ref": "s13",
+          "loc": "User-defined IEC 61131-3 function block POUs"
+        }
+      ]
+    },
+    "variables.initial_value.constant_expression_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "An initial value is a literal or a constant, not an expression.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.var_temp.declared": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.declaration": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.constant.temp_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.constant.on_var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.retain.temp_with_retain": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.retain.retain_var_temp": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.constant.output_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Constants are 'Local', 'External' or 'Program' variables.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.constant.on_var_output": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Constants are 'Local', 'External' or 'Program' variables.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.constant.in_out_with_constant": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Constants are 'Local', 'External' or 'Program' variables.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.constant.on_var_in_out": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Constants are 'Local', 'External' or 'Program' variables.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Constant Variables"
+        }
+      ]
+    },
+    "variables.var_in_out.bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "partial",
+      "notes": "A bool variable cannot be passed directly; copy it to another variable first.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "variables.var_in_out.string_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "In function blocks only.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "InOut Variables: Rules and Specific Characteristics"
+        }
+      ]
+    },
+    "variables.at.at_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.array_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.at.located_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Direct addresses (%I, %Q, %M) are not supported; I/O is mapped to process data in the Data List.",
+      "src": [
+        {
+          "ref": "s10",
+          "loc": "Lexical Error (LEX0002)"
+        }
+      ]
+    },
+    "variables.en_eno.en_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For functions, not for standard function blocks or methods.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        }
+      ]
+    },
+    "variables.en_eno.eno_only": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "For functions, not for standard function blocks or methods.",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        }
+      ]
+    },
+    "variables.en_eno.error_sets_eno_false": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "Behavior of EN/ENO"
+        }
+      ]
+    },
+    "variables.en_eno.languages": {
+      "variants": [
+        "default"
+      ],
+      "value": "st_and_graphical",
+      "src": [
+        {
+          "ref": "s11",
+          "loc": "General Information on Execution Control with EN/ENO"
+        }
+      ]
+    },
+    "variables.retain.cold_start_reset": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s15",
+          "loc": "Extended retain handling"
+        }
+      ]
+    },
+    "variables.var_temp.reinitialized": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_bool_bit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_duration_date_time": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_string": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_temp.reinit_reference": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The usages of a variable have none for temporary variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_in_out.char_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no char type.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "variables.var_in_out.wchar_type": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "There is no wchar type.",
+      "src": [
+        {
+          "ref": "s16",
+          "loc": "Elementary Data Types according to IEC 61131-3"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_array": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_input_var_output.output_struct": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Functions allow only 'Local' and 'Input' variables.",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.var_input_var_output.input_assignment_error": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "A compiler option allows it in functions.",
+      "src": [
+        {
+          "ref": "s14",
+          "loc": "Semantic Error (SEM1133)"
+        },
+        {
+          "ref": "s2",
+          "loc": "Declarations in local variables tables"
+        }
+      ]
+    },
+    "variables.edge.r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of all variable properties has none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.edge.f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of all variable properties has none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.edge.program_r_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of all variable properties has none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "variables.edge.program_f_edge_any_form": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "The list of all variable properties has none for edges.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    }
+  }
+}

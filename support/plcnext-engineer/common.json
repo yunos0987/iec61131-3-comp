@@ -1,0 +1,211 @@
+{
+  "product": "plcnext-engineer",
+  "area": "common",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/IEC_TextualComments.htm",
+      "title": "Comments in ST - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/LEX0009MissingEndOfCommentNested.htm",
+      "title": "Lexical Error (LEX0009) - PLCnext Engineer online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/Variables_Properties.htm",
+      "title": "Variable/Port Properties - PLCnext Engineer online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/namingConventions_DINidentifiers.htm",
+      "title": "Extended Identifiers as IEC 61131-3 Variable Names - PLCnext Engineer online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SystemLimits_PLCnE.htm",
+      "title": "System Limits of PLCnext Engineer - PLCnext Engineer online help"
+    },
+    "s6": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/pragmaDeclaration.htm",
+      "title": "Pragmas for IEC Variables - PLCnext Engineer online help"
+    },
+    "s7": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1200.htm",
+      "title": "Semantic Error (SEM1200) - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "common.comment.line": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments in ST"
+        }
+      ]
+    },
+    "common.comment.block_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments in ST"
+        }
+      ]
+    },
+    "common.comment.block_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments in ST"
+        }
+      ]
+    },
+    "common.comment.nested_paren_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments in ST"
+        },
+        {
+          "ref": "s2",
+          "loc": "Lexical Error (LEX0009)"
+        }
+      ]
+    },
+    "common.comment.nested_slash_star": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Comments in ST"
+        },
+        {
+          "ref": "s2",
+          "loc": "Lexical Error (LEX0009)"
+        }
+      ]
+    },
+    "common.identifier.upper_case_and_digits": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "common.identifier.mixed_case_inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "common.identifier.inner_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "common.identifier.leading_underscore": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Variable/Port Properties"
+        }
+      ]
+    },
+    "common.identifier.non_ascii_letters": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Only with the 'Allows extended identifiers' option.",
+      "src": [
+        {
+          "ref": "s4",
+          "loc": "Extended Identifiers as IEC 61131-3 Variable Names"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "variants": [
+        "default"
+      ],
+      "value": "fixed_limit",
+      "notes": "90 characters.",
+      "src": [
+        {
+          "ref": "s5",
+          "loc": "System Limits of PLCnext Engineer"
+        }
+      ]
+    },
+    "common.pragma.braces": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "{region} ... {endregion} in the text editor.",
+      "src": [
+        {
+          "ref": "s6",
+          "loc": "Region/endregion pragmas in the text editor"
+        }
+      ]
+    },
+    "common.pragma.unknown": {
+      "variants": [
+        "default"
+      ],
+      "status": "no",
+      "notes": "Rejected. Reported for pragmas in data type definitions.",
+      "src": [
+        {
+          "ref": "s7",
+          "loc": "Semantic Error (SEM1200)"
+        }
+      ]
+    }
+  }
+}

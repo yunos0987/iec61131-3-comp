@@ -1,0 +1,313 @@
+{
+  "product": "siemens-step7-tia",
+  "area": "config",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1500-cpus-s7-1500/organization-blocks-s7-1500/description-of-all-types-of-organization-blocks-s7-1500/cyclic-interrupt-obs-s7-1500",
+      "title": "Cyclic interrupt OBs - STEP 7 V21.1 online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1200-cpus-s7-1200/organization-blocks-s7-1200/organization-blocks-for-interrupt-driven-program-execution-s7-1200/cyclic-interrupt-obs-s7-1200",
+      "title": "Cyclic interrupt OBs - STEP 7 V21.1 online help"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1500-cpus-s7-1500/organization-blocks-s7-1500/description-of-all-types-of-organization-blocks-s7-1500/hardware-interrupt-obs-s7-1500",
+      "title": "Hardware interrupt OBs - STEP 7 V21.1 online help"
+    },
+    "s4": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1200-cpus-s7-1200/basics-of-program-execution-s7-1200/events-and-obs-s7-1200",
+      "title": "Events and OBs - STEP 7 V21.1 online help"
+    },
+    "s5": {
+      "type": "vendor_statement",
+      "url": "https://docs.tia.siemens.cloud/r/en-us/v21.1/functional-description-of-s7-1500-cpus-s7-1500/basics-of-program-execution-s7-1500/events-and-obs-s7-1500",
+      "title": "Events and OBs - STEP 7 V21.1 online help"
+    }
+  },
+  "statements": {
+    "config.task.periodic_task_any_form": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "With a cyclic interrupt OB.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "With a cyclic interrupt OB, from 1 ms to 60 s.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "config.task.event_task": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "With a hardware interrupt OB: the condition is an event of a module, such as a rising edge at an input.",
+        "src": [
+          {
+            "ref": "s3",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "With a hardware interrupt OB: the condition is an event of an input or a high-speed counter.",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "Events and OBs"
+          }
+        ]
+      }
+    ],
+    "config.task.execution_model": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "value": "priority_scheduled",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "OB priority and runtime characteristics"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "value": "priority_scheduled",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "OB priority and runtime behavior"
+          }
+        ]
+      }
+    ],
+    "config.task.priority_zero_highest": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "The other way round: 1 is the lowest priority and 26 the highest.",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "OB priority and runtime characteristics"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "no",
+        "notes": "The other way round: 1 is the lowest priority and 27 the highest.",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "OB priority and runtime behavior"
+          }
+        ]
+      }
+    ],
+    "config.task.preemptive": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "OB priority and runtime characteristics"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "When the OBs are set as interruptible, from firmware V4.0; the cyclic program can always be interrupted.",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "OB priority and runtime behavior"
+          }
+        ]
+      }
+    ],
+    "config.task.non_preemptive": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "no",
+        "notes": "An OB of higher priority interrupts the running one.",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "OB priority and runtime characteristics"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "partial",
+        "notes": "When the OBs are not set as interruptible; the cyclic program can always be interrupted.",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "OB priority and runtime behavior"
+          }
+        ]
+      }
+    ],
+    "config.task.interval_resolution": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "value": "finer_than_1ms",
+        "notes": "In steps of 1 us.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Description"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "value": "one_ms",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "config.task.max_tasks": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "value": "fixed_limit",
+        "notes": "Each kind of OB has its own limit, such as 20 cyclic interrupt OBs and 50 hardware interrupt OBs.",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "OB start events"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "value": "fixed_limit",
+        "notes": "Cyclic interrupt and time-delay interrupt OBs together are 4 at most.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "config.task.deadline_overrun": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "status": "yes",
+        "notes": "As a time error, which starts OB 80; without that OB it is ignored.",
+        "src": [
+          {
+            "ref": "s1",
+            "loc": "Call of error OBs in connection with cyclic interrupt OBs"
+          },
+          {
+            "ref": "s5",
+            "loc": "OB start events"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "status": "yes",
+        "notes": "As a time error, which starts OB 80.",
+        "src": [
+          {
+            "ref": "s2",
+            "loc": "Description"
+          }
+        ]
+      }
+    ],
+    "config.task.first_program": [
+      {
+        "variants": [
+          "s7-1500"
+        ],
+        "value": "priority",
+        "notes": "A larger number is a higher priority.",
+        "src": [
+          {
+            "ref": "s5",
+            "loc": "OB priority and runtime characteristics"
+          }
+        ]
+      },
+      {
+        "variants": [
+          "s7-1200"
+        ],
+        "value": "priority",
+        "notes": "A larger number is a higher priority.",
+        "src": [
+          {
+            "ref": "s4",
+            "loc": "OB priority and runtime behavior"
+          }
+        ]
+      }
+    ]
+  }
+}

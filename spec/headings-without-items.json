@@ -1,0 +1,14 @@
+{
+  "headings": [
+    {
+      "page": "index",
+      "key": "types.elementary",
+      "reason": "The heading lists all elementary data types; the items belong to the section of each type below it."
+    },
+    {
+      "page": "index",
+      "key": "operators.assignment_attempt",
+      "reason": "The items of the assignment attempt ?= belong to the assignment attempt section of the oo page; this heading has no table of its own."
+    }
+  ]
+}

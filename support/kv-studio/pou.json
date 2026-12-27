@@ -1,0 +1,837 @@
+{
+  "product": "kv-studio",
+  "area": "pou",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "title": "KV-X500シリーズ ユーザーズマニュアル (084914, 2045-1)"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "title": "KV STUDIO Ver.12 for KV-X500/X300 シリーズ ユーザーズマニュアル (084916, 2045-1)"
+    }
+  },
+  "statements": {
+    "pou.function_declaration.with_result_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "The return value has the name of the function.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションの戻り値（4-105）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_in_out_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Local variables of a function are initialized at every call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクション（4-103）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_input_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "pou.function_declaration.fb_instance_in_function_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A function cannot have local variables of a function block type.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（2種類, 4-97）"
+        },
+        {
+          "ref": "s2",
+          "loc": "付録 変換で発生するエラー（809）"
+        }
+      ]
+    },
+    "pou.function_call.formal_complete": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "pou.function_call.formal_partial": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（STの場合, 4-118）"
+        }
+      ]
+    },
+    "pou.function_call.formal_outputs_omitted": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "An output may be left out only when it has an initial value.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（STの場合, 4-118）"
+        }
+      ]
+    },
+    "pou.function_call.positional": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "pou.function_call.output_assign": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "pou.function_call.positional_incomplete_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Missing positional arguments are taken as omitted from the end.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（STの場合, 4-118）"
+        }
+      ]
+    },
+    "pou.function_block.instance_declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        }
+      ]
+    },
+    "pou.function_block.independent_instances": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.declaration_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（2種類, 4-97）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_in_out_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（2種類, 4-97）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクション（4-103）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_input_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_complete": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "pou.function_block_call.positional": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_partial": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（STの場合, 4-118）"
+        }
+      ]
+    },
+    "pou.function_block_call.formal_outputs_omitted": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（4-117）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（STの場合, 4-118）"
+        }
+      ]
+    },
+    "pou.function_block_call.output_assign": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（STでの呼び出し, 4-113）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_before_call": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.output_after_call": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.en_eno_member": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "partial",
+      "notes": "`inst.eno` can be read, but `inst.en` cannot be read or written from outside.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックのイネーブル入出力（4-101）"
+        }
+      ]
+    },
+    "pou.function_block_member_access.input_read_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Inputs can be read and written as instance name, dot and input name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロックインスタンス（4-100）"
+        }
+      ]
+    },
+    "pou.parameter_passing.by_value": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_writes_caller": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.parameter_passing.in_out_mechanism": {
+      "variants": [
+        "kv-x"
+      ],
+      "value": "reference",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクションブロック（2種類, 4-97）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクション（4-103）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクション（4-103）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_output_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_output_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（データ型・初期値, 4-108）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_temp_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables; the local variables of a function start anew at every call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクション（4-103）"
+        }
+      ]
+    },
+    "pou.function_declaration.temp_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables; the local variables of a function start anew at every call.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 ファンクション（4-103）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_temp_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.program.var_temp_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.program.var_temp_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There are only global and local variables.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.function_declaration.var_external_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no declaration for this: programs use a global variable by its name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.function_block_declaration.var_external_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no declaration for this: programs use a global variable by its name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.program.var_external_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "There is no declaration for this: programs use a global variable by its name.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        }
+      ]
+    },
+    "pou.program.var_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "pou.program.var_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数編集ウィンドウ, 4-26）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の注意事項・初期化, 4-33）"
+        }
+      ]
+    },
+    "pou.program.var_input_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.program.var_output_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.program.var_in_out_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.program.var_input_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.program.var_output_initial_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.program.var_input_at_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.program.var_output_at_any_form": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "A program (module) has local variables; arguments are for functions and function blocks.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-3 変数（変数の種類, 4-13）"
+        },
+        {
+          "ref": "s1",
+          "loc": "4-8 引数設定（引数名・引数タイプ, 4-107）"
+        }
+      ]
+    },
+    "pou.function_block_call.positional_incomplete_rejected": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "no",
+      "notes": "Missing positional arguments are taken as omitted from the end.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（STの場合, 4-118）"
+        }
+      ]
+    },
+    "pou.function_block_call.in_out_omitted": {
+      "variants": [
+        "kv-x"
+      ],
+      "status": "yes",
+      "notes": "Only inputs and outputs may be left out.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "4-8 引数の省略設定（4-117）"
+        },
+        {
+          "ref": "s2",
+          "loc": "付録 変換で発生するエラー（736）"
+        }
+      ]
+    }
+  }
+}

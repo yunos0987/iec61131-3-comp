@@ -1,0 +1,75 @@
+{
+  "product": "codesys",
+  "area": "expressions",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_operands_constant_integer.html",
+      "title": "Constant: Numeric - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_error_c0201.html",
+      "title": "Compiler Error C0201 - CODESYS online help V3.5.22.0, March 2026"
+    },
+    "s3": {
+      "type": "vendor_statement",
+      "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_reference_datatypes.html",
+      "title": "Data Types - CODESYS online help V3.5.22.0, March 2026"
+    }
+  },
+  "statements": {
+    "expressions.type_conversion.untyped_literal_type": {
+      "value": "integer_division",
+      "notes": "The help says number constants are integers, so 1/10 gives 0.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Constant: Numeric"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.in_out_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Compiler Error C0201"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_wchar": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char` and no `wchar`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.char_to_string": {
+      "status": "no",
+      "notes": "The list of standard data types has no `char`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Standard data type"
+        }
+      ]
+    },
+    "expressions.type_conversion.implicit.wchar_to_wstring": {
+      "status": "no",
+      "notes": "The list of standard data types has no `wchar`.",
+      "src": [
+        {
+          "ref": "s3",
+          "loc": "Standard data type"
+        }
+      ]
+    }
+  }
+}

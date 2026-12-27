@@ -1,0 +1,43 @@
+{
+  "product": "plcnext-engineer",
+  "area": "scope",
+  "sources": {
+    "s1": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SEM1238VariableNameIsAlreadyDefinedInThisScope.htm",
+      "title": "Semantic Error (SEM1238) - PLCnext Engineer online help"
+    },
+    "s2": {
+      "type": "vendor_statement",
+      "url": "https://engineer.plcnext.help/latest/SemError_1036.htm",
+      "title": "Semantic Error (SEM1036) - PLCnext Engineer online help"
+    }
+  },
+  "statements": {
+    "scope.name_conflict.method_var_same_name_rejected": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "notes": "Method variables are declared in the method's variables table.",
+      "src": [
+        {
+          "ref": "s1",
+          "loc": "Semantic Error (SEM1238)"
+        }
+      ]
+    },
+    "scope.identifier.local_scope": {
+      "variants": [
+        "default"
+      ],
+      "status": "yes",
+      "src": [
+        {
+          "ref": "s2",
+          "loc": "Semantic Error (SEM1036)"
+        }
+      ]
+    }
+  }
+}
