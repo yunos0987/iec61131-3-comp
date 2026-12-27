@@ -166,7 +166,11 @@ class RealOutputTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.fake = FakeGitHub()
-        cls.fake.set_main(read_dir(helpers.REPO))
+        main = cls.fake.set_main(read_dir(helpers.REPO))
+        # the commit policy/review.json names, here with the files of the default branch
+        cls.reviewed = helpers.load(os.path.join(helpers.REPO, "policy", "review.json"))["reviewed_through"]
+        if cls.reviewed is not None:
+            cls.fake.commits[cls.reviewed] = dict(cls.fake.commits[main], parents=[])
         cls.scratch = helpers.new_tmp()
         cls.out = io.StringIO()
         cls.gh = GitHub(cls.fake, "OWNER/REPO", execute=True, out=cls.out)
@@ -191,9 +195,9 @@ class RealOutputTest(unittest.TestCase):
         trees = [c for c in self.calls if c[1] == TREES]
         self.assertEqual(len(trees), len(chunks) + 1)               # the content chunks and the manifest's tree
         self.assertLessEqual(len(chunks), 6)
-        # the whole publish: 19 with 6 content chunks (one more tree request per further chunk; docs/operations.md
-        # chapter 1 gives this number)
-        self.assertEqual(len(self.calls), 19)
+        # the whole publish: 21 with 6 content chunks (one more tree request per further chunk; docs/operations.md
+        # chapter 1 gives this number), two of them for the reviewed commit and its tree
+        self.assertEqual(len(self.calls), 21 if self.reviewed is not None else 19)
 
     def test_tree_is_the_tree_of_the_files_on_disk(self):
         dist = self.fake.refs["dist"]

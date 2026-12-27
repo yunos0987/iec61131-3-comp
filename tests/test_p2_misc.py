@@ -1045,6 +1045,32 @@ class PublishTest(unittest.TestCase):
         self.assertEqual(fake.commits[c3]["parents"], [c2])
         self.assertEqual(fake.tree_files(c3)["v1/manifest.json"], files2["v1/manifest.json"])
 
+    def test_reviewed_commit_is_read_and_only_later_changes_are_unreviewed(self):
+        """policy/review.json names a commit of the default branch: its statements are published as reviewed, a
+        statement changed after it as unreviewed."""
+        fake = self.s.fake
+        first = fake.refs["main"]
+
+        def counts():
+            out = json.loads(fake.tree_files(fake.refs["dist"])["v1/overview.json"])
+            return {p["id"]: p["unreviewed_statements"] for p in out["products"]}
+        self.assertEqual(automation.publish(self.s.ctx()), "published")
+        before = counts()
+        self.assertGreater(before["demo-alpha"], 1)      # no reviewed commit yet: every statement is unreviewed
+        files = fake.tree_files(first)
+        files["policy/review.json"] = jbytes({"reviewed_through": first})
+        fake.set_main(files)
+        self.assertEqual(automation.publish(self.s.ctx()), "published")
+        self.assertEqual(set(counts().values()), {0})
+        doc = json.loads(files[ALPHA])
+        doc["statements"]["alpha.lit.one"]["notes"] = "new note"
+        files[ALPHA] = jbytes(doc)
+        fake.set_main(files)
+        self.assertEqual(automation.publish(self.s.ctx()), "published")
+        after = counts()
+        self.assertEqual(after.pop("demo-alpha"), 1)
+        self.assertEqual(set(after.values()), {0})
+
     def test_s09_older_source_commit_is_a_no_op(self):
         fake = self.s.fake
         old_main = fake.refs["main"]

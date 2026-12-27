@@ -37,7 +37,8 @@ def materialize(base="valid", outside_tests=False):
     The copy of policy/automerge.json gets "enabled": true, whatever the repository has: the judgment tests
     describe the behaviour with automatic merging switched on. Tests of the switched-off state set it to false
     themselves (tests/test_automerge_switch.py). It also gets the repository name of the fake GitHub
-    (tests/fakegh.py)."""
+    (tests/fakegh.py). The copy of policy/review.json names no commit: the fake GitHub does not hold the one of
+    the repository."""
     tmp = new_tmp(outside_tests)
     tree = os.path.join(tmp, "tree")
     shutil.copytree(os.path.join(FIXTURES, base), tree)
@@ -51,6 +52,8 @@ def materialize(base="valid", outside_tests=False):
             if name == "automerge.json":
                 enable_automerge(tree)
                 name_test_repository(tree)
+            elif name == "review.json":
+                save(os.path.join(pdir, name), {"reviewed_through": None})
     return tree
 
 
