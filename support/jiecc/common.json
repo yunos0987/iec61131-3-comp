@@ -7,6 +7,9 @@
       "version_tested": "9.16.0",
       "url": "https://www.graviness.com/iec_61131-3/jiecc.html",
       "method": "One ST file per item, run with Jiecc 9.16.0 as a user would: `jiecc -c` and --run, which call the preprocessor jiepp. Comments, names and pragmas were judged from the printed values, the warnings and errors, and the XML that -c wrote."
+    },
+    "s2": {
+      "type": "experience"
     }
   },
   "statements": {
@@ -400,6 +403,15 @@
         {
           "ref": "s1",
           "loc": "conditional_defined_name.st"
+        }
+      ]
+    },
+    "common.identifier.max_length": {
+      "status": "yes",
+      "value": "上限なし",
+      "src": [
+        {
+          "ref": "s2"
         }
       ]
     }
