@@ -1,6 +1,6 @@
 {
   "$comment": "Rules 1 to 12 of the contributing guide as data. enabled false: submissions that pass the cheap checks of rule 1 are held (halted-switch, rule 3), nothing merges (chapter 4 of the operations document). classes: what each path class does after the checks (protected is always owner-review). product_changes, unfavourable_weaker_source: the switches of chapter 6 of the operations document (auto: merge, listed for review; hold: wait for owner). Day boundary: UTC.",
-  "enabled": false,
+  "enabled": true,
   "repository": {
     "full_name": "yunos0987/iec61131-3-comp",
     "default_branch": "main",
