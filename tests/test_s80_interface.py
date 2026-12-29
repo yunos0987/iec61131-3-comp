@@ -172,7 +172,7 @@ class FormTest(InterfaceTestBase):
 class PrefillTest(unittest.TestCase):
     def test_a_link_of_the_site_may_fill_the_field(self):
         data = forms.form_fields_json([])
-        self.assertEqual(data["prefill"]["support"], ["product", "item", "interface"])
+        self.assertEqual(data["prefill"]["support"], ["product", "item", "value", "interface"])
         self.assertLessEqual(set(data["prefill"]["support"]), set(data["forms"]["support"]["fields"]))
 
 
