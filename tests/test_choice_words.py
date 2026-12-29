@@ -94,7 +94,8 @@ class FormTest(WordsTestBase):
         self.assertEqual(self.form(item="alpha.lit.one", status="yes")["statements"]["alpha.lit.one"]["status"], "yes")
 
     def test_other_text_is_refused_by_name(self):
-        for text in ("無制限", "255", "上限", "上限 0", "上限の数がある（0）", "上限の数がある（多い）", "yes"):
+        for text in ("無制限", "255", "上限", "上限 0", "上限の数がある（0）", "上限の数がある（多い）", "yes",
+                     "上限 256 3", "上限 1 000", "上限 1,000", "上限 １ 2", "上限の数がある（1 000）"):
             self.assertEqual(self.refused(text), [("value-not-in-choices", "value")], text)
         self.assertEqual(self.refused("上限 256", "alpha.lit.range"), [("limit-on-range-item", "value")])
         # an item without the choice fixed_limit knows no limit
@@ -124,6 +125,19 @@ class LinesTest(WordsTestBase):
         self.assertEqual(self.one("alpha.lit.max_len 無制限 p. 12"), [(1, "value-not-in-choices")])
         self.assertEqual(self.one("alpha.lit.max_len fixed upper limit 256"), [(1, "line-limit-in-location")])
         self.assertEqual(self.one("alpha.lit.range 上限 256"), [(1, "limit-on-range-item")])
+
+    def test_two_numbers_are_never_read_as_one(self):
+        for text in ("上限 256 3", "limit 256 12", "上限 １ 2", "上限 256 ３", "上限 1 000", "上限 256 8.2", "上限256 3",
+                     "上限の数がある（256） 3"):
+            self.assertEqual(self.one("alpha.lit.max_len " + text), [(1, "line-limit-in-location")], text)
+        for text in ("上限 1,000", "上限 2 5 6"):
+            self.assertIn(self.one("alpha.lit.max_len " + text),
+                          ([(1, "value-not-in-choices")], [(1, "line-limit-in-location")]), text)
+        # a column of its own is the location, and so are words that do not start with a number
+        self.assertEqual(self.one("alpha.lit.max_len\t上限 256\t3"), ("fixed_limit", 256, "3"))
+        self.assertEqual(self.one("alpha.lit.max_len\t上限 256 3"), [(1, "value-not-in-choices")])
+        self.assertEqual(self.one("alpha.lit.max_len 上限 256 p. 3"), ("fixed_limit", 256, "p. 3"))
+        self.assertEqual(self.one("alpha.lit.max_len fixed_limit=256 3"), ("fixed_limit", 256, "3"))
 
     def test_the_longest_label_is_the_answer(self):
         item = {"choices": ["error", "late"], "choice_labels_en": {"error": "error when compiled",

@@ -204,15 +204,17 @@ def parse(text):
 
 
 def _plain(text):
-    """text for a comparison: full-width forms as ASCII, no spaces, no difference of case."""
-    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text)).casefold()
+    """text for a comparison: full-width forms as ASCII, no difference of case, and no spaces except between two
+    digits (two numbers are never read as one)."""
+    text = " ".join(unicodedata.normalize("NFKC", text).split())
+    return re.sub(r"(?<![0-9]) | (?![0-9])", "", text).casefold()
 
 
 def choice_in_words(item, text):
     """(choice, number of the limit or None) when text is what the site shows for a choice of the item: its label
     in Japanese or English, with or without the brackets at its end ("上限なし（メモリしだい）", "上限なし"), and for
-    fixed_limit also with the number ("上限 256", "上限の数がある（256）"). Spaces, case and full-width forms do not
-    count. None when it is no such text, or when it fits more than one choice."""
+    fixed_limit also with the number ("上限 256", "上限の数がある（256）"). Spaces (but not between two digits), case and
+    full-width forms do not count. None when it is no such text, or when it fits more than one choice."""
     from .build import OTHER_CHOICE_TEXT
     choices = item.get("choices") or []
     words = {}
@@ -331,6 +333,10 @@ def resolve(tree, product, lines):
                 in_words = _line_in_words(tree.items[target_key], ln)
                 if in_words:
                     value, limit = in_words[:2]
+                    if limit is not None and not ln.tabs and _LIMIT_IN_LOC_RE.fullmatch(in_words[2]):
+                        # 上限 1 000, 上限 256 3: the second number may belong to the limit
+                        left.append(LeftOut(ln.number, "line-limit-in-location"))
+                        continue
                     ln = replace(ln, loc=in_words[2])
                 elif value not in choices and LIMIT_CHOICE in choices and value.startswith(LIMIT_CHOICE + "="):
                     # the number of the limit (module docstring); before, refused as value-not-in-choices
