@@ -137,6 +137,9 @@ class IntakeRejectionTest(Base):
                                                              value="fixed_limit=lots")),
             "limit-on-range-item": forms.render_body(sup, support(item="alpha.lit.range", status="",
                                                                   value="fixed_limit=255")),
+            # neither the name of a choice nor what the site shows for one
+            "value-not-in-choices": forms.render_body(sup, support(item="alpha.lit.max_len", status="",
+                                                                   value="無制限")),
             # an interface alone, for an item this product has no answer to
             "interface-without-answer": forms.render_body(sup, support(item="alpha.lit.max_len", status="", value="",
                                                                        notes="", interface="f(x: int): int")),

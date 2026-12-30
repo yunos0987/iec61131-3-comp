@@ -144,7 +144,7 @@ def answers_intro():
     en = ["One answer per line, in this form: `key answer [location] [| note]` (the parts in [ ] may be left out).", "",
           "- key: an item id (shown in the details of each table row).",
           "- answer: `yes`, `partial` or `no` (items with a status); for a behaviour item one of its "
-          "choices, or `-` for no value (then the note is required).",
+          "choices (its name or the words that the table shows), or `-` for no value (then the note is required).",
           "- Between the columns: a TAB (as a spreadsheet pastes them: key, answer, location, note; more cells are "
           "ignored) or spaces (the words after the answer are the location, the text after `|` is the note).",
           "- `partial`, and `no` on an item marked `restriction`, need a note; a line without it is left out. Lines "
@@ -164,8 +164,8 @@ def answers_intro():
           "", "Examples (the second one with TABs; the last answer has two sources):", ""] + examples
     ja = ["1 行に 1 項目ずつ、次の形で書きます: `キー 回答 [位置] [| 注記]`（[ ] の部分は省けます）。", "",
           "- キー: 項目 id（表の欄か項目名を押すと開く詳細の「項目 ID」に出ています）",
-          "- 回答: `yes`・`partial`・`no`（機能の項目）。挙動の項目では選択肢のどれかを書きます。値を書かない"
-          "ときは `-` と書き、注記を必ず付けます",
+          "- 回答: `yes`・`partial`・`no`（機能の項目）。挙動の項目では選択肢のどれかを、名前か表に出ている"
+          "言葉で書きます。値を書かないときは `-` と書き、注記を必ず付けます",
           "- 列の区切り: TAB か空白。表計算ソフトから貼り付けると TAB 区切りになります（キー・回答・位置・注記の順。5 列目"
           "以降は読みません）。空白で区切ったときは、回答の後の語を位置、`|` の後を注記として読みます",
           "- `partial` と、`restriction` の印のある項目の `no` には注記が必要です。注記のない行は取り込みません。"
@@ -210,7 +210,8 @@ R = {n: code(n) for n in ["form-unknown", "form-heading-in-value", "form-unexpec
                           "form-value-too-long", "form-consent-missing", "form-bad-value",
                           "form-unknown-product", "form-unknown-item",
                           "form-unknown-area", "form-product-exists", "form-no-usable-line", "form-lines-too-long",
-                          "form-bad-limit", "limit-on-range-item", "interface-without-answer"]}
+                          "form-bad-limit", "limit-on-range-item", "interface-without-answer",
+                          "value-not-in-choices"]}
 
 
 class FormError(Exception):
@@ -319,14 +320,15 @@ def definitions(product_ids, pages=None):
              _f("input", "variants", "Variants / 派生", variants_desc),
              _f("dropdown", "status", "Status (feature items) / 対応状況（機能の項目）",
                 _desc(("Required for feature items (status-required), except when you only add an interface to an "
-                       "answer that exists. Leave empty for behaviour items (status-on-behavior).",
+                       "answer that exists. Behaviour items have no status: a choice made here is not used for them.",
                        "機能の項目では必ず選びます。選ばないと検査でエラー（status-required）になります。ただし、前からある回答にインタフェースだけを足すときは空欄のままにします。yes は対応、"
-                       "partial は一部対応、no は非対応として表に出ます。挙動の項目では空欄のままにします"
-                       "（選ぶと status-on-behavior になります）。")), False, STATUSES),
+                       "partial は一部対応、no は非対応として表に出ます。挙動の項目に対応状況は"
+                       "ありません。選んでも使いません。")), False, STATUSES),
              _f("input", "value", "Value (behaviour items) / 値（挙動の項目）",
-                _desc(("One of the item's choices when it has them. With the choice fixed_limit, the number of the "
-                       "limit may follow: fixed_limit=255.",
-                       "項目に選択肢（詳細の「値の選択肢」）があれば、そのどれかを書きます。fixed_limit を選ぶときは、"
+                _desc(("One of the item's choices when it has them, by its name or in the words that the table shows. "
+                       "With the choice fixed_limit, the number of the limit may follow: fixed_limit=255.",
+                       "項目に選択肢（詳細の「値の選択肢」）があれば、そのどれかを書きます。表に出ている言葉（「上限なし」など）でも、"
+                       "その横の名前（no_fixed_limit など）でも構いません。fixed_limit を選ぶときは、"
                        "上限の数を fixed_limit=255 のように続けて書けます。"),
                       most="value")),
              _f("input", "version_added", "Version added / 対応したバージョン", _VERSION_REF_DESC),
@@ -580,7 +582,7 @@ def form_fields_json(product_ids):
     answers = [f for f in definitions(product_ids) if f["name"] == ANSWERS_FORM][0]
     source_ids = [f["id"] for f in answers["fields"] if f["id"] in SOURCE_FIELD_IDS]
     return {"format_version": 1, "forms": out, "lines_field": ANSWERS_LINES_FIELD,
-            "prefill": {"support": ["product", "item", "interface"],
+            "prefill": {"support": ["product", "item", "value", "interface"],
                         ANSWERS_FORM: ["product"] + source_ids + [ANSWERS_LINES_FIELD],
                         "product": ["product"], "host": ["product"], PAGE_FORM: ["page", "section"],
                         ARTICLE_FORM: [ARTICLE_PAGE_FIELD]}}
@@ -776,30 +778,40 @@ def _source_from(values):
     return s
 
 
-def _entry_from(values, with_value, choices=None, limit_range=False):
-    """The entry of a support form. choices: the item's choices; on an item whose choices hold fixed_limit
-    the value fixed_limit=255 gives value fixed_limit and limit 255, as in a line (tools/compat/lines.py);
-    another text after = is refused with form-bad-limit, a number on an item marked limit_range (limit_range)
-    with limit-on-range-item."""
-    from .lines import LIMIT_CHOICE, LIMIT_RE
+def _entry_from(values, item):
+    """The entry of a support form for an item. On a behaviour item a chosen status is left out (such an item has
+    none), and the value is one of the choices, by its name or in the words that the site shows for it
+    (lines.choice_in_words); another text is refused with value-not-in-choices. On an item whose choices hold
+    fixed_limit the value fixed_limit=255 gives value fixed_limit and limit 255, as in a line (tools/compat/lines.py);
+    another text after = is refused with form-bad-limit, a number on an item marked limit_range with
+    limit-on-range-item."""
+    from .lines import LIMIT_CHOICE, LIMIT_RE, choice_in_words
     e = {}
+    choices = item.get("choices") or []
     variants = _csv(values.get("variants", ""))
     for v in variants:
         _need(VARIANT_RE.fullmatch(v), "form-bad-value", "variants")
     if variants:
         e["variants"] = variants
-    if values.get("status"):
+    if values.get("status") and item.get("kind") != "behavior":
         e["status"] = values["status"]
-    if with_value and values.get("value"):
+    if values.get("value"):
         value = values["value"]
         low = value.lower()
-        if choices and LIMIT_CHOICE in choices and value not in choices and low.startswith(LIMIT_CHOICE + "="):
+        if LIMIT_CHOICE in choices and value not in choices and low.startswith(LIMIT_CHOICE + "="):
             number = low[len(LIMIT_CHOICE) + 1:]
             _need(not number or (LIMIT_RE.fullmatch(number) and int(number) >= 1), "form-bad-limit", "value")
-            _need(not number or not limit_range, "limit-on-range-item", "value")
+            _need(not number or not item.get("limit_range"), "limit-on-range-item", "value")
             e["value"] = LIMIT_CHOICE
             if number:
                 e["limit"] = int(number)
+        elif choices:
+            found = (low, None) if low in choices else choice_in_words(item, value)
+            _need(found is not None, "value-not-in-choices", "value")
+            _need(found[1] is None or not item.get("limit_range"), "limit-on-range-item", "value")
+            e["value"] = found[0]
+            if found[1] is not None:
+                e["limit"] = found[1]
         else:
             e["value"] = value
     for k in ("version_added", "version_removed"):
@@ -965,13 +977,13 @@ def add_interface(doc, key_field, key, entry, sources, all_variants):
     return hit
 
 
-def _statement_change(tree, values, rel, key_field, key, with_value, choices=None, limit_range=False):
+def _statement_change(tree, values, rel, key_field, key, item):
     pid = values["product"]
     if statement_file(rel) is None:
         raise FormError([(R["form-bad-value"], "product")])
     product = _load(tree, "products/%s.json" % pid)
     doc = _load(tree, rel) or empty_statement_doc(rel)
-    entry = _entry_from(values, with_value, choices, limit_range)
+    entry = _entry_from(values, item)
     variants = [v["id"] for v in product["variants"]]
     if interface_only(entry):
         _need(add_interface(doc, key_field, key, entry, [(_source_from(values), values.get("source_location"))], variants),
@@ -1030,8 +1042,7 @@ def build_change(tree, form, values, report=None):
                 break
         _need(area is not None, "form-unknown-item", "item")
         rel = "support/%s/%s.json" % (pid, area)
-        return _statement_change(tree, values, rel, "statements", iid, True, choices=item.get("choices"),
-                                 limit_range=bool(item.get("limit_range")))
+        return _statement_change(tree, values, rel, "statements", iid, item)
     if name == "product":
         rel = "products/%s.json" % pid
         doc = _load(tree, rel)

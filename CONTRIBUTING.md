@@ -94,7 +94,9 @@ of a section of the article pages. A statement says whether one product supports
   for example "accepted, the value is read" or "a warning only" (`status-no-without-notes`). Your answer
   is kept, but these items do not count: the state of a row comes from the other items of the row, the
   ✓◐✗? counts and the totals of a product leave them out, and the site does not show them in the tables.
-- Behaviour items take `value` (one of the item's `choices`) and/or `notes` instead of `status`. When
+- Behaviour items take `value` (one of the item's `choices`) and/or `notes` instead of `status`. In the
+  forms a choice may also be written in the words that the site shows for it ("no fixed limit", 「上限なし」),
+  and a status chosen for such an item is not used; in the files write the name (`no_fixed_limit`). When
   no choice fits, write `other` (when the item lists it; it is accepted without `notes`, and the maker's
   specification goes into `notes` when you know it), or leave `value` out and say it in `notes`. When
   the item lists `conforming` choices, the page marks a value outside that list as not conforming.
@@ -212,8 +214,8 @@ Products are listed by their short name in alphabetical order; the order says no
 `<key> <answer> [location] [| note]`:
 
 - key: an item id;
-- answer: `yes`, `partial` or `no`; for a behaviour item one of its choices, or `-` for no value (then a
-  note is required); `partial` needs a note; on an item with the choice `fixed_limit` the number of the
+- answer: `yes`, `partial` or `no`; for a behaviour item one of its choices (its name or the words that
+  the site shows for it), or `-` for no value (then a note is required); `partial` needs a note; on an item with the choice `fixed_limit` the number of the
   limit may follow: `fixed_limit=255` (`fixed_limit` alone when you do not know it);
 - interface (optional): a line `<key> interface <declaration> [| location]` adds the declaration of a function or
   function block to the answer of the item, in this submission or given before, for example
@@ -738,6 +740,8 @@ Codes of the owner's tools (build, publishing, configuration) are explained in
 `status`（`yes` / `partial`（`notes` 必須）/ `no`）で書きます。記述がないことが「不明」を表すので、
 「不明」と書く記述は作りません。
 挙動の項目は `value`（項目の `choices` のどれか）や `notes` で書きます。
+フォームでは、選択肢を表に出ている言葉（「上限なし」など）で書いても構いません。挙動の項目で選んだ対応状況は
+使いません。ファイルには選択肢の名前（`no_fixed_limit` など）を書きます。
 合う選択肢がないときは、`other`（項目にあれば）を書きます。`other` は `notes` がなくても受け付け、メーカーの仕様が分かれば `notes` に書きます。`value` を書かない場合は、`notes` にそのことを書きます。
 判定の基準は [docs/judging.md](docs/judging.md) にあります。
 
@@ -861,7 +865,7 @@ git なしで送るとき: フォーム「まとめて回答」に、製品 1 �
 `<キー> <回答> [位置] [| 注記]` を書きます。
 
 - キー: 項目 id
-- 回答: `yes`・`partial`・`no`。挙動の項目では選択肢のどれか、値を書かないときは `-`（そのときは注記が必須）。
+- 回答: `yes`・`partial`・`no`。挙動の項目では選択肢のどれか（名前か、表に出ている言葉）、値を書かないときは `-`（そのときは注記が必須）。
   `partial` には注記が必要です。選択肢に `fixed_limit` のある項目では、上限の数を続けて `fixed_limit=255` と
   書けます（数が分からなければ `fixed_limit` だけ）
 - インタフェース（任意）: `<キー> interface <宣言> [| 位置]` の行は、その項目の回答（同じ投稿のものでも、前からあるもの

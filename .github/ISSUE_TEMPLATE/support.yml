@@ -32,7 +32,7 @@ body:
     id: status
     attributes:
       label: "Status (feature items) / 対応状況（機能の項目）"
-      description: "Required for feature items (status-required), except when you only add an interface to an answer that exists. Leave empty for behaviour items (status-on-behavior). / 機能の項目では必ず選びます。選ばないと検査でエラー（status-required）になります。ただし、前からある回答にインタフェースだけを足すときは空欄のままにします。yes は対応、partial は一部対応、no は非対応として表に出ます。挙動の項目では空欄のままにします（選ぶと status-on-behavior になります）。"
+      description: "Required for feature items (status-required), except when you only add an interface to an answer that exists. Behaviour items have no status: a choice made here is not used for them. / 機能の項目では必ず選びます。選ばないと検査でエラー（status-required）になります。ただし、前からある回答にインタフェースだけを足すときは空欄のままにします。yes は対応、partial は一部対応、no は非対応として表に出ます。挙動の項目に対応状況はありません。選んでも使いません。"
       options:
         - "yes"
         - "partial"
@@ -43,7 +43,7 @@ body:
     id: value
     attributes:
       label: "Value (behaviour items) / 値（挙動の項目）"
-      description: "One of the item's choices when it has them. With the choice fixed_limit, the number of the limit may follow: fixed_limit=255. At most 60 characters. / 項目に選択肢（詳細の「値の選択肢」）があれば、そのどれかを書きます。fixed_limit を選ぶときは、上限の数を fixed_limit=255 のように続けて書けます。60 文字まで。"
+      description: "One of the item's choices when it has them, by its name or in the words that the table shows. With the choice fixed_limit, the number of the limit may follow: fixed_limit=255. At most 60 characters. / 項目に選択肢（詳細の「値の選択肢」）があれば、そのどれかを書きます。表に出ている言葉（「上限なし」など）でも、その横の名前（no_fixed_limit など）でも構いません。fixed_limit を選ぶときは、上限の数を fixed_limit=255 のように続けて書けます。60 文字まで。"
     validations:
       required: false
   - type: input

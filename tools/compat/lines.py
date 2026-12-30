@@ -5,7 +5,8 @@ compat.py from-tsv (a filled tab-separated template). One answer per line:
 
 key: an item id (statements.if.elsif); any other key is left out (line-unknown-key). answer: yes, partial or
 no for a feature item; for a behaviour item one of its choices (or any value when it has none), or - for "no
-value, see the note". Columns are separated by a TAB (a
+value, see the note". A choice may be written in the words that the site shows for it instead of its name
+(choice_in_words). Columns are separated by a TAB (a
 line pasted from a spreadsheet: key, answer, location, note; cells after the fourth are ignored, the template
 puts the item's title and criterion there) or, in a line without a TAB, by spaces: the first word is the key,
 the second the answer, the rest up to "|" the location, the text after "|" the note. Empty lines, lines that
@@ -60,6 +61,7 @@ import json
 import os
 import re
 import tempfile
+import unicodedata
 from dataclasses import dataclass, field, replace
 
 STATUSES = ("yes", "partial", "no")
@@ -81,6 +83,13 @@ _LIMIT_IN_LOC_RE = re.compile("(?:[=:]|[0-9０-９]|\\([0-9０-９]).*")
 # The word in the place of the answer that marks an interface line (compared in lower case; no item has a choice
 # of this name: tests/test_s80_interface.py).
 INTERFACE_MARK = "interface"
+# The most words of a choice's label that a line without a TAB is searched for (tests/test_choice_words.py compares
+# it with the labels of the repository).
+LABEL_WORDS_MAX = 16
+# What the site shows for a limit besides the label: "上限 256" / "limit 256" in a table cell, and the label with the
+# number, or with the remark that none is given, in brackets in the details (compat.js limit_short, limitText).
+_LIMIT_CELL_RE = re.compile(r"(?:上限|limit)([0-9]{1,%d})" % LIMIT_DIGITS_MAX)
+_LIMIT_LABEL_RE = re.compile(r"(.+)\((?:([0-9]{1,%d})|数の記入なし|nonumbergiven)\)" % LIMIT_DIGITS_MAX)
 _URL_START_RE = re.compile(r"https?://\S*", re.IGNORECASE)      # a word that starts an address (fullmatch)
 
 
@@ -105,6 +114,7 @@ class Line:
     sources: list = field(default_factory=list)
     # a source line that is left out (its reason code); such a Line has no key and no answer
     refused: str = ""
+    tabs: bool = False           # the columns are separated by TABs
 
 
 @dataclass
@@ -170,7 +180,8 @@ def parse(text):
             continue
         # TAB columns only when the first cell is one word (a key never holds a space): a line typed with spaces
         # that ends in a stray TAB is read by its spaces
-        if "\t" in raw and len(raw.split("\t")[0].split()) == 1:
+        tabs = "\t" in raw and len(raw.split("\t")[0].split()) == 1
+        if tabs:
             cells = [c.strip() for c in raw.split("\t")] + ["", "", "", ""]
             key, answer, loc, note = cells[0], cells[1], cells[2], cells[3]
             if not note and "|" in loc:
@@ -188,8 +199,56 @@ def parse(text):
             skipped += 1
             continue
         group_open = False
-        out.append(Line(i, key, answer, " ".join(loc.split()), note, list(current)))
+        out.append(Line(i, key, answer, " ".join(loc.split()), note, list(current), tabs=tabs))
     return out, skipped
+
+
+def _plain(text):
+    """text for a comparison: full-width forms as ASCII, no difference of case, and no spaces except between two
+    digits (two numbers are never read as one)."""
+    text = " ".join(unicodedata.normalize("NFKC", text).split())
+    return re.sub(r"(?<![0-9]) | (?![0-9])", "", text).casefold()
+
+
+def choice_in_words(item, text):
+    """(choice, number of the limit or None) when text is what the site shows for a choice of the item: its label
+    in Japanese or English, with or without the brackets at its end ("上限なし（メモリしだい）", "上限なし"), and for
+    fixed_limit also with the number ("上限 256", "上限の数がある（256）"). Spaces (but not between two digits), case and
+    full-width forms do not count. None when it is no such text, or when it fits more than one choice."""
+    from .build import OTHER_CHOICE_TEXT
+    choices = item.get("choices") or []
+    words = {}
+    for fld, other in OTHER_CHOICE_TEXT.items():
+        labels = dict(item.get(fld) or {})
+        if "other" in choices:
+            labels["other"] = other
+        for choice, label in labels.items():
+            label = _plain(label)
+            for form in (label, re.sub(r"(?<=.)\([^()]*\)$", "", label)):
+                words.setdefault(form, set()).add(choice)
+    text = _plain(text)
+    found, number = words.get(text), None
+    if found is None and LIMIT_CHOICE in choices:
+        cell, label = _LIMIT_CELL_RE.fullmatch(text), _LIMIT_LABEL_RE.fullmatch(text)
+        if cell or (label and words.get(label.group(1)) == {LIMIT_CHOICE}):
+            digits = cell.group(1) if cell else label.group(2)
+            number = int(digits) if digits else None
+            found = {LIMIT_CHOICE} if number != 0 else None
+    return (min(found), number) if found and len(found) == 1 else None
+
+
+def _line_in_words(item, ln):
+    """(choice, number or None, location) when the answer of a line is a choice in the words of the site, else None.
+    Without TABs a label may be more than one word: the longest run of words that is one is the answer and the rest
+    is the location."""
+    words = [ln.answer] if ln.tabs else [ln.answer] + ln.loc.split()
+    for n in range(min(len(words), LABEL_WORDS_MAX), 0, -1):
+        if n == 1 and words[0].lower() in item["choices"]:
+            return None                      # the name of a choice
+        found = choice_in_words(item, " ".join(words[:n]))
+        if found:
+            return found + (ln.loc if ln.tabs else " ".join(words[n:]),)
+    return None
 
 
 class Target:
@@ -271,7 +330,15 @@ def resolve(tree, product, lines):
                     continue
             elif choices:
                 value = answer if answer in choices else answer.lower()
-                if value not in choices and LIMIT_CHOICE in choices and value.startswith(LIMIT_CHOICE + "="):
+                in_words = _line_in_words(tree.items[target_key], ln)
+                if in_words:
+                    value, limit = in_words[:2]
+                    if limit is not None and not ln.tabs and _LIMIT_IN_LOC_RE.fullmatch(in_words[2]):
+                        # 上限 1 000, 上限 256 3: the second number may belong to the limit
+                        left.append(LeftOut(ln.number, "line-limit-in-location"))
+                        continue
+                    ln = replace(ln, loc=in_words[2])
+                elif value not in choices and LIMIT_CHOICE in choices and value.startswith(LIMIT_CHOICE + "="):
                     # the number of the limit (module docstring); before, refused as value-not-in-choices
                     number = value[len(LIMIT_CHOICE) + 1:]
                     if number and (not LIMIT_RE.fullmatch(number) or int(number) < 1):
@@ -279,12 +346,12 @@ def resolve(tree, product, lines):
                         continue
                     value = LIMIT_CHOICE
                     limit = int(number) if number else None
-                    if limit is not None and tree.items[target_key].get("limit_range"):
-                        # the limit of this item is a range of two numbers: it goes into the note
-                        left.append(LeftOut(ln.number, "limit-on-range-item"))
-                        continue
                 else:
                     limit = None
+                if limit is not None and tree.items[target_key].get("limit_range"):
+                    # the limit of this item is a range of two numbers: it goes into the note
+                    left.append(LeftOut(ln.number, "limit-on-range-item"))
+                    continue
                 if value not in choices:
                     left.append(LeftOut(ln.number, "value-not-in-choices"))
                     continue
