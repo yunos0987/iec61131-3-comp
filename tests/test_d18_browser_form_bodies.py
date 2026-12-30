@@ -3,8 +3,10 @@
 A form Issue submitted through GitHub's web form was measured to differ from the body that render_body() builds
 for the tests in two ways: the ticked check box is written with a lower-case x ("- [x] ..."), and the body has
 no final newline. Bodies sent with CR LF line ends (for example through the API from Windows) are the third
-form. For every form, parse_body() must return the same form and the same answers for each of these bodies as
-for the tool-built body, and the answers must be the ones that were filled in.
+form. A dropdown left unanswered is written as "None", not as "_No response_" (measured on a submission of
+2026-12-30 that was refused with form-bad-choice for it). For every form, parse_body() must return the same form
+and the same answers for each of these bodies as for the tool-built body, and the answers must be the ones that
+were filled in.
 """
 
 import unittest
@@ -29,7 +31,7 @@ def _answers(form):
 
 
 def _required_only(form):
-    """Only the required fields answered; the others are written as _No response_ (empty)."""
+    """Only the required fields answered; the others are written as empty (_No response_, None)."""
     full = _answers(form)
     return {f["id"]: full[f["id"]] for f in form["fields"] if f["required"]}
 
@@ -83,6 +85,31 @@ class BrowserBodyTest(unittest.TestCase):
         crlf = _browser_variants(body)["lower-case x, no final newline, CR LF"]
         self.assertEqual(crlf.count("\r\n"), body.rstrip("\n").count("\n"))
         self.assertNotIn("\n", crlf.replace("\r\n", ""))
+
+    def test_a_dropdown_left_unanswered(self):
+        optional = [(f["name"], x["id"]) for f in self.forms for x in f["fields"]
+                    if x["type"] == "dropdown" and not x["required"]]
+        self.assertEqual(optional, [("support", "status")])
+        for form in self.forms:
+            for f in form["fields"]:
+                if f["type"] != "dropdown":
+                    continue
+                self.assertNotIn("None", f["options"])
+                answers = _answers(form)
+                answers[f["id"]] = ""
+                body = forms.render_body(form, answers)
+                self.assertEqual(body.count("### %s\n\nNone\n" % f["label"]), 1)
+                for text in (body, body.replace("\n\nNone\n", "\n\n_No response_\n")):
+                    if f["required"]:
+                        with self.assertRaises(forms.FormError) as cm:
+                            forms.parse_body(text, self.forms)
+                        self.assertEqual(cm.exception.reasons, [(forms.R["form-required-missing"], f["id"])])
+                    else:
+                        self.assertEqual(forms.parse_body(text, self.forms)[1][f["id"]], "")
+        # the word stays an answer in a text field
+        form = [f for f in self.forms if f["name"] == "support"][0]
+        body = forms.render_body(form, dict(_answers(form), notes="None"))
+        self.assertEqual(forms.parse_body(body, self.forms)[1]["notes"], "None")
 
     def test_an_unticked_consent_is_still_refused_in_the_browser_form(self):
         form = [f for f in self.forms if f["name"] == "support"][0]

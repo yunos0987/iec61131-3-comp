@@ -2,9 +2,9 @@
 .github/ISSUE_TEMPLATE/ and for the parser of submitted Issue bodies.
 
 GitHub turns each answered field into "### <label>", a blank line and the
-answer ("_No response_" when empty; checkboxes as "- [X] <option>").
+answer ("_No response_" when empty, "None" for a dropdown left unanswered; checkboxes as "- [X] <option>").
 parse_body() requires exactly the heading sequence of one form, rejects a
-heading line inside an answer (form-heading-in-value), treats "_No response_" as empty,
+heading line inside an answer (form-heading-in-value), treats these two as empty,
 and checks dropdown answers against their options (and the answers a field still
 accepts without offering them: the source type manual). build_change() turns a
 parsed form into new contents of repository files, starting from the base
@@ -19,6 +19,7 @@ from .errors import code
 from .jsonio import dumps_pretty, read_json
 
 NO_RESPONSE = "_No response_"
+NO_CHOICE = "None"  # what GitHub writes for a dropdown left unanswered; no field may offer it as an option
 INPUT_MAX = 300
 TEXTAREA_MAX = 2000
 # The answers field of the form "several answers at once" (field "max"): every other field keeps INPUT_MAX or
@@ -680,7 +681,7 @@ def parse_body(body, forms):
             errors.append((R["form-heading-in-value"], f["id"]))
             continue
         text = "\n".join(chunk).strip()
-        if text == NO_RESPONSE:
+        if text == NO_RESPONSE or (f["type"] == "dropdown" and text == NO_CHOICE):
             text = ""
         if f["type"] == "checkboxes":
             ticked = []
@@ -733,7 +734,7 @@ def render_body(form, values):
             ticked = values.get(f["id"], [])
             v = "\n".join("- [%s] %s" % ("X" if o in ticked else " ", o) for o in f["options"])
         else:
-            v = values.get(f["id"], "") or NO_RESPONSE
+            v = values.get(f["id"], "") or (NO_CHOICE if f["type"] == "dropdown" else NO_RESPONSE)
         parts.append("### %s\n\n%s" % (f["label"], v))
     return "\n\n".join(parts) + "\n"
 

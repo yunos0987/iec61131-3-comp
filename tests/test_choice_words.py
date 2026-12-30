@@ -26,6 +26,11 @@ def repository_items():
     return [it for n in sorted(os.listdir(folder)) for it in helpers.load(os.path.join(folder, n))["items"]]
 
 
+def form_text(form, field, option):
+    """The text of an option as the form shows it."""
+    return [f for f in form["fields"] if f["id"] == field][0]["option_texts"][option]
+
+
 class RepositoryLabelsTest(unittest.TestCase):
     def test_every_label_stands_for_its_choice(self):
         seen = 0
@@ -48,6 +53,21 @@ class RepositoryLabelsTest(unittest.TestCase):
         it = [x for x in repository_items() if x["id"] == "common.identifier.max_length"][0]
         self.assertEqual(L.choice_in_words(it, "上限なし"), ("no_fixed_limit", None))
         self.assertEqual(forms._entry_from({"status": "yes", "value": "上限なし"}, it), {"value": "no_fixed_limit"})
+
+    def test_the_second_submission(self):
+        """The same answer as the browser sent it with the status left unanswered (2026-12-30), on the repository."""
+        defs = forms.definitions(forms.product_ids(helpers.REPO), forms.page_ids(helpers.REPO))
+        form = [f for f in defs if f["name"] == "support"][0]
+        answers = {"product": "jiecc", "item": "common.identifier.max_length", "status": "None", "value": "上限なし",
+                   "source_type": form_text(form, "source_type", "experience")}
+        parts = []
+        for f in form["fields"]:
+            text = "- [x] " + forms.CONSENT_OPTION if f["id"] == "consent" else answers.get(f["id"], "_No response_")
+            parts.append("### %s\n\n%s" % (f["label"], text))
+        got, values = forms.parse_body("\n\n".join(parts), defs)
+        self.assertEqual((got["name"], values["status"], values["source_type"]), ("support", "", "experience"))
+        it = [x for x in repository_items() if x["id"] == values["item"]][0]
+        self.assertEqual(forms._entry_from(values, it), {"value": "no_fixed_limit"})
 
 
 class WordsTestBase(InterfaceTestBase):
